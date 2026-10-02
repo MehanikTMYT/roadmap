@@ -242,14 +242,24 @@
   notes: CF файл помечен 26.1.2, но назван 1.21.1 V2; исходников нет
   id: automotives
 - section: create
+  name: Farmer's Delight
+  plan: USE
+  status: REBASE
+  source: vectorwing/FarmersDelight
+  modrinth: farmers-delight
+  curseforge: farmers-delight
+  fork: ''
+  notes: добавлен 2026-10-03. MIT; upstream ведёт ветку 26.1 (последний коммит 2026-05-03), релиза 26.1.2 нет. Совместимость с выбранными модами — только через Culinary Compendium, без россыпи мелких FD-аддонов
+  id: farmers-delight
+- section: create
   name: Central Kitchen
-  plan: PORT
-  status: WAIT
+  plan: MERGE
+  status: MERGE
   source: DragonsPlusMinecraft/CreateCentralKitchen
   modrinth: create-central-kitchen
-  curseforge: ''
+  curseforge: create-central-kitchen
   fork: ''
-  notes: только если Farmer's Delight входит в сборку
+  notes: '→ Culinary Compendium (Create ↔ Farmer''s Delight). LGPL-3.0: код можно вливать, перенесённая часть остаётся под LGPL. Отдельно не портируем'
   id: central-kitchen
 - section: create
   name: Slice & Dice
@@ -323,13 +333,14 @@
   id: create-deco
 - section: create
   name: Create Mob Farming
-  plan: OPTIONAL
+  plan: USE
   status: BLOCKED_SOURCE
   source: ''
   modrinth: ''
   curseforge: create-mob-farming
   fork: ''
-  notes: ''
+  notes: 'обязательный (решение 2026-10-03). Последняя сборка 1.21.1 (1.1.0), 26.1.2 нет; исходников и лицензии нет, автор Ethane. Путь: запросить исходники/разрешение у автора, иначе — своя реализация
+    механик (Entity Filter, Mob Gate, Entity Observer, Critterport, Mechanical Blade) в Create Compendium'
   id: create-mob-farming
 - section: create
   name: Create Jetpack

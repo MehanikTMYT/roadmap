@@ -49,3 +49,9 @@ jobs:
           git add STATUS.md data/availability.json
           git diff --cached --quiet || git commit -m "refresh: $(date -u +%F)"
           git push
+      - name: Sync project board
+        # GITHUB_TOKEN cannot write user-owned Projects: needs a classic PAT with `project` scope in PROJECT_TOKEN
+        env:
+          PROJECT_TOKEN: ${{ secrets.PROJECT_TOKEN }}
+        if: ${{ env.PROJECT_TOKEN != '' }}
+        run: python3 scripts/sync_project.py

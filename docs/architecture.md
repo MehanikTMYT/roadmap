@@ -126,6 +126,23 @@ Terminal Quick Math, Applied History-like history, Advanced Memory Card / P2P ma
 
 Стили (Byzantine, Shogun, Nile) — это content migration и QA, а не Java-порт.
 
+## Culinary Compendium
+
+Один общий мод совместимости для еды вместо россыпи мелких аддонов (решение 2026-10-03). Базой служит Farmer's
+Delight (MIT, upstream-ветка `26.1`).
+
+```
+Culinary Compendium
+├── Create ↔ Farmer's Delight         ← MERGE Create: Central Kitchen (LGPL-3.0; перенесённый код остаётся под LGPL)
+├── Integrated Farming ↔ FD           ← только то, чего нет в самом Integrated Farming
+├── MineColonies ↔ FD                 ← кандидат: блюда FD в рационе и производстве колонии (Cook / Chef)
+├── EMI-рецепты и progression metadata
+└── прочие выбранные моды             ← по списку, который ещё нужно утвердить
+```
+
+Правило: новый FD-аддон в сборку не берём. Нужная функциональность переносится сюда (MERGE) или пишется заново.
+Лицензию проверяем до переноса кода.
+
 ## Modpack Unification Core
 
 ```

@@ -380,7 +380,13 @@
   }
  },
  "central-kitchen": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21.1/6.0.0-dev",
@@ -664,7 +670,7 @@
   }
  },
  "create-mob-farming": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-03",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1061,6 +1067,29 @@
    "license": "NOASSERTION",
    "port_branches": [],
    "pushed": "2026-09-13"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "farmers-delight": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "MIT",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-09-17"
   },
   "modrinth": {
    "date": null,

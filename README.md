@@ -14,7 +14,8 @@
 | [`docs/architecture.md`](docs/architecture.md) | собственные системы: Compendium-моды, Hybrid Kinetics, Progression Core/Analyzer, Unification, Colonial-* | вручную |
 | [`docs/progression.md`](docs/progression.md) | целевая progression и иерархия tiers | вручную |
 | [`docs/history/`](docs/history) | зафиксированные снимки master-list | только добавлять |
-| Issues | рабочие задачи: порт, rebase, лицензия, QA | вручную и через refresh |
+| [**Доска (GitHub Projects)**](https://github.com/users/MehanikTMYT/projects/1) | kanban по статусам, фильтр «Нужна работа», таблица — по карточке на мод | `scripts/sync_project.py` из `data/mods.yaml` |
+| Issues | рабочие задачи: порт, rebase, лицензия, QA (карточку на доске можно превратить в issue) | вручную |
 
 ## Как это «живёт»
 
@@ -29,6 +30,13 @@
    - у upstream появилась ветка 26.x → PORT превращается в REBASE;
    - мод в USE, а сборка пропала.
 
+4. `scripts/sync_project.py` переносит план и факты на [доску](https://github.com/users/MehanikTMYT/projects/1):
+   колонки — статусы, у карточек есть поля «Раздел», «План», «Сборка 26.1.2», «Upstream», «Наш форк» и «Расхождения».
+   Карточки ищутся по полю `ID`, поэтому повторный запуск обновляет их, а не дублирует. **Правда — в
+   `mods.yaml`**: статус, перетащенный на доске вручную, при следующей синхронизации вернётся к значению из
+   yaml. В Actions синхронизация работает, только если задан секрет `PROJECT_TOKEN` (classic PAT со scope `project`):
+   встроенный `GITHUB_TOKEN` не может писать в Projects пользователя.
+
 Локальный запуск:
 
 ```bash
@@ -36,6 +44,7 @@ pip install pyyaml
 GH_TOKEN=$(gh auth token) CF_API_KEY=... python3 scripts/refresh.py          # всё
 python3 scripts/refresh.py --only create-big-cannons tfmg                     # отдельные моды
 python3 scripts/refresh.py --offline                                          # только перерисовать STATUS.md
+python3 scripts/sync_project.py                                               # обновить доску (токен с scope project)
 ```
 
 ## Статусы

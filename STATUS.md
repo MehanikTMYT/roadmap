@@ -10,11 +10,11 @@
 | 🟢 USE_READY | 58 |
 | 🟢 USE_OURS | 1 |
 | 🧪 QA | 6 |
-| 🔁 REBASE | 11 |
+| 🔁 REBASE | 12 |
 | 🛠️ PORT | 23 |
-| 🧩 MERGE | 15 |
+| 🧩 MERGE | 16 |
 | 📚 REF | 10 |
-| ⏳ WAIT | 13 |
+| ⏳ WAIT | 12 |
 | ➖ OPTIONAL | 9 |
 | ⛔ SKIP | 4 |
 | 🔒 BLOCKED_LICENSE | 6 |
@@ -57,7 +57,8 @@
 | Factory Logistics | PORT | 🔒 BLOCKED_LICENSE |  | [zznty/CreateFactoryLogistics](https://github.com/zznty/CreateFactoryLogistics) | [MehanikTMYT/CreateFactoryLogistics](https://github.com/MehanikTMYT/CreateFactoryLogistics) | ARR: порт локально, распространение только с разрешения |
 | Railways Navigator | PORT | 🛠️ PORT |  | [MisterJulsen/Create-Train-Navigator](https://github.com/MisterJulsen/Create-Train-Navigator) | [MehanikTMYT/Create-Train-Navigator](https://github.com/MehanikTMYT/Create-Train-Navigator) | также reference для Colonial Transit |
 | Automotives | USE | 🧪 QA | curseforge: Create: Automotives - 1.21.1 - V2 |  |  | CF файл помечен 26.1.2, но назван 1.21.1 V2; исходников нет |
-| Central Kitchen | PORT | ⏳ WAIT |  | [DragonsPlusMinecraft/CreateCentralKitchen](https://github.com/DragonsPlusMinecraft/CreateCentralKitchen) |  | только если Farmer's Delight входит в сборку |
+| Farmer's Delight | USE | 🔁 REBASE |  | [vectorwing/FarmersDelight](https://github.com/vectorwing/FarmersDelight) · ветки: `26.1` |  | добавлен 2026-10-03. MIT; upstream ведёт ветку 26.1 (последний коммит 2026-05-03), релиза 26.1.2 нет. Совместимость с выбранными модами — только через Culinary Compendium, без россыпи мелких FD-аддонов |
+| Central Kitchen | MERGE | 🧩 MERGE |  | [DragonsPlusMinecraft/CreateCentralKitchen](https://github.com/DragonsPlusMinecraft/CreateCentralKitchen) |  | → Culinary Compendium (Create ↔ Farmer's Delight). LGPL-3.0: код можно вливать, перенесённая часть остаётся под LGPL. Отдельно не портируем |
 | Slice & Dice | OPTIONAL | 🔒 BLOCKED_LICENSE |  | [PssbleTrngle/SliceAndDice](https://github.com/PssbleTrngle/SliceAndDice) |  |  |
 | Create: Atomic | OPTIONAL | ➖ OPTIONAL |  | [mrh0/createatomic](https://github.com/mrh0/createatomic) |  | после energy balance audit |
 | Create: Heat | OPTIONAL | ➖ OPTIONAL |  | [ffSupver/CreateHeat](https://github.com/ffSupver/CreateHeat) |  | overlap с TFMG/Mekanism |
@@ -65,7 +66,7 @@
 | Interiors | OPTIONAL | ➖ OPTIONAL |  | [aesefficio/CreateInteriorsMod](https://github.com/aesefficio/CreateInteriorsMod) |  |  |
 | Bells & Whistles | OPTIONAL | ➖ OPTIONAL |  | [aesefficio/BellsAndWhistlesMod](https://github.com/aesefficio/BellsAndWhistlesMod) |  |  |
 | Create Deco | OPTIONAL | ➖ OPTIONAL |  | [talrey/CreateDeco](https://github.com/talrey/CreateDeco) |  | низкий приоритет (Domum Ornamentum) |
-| Create Mob Farming | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
+| Create Mob Farming | USE | ❓ BLOCKED_SOURCE |  |  |  | обязательный (решение 2026-10-03). Последняя сборка 1.21.1 (1.1.0), 26.1.2 нет; исходников и лицензии нет, автор Ethane. Путь: запросить исходники/разрешение у автора, иначе — своя реализация механик (Entity Filter, Mob Gate, Entity Observer, Critterport, Mechanical Blade) в Create Compendium |
 | Create Jetpack | PORT | 🔒 BLOCKED_LICENSE |  | [PssbleTrngle/CreateJetpack](https://github.com/PssbleTrngle/CreateJetpack) |  | custom license → свой аналог |
 | Create: Power Loader | MERGE | 🧩 MERGE |  | [hlysine/create_power_loader](https://github.com/hlysine/create_power_loader) |  | → Create Compendium |
 | Train Perspective | MERGE | 🧩 MERGE |  | [der-fruhling/create-train-perspective](https://github.com/der-fruhling/create-train-perspective) |  | → Create Compendium (client module) |
