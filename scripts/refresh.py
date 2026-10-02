@@ -31,6 +31,7 @@ UA = "MehanikTMYT-roadmap-refresh (+https://github.com/MehanikTMYT/roadmap)"
 SECTIONS = {
     "core": "1. Базовое ядро",
     "create": "2. Create ecosystem",
+    "food": "2a. Еда / Culinary Compendium",
     "mi": "4. Modern Industrialization",
     "mekanism": "5. Mekanism",
     "enderio": "6. Ender IO",

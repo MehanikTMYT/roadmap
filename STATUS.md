@@ -1,27 +1,28 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-02. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-03. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
 | Статус | Кол-во |
 |---|---|
 | ✅ DONE | 1 |
-| 🟢 USE_READY | 58 |
+| 🟢 USE_READY | 59 |
 | 🟢 USE_OURS | 1 |
 | 🧪 QA | 6 |
 | 🔁 REBASE | 12 |
 | 🛠️ PORT | 23 |
-| 🧩 MERGE | 16 |
-| 📚 REF | 10 |
-| ⏳ WAIT | 12 |
+| 🧩 MERGE | 26 |
+| 📚 REF | 11 |
+| ⏳ WAIT | 14 |
 | ➖ OPTIONAL | 9 |
 | ⛔ SKIP | 4 |
-| 🔒 BLOCKED_LICENSE | 6 |
-| ❓ BLOCKED_SOURCE | 9 |
+| 🔒 BLOCKED_LICENSE | 9 |
+| ❓ BLOCKED_SOURCE | 10 |
 
 ## ⚠ Расхождения плана и фактов
 
+- **Avaritia's Delight** (MERGE): upstream архивирован
 - **Applied Generators** (WAIT): вышла сборка neoforge 26.1.2 (curseforge: applied-generators-0.2.5+26.1.2.jar) — возможно, хватит USE
 
 ## 1. Базовое ядро
@@ -57,8 +58,6 @@
 | Factory Logistics | PORT | 🔒 BLOCKED_LICENSE |  | [zznty/CreateFactoryLogistics](https://github.com/zznty/CreateFactoryLogistics) | [MehanikTMYT/CreateFactoryLogistics](https://github.com/MehanikTMYT/CreateFactoryLogistics) | ARR: порт локально, распространение только с разрешения |
 | Railways Navigator | PORT | 🛠️ PORT |  | [MisterJulsen/Create-Train-Navigator](https://github.com/MisterJulsen/Create-Train-Navigator) | [MehanikTMYT/Create-Train-Navigator](https://github.com/MehanikTMYT/Create-Train-Navigator) | также reference для Colonial Transit |
 | Automotives | USE | 🧪 QA | curseforge: Create: Automotives - 1.21.1 - V2 |  |  | CF файл помечен 26.1.2, но назван 1.21.1 V2; исходников нет |
-| Farmer's Delight | USE | 🔁 REBASE |  | [vectorwing/FarmersDelight](https://github.com/vectorwing/FarmersDelight) · ветки: `26.1` |  | добавлен 2026-10-03. MIT; upstream ведёт ветку 26.1 (последний коммит 2026-05-03), релиза 26.1.2 нет. Совместимость с выбранными модами — только через Culinary Compendium, без россыпи мелких FD-аддонов |
-| Central Kitchen | MERGE | 🧩 MERGE |  | [DragonsPlusMinecraft/CreateCentralKitchen](https://github.com/DragonsPlusMinecraft/CreateCentralKitchen) |  | → Culinary Compendium (Create ↔ Farmer's Delight). LGPL-3.0: код можно вливать, перенесённая часть остаётся под LGPL. Отдельно не портируем |
 | Slice & Dice | OPTIONAL | 🔒 BLOCKED_LICENSE |  | [PssbleTrngle/SliceAndDice](https://github.com/PssbleTrngle/SliceAndDice) |  |  |
 | Create: Atomic | OPTIONAL | ➖ OPTIONAL |  | [mrh0/createatomic](https://github.com/mrh0/createatomic) |  | после energy balance audit |
 | Create: Heat | OPTIONAL | ➖ OPTIONAL |  | [ffSupver/CreateHeat](https://github.com/ffSupver/CreateHeat) |  | overlap с TFMG/Mekanism |
@@ -74,6 +73,31 @@
 | Create Crafts & Additions | REF | 📚 REF |  | [mrh0/createaddition](https://github.com/mrh0/createaddition) |  | → Hybrid Kinetics |
 | Create: New Age | REF | 📚 REF |  | [antarcticgardens/create-new-age](https://gitlab.com/antarcticgardens/create-new-age) |  |  |
 | Create: Constellation | REF | 📚 REF |  | [L1kerr/create-constellation](https://github.com/L1kerr/create-constellation) |  | progression reference |
+
+## 2a. Еда / Culinary Compendium
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| Farmer's Delight | USE | 🔁 REBASE |  | [vectorwing/FarmersDelight](https://github.com/vectorwing/FarmersDelight) · ветки: `26.1` |  | добавлен 2026-10-03. MIT; upstream ведёт ветку 26.1 (последний коммит 2026-05-03), релиза 26.1.2 нет. Совместимость с выбранными модами — только через Culinary Compendium, без россыпи мелких FD-аддонов |
+| Central Kitchen | MERGE | 🧩 MERGE |  | [DragonsPlusMinecraft/CreateCentralKitchen](https://github.com/DragonsPlusMinecraft/CreateCentralKitchen) |  | → Culinary Compendium (Create ↔ Farmer's Delight). LGPL-3.0: код можно вливать, перенесённая часть остаётся под LGPL. Отдельно не портируем |
+| End's Delight | MERGE | 🧩 MERGE |  | [FoggyHillside/End-s-Delight](https://github.com/FoggyHillside/End-s-Delight) |  | → Culinary Compendium. MIT; последняя 1.21.1 |
+| Farmer's Cutting: Regions Unexplored | MERGE | 🧩 MERGE |  | [Joshcraft2002/farmers-cutting](https://github.com/Joshcraft2002/farmers-cutting) |  | → Culinary Compendium (рецепты разделочной доски для дерева RU — данные, не код). MIT; последняя 1.21.1 |
+| Farmer's Cutting: Oh The Biomes We've Gone | MERGE | 🧩 MERGE |  | [Joshcraft2002/farmers-cutting](https://github.com/Joshcraft2002/farmers-cutting) |  | → Culinary Compendium. MIT; последняя 1.21.11 |
+| Farmer's Cutting: Biomes O' Plenty | MERGE | ⏳ WAIT |  | [Joshcraft2002/farmers-cutting](https://github.com/Joshcraft2002/farmers-cutting) |  | → Culinary Compendium. MIT. Biomes O' Plenty сейчас НЕТ в roadmap — нужно решение, добавляем ли BOP |
+| Ars Nouveau's Flavors & Delight | MERGE | ⏳ WAIT |  | [Minecraft-LightLand/Ars-Nouveau-Flavors-Delight](https://github.com/Minecraft-LightLand/Ars-Nouveau-Flavors-Delight) |  | → Culinary Compendium. LGPL-2.1; ждёт Ars Nouveau 26.1.2 |
+| Avaritia's Delight | MERGE | 🧩 MERGE |  | [Nova-Committee/AvaritiaDelight](https://github.com/Nova-Committee/AvaritiaDelight) |  | → Culinary Compendium. MIT; последняя 1.21.1; учесть Avaritia rebalance |
+| Occult Delight | MERGE | 🧩 MERGE |  | [Sebastrn/OccultDelight](https://github.com/Sebastrn/OccultDelight) |  | → Culinary Compendium. MIT; последняя 1.21.1 |
+| MekanismDelight | MERGE | 🧩 MERGE |  | [mochi-753/MekanismDelight](https://github.com/mochi-753/MekanismDelight) |  | → Culinary Compendium. MIT; только 1.20.1 Forge — переписать, а не портировать |
+| Farmer's Delight × MineColonies Compatibility Patch | MERGE | 🧩 MERGE |  | [anclyakeks/minecolonies-farmers-delight-compat](https://github.com/anclyakeks/minecolonies-farmers-delight-compat) |  | → Culinary Compendium. GPL-3.0: прямой перенос кода сделает весь Compendium GPL — брать идеи/данные или переписать |
+| KubeJS Delight | MERGE | 🧩 MERGE |  | [QinomeD/kubejsdelight](https://github.com/QinomeD/kubejsdelight) |  | → Culinary Compendium (KubeJS-биндинги для рецептов FD). LGPL-3.0-or-later |
+| Jade / Farmer's Delight Compatibility | MERGE | ❓ BLOCKED_SOURCE |  |  |  | → Culinary Compendium: переписать (Jade-провайдеры), исходников нет |
+| Delightful Creators | REF | 📚 REF |  | [Flomik10002/DelightfulCreatorsForge](https://github.com/Flomik10002/DelightfulCreatorsForge) |  | Create + FD — пересекается с Central Kitchen; лицензия не указана → только идеи |
+| Create: Ratatouille Fried Delights | REF | 🔒 BLOCKED_LICENSE |  | [TeamStarfruit/RatatouilleFriedDelights](https://github.com/TeamStarfruit/RatatouilleFriedDelights) |  | Modrinth: ARR, GitHub: MIT — уточнить; пересекается с Central Kitchen |
+| Ocean's Delight | MERGE | 🧩 MERGE |  | [Scouter456/Oceans_Delight](https://github.com/Scouter456/Oceans_Delight) |  | кандидат «прочие» (ванильный контент) → Culinary Compendium. MIT |
+| Expanded Delight | MERGE | 🧩 MERGE |  | [ianm1647/expandeddelight](https://github.com/ianm1647/expandeddelight) |  | кандидат «прочие» → Culinary Compendium. MIT |
+| My Nether's Delight | MERGE | 🔒 BLOCKED_LICENSE |  | [SoyTutta/MyNethersDelight](https://github.com/SoyTutta/MyNethersDelight) |  | кандидат «прочие»; ARR — только с разрешения или своя реализация |
+| Miner's Delight | MERGE | 🔒 BLOCKED_LICENSE |  | [SammySemicolon/MinersDelight](https://github.com/SammySemicolon/MinersDelight) |  | кандидат «прочие»; ARR |
+| Storage Delight / Crate Delight | USE | 🟢 USE_READY | modrinth: 26.07.01-26.1-neoforge | [axperty/storagedelight](https://github.com/axperty/storagedelight) · ветки: `26.1-forge`, `26.1-neoforge`, `26.2-forge` |  | блоки хранения в стиле FD; neoforge 26.1.2 уже есть (без кода FD) |
 
 ## 4. Modern Industrialization
 

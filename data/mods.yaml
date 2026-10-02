@@ -242,26 +242,6 @@
   notes: CF файл помечен 26.1.2, но назван 1.21.1 V2; исходников нет
   id: automotives
 - section: create
-  name: Farmer's Delight
-  plan: USE
-  status: REBASE
-  source: vectorwing/FarmersDelight
-  modrinth: farmers-delight
-  curseforge: farmers-delight
-  fork: ''
-  notes: добавлен 2026-10-03. MIT; upstream ведёт ветку 26.1 (последний коммит 2026-05-03), релиза 26.1.2 нет. Совместимость с выбранными модами — только через Culinary Compendium, без россыпи мелких FD-аддонов
-  id: farmers-delight
-- section: create
-  name: Central Kitchen
-  plan: MERGE
-  status: MERGE
-  source: DragonsPlusMinecraft/CreateCentralKitchen
-  modrinth: create-central-kitchen
-  curseforge: create-central-kitchen
-  fork: ''
-  notes: '→ Culinary Compendium (Create ↔ Farmer''s Delight). LGPL-3.0: код можно вливать, перенесённая часть остаётся под LGPL. Отдельно не портируем'
-  id: central-kitchen
-- section: create
   name: Slice & Dice
   plan: OPTIONAL
   status: BLOCKED_LICENSE
@@ -339,8 +319,8 @@
   modrinth: ''
   curseforge: create-mob-farming
   fork: ''
-  notes: 'обязательный (решение 2026-10-03). Последняя сборка 1.21.1 (1.1.0), 26.1.2 нет; исходников и лицензии нет, автор Ethane. Путь: запросить исходники/разрешение у автора, иначе — своя реализация
-    механик (Entity Filter, Mob Gate, Entity Observer, Critterport, Mechanical Blade) в Create Compendium'
+  notes: 'обязательный (решение 2026-10-03). Последняя сборка 1.21.1 (1.1.0), 26.1.2 нет; исходников и лицензии нет, автор Ethane. Путь: запросить исходники/разрешение у автора, иначе — своя реализация механик (Entity Filter,
+    Mob Gate, Entity Observer, Critterport, Mechanical Blade) в Create Compendium'
   id: create-mob-farming
 - section: create
   name: Create Jetpack
@@ -412,6 +392,206 @@
   fork: ''
   notes: progression reference
   id: create-constellation
+- section: food
+  name: Farmer's Delight
+  plan: USE
+  status: REBASE
+  source: vectorwing/FarmersDelight
+  modrinth: farmers-delight
+  curseforge: farmers-delight
+  fork: ''
+  notes: добавлен 2026-10-03. MIT; upstream ведёт ветку 26.1 (последний коммит 2026-05-03), релиза 26.1.2 нет. Совместимость с выбранными модами — только через Culinary Compendium, без россыпи мелких FD-аддонов
+  id: farmers-delight
+- section: food
+  name: Central Kitchen
+  plan: MERGE
+  status: MERGE
+  source: DragonsPlusMinecraft/CreateCentralKitchen
+  modrinth: create-central-kitchen
+  curseforge: create-central-kitchen
+  fork: ''
+  notes: '→ Culinary Compendium (Create ↔ Farmer''s Delight). LGPL-3.0: код можно вливать, перенесённая часть остаётся под LGPL. Отдельно не портируем'
+  id: central-kitchen
+- section: food
+  name: End's Delight
+  plan: MERGE
+  status: MERGE
+  source: FoggyHillside/End-s-Delight
+  modrinth: ends-delight
+  curseforge: ends-delight
+  fork: ''
+  notes: → Culinary Compendium. MIT; последняя 1.21.1
+  id: end-s-delight
+- section: food
+  name: 'Farmer''s Cutting: Regions Unexplored'
+  plan: MERGE
+  status: MERGE
+  source: Joshcraft2002/farmers-cutting
+  modrinth: farmers-cutting-regions-unexplored
+  curseforge: farmers-cutting-regions-unexplored
+  fork: ''
+  notes: → Culinary Compendium (рецепты разделочной доски для дерева RU — данные, не код). MIT; последняя 1.21.1
+  id: farmer-s-cutting-regions-unexplored
+- section: food
+  name: 'Farmer''s Cutting: Oh The Biomes We''ve Gone'
+  plan: MERGE
+  status: MERGE
+  source: Joshcraft2002/farmers-cutting
+  modrinth: farmers-cutting-oh-the-biomes-weve-gone
+  curseforge: farmers-cutting-oh-the-biomes-weve-gone
+  fork: ''
+  notes: → Culinary Compendium. MIT; последняя 1.21.11
+  id: farmer-s-cutting-oh-the-biomes-we-ve-gone
+- section: food
+  name: 'Farmer''s Cutting: Biomes O'' Plenty'
+  plan: MERGE
+  status: WAIT
+  source: Joshcraft2002/farmers-cutting
+  modrinth: farmers-cutting-biomes-o-plenty
+  curseforge: farmers-cutting-biomes-o-plenty
+  fork: ''
+  notes: → Culinary Compendium. MIT. Biomes O' Plenty сейчас НЕТ в roadmap — нужно решение, добавляем ли BOP
+  id: farmer-s-cutting-biomes-o-plenty
+- section: food
+  name: Ars Nouveau's Flavors & Delight
+  plan: MERGE
+  status: WAIT
+  source: Minecraft-LightLand/Ars-Nouveau-Flavors-Delight
+  modrinth: arsdelight
+  curseforge: ''
+  fork: ''
+  notes: → Culinary Compendium. LGPL-2.1; ждёт Ars Nouveau 26.1.2
+  id: ars-nouveau-s-flavors-delight
+- section: food
+  name: Avaritia's Delight
+  plan: MERGE
+  status: MERGE
+  source: Nova-Committee/AvaritiaDelight
+  modrinth: avaritias-delight
+  curseforge: avaritias-delight
+  fork: ''
+  notes: → Culinary Compendium. MIT; последняя 1.21.1; учесть Avaritia rebalance
+  id: avaritia-s-delight
+- section: food
+  name: Occult Delight
+  plan: MERGE
+  status: MERGE
+  source: Sebastrn/OccultDelight
+  modrinth: occult-delight
+  curseforge: occult-delight
+  fork: ''
+  notes: → Culinary Compendium. MIT; последняя 1.21.1
+  id: occult-delight
+- section: food
+  name: MekanismDelight
+  plan: MERGE
+  status: MERGE
+  source: mochi-753/MekanismDelight
+  modrinth: ''
+  curseforge: mekanismdelight
+  fork: ''
+  notes: → Culinary Compendium. MIT; только 1.20.1 Forge — переписать, а не портировать
+  id: mekanismdelight
+- section: food
+  name: Farmer's Delight × MineColonies Compatibility Patch
+  plan: MERGE
+  status: MERGE
+  source: anclyakeks/minecolonies-farmers-delight-compat
+  modrinth: ''
+  curseforge: farmers-delight-minecolonies-compatibility-patch
+  fork: ''
+  notes: '→ Culinary Compendium. GPL-3.0: прямой перенос кода сделает весь Compendium GPL — брать идеи/данные или переписать'
+  id: farmer-s-delight-minecolonies-compatibility-patch
+- section: food
+  name: KubeJS Delight
+  plan: MERGE
+  status: MERGE
+  source: QinomeD/kubejsdelight
+  modrinth: kubejs-delight
+  curseforge: kubejs-delight
+  fork: ''
+  notes: → Culinary Compendium (KubeJS-биндинги для рецептов FD). LGPL-3.0-or-later
+  id: kubejs-delight
+- section: food
+  name: Jade / Farmer's Delight Compatibility
+  plan: MERGE
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: jade-farmers-delight-compatibility
+  fork: ''
+  notes: '→ Culinary Compendium: переписать (Jade-провайдеры), исходников нет'
+  id: jade-farmer-s-delight-compatibility
+- section: food
+  name: Delightful Creators
+  plan: REF
+  status: REF
+  source: Flomik10002/DelightfulCreatorsForge
+  modrinth: ''
+  curseforge: delightful-creators-forge
+  fork: ''
+  notes: Create + FD — пересекается с Central Kitchen; лицензия не указана → только идеи
+  id: delightful-creators
+- section: food
+  name: 'Create: Ratatouille Fried Delights'
+  plan: REF
+  status: BLOCKED_LICENSE
+  source: TeamStarfruit/RatatouilleFriedDelights
+  modrinth: create-ratatouille-fried-delights
+  curseforge: create-ratatouille-fried-delights
+  fork: ''
+  notes: 'Modrinth: ARR, GitHub: MIT — уточнить; пересекается с Central Kitchen'
+  id: create-ratatouille-fried-delights
+- section: food
+  name: Ocean's Delight
+  plan: MERGE
+  status: MERGE
+  source: Scouter456/Oceans_Delight
+  modrinth: oceans-delight
+  curseforge: oceans-delight
+  fork: ''
+  notes: кандидат «прочие» (ванильный контент) → Culinary Compendium. MIT
+  id: ocean-s-delight
+- section: food
+  name: Expanded Delight
+  plan: MERGE
+  status: MERGE
+  source: ianm1647/expandeddelight
+  modrinth: expanded-delight
+  curseforge: expanded-delight
+  fork: ''
+  notes: кандидат «прочие» → Culinary Compendium. MIT
+  id: expanded-delight
+- section: food
+  name: My Nether's Delight
+  plan: MERGE
+  status: BLOCKED_LICENSE
+  source: SoyTutta/MyNethersDelight
+  modrinth: my-nethers-delight
+  curseforge: my-nethers-delight
+  fork: ''
+  notes: кандидат «прочие»; ARR — только с разрешения или своя реализация
+  id: my-nether-s-delight
+- section: food
+  name: Miner's Delight
+  plan: MERGE
+  status: BLOCKED_LICENSE
+  source: SammySemicolon/MinersDelight
+  modrinth: miners-delight
+  curseforge: ''
+  fork: ''
+  notes: кандидат «прочие»; ARR
+  id: miner-s-delight
+- section: food
+  name: Storage Delight / Crate Delight
+  plan: USE
+  status: USE_READY
+  source: axperty/storagedelight
+  modrinth: storage-delight
+  curseforge: ''
+  fork: ''
+  notes: блоки хранения в стиле FD; neoforge 26.1.2 уже есть (без кода FD)
+  id: storage-delight-crate-delight
 - section: mi
   name: Modern Industrialization
   plan: REBASE
@@ -610,8 +790,7 @@
   modrinth: expanded-ae
   curseforge: expanded-ae
   fork: MehanikTMYT/expandedae
-  notes: 'НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0; upstream последняя neo/1.21.1 (2.1.1), 26.1.2 нет. Наш порт: worktrees/expandedae-26.1.2, ветка round16/neo-26.1.2 (26.1.2-2.1.2). ExtendedAE
-    — optional dependency'
+  notes: 'НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0; upstream последняя neo/1.21.1 (2.1.1), 26.1.2 нет. Наш порт: worktrees/expandedae-26.1.2, ветка round16/neo-26.1.2 (26.1.2-2.1.2). ExtendedAE — optional dependency'
   id: expandedae
 - section: ae2
   name: ExtendedAE (extendedae)

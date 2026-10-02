@@ -133,12 +133,24 @@ Delight (MIT, upstream-ветка `26.1`).
 
 ```
 Culinary Compendium
-├── Create ↔ Farmer's Delight         ← MERGE Create: Central Kitchen (LGPL-3.0; перенесённый код остаётся под LGPL)
-├── Integrated Farming ↔ FD           ← только то, чего нет в самом Integrated Farming
-├── MineColonies ↔ FD                 ← кандидат: блюда FD в рационе и производстве колонии (Cook / Chef)
-├── EMI-рецепты и progression metadata
-└── прочие выбранные моды             ← по списку, который ещё нужно утвердить
+├── Create ↔ FD              ← Central Kitchen (LGPL-3.0); Delightful Creators / Ratatouille — только идеи
+├── worldgen ↔ FD            ← Farmer's Cutting: Regions Unexplored / Oh The Biomes We've Gone (/ BOP — если войдёт)
+├── End                      ← End's Delight
+├── Ars Nouveau ↔ FD         ← Ars Nouveau's Flavors & Delight (LGPL-2.1, после Ars 26.1.2)
+├── Avaritia ↔ FD            ← Avaritia's Delight
+├── Occultism ↔ FD           ← Occult Delight
+├── Mekanism ↔ FD            ← MekanismDelight (1.20.1 → переписать)
+├── MineColonies ↔ FD        ← FD × MineColonies patch (GPL-3.0 → переписать)
+├── KubeJS / Jade / EMI      ← KubeJS Delight; Jade-провайдеры; EMI и progression metadata
+└── «прочие»                 ← кандидаты: Ocean's Delight, Expanded Delight; ARR (My Nether's, Miner's) — только с разрешения
 ```
+
+Поштучные статусы — раздел «2a. Еда / Culinary Compendium» в STATUS.md и на доске.
+
+**Лицензии.**
+- MIT, LGPL: код переносим.
+- GPL-3.0: прямой перенос кода сделал бы весь Compendium GPL — берём идеи и данные или переписываем.
+- ARR или лицензия не указана: только с разрешения автора или своя реализация.
 
 Правило: новый FD-аддон в сборку не берём. Нужная функциональность переносится сюда (MERGE) или пишется заново.
 Лицензию проверяем до переноса кода.
