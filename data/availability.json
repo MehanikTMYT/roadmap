@@ -948,6 +948,12 @@
  },
  "expandedae": {
   "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/expanded-ae"
+  },
   "fork": {
    "archived": false,
    "default_branch": "forge/1.20.1",
@@ -961,6 +967,11 @@
    "license": "LGPL-3.0",
    "port_branches": [],
    "pushed": "2026-09-30"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
   }
  },
  "explorer-s-compass": {
@@ -1019,7 +1030,10 @@
  "extendedae": {
   "checked": "2026-10-03",
   "curseforge": {
-   "error": "project not found"
+   "date": "2026-08-21",
+   "latest": "ExtendedAE-26.1-1.0.4-neoforge.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ex-pattern-provider"
   },
   "github": {
    "archived": false,

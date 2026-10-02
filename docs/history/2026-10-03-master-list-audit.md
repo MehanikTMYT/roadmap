@@ -107,8 +107,8 @@
 |---|---|---|
 | Applied Energistics 2 | NF 26.1.2 ✓ (26.1.13-beta); наш порт `forks/ae-stack/core/Applied-Energistics-2` (633 dirty) | USE✓ upstream; наш fork — сверить, что ещё нужно сверх upstream (security/identity rounds 25–32) |
 | AdvancedAE | NF 26.1.2 ✓ (26.1.7); FORKED | USE✓ |
-| ExpandedAE | наш порт `worktrees/expandedae-26.1.2` | REBASE/QA |
-| ExtendedAE | upstream по умолчанию `26.1.2-neoforge` | USE (собрать/взять релиз) |
+| Expanded AE (expandedae, не путать с ExtendedAE) | наш порт `worktrees/expandedae-26.1.2` | REBASE/QA |
+| ExtendedAE (extendedae, GlodBlock) | CurseForge: ExtendedAE-26.1-1.0.4-neoforge; upstream `26.1.2-neoforge` | USE✓ |
 | MEGA Cells | 62832/MEGACells, **ветка 26.1** | **PORT→REBASE/WAIT** |
 | AE2 Things | ProjectET/AE2Things — только Fabric, без активности с 2025-02 | **источник под вопросом** (Neo-версии нет) |
 | Better P2P | LasmGratel/BetterP2P, GPL-3.0, 1.21 | **PORT, FORK-NEW** |

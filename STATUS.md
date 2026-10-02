@@ -7,9 +7,9 @@
 | Статус | Кол-во |
 |---|---|
 | ✅ DONE | 1 |
-| 🟢 USE_READY | 57 |
+| 🟢 USE_READY | 58 |
 | 🟢 USE_OURS | 1 |
-| 🧪 QA | 7 |
+| 🧪 QA | 6 |
 | 🔁 REBASE | 11 |
 | 🛠️ PORT | 23 |
 | 🧩 MERGE | 15 |
@@ -112,8 +112,8 @@
 |---|---|---|---|---|---|---|
 | Applied Energistics 2 | USE | 🟢 USE_READY | modrinth: 26.1.13-beta | [AppliedEnergistics/Applied-Energistics-2](https://github.com/AppliedEnergistics/Applied-Energistics-2) · ветки: `26.1` | [MehanikTMYT/Applied-Energistics-2](https://github.com/MehanikTMYT/Applied-Energistics-2) | наш fork (security/identity rounds) — сверить с upstream 26.1 |
 | AdvancedAE | USE | 🟢 USE_READY | modrinth: 26.1.7 | [pedroksl/AdvancedAE](https://github.com/pedroksl/AdvancedAE) | [MehanikTMYT/AdvancedAE](https://github.com/MehanikTMYT/AdvancedAE) |  |
-| ExpandedAE | REBASE | 🔁 REBASE |  | [AE2-Unofficial-Extended-Life-Modern/expandedae](https://github.com/AE2-Unofficial-Extended-Life-Modern/expandedae) | [MehanikTMYT/expandedae](https://github.com/MehanikTMYT/expandedae) | наш worktree round16/neo-26.1.2 |
-| ExtendedAE | USE | 🧪 QA |  | [GlodBlock/ExtendedAE](https://github.com/GlodBlock/ExtendedAE) · ветки: `26.1.2-neoforge`, `analyser/26.1-neoforge`, `appflux/26.1.2-neoforge` |  | upstream default branch 26.1.2-neoforge, опубликованной сборки 26.1.2 не найдено — собрать из ветки |
+| Expanded AE (expandedae) | REBASE | 🔁 REBASE |  | [AE2-Unofficial-Extended-Life-Modern/expandedae](https://github.com/AE2-Unofficial-Extended-Life-Modern/expandedae) | [MehanikTMYT/expandedae](https://github.com/MehanikTMYT/expandedae) | НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0; upstream последняя neo/1.21.1 (2.1.1), 26.1.2 нет. Наш порт: worktrees/expandedae-26.1.2, ветка round16/neo-26.1.2 (26.1.2-2.1.2). ExtendedAE — optional dependency |
+| ExtendedAE (extendedae) | USE | 🟢 USE_READY | curseforge: ExtendedAE-26.1-1.0.4-neoforge.jar | [GlodBlock/ExtendedAE](https://github.com/GlodBlock/ExtendedAE) · ветки: `26.1.2-neoforge`, `analyser/26.1-neoforge`, `appflux/26.1.2-neoforge` |  | НЕ путать с Expanded AE. modId extendedae (CF slug ex-pattern-provider), LGPL-3.0; официальная сборка ExtendedAE-26.1-1.0.4-neoforge на CurseForge; upstream ветка 26.1.2-neoforge |
 | MEGA Cells | USE | 🔁 REBASE |  | [62832/MEGACells](https://github.com/62832/MEGACells) · ветки: `26.1` |  | upstream ветка 26.1 |
 | AE2 Things | USE | ❓ BLOCKED_SOURCE |  | [ProjectET/AE2Things](https://github.com/ProjectET/AE2Things) |  | только Fabric, неактивен с 2025-02 |
 | Better P2P | USE | 🛠️ PORT |  | [LasmGratel/BetterP2P](https://github.com/LasmGratel/BetterP2P) |  |  |

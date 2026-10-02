@@ -591,24 +591,25 @@
   notes: ''
   id: advancedae
 - section: ae2
-  name: ExpandedAE
+  name: Expanded AE (expandedae)
   plan: REBASE
   status: REBASE
   source: AE2-Unofficial-Extended-Life-Modern/expandedae
-  modrinth: ''
-  curseforge: ''
+  modrinth: expanded-ae
+  curseforge: expanded-ae
   fork: MehanikTMYT/expandedae
-  notes: наш worktree round16/neo-26.1.2
+  notes: 'НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0; upstream последняя neo/1.21.1 (2.1.1), 26.1.2 нет. Наш порт: worktrees/expandedae-26.1.2, ветка round16/neo-26.1.2 (26.1.2-2.1.2). ExtendedAE
+    — optional dependency'
   id: expandedae
 - section: ae2
-  name: ExtendedAE
+  name: ExtendedAE (extendedae)
   plan: USE
-  status: QA
+  status: USE_READY
   source: GlodBlock/ExtendedAE
   modrinth: ''
-  curseforge: ''
+  curseforge: ex-pattern-provider
   fork: ''
-  notes: upstream default branch 26.1.2-neoforge, опубликованной сборки 26.1.2 не найдено — собрать из ветки
+  notes: НЕ путать с Expanded AE. modId extendedae (CF slug ex-pattern-provider), LGPL-3.0; официальная сборка ExtendedAE-26.1-1.0.4-neoforge на CurseForge; upstream ветка 26.1.2-neoforge
   id: extendedae
 - section: ae2
   name: MEGA Cells
