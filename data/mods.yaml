@@ -120,6 +120,7 @@
   fork: MehanikTMYT/Create-26.1.2
   notes: финальный client QA; см. work/final-client-qa/NOTES.md в репо порта
   id: create
+  fork_private: true
 - section: create
   name: The Factory Must Grow (TFMG)
   plan: PORT

@@ -161,7 +161,8 @@ def alerts(entry, av):
         out.append("в upstream появились ветки 26.x: " + ", ".join(gh["port_branches"][:3]) + " — PORT→REBASE?")
     if gh.get("archived"):
         out.append("upstream архивирован")
-    if (av.get("fork") or {}).get("error") and entry.get("fork"):
+    # private forks are invisible to the Actions token, so a 404 there means nothing
+    if (av.get("fork") or {}).get("error") and entry.get("fork") and not entry.get("fork_private"):
         out.append("наш форк не найден на GitHub")
     return out
 

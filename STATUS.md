@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-02. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-03. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -22,7 +22,6 @@
 
 ## ⚠ Расхождения плана и фактов
 
-- **Create** (QA): наш форк не найден на GitHub
 - **Applied Generators** (WAIT): вышла сборка neoforge 26.1.2 (curseforge: applied-generators-0.2.5+26.1.2.jar) — возможно, хватит USE
 
 ## 1. Базовое ядро
