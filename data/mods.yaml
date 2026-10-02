@@ -1845,12 +1845,12 @@
 - section: tools
   name: C2ME
   plan: USE
-  status: SKIP
+  status: WAIT
   source: RelativityMC/C2ME-fabric
-  modrinth: ''
+  modrinth: c2me-neoforge
   curseforge: ''
   fork: ''
-  notes: Fabric-only
+  notes: есть NeoForge-порт c2me-neoforge 0.4.0-alpha.0.99+26.1.2 (alpha) — только после отдельного теста с нашим worldgen; решение по оптимизации в обсуждении
   id: c2me
 - section: tools
   name: FTB Backups 3

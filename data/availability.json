@@ -405,7 +405,7 @@
   }
  },
  "c2me": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-03",
   "github": {
    "archived": false,
    "default_branch": "dev/26.3.0",
@@ -421,6 +421,11 @@
     "feat/restore-natives-accel-26.3-0"
    ],
    "pushed": "2026-10-01"
+  },
+  "modrinth": {
+   "date": "2026-09-16",
+   "latest": "0.4.0-alpha.0.99+26.1.2",
+   "neoforge": true
   }
  },
  "cc-tweaked": {

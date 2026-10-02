@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-02. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-03. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -14,9 +14,9 @@
 | 🛠️ PORT | 23 |
 | 🧩 MERGE | 26 |
 | 📚 REF | 11 |
-| ⏳ WAIT | 13 |
+| ⏳ WAIT | 14 |
 | ➖ OPTIONAL | 11 |
-| ⛔ SKIP | 4 |
+| ⛔ SKIP | 3 |
 | 🔒 BLOCKED_LICENSE | 9 |
 | ❓ BLOCKED_SOURCE | 10 |
 
@@ -24,6 +24,7 @@
 
 - **Avaritia's Delight** (MERGE): upstream архивирован
 - **Applied Generators** (WAIT): вышла сборка neoforge 26.1.2 (curseforge: applied-generators-0.2.5+26.1.2.jar) — возможно, хватит USE
+- **C2ME** (WAIT): вышла сборка neoforge 26.1.2 (modrinth: 0.4.0-alpha.0.99+26.1.2) — возможно, хватит USE
 
 ## 1. Базовое ядро
 
@@ -278,5 +279,5 @@
 | I'm Fast | USE | 🟢 USE_READY | modrinth: 1.0.3 | [Gabriel-Hiss/Im-Fast](https://github.com/Gabriel-Hiss/Im-Fast) · ветки: `26.1/Neoforge`, `26.1.1/Neoforge`, `26.1.2/Neoforge` |  |  |
 | Iris | USE | 🟢 USE_READY | modrinth: 1.11.4+26.1-neoforge | [IrisShaders/Iris](https://github.com/IrisShaders/Iris) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Distant Horizons | USE | 🟢 USE_READY | modrinth: 3.3.3-26.1.2 | [distant-horizons-team/distant-horizons](https://gitlab.com/distant-horizons-team/distant-horizons) |  |  |
-| C2ME | USE | ⛔ SKIP |  | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | Fabric-only |
+| C2ME | USE | ⏳ WAIT | modrinth: 0.4.0-alpha.0.99+26.1.2 | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | есть NeoForge-порт c2me-neoforge 0.4.0-alpha.0.99+26.1.2 (alpha) — только после отдельного теста с нашим worldgen; решение по оптимизации в обсуждении |
 | FTB Backups 3 | USE | 🧪 QA |  | [FTBTeam/FTB-Backups-3](https://github.com/FTBTeam/FTB-Backups-3) |  | проверить сборку 26.1.2 |
