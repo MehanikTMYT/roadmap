@@ -1,0 +1,1662 @@
+# Источник истины roadmap. plan — решение пользователя; status — фактическое состояние.
+# Факты (сборки, ветки, лицензии) пишет scripts/refresh.py в data/availability.json.
+- section: core
+  name: EMI
+  plan: USE
+  status: USE_OURS
+  source: emilyploszaj/emi
+  modrinth: emi
+  curseforge: ''
+  fork: MehanikTMYT/emi
+  notes: наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf
+  id: emi
+- section: core
+  name: Jade
+  plan: USE
+  status: USE_READY
+  source: Snownee/Jade
+  modrinth: jade
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: jade
+- section: core
+  name: KubeJS
+  plan: USE
+  status: USE_READY
+  source: KubeJS-Mods/KubeJS
+  modrinth: kubejs
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: kubejs
+- section: core
+  name: FTB Quests
+  plan: USE
+  status: USE_READY
+  source: FTBTeam/FTB-Quests
+  modrinth: ''
+  curseforge: ftb-quests-forge
+  fork: ''
+  notes: ''
+  id: ftb-quests
+- section: core
+  name: FTB Teams
+  plan: USE
+  status: USE_READY
+  source: FTBTeam/FTB-Teams
+  modrinth: ''
+  curseforge: ftb-teams-forge
+  fork: ''
+  notes: ''
+  id: ftb-teams
+- section: core
+  name: FTB Chunks
+  plan: USE
+  status: USE_READY
+  source: FTBTeam/FTB-Chunks
+  modrinth: ''
+  curseforge: ftb-chunks-forge
+  fork: ''
+  notes: ''
+  id: ftb-chunks
+- section: core
+  name: FTB Ranks
+  plan: USE
+  status: USE_READY
+  source: FTBTeam/FTB-Ranks
+  modrinth: ''
+  curseforge: ftb-ranks-forge
+  fork: ''
+  notes: ''
+  id: ftb-ranks
+- section: core
+  name: FTB XMod Compat
+  plan: USE
+  status: USE_READY
+  source: FTBTeam/FTB-XMod-Compat
+  modrinth: ''
+  curseforge: ftb-xmod-compat
+  fork: ''
+  notes: ''
+  id: ftb-xmod-compat
+- section: core
+  name: FTB Library
+  plan: USE
+  status: USE_READY
+  source: FTBTeam/FTB-GUI-Library
+  modrinth: ''
+  curseforge: ftb-library-forge
+  fork: ''
+  notes: ''
+  id: ftb-library
+- section: core
+  name: Modonomicon
+  plan: OPTIONAL
+  status: USE_READY
+  source: klikli-dev/modonomicon
+  modrinth: modonomicon
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: modonomicon
+- section: core
+  name: Storage Drawers
+  plan: USE
+  status: USE_READY
+  source: jaquadro/StorageDrawers
+  modrinth: storagedrawers
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: storage-drawers
+- section: create
+  name: Create
+  plan: PORT
+  status: QA
+  source: Creators-of-Create/Create
+  modrinth: create
+  curseforge: ''
+  fork: MehanikTMYT/Create-26.1.2
+  notes: финальный client QA; см. work/final-client-qa/NOTES.md в репо порта
+  id: create
+- section: create
+  name: The Factory Must Grow (TFMG)
+  plan: PORT
+  status: PORT
+  source: DrMango14/Create-The_Factory_Must_Grow
+  modrinth: create-tfmg
+  curseforge: ''
+  fork: MehanikTMYT/Create-The_Factory_Must_Grow
+  notes: высокий приоритет; лицензия MIT-NON-AI (custom)
+  id: the-factory-must-grow-tfmg
+- section: create
+  name: The Factory Must Work!
+  plan: REF
+  status: REF
+  source: FluffyCommando/The-Factory-Must-Work
+  modrinth: ''
+  curseforge: tfmw
+  fork: ''
+  notes: audit fixes → наш TFMG
+  id: the-factory-must-work
+- section: create
+  name: Steam 'n' Rails
+  plan: PORT
+  status: PORT
+  source: Layers-of-Railways/Railway
+  modrinth: create-steam-n-rails
+  curseforge: ''
+  fork: MehanikTMYT/Railway
+  notes: ''
+  id: steam-n-rails
+- section: create
+  name: Hypertubes
+  plan: PORT
+  status: PORT
+  source: PedroRok/CreateHypertubes
+  modrinth: hypertube
+  curseforge: ''
+  fork: MehanikTMYT/CreateHypertubes
+  notes: ''
+  id: hypertubes
+- section: create
+  name: Create Big Cannons
+  plan: PORT
+  status: PORT
+  source: Cannoneers-of-Create/CreateBigCannons
+  modrinth: create-big-cannons
+  curseforge: ''
+  fork: MehanikTMYT/CreateBigCannons
+  notes: custom license
+  id: create-big-cannons
+- section: create
+  name: Enchantment Industry
+  plan: PORT
+  status: PORT
+  source: DragonsPlusMinecraft/CreateEnchantmentIndustry
+  modrinth: create-enchantment-industry
+  curseforge: ''
+  fork: MehanikTMYT/CreateEnchantmentIndustry
+  notes: на Modrinth 26.1.2 не для neoforge
+  id: enchantment-industry
+- section: create
+  name: 'Create: Connected'
+  plan: PORT
+  status: PORT
+  source: hlysine/create_connected
+  modrinth: create-connected
+  curseforge: ''
+  fork: MehanikTMYT/create_connected
+  notes: ''
+  id: create-connected
+- section: create
+  name: Copycats+
+  plan: PORT
+  status: BLOCKED_LICENSE
+  source: copycats-plus/copycats
+  modrinth: copycats
+  curseforge: ''
+  fork: ''
+  notes: ARR — нужен permission/официальный порт
+  id: copycats
+- section: create
+  name: Integrated Farming
+  plan: PORT
+  status: PORT
+  source: DragonsPlusMinecraft/CreateIntegratedFarming
+  modrinth: create-integrated-farming
+  curseforge: ''
+  fork: MehanikTMYT/CreateIntegratedFarming
+  notes: ''
+  id: integrated-farming
+- section: create
+  name: Factory Logistics
+  plan: PORT
+  status: BLOCKED_LICENSE
+  source: zznty/CreateFactoryLogistics
+  modrinth: create_factory_logistics
+  curseforge: ''
+  fork: MehanikTMYT/CreateFactoryLogistics
+  notes: 'ARR: порт локально, распространение только с разрешения'
+  id: factory-logistics
+- section: create
+  name: Railways Navigator
+  plan: PORT
+  status: PORT
+  source: MisterJulsen/Create-Train-Navigator
+  modrinth: create-railways-navigator
+  curseforge: ''
+  fork: MehanikTMYT/Create-Train-Navigator
+  notes: также reference для Colonial Transit
+  id: railways-navigator
+- section: create
+  name: Automotives
+  plan: USE
+  status: QA
+  source: ''
+  modrinth: create-automotives
+  curseforge: create-automotives
+  fork: ''
+  notes: CF файл помечен 26.1.2, но назван 1.21.1 V2; исходников нет
+  id: automotives
+- section: create
+  name: Central Kitchen
+  plan: PORT
+  status: WAIT
+  source: DragonsPlusMinecraft/CreateCentralKitchen
+  modrinth: create-central-kitchen
+  curseforge: ''
+  fork: ''
+  notes: только если Farmer's Delight входит в сборку
+  id: central-kitchen
+- section: create
+  name: Slice & Dice
+  plan: OPTIONAL
+  status: BLOCKED_LICENSE
+  source: PssbleTrngle/SliceAndDice
+  modrinth: slice-and-dice
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: slice-dice
+- section: create
+  name: 'Create: Atomic'
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: mrh0/createatomic
+  modrinth: createatomic
+  curseforge: ''
+  fork: ''
+  notes: после energy balance audit
+  id: create-atomic
+- section: create
+  name: 'Create: Heat'
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: ffSupver/CreateHeat
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: overlap с TFMG/Mekanism
+  id: create-heat
+- section: create
+  name: Diesel Generators
+  plan: OPTIONAL
+  status: REF
+  source: george8188625/Create-Diesel-Generators
+  modrinth: create-diesel-generators
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: diesel-generators
+- section: create
+  name: Interiors
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: aesefficio/CreateInteriorsMod
+  modrinth: interiors
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: interiors
+- section: create
+  name: Bells & Whistles
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: aesefficio/BellsAndWhistlesMod
+  modrinth: bellsandwhistles
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: bells-whistles
+- section: create
+  name: Create Deco
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: talrey/CreateDeco
+  modrinth: create-deco
+  curseforge: ''
+  fork: ''
+  notes: низкий приоритет (Domum Ornamentum)
+  id: create-deco
+- section: create
+  name: Create Mob Farming
+  plan: OPTIONAL
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: create-mob-farming
+  fork: ''
+  notes: ''
+  id: create-mob-farming
+- section: create
+  name: Create Jetpack
+  plan: PORT
+  status: BLOCKED_LICENSE
+  source: PssbleTrngle/CreateJetpack
+  modrinth: create-jetpack
+  curseforge: ''
+  fork: ''
+  notes: custom license → свой аналог
+  id: create-jetpack
+- section: create
+  name: 'Create: Power Loader'
+  plan: MERGE
+  status: MERGE
+  source: hlysine/create_power_loader
+  modrinth: create-power-loader
+  curseforge: ''
+  fork: ''
+  notes: → Create Compendium
+  id: create-power-loader
+- section: create
+  name: Train Perspective
+  plan: MERGE
+  status: MERGE
+  source: der-fruhling/create-train-perspective
+  modrinth: create-train-perspective
+  curseforge: ''
+  fork: ''
+  notes: → Create Compendium (client module)
+  id: train-perspective
+- section: create
+  name: Trading Floor
+  plan: OPTIONAL
+  status: MERGE
+  source: cakeGit/Create-Trading-Floor
+  modrinth: create-trading-floor
+  curseforge: ''
+  fork: ''
+  notes: optional MERGE после проверки экономики MineColonies
+  id: trading-floor
+- section: create
+  name: Create Crafts & Additions
+  plan: REF
+  status: REF
+  source: mrh0/createaddition
+  modrinth: createaddition
+  curseforge: ''
+  fork: ''
+  notes: → Hybrid Kinetics
+  id: create-crafts-additions
+- section: create
+  name: 'Create: New Age'
+  plan: REF
+  status: REF
+  source: gitlab:antarcticgardens/create-new-age
+  modrinth: create-new-age
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: create-new-age
+- section: create
+  name: 'Create: Constellation'
+  plan: REF
+  status: REF
+  source: L1kerr/create-constellation
+  modrinth: ''
+  curseforge: create-constellation
+  fork: ''
+  notes: progression reference
+  id: create-constellation
+- section: mi
+  name: Modern Industrialization
+  plan: REBASE
+  status: REBASE
+  source: AztechMC/Modern-Industrialization
+  modrinth: modern-industrialization
+  curseforge: ''
+  fork: MehanikTMYT/Modern-Industrialization
+  notes: upstream ветка port/26.1
+  id: modern-industrialization
+- section: mi
+  name: Tesseract API
+  plan: USE
+  status: USE_READY
+  source: Swedz/tesseract-neoforge
+  modrinth: tesseract-api
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: tesseract-api
+- section: mi
+  name: Extended Industrialization
+  plan: PORT
+  status: PORT
+  source: Swedz/Extended-Industrialization
+  modrinth: extended-industrialization
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: extended-industrialization
+- section: mi
+  name: Industrialization Overdrive
+  plan: PORT
+  status: PORT
+  source: Phantom-n-Co/Industrialization-Overdrive
+  modrinth: industrialization-overdrive
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: industrialization-overdrive
+- section: mi
+  name: Yet Another Industrialization
+  plan: PORT
+  status: PORT
+  source: Luligabi1/YetAnotherIndustrialization
+  modrinth: yet-another-industrialization
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: yet-another-industrialization
+- section: mi
+  name: MI Tweaks
+  plan: MERGE
+  status: MERGE
+  source: Swedz/MI-Tweaks
+  modrinth: mi-tweaks
+  curseforge: ''
+  fork: ''
+  notes: → MI Compendium
+  id: mi-tweaks
+- section: mi
+  name: MI Sound Addon
+  plan: MERGE
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: источник не найден
+  id: mi-sound-addon
+- section: mi
+  name: MI Hand Crank Power
+  plan: REF
+  status: REF
+  source: ''
+  modrinth: mi-hand-crank-power!
+  curseforge: ''
+  fork: ''
+  notes: ARR, без исходников — только идея
+  id: mi-hand-crank-power
+- section: mekanism
+  name: Mekanism (+Generators/Tools/Additions) Version Locked
+  plan: USE
+  status: QA
+  source: mekanism/Mekanism
+  modrinth: ''
+  curseforge: mekanism-tools-version-locked
+  fork: ''
+  notes: CF-пересборки без исходников → forensic audit; эталон — официальные ветки 26.1
+  id: mekanism-generators-tools-additions-version-locked
+- section: mekanism
+  name: Applied Mekanistics
+  plan: PORT
+  status: PORT
+  source: AppliedEnergistics/Applied-Mekanistics
+  modrinth: applied-mekanistics
+  curseforge: ''
+  fork: ''
+  notes: высокий приоритет
+  id: applied-mekanistics
+- section: mekanism
+  name: Mekanism Extras
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: lostmyself8/Mekanism-Extras
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: mekanism-extras
+- section: mekanism
+  name: Evolved Mekanism
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: git-em.iglee.fr
+  modrinth: evolved-mekanism
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: evolved-mekanism
+- section: mekanism
+  name: 'Mekanism: More Machine'
+  plan: OPTIONAL
+  status: REBASE
+  source: lostmyself8/Mekanism-MoreMachine
+  modrinth: mekanismmoremachine
+  curseforge: ''
+  fork: ''
+  notes: upstream ветка 26.1
+  id: mekanism-more-machine
+- section: mekanism
+  name: TFMG ↔ Mekanism
+  plan: MERGE
+  status: MERGE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: → Create Compendium; scaffold mekanism-tfmg-compat
+  id: tfmg-mekanism
+- section: enderio
+  name: Ender IO
+  plan: USE
+  status: USE_READY
+  source: Team-EnderIO/EnderIO
+  modrinth: enderio
+  curseforge: ''
+  fork: ''
+  notes: alpha — нужен QA
+  id: ender-io
+- section: enderio
+  name: Endergy
+  plan: USE
+  status: QA
+  source: Team-EnderIO/Endergy
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: upstream ветка 26.1; проверить релиз
+  id: endergy
+- section: enderio
+  name: 'Ender IO: Evolution'
+  plan: OPTIONAL
+  status: USE_READY
+  source: ''
+  modrinth: enderio_evolution
+  curseforge: ''
+  fork: ''
+  notes: ARR; сравнить tiers
+  id: ender-io-evolution
+- section: ae2
+  name: Applied Energistics 2
+  plan: USE
+  status: USE_READY
+  source: AppliedEnergistics/Applied-Energistics-2
+  modrinth: ae2
+  curseforge: ''
+  fork: MehanikTMYT/Applied-Energistics-2
+  notes: наш fork (security/identity rounds) — сверить с upstream 26.1
+  id: applied-energistics-2
+- section: ae2
+  name: AdvancedAE
+  plan: USE
+  status: USE_READY
+  source: pedroksl/AdvancedAE
+  modrinth: advancedae
+  curseforge: ''
+  fork: MehanikTMYT/AdvancedAE
+  notes: ''
+  id: advancedae
+- section: ae2
+  name: ExpandedAE
+  plan: REBASE
+  status: REBASE
+  source: AE2-Unofficial-Extended-Life-Modern/expandedae
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/expandedae
+  notes: наш worktree round16/neo-26.1.2
+  id: expandedae
+- section: ae2
+  name: ExtendedAE
+  plan: USE
+  status: QA
+  source: GlodBlock/ExtendedAE
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: upstream default branch 26.1.2-neoforge, опубликованной сборки 26.1.2 не найдено — собрать из ветки
+  id: extendedae
+- section: ae2
+  name: MEGA Cells
+  plan: USE
+  status: REBASE
+  source: 62832/MEGACells
+  modrinth: mega
+  curseforge: ''
+  fork: ''
+  notes: upstream ветка 26.1
+  id: mega-cells
+- section: ae2
+  name: AE2 Things
+  plan: USE
+  status: BLOCKED_SOURCE
+  source: ProjectET/AE2Things
+  modrinth: ae2things
+  curseforge: ''
+  fork: ''
+  notes: только Fabric, неактивен с 2025-02
+  id: ae2-things
+- section: ae2
+  name: Better P2P
+  plan: USE
+  status: PORT
+  source: LasmGratel/BetterP2P
+  modrinth: betterp2p
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: better-p2p
+- section: ae2
+  name: Applied Botanics
+  plan: OPTIONAL
+  status: WAIT
+  source: ramidzkh/Applied-Botanics
+  modrinth: applied-botanics
+  curseforge: ''
+  fork: ''
+  notes: только при Botania
+  id: applied-botanics
+- section: ae2
+  name: Polymorph
+  plan: MERGE
+  status: MERGE
+  source: illusivesoulworks/polymorph
+  modrinth: polymorph
+  curseforge: ''
+  fork: MehanikTMYT/polymorph
+  notes: → AE Compendium / Unification
+  id: polymorph
+- section: ae2
+  name: Construction Sticks
+  plan: MERGE
+  status: USE_READY
+  source: Mrbysco/ConstructionSticks
+  modrinth: construction-sticks
+  curseforge: ''
+  fork: MehanikTMYT/ConstructionSticks
+  notes: ''
+  id: construction-sticks
+- section: ae2
+  name: Building Gadgets 2
+  plan: MERGE
+  status: MERGE
+  source: Direwolf20-MC/BuildingGadgets2
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/BuildingGadgets2
+  notes: ''
+  id: building-gadgets-2
+- section: ae2
+  name: Applied Generators
+  plan: SKIP
+  status: WAIT
+  source: sapporo1101/AppliedGenerators
+  modrinth: ''
+  curseforge: applied-generators
+  fork: ''
+  notes: deferred; 26.1.2 есть
+  id: applied-generators
+- section: minecolonies
+  name: BlockUI
+  plan: REBASE
+  status: REBASE
+  source: ldtteam/BlockUI
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/BlockUI
+  notes: наш порт ветка work/26.1.2; sync→rebase→semantic compare→runtime
+  id: blockui
+- section: minecolonies
+  name: Domum Ornamentum
+  plan: REBASE
+  status: REBASE
+  source: ldtteam/Domum-Ornamentum
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/Domum-Ornamentum
+  notes: наш порт ветка work/26.1.2-native-emi-plugin; sync→rebase→semantic compare→runtime
+  id: domum-ornamentum
+- section: minecolonies
+  name: Structurize
+  plan: REBASE
+  status: REBASE
+  source: ldtteam/Structurize
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/Structurize
+  notes: наш порт ветка version/26.1.2---port; sync→rebase→semantic compare→runtime
+  id: structurize
+- section: minecolonies
+  name: Multi-Piston
+  plan: REBASE
+  status: REBASE
+  source: ldtteam/Piston-Unlimited
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/Piston-Unlimited
+  notes: наш порт ветка port/26.1; sync→rebase→semantic compare→runtime
+  id: multi-piston
+- section: minecolonies
+  name: MineColonies
+  plan: REBASE
+  status: REBASE
+  source: ldtteam/minecolonies
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/minecolonies
+  notes: наш порт ветка port/26.1; sync→rebase→semantic compare→runtime
+  id: minecolonies
+- section: minecolonies
+  name: Trade Post
+  plan: REBASE
+  status: REBASE
+  source: armele/mctradepost-retro
+  modrinth: ''
+  curseforge: mc-trade-post
+  fork: MehanikTMYT/mctradepost-retro
+  notes: port/26.1.2
+  id: trade-post
+- section: minecolonies
+  name: Warehouse Workshop
+  plan: REBASE
+  status: REBASE
+  source: armele/warehouseWorkshop
+  modrinth: ''
+  curseforge: warehouse-workshop-a-minecolonies-add-on
+  fork: MehanikTMYT/warehouseWorkshop
+  notes: завести ветку port/26.1.2
+  id: warehouse-workshop
+- section: minecolonies
+  name: Volcanic Mason
+  plan: PORT
+  status: PORT
+  source: ferriarnus/VolcanicMason
+  modrinth: ''
+  curseforge: volcanic-mason
+  fork: ''
+  notes: ''
+  id: volcanic-mason
+- section: minecolonies
+  name: Pathfinding Edition
+  plan: PORT
+  status: PORT
+  source: ARxyt/ColonyPathingEdition
+  modrinth: pathfinding-edition-for-minecolonies
+  curseforge: ''
+  fork: MehanikTMYT/ColonyPathingEdition
+  notes: deep PORT после стабилизации core; ветка port/26.1.2
+  id: pathfinding-edition
+- section: minecolonies
+  name: JadeColonies
+  plan: MERGE
+  status: MERGE
+  source: uecasm/jadecolonies
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/jadecolonies
+  notes: → Colonial Integrations
+  id: jadecolonies
+- section: minecolonies
+  name: MineColonies Jade Crops
+  plan: MERGE
+  status: MERGE
+  source: alexkond12/MineColonies-Jade-crops
+  modrinth: minecolonies-jade-crops-addon
+  curseforge: ''
+  fork: MehanikTMYT/MineColonies-Jade-crops
+  notes: ''
+  id: minecolonies-jade-crops
+- section: minecolonies
+  name: colony4cc
+  plan: MERGE
+  status: MERGE
+  source: uecasm/colony4cc
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/colony4cc
+  notes: ''
+  id: colony4cc
+- section: minecolonies
+  name: MineColonies Compatibility
+  plan: MERGE
+  status: MERGE
+  source: gisellevonbingen-Minecraft/MineColonies_Compatibility
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/MineColonies_Compatibility
+  notes: selective
+  id: minecolonies-compatibility
+- section: minecolonies
+  name: MineColonies Tweaks
+  plan: MERGE
+  status: MERGE
+  source: gisellevonbingen-Minecraft/MineColonies_Tweaks
+  modrinth: ''
+  curseforge: minecolonies-tweaks
+  fork: ''
+  notes: selective
+  id: minecolonies-tweaks
+- section: minecolonies
+  name: Civillis
+  plan: USE
+  status: USE_READY
+  source: MaoxnZ/Civillis
+  modrinth: civillis
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: civillis
+- section: minecolonies
+  name: War N Taxes
+  plan: PORT
+  status: BLOCKED_LICENSE
+  source: mchivelli/War-N-Taxes-Mod-Minecolonies-Addon
+  modrinth: minecolony-tax-addon
+  curseforge: ''
+  fork: ''
+  notes: license/permission path
+  id: war-n-taxes
+- section: minecolonies
+  name: War 'n Nobility
+  plan: OPTIONAL
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: war-n-nobility
+  fork: ''
+  notes: ''
+  id: war-n-nobility
+- section: minecolonies
+  name: Talking Colonists
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: talking-colonists/talking-colonists
+  modrinth: talking-colonists-(minecolonies-addon)
+  curseforge: ''
+  fork: ''
+  notes: experimental
+  id: talking-colonists
+- section: minecolonies
+  name: EasyColony
+  plan: OPTIONAL
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: easycolony-addon-for-minecolonies
+  fork: ''
+  notes: ''
+  id: easycolony
+- section: minecolonies
+  name: Better With MineColonies
+  plan: MERGE
+  status: MERGE
+  source: gitlab:kreezxil/better-with-minecolonies
+  modrinth: better-with-minecolonies
+  curseforge: ''
+  fork: ''
+  notes: recipes
+  id: better-with-minecolonies
+- section: minecolonies
+  name: Extra Additions Revamped
+  plan: MERGE
+  status: MERGE
+  source: ''
+  modrinth: extra-additions-revamped
+  curseforge: ''
+  fork: ''
+  notes: только выбранные recipes
+  id: extra-additions-revamped
+- section: minecolonies
+  name: Byzantine / Shogun / Nile styles
+  plan: QA
+  status: QA
+  source: ''
+  modrinth: byzantine-styles-pack-for-minecolonies
+  curseforge: ''
+  fork: ''
+  notes: content migration; проверить лицензии стилей
+  id: byzantine-shogun-nile-styles
+- section: draconic
+  name: CodeChickenLib
+  plan: PORT
+  status: PORT
+  source: TheCBProject/CodeChickenLib
+  modrinth: codechicken-lib
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: codechickenlib
+- section: draconic
+  name: Brandon's Core
+  plan: PORT
+  status: PORT
+  source: Draconic-Inc/BrandonsCore
+  modrinth: brandons-core
+  curseforge: ''
+  fork: ''
+  notes: CoFH DBaJ license
+  id: brandon-s-core
+- section: draconic
+  name: Draconic Evolution
+  plan: PORT
+  status: PORT
+  source: Draconic-Inc/Draconic-Evolution
+  modrinth: draconic-evolution
+  curseforge: ''
+  fork: ''
+  notes: CoFH DBaJ; MobGrinder fixes; expert rebalance
+  id: draconic-evolution
+- section: draconic
+  name: Chaotic Energy Crystal
+  plan: PORT
+  status: PORT
+  source: lostmyself8/Chaotic-Energy-Crystal
+  modrinth: chaotic-energy-crystal
+  curseforge: ''
+  fork: ''
+  notes: PORT или MERGE
+  id: chaotic-energy-crystal
+- section: draconic
+  name: Retro Draconic
+  plan: REF
+  status: REF
+  source: Ocle42/Retro-Draconic
+  modrinth: ''
+  curseforge: retro-draconic
+  fork: ''
+  notes: ''
+  id: retro-draconic
+- section: draconic
+  name: Draconic Additions
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: FoxMcloud5655/Draconic-Additions
+  modrinth: ''
+  curseforge: draconicadditions
+  fork: ''
+  notes: license + balance
+  id: draconic-additions
+- section: draconic
+  name: Draconic Insight
+  plan: REF
+  status: REF
+  source: tassis/draconic-insight
+  modrinth: ''
+  curseforge: draconic-insight
+  fork: ''
+  notes: идеи → EMI Compendium/Jade
+  id: draconic-insight
+- section: avaritia
+  name: Re:Avaritia
+  plan: USE
+  status: USE_READY
+  source: Nova-Committee/Re-Avaritia
+  modrinth: re-avaritia
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: re-avaritia
+- section: avaritia
+  name: Extended Crafting
+  plan: USE
+  status: USE_READY
+  source: BlakeBr0/ExtendedCrafting
+  modrinth: extended-crafting
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: extended-crafting
+- section: avaritia
+  name: Ultimate Avaritia Additions
+  plan: USE
+  status: USE_READY
+  source: ''
+  modrinth: ''
+  curseforge: ultimate-avaritia-additions
+  fork: ''
+  notes: почти полный recipe rebalance
+  id: ultimate-avaritia-additions
+- section: avaritia
+  name: Re:Avaritia IO
+  plan: MERGE
+  status: MERGE
+  source: A8T1N/Re-Avaritia-IO
+  modrinth: re-avaritia-io
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: re-avaritia-io
+- section: avaritia
+  name: Avaritia Easy
+  plan: SKIP
+  status: SKIP
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: avaritia-easy
+- section: avaritia
+  name: Avaritia Universal
+  plan: SKIP
+  status: SKIP
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: avaritia-universal
+- section: combat
+  name: TaCZ Renovated
+  plan: USE
+  status: USE_READY
+  source: q14433686-arch/TaCZ_Renovated
+  modrinth: ''
+  curseforge: unofficial-tacz-renovated
+  fork: ''
+  notes: unofficial build
+  id: tacz-renovated
+- section: combat
+  name: TaCZ Addon
+  plan: PORT
+  status: PORT
+  source: Mafuyu404/TACZ-addon
+  modrinth: taczaddon
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: tacz-addon
+- section: combat
+  name: TACZ NPCs
+  plan: PORT
+  status: BLOCKED_LICENSE
+  source: Corrinedev/tacznpcs_refactor
+  modrinth: tacz-npcs
+  curseforge: ''
+  fork: ''
+  notes: лицензия не указана
+  id: tacz-npcs
+- section: combat
+  name: TaCZ Raycast
+  plan: REF
+  status: REF
+  source: ''
+  modrinth: tacz-raycast
+  curseforge: ''
+  fork: ''
+  notes: ARR, audit
+  id: tacz-raycast
+- section: combat
+  name: Superb Warfare
+  plan: PORT
+  status: WAIT
+  source: Mercurows/SuperbWarfare
+  modrinth: superb-warfare
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: superb-warfare
+- section: combat
+  name: Superb Extras
+  plan: REF
+  status: REF
+  source: thefakedevs/superb_extras
+  modrinth: superb-extras
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: superb-extras
+- section: combat
+  name: Superb Warfare Block Expansion
+  plan: OPTIONAL
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: superb-warfare-block-expansion
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: superb-warfare-block-expansion
+- section: combat
+  name: Better Combat
+  plan: USE
+  status: USE_READY
+  source: ZsoltMolnarrr/BetterCombat
+  modrinth: better-combat
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: better-combat
+- section: combat
+  name: The Hordes
+  plan: USE
+  status: PORT
+  source: SmileycorpMC/The-Hordes
+  modrinth: the-hordes
+  curseforge: ''
+  fork: ''
+  notes: 26.1.2 нет → PORT после spawn-control решения
+  id: the-hordes
+- section: combat
+  name: Not Enough Creepers
+  plan: OPTIONAL
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: not-enough-creepers-mod
+  fork: ''
+  notes: ''
+  id: not-enough-creepers
+- section: magic
+  name: Occultism
+  plan: USE
+  status: USE_READY
+  source: klikli-dev/occultism
+  modrinth: occultism
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: occultism
+- section: magic
+  name: Theurgy
+  plan: USE
+  status: USE_READY
+  source: klikli-dev/theurgy
+  modrinth: theurgy
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: theurgy
+- section: magic
+  name: Neo Vitae
+  plan: USE
+  status: USE_READY
+  source: breakinblocks/NeoVitae
+  modrinth: neovitae
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: neo-vitae
+- section: magic
+  name: Just Another Witchery Remake
+  plan: USE
+  status: USE_READY
+  source: ''
+  modrinth: just-another-witchery-remake
+  curseforge: ''
+  fork: ''
+  notes: audit
+  id: just-another-witchery-remake
+- section: magic
+  name: Ars Nouveau
+  plan: PORT
+  status: WAIT
+  source: baileyholl/Ars-Nouveau
+  modrinth: ars-nouveau
+  curseforge: ''
+  fork: ''
+  notes: PORT/WATCH
+  id: ars-nouveau
+- section: magic
+  name: Ars Elemental
+  plan: PORT
+  status: WAIT
+  source: Lyrellion/Ars-Elemancy
+  modrinth: ars-elemancy
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: ars-elemental
+- section: magic
+  name: Ars Additions
+  plan: PORT
+  status: WAIT
+  source: Jarva/Ars-Additions
+  modrinth: ars-additions
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: ars-additions
+- section: magic
+  name: Starbuncle Mania
+  plan: PORT
+  status: WAIT
+  source: Alexthw46/StarbuncleMania
+  modrinth: ''
+  curseforge: starbunclemania
+  fork: ''
+  notes: ''
+  id: starbuncle-mania
+- section: magic
+  name: Not Enough Glyphs
+  plan: PORT
+  status: WAIT
+  source: Alexthw46/NotEnoughGlyphs
+  modrinth: not-enough-glyphs
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: not-enough-glyphs
+- section: magic
+  name: Ars Technica
+  plan: PORT
+  status: WAIT
+  source: zeroregard/Ars-Technica
+  modrinth: ''
+  curseforge: ars-technica
+  fork: ''
+  notes: ''
+  id: ars-technica
+- section: magic
+  name: Botania
+  plan: WAIT
+  status: WAIT
+  source: VazkiiMods/Botania
+  modrinth: botania
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: botania
+- section: magic
+  name: Iron's Spells 'n Spellbooks
+  plan: WAIT
+  status: WAIT
+  source: iron431/irons-spells-n-spellbooks
+  modrinth: irons-spells-n-spellbooks
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: iron-s-spells-n-spellbooks
+- section: world
+  name: Regrowth
+  plan: PORT
+  status: DONE
+  source: mactso/Regrowth
+  modrinth: regrowth
+  curseforge: ''
+  fork: MehanikTMYT/Regrowth
+  notes: port/26.1.2 собран и runtime-проверен
+  id: regrowth
+- section: world
+  name: Dynamic Trees
+  plan: USE
+  status: USE_READY
+  source: DynamicTreesTeam/DynamicTrees
+  modrinth: dynamictrees
+  curseforge: ''
+  fork: ''
+  notes: финальное сравнение с OTYG
+  id: dynamic-trees
+- section: world
+  name: Oh The Trees You'll Grow
+  plan: USE
+  status: USE_READY
+  source: CorgiTaco/Oh-The-Trees-Youll-Grow
+  modrinth: oh-the-trees-youll-grow
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: oh-the-trees-you-ll-grow
+- section: world
+  name: Regions Unexplored
+  plan: USE
+  status: USE_READY
+  source: Apollounknowndev/RegionsUnexplored
+  modrinth: regions-unexplored
+  curseforge: ''
+  fork: MehanikTMYT/RegionsUnexplored
+  notes: upstream уже 26.1.2; наш форк — только для дельты
+  id: regions-unexplored
+- section: world
+  name: Lithostitched
+  plan: USE
+  status: USE_READY
+  source: Apollounknowndev/lithostitched
+  modrinth: lithostitched
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: lithostitched
+- section: world
+  name: Oh The Biomes We've Gone
+  plan: USE
+  status: WAIT
+  source: Potion-Studios/Oh-The-Biomes-Weve-Gone
+  modrinth: oh-the-biomes-weve-gone
+  curseforge: ''
+  fork: ''
+  notes: upstream 26.1.2-WIP
+  id: oh-the-biomes-we-ve-gone
+- section: world
+  name: Chunky
+  plan: USE
+  status: USE_READY
+  source: pop4959/Chunky
+  modrinth: chunky
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: chunky
+- section: world
+  name: YUNG's Better Mineshafts
+  plan: USE
+  status: USE_READY
+  source: YUNG-GANG/YUNGs-Better-Mineshafts
+  modrinth: yungs-better-mineshafts
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: yung-s-better-mineshafts
+- section: world
+  name: YUNG's Better Dungeons
+  plan: USE
+  status: USE_READY
+  source: YUNG-GANG/YUNGs-Better-Dungeons
+  modrinth: yungs-better-dungeons
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: yung-s-better-dungeons
+- section: world
+  name: YUNG's Better Strongholds
+  plan: USE
+  status: USE_READY
+  source: YUNG-GANG/YUNGs-Better-Strongholds
+  modrinth: yungs-better-strongholds
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: yung-s-better-strongholds
+- section: world
+  name: YUNG's Better Ocean Monuments
+  plan: USE
+  status: USE_READY
+  source: YUNG-GANG/YUNGs-Better-Ocean-Monuments
+  modrinth: yungs-better-ocean-monuments
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: yung-s-better-ocean-monuments
+- section: world
+  name: Dungeons and Taverns
+  plan: USE
+  status: USE_READY
+  source: ''
+  modrinth: dungeons-and-taverns
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: dungeons-and-taverns
+- section: world
+  name: Sparse Structures
+  plan: USE
+  status: USE_READY
+  source: MaxenceDC/sparsestructures
+  modrinth: sparsestructures
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: sparse-structures
+- section: world
+  name: Lootr
+  plan: USE
+  status: USE_READY
+  source: noobanidus/lootr
+  modrinth: lootr
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: lootr
+- section: world
+  name: GachaAddiction
+  plan: USE
+  status: PORT
+  source: Wang-Xiao-Jing/GachaAddiction
+  modrinth: gachaaddiction
+  curseforge: ''
+  fork: ''
+  notes: нет neoforge 26.1.2; ключевой для Stage Loot
+  id: gachaaddiction
+- section: world
+  name: JourneyMap
+  plan: USE
+  status: USE_READY
+  source: TeamJM/journeymap
+  modrinth: journeymap
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: journeymap
+- section: world
+  name: JourneyMap Teams
+  plan: USE
+  status: USE_READY
+  source: mysticdrew/journeymap-teams
+  modrinth: journeymap-teams
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: journeymap-teams
+- section: world
+  name: Nature's Compass
+  plan: USE
+  status: USE_READY
+  source: MattCzyr/NaturesCompass
+  modrinth: natures-compass
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: nature-s-compass
+- section: world
+  name: Explorer's Compass
+  plan: USE
+  status: USE_READY
+  source: MattCzyr/ExplorersCompass
+  modrinth: explorers-compass
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: explorer-s-compass
+- section: world
+  name: Waystones
+  plan: USE
+  status: USE_READY
+  source: TwelveIterations/Waystones
+  modrinth: waystones
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: waystones
+- section: tools
+  name: 'CC: Tweaked'
+  plan: USE
+  status: USE_READY
+  source: cc-tweaked/CC-Tweaked
+  modrinth: cc-tweaked
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: cc-tweaked
+- section: tools
+  name: Advanced Peripherals
+  plan: OPTIONAL
+  status: PORT
+  source: IntelligenceModding/AdvancedPeripherals
+  modrinth: advancedperipherals
+  curseforge: ''
+  fork: ''
+  notes: candidate
+  id: advanced-peripherals
+- section: tools
+  name: Easy Mob Spawn Control
+  plan: OPTIONAL
+  status: USE_READY
+  source: ''
+  modrinth: easy-mob-spawn-control
+  curseforge: ''
+  fork: ''
+  notes: audit для spawn-control layer
+  id: easy-mob-spawn-control
+- section: tools
+  name: Simple Voice Chat
+  plan: OPTIONAL
+  status: USE_READY
+  source: henkelmax/simple-voice-chat
+  modrinth: simple-voice-chat
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: simple-voice-chat
+- section: tools
+  name: Flashback
+  plan: OPTIONAL
+  status: SKIP
+  source: Moulberry/Flashback
+  modrinth: flashback
+  curseforge: ''
+  fork: ''
+  notes: Fabric-only
+  id: flashback
+- section: tools
+  name: AutoTrash Slot
+  plan: USE
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: autotrash-slot
+- section: tools
+  name: Olaf's Relatively Placed Blocks
+  plan: OPTIONAL
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: olafs-relatively-placed-blocks
+  fork: ''
+  notes: ''
+  id: olaf-s-relatively-placed-blocks
+- section: tools
+  name: spark
+  plan: USE
+  status: USE_READY
+  source: lucko/spark
+  modrinth: spark
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: spark
+- section: tools
+  name: Lithium
+  plan: USE
+  status: USE_READY
+  source: caffeinemc/lithium-fabric
+  modrinth: lithium
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: lithium
+- section: tools
+  name: Sodium
+  plan: USE
+  status: USE_READY
+  source: CaffeineMC/sodium
+  modrinth: sodium
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: sodium
+- section: tools
+  name: FerriteCore
+  plan: USE
+  status: USE_READY
+  source: malte0811/FerriteCore
+  modrinth: ferrite-core
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: ferritecore
+- section: tools
+  name: ModernFix
+  plan: USE
+  status: USE_READY
+  source: embeddedt/ModernFix
+  modrinth: modernfix
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: modernfix
+- section: tools
+  name: ImmediatelyFast
+  plan: USE
+  status: USE_READY
+  source: RaphiMC/ImmediatelyFast
+  modrinth: immediatelyfast
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: immediatelyfast
+- section: tools
+  name: Entity Culling
+  plan: USE
+  status: USE_READY
+  source: tr7zw/EntityCulling
+  modrinth: entityculling
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: entity-culling
+- section: tools
+  name: More Culling
+  plan: USE
+  status: USE_READY
+  source: fxmorin/moreculling
+  modrinth: moreculling
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: more-culling
+- section: tools
+  name: I'm Fast
+  plan: USE
+  status: USE_READY
+  source: Gabriel-Hiss/Im-Fast
+  modrinth: im-fast
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: i-m-fast
+- section: tools
+  name: Iris
+  plan: USE
+  status: USE_READY
+  source: IrisShaders/Iris
+  modrinth: iris
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: iris
+- section: tools
+  name: Distant Horizons
+  plan: USE
+  status: USE_READY
+  source: gitlab:distant-horizons-team/distant-horizons
+  modrinth: distanthorizons
+  curseforge: ''
+  fork: ''
+  notes: ''
+  id: distant-horizons
+- section: tools
+  name: C2ME
+  plan: USE
+  status: SKIP
+  source: RelativityMC/C2ME-fabric
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: Fabric-only
+  id: c2me
+- section: tools
+  name: FTB Backups 3
+  plan: USE
+  status: QA
+  source: FTBTeam/FTB-Backups-3
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: проверить сборку 26.1.2
+  id: ftb-backups-3

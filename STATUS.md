@@ -1,0 +1,256 @@
+# Статус сборки Minecraft 26.1.2
+
+Сгенерировано `scripts/refresh.py` — 2026-10-03. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+
+## Сводка
+
+| Статус | Кол-во |
+|---|---|
+| ✅ DONE | 1 |
+| 🟢 USE_READY | 57 |
+| 🟢 USE_OURS | 1 |
+| 🧪 QA | 7 |
+| 🔁 REBASE | 11 |
+| 🛠️ PORT | 23 |
+| 🧩 MERGE | 15 |
+| 📚 REF | 10 |
+| ⏳ WAIT | 13 |
+| ➖ OPTIONAL | 9 |
+| ⛔ SKIP | 4 |
+| 🔒 BLOCKED_LICENSE | 6 |
+| ❓ BLOCKED_SOURCE | 9 |
+
+## ⚠ Расхождения плана и фактов
+
+- **Applied Generators** (WAIT): вышла сборка neoforge 26.1.2 (curseforge: applied-generators-0.2.5+26.1.2.jar) — возможно, хватит USE
+
+## 1. Базовое ядро
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf |
+| Jade | USE | 🟢 USE_READY | modrinth: 26.1.11+neoforge | [Snownee/Jade](https://github.com/Snownee/Jade) · ветки: `26w14a`, `26.1-fabric`, `26.1-neoforge` |  |  |
+| KubeJS | USE | 🟢 USE_READY | modrinth: 26.1.2-8.0.6+neoforge | [KubeJS-Mods/KubeJS](https://github.com/KubeJS-Mods/KubeJS) |  |  |
+| FTB Quests | USE | 🟢 USE_READY | curseforge: FTB Quests Neoforge 26.1.2.8 | [FTBTeam/FTB-Quests](https://github.com/FTBTeam/FTB-Quests) |  |  |
+| FTB Teams | USE | 🟢 USE_READY | curseforge: FTB Teams Neoforge 26.1.2.4 | [FTBTeam/FTB-Teams](https://github.com/FTBTeam/FTB-Teams) · ветки: `feature/26.3` |  |  |
+| FTB Chunks | USE | 🟢 USE_READY | curseforge: FTB Chunks Neoforge 26.1.2.8 | [FTBTeam/FTB-Chunks](https://github.com/FTBTeam/FTB-Chunks) · ветки: `feature/26.1` |  |  |
+| FTB Ranks | USE | 🟢 USE_READY | curseforge: FTB Ranks Neoforge 26.1.2.4 | [FTBTeam/FTB-Ranks](https://github.com/FTBTeam/FTB-Ranks) · ветки: `feature/26.3` |  |  |
+| FTB XMod Compat | USE | 🟢 USE_READY | curseforge: FTB XMod Compat Neoforge 26.1.2.4 | [FTBTeam/FTB-XMod-Compat](https://github.com/FTBTeam/FTB-XMod-Compat) |  |  |
+| FTB Library | USE | 🟢 USE_READY | curseforge: FTB Library Neoforge 26.1.2.9 | [FTBTeam/FTB-GUI-Library](https://github.com/FTBTeam/FTB-GUI-Library) · ветки: `feature/26.2`, `feature/26.3` |  |  |
+| Modonomicon | OPTIONAL | 🟢 USE_READY | modrinth: 26.1.2-2.16.0 | [klikli-dev/modonomicon](https://github.com/klikli-dev/modonomicon) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
+| Storage Drawers | USE | 🟢 USE_READY | modrinth: 26.1.0.2+neoforge | [jaquadro/StorageDrawers](https://github.com/jaquadro/StorageDrawers) · ветки: `26.1`, `26.2` |  |  |
+
+## 2. Create ecosystem
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| Create | PORT | 🧪 QA |  | [Creators-of-Create/Create](https://github.com/Creators-of-Create/Create) | [MehanikTMYT/Create-26.1.2](https://github.com/MehanikTMYT/Create-26.1.2) | финальный client QA; см. work/final-client-qa/NOTES.md в репо порта |
+| The Factory Must Grow (TFMG) | PORT | 🛠️ PORT |  | [DrMango14/Create-The_Factory_Must_Grow](https://github.com/DrMango14/Create-The_Factory_Must_Grow) | [MehanikTMYT/Create-The_Factory_Must_Grow](https://github.com/MehanikTMYT/Create-The_Factory_Must_Grow) | высокий приоритет; лицензия MIT-NON-AI (custom) |
+| The Factory Must Work! | REF | 📚 REF |  | [FluffyCommando/The-Factory-Must-Work](https://github.com/FluffyCommando/The-Factory-Must-Work) |  | audit fixes → наш TFMG |
+| Steam 'n' Rails | PORT | 🛠️ PORT |  | [Layers-of-Railways/Railway](https://github.com/Layers-of-Railways/Railway) | [MehanikTMYT/Railway](https://github.com/MehanikTMYT/Railway) |  |
+| Hypertubes | PORT | 🛠️ PORT |  | [PedroRok/CreateHypertubes](https://github.com/PedroRok/CreateHypertubes) | [MehanikTMYT/CreateHypertubes](https://github.com/MehanikTMYT/CreateHypertubes) |  |
+| Create Big Cannons | PORT | 🛠️ PORT |  | [Cannoneers-of-Create/CreateBigCannons](https://github.com/Cannoneers-of-Create/CreateBigCannons) | [MehanikTMYT/CreateBigCannons](https://github.com/MehanikTMYT/CreateBigCannons) | custom license |
+| Enchantment Industry | PORT | 🛠️ PORT |  | [DragonsPlusMinecraft/CreateEnchantmentIndustry](https://github.com/DragonsPlusMinecraft/CreateEnchantmentIndustry) | [MehanikTMYT/CreateEnchantmentIndustry](https://github.com/MehanikTMYT/CreateEnchantmentIndustry) | на Modrinth 26.1.2 не для neoforge |
+| Create: Connected | PORT | 🛠️ PORT |  | [hlysine/create_connected](https://github.com/hlysine/create_connected) | [MehanikTMYT/create_connected](https://github.com/MehanikTMYT/create_connected) |  |
+| Copycats+ | PORT | 🔒 BLOCKED_LICENSE |  | [copycats-plus/copycats](https://github.com/copycats-plus/copycats) |  | ARR — нужен permission/официальный порт |
+| Integrated Farming | PORT | 🛠️ PORT |  | [DragonsPlusMinecraft/CreateIntegratedFarming](https://github.com/DragonsPlusMinecraft/CreateIntegratedFarming) | [MehanikTMYT/CreateIntegratedFarming](https://github.com/MehanikTMYT/CreateIntegratedFarming) |  |
+| Factory Logistics | PORT | 🔒 BLOCKED_LICENSE |  | [zznty/CreateFactoryLogistics](https://github.com/zznty/CreateFactoryLogistics) | [MehanikTMYT/CreateFactoryLogistics](https://github.com/MehanikTMYT/CreateFactoryLogistics) | ARR: порт локально, распространение только с разрешения |
+| Railways Navigator | PORT | 🛠️ PORT |  | [MisterJulsen/Create-Train-Navigator](https://github.com/MisterJulsen/Create-Train-Navigator) | [MehanikTMYT/Create-Train-Navigator](https://github.com/MehanikTMYT/Create-Train-Navigator) | также reference для Colonial Transit |
+| Automotives | USE | 🧪 QA | curseforge: Create: Automotives - 1.21.1 - V2 |  |  | CF файл помечен 26.1.2, но назван 1.21.1 V2; исходников нет |
+| Central Kitchen | PORT | ⏳ WAIT |  | [DragonsPlusMinecraft/CreateCentralKitchen](https://github.com/DragonsPlusMinecraft/CreateCentralKitchen) |  | только если Farmer's Delight входит в сборку |
+| Slice & Dice | OPTIONAL | 🔒 BLOCKED_LICENSE |  | [PssbleTrngle/SliceAndDice](https://github.com/PssbleTrngle/SliceAndDice) |  |  |
+| Create: Atomic | OPTIONAL | ➖ OPTIONAL |  | [mrh0/createatomic](https://github.com/mrh0/createatomic) |  | после energy balance audit |
+| Create: Heat | OPTIONAL | ➖ OPTIONAL |  | [ffSupver/CreateHeat](https://github.com/ffSupver/CreateHeat) |  | overlap с TFMG/Mekanism |
+| Diesel Generators | OPTIONAL | 📚 REF |  | [george8188625/Create-Diesel-Generators](https://github.com/george8188625/Create-Diesel-Generators) |  |  |
+| Interiors | OPTIONAL | ➖ OPTIONAL |  | [aesefficio/CreateInteriorsMod](https://github.com/aesefficio/CreateInteriorsMod) |  |  |
+| Bells & Whistles | OPTIONAL | ➖ OPTIONAL |  | [aesefficio/BellsAndWhistlesMod](https://github.com/aesefficio/BellsAndWhistlesMod) |  |  |
+| Create Deco | OPTIONAL | ➖ OPTIONAL |  | [talrey/CreateDeco](https://github.com/talrey/CreateDeco) |  | низкий приоритет (Domum Ornamentum) |
+| Create Mob Farming | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
+| Create Jetpack | PORT | 🔒 BLOCKED_LICENSE |  | [PssbleTrngle/CreateJetpack](https://github.com/PssbleTrngle/CreateJetpack) |  | custom license → свой аналог |
+| Create: Power Loader | MERGE | 🧩 MERGE |  | [hlysine/create_power_loader](https://github.com/hlysine/create_power_loader) |  | → Create Compendium |
+| Train Perspective | MERGE | 🧩 MERGE |  | [der-fruhling/create-train-perspective](https://github.com/der-fruhling/create-train-perspective) |  | → Create Compendium (client module) |
+| Trading Floor | OPTIONAL | 🧩 MERGE |  | [cakeGit/Create-Trading-Floor](https://github.com/cakeGit/Create-Trading-Floor) |  | optional MERGE после проверки экономики MineColonies |
+| Create Crafts & Additions | REF | 📚 REF |  | [mrh0/createaddition](https://github.com/mrh0/createaddition) |  | → Hybrid Kinetics |
+| Create: New Age | REF | 📚 REF |  | [antarcticgardens/create-new-age](https://gitlab.com/antarcticgardens/create-new-age) |  |  |
+| Create: Constellation | REF | 📚 REF |  | [L1kerr/create-constellation](https://github.com/L1kerr/create-constellation) |  | progression reference |
+
+## 4. Modern Industrialization
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| Modern Industrialization | REBASE | 🔁 REBASE |  | [AztechMC/Modern-Industrialization](https://github.com/AztechMC/Modern-Industrialization) · ветки: `port/26.1` | [MehanikTMYT/Modern-Industrialization](https://github.com/MehanikTMYT/Modern-Industrialization) | upstream ветка port/26.1 |
+| Tesseract API | USE | 🟢 USE_READY | modrinth: 1.13.5-alpha-26.1.2 | [Swedz/tesseract-neoforge](https://github.com/Swedz/tesseract-neoforge) · ветки: `26.1.2` |  |  |
+| Extended Industrialization | PORT | 🛠️ PORT |  | [Swedz/Extended-Industrialization](https://github.com/Swedz/Extended-Industrialization) |  |  |
+| Industrialization Overdrive | PORT | 🛠️ PORT |  | [Phantom-n-Co/Industrialization-Overdrive](https://github.com/Phantom-n-Co/Industrialization-Overdrive) |  |  |
+| Yet Another Industrialization | PORT | 🛠️ PORT |  | [Luligabi1/YetAnotherIndustrialization](https://github.com/Luligabi1/YetAnotherIndustrialization) |  |  |
+| MI Tweaks | MERGE | 🧩 MERGE |  | [Swedz/MI-Tweaks](https://github.com/Swedz/MI-Tweaks) |  | → MI Compendium |
+| MI Sound Addon | MERGE | ❓ BLOCKED_SOURCE |  |  |  | источник не найден |
+| MI Hand Crank Power | REF | 📚 REF |  |  |  | ARR, без исходников — только идея |
+
+## 5. Mekanism
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| Mekanism (+Generators/Tools/Additions) Version Locked | USE | 🧪 QA | curseforge: MekanismTools-Version-Locked-26.1.2-1.0.jar | [mekanism/Mekanism](https://github.com/mekanism/Mekanism) · ветки: `26.1`, `26.2`, `26.3` |  | CF-пересборки без исходников → forensic audit; эталон — официальные ветки 26.1 |
+| Applied Mekanistics | PORT | 🛠️ PORT |  | [AppliedEnergistics/Applied-Mekanistics](https://github.com/AppliedEnergistics/Applied-Mekanistics) |  | высокий приоритет |
+| Mekanism Extras | OPTIONAL | ➖ OPTIONAL |  | [lostmyself8/Mekanism-Extras](https://github.com/lostmyself8/Mekanism-Extras) |  |  |
+| Evolved Mekanism | OPTIONAL | ➖ OPTIONAL |  | git-em.iglee.fr |  |  |
+| Mekanism: More Machine | OPTIONAL | 🔁 REBASE |  | [lostmyself8/Mekanism-MoreMachine](https://github.com/lostmyself8/Mekanism-MoreMachine) · ветки: `26.1`, `gh/workflow-sync-26.1` |  | upstream ветка 26.1 |
+| TFMG ↔ Mekanism | MERGE | 🧩 MERGE |  |  |  | → Create Compendium; scaffold mekanism-tfmg-compat |
+
+## 6. Ender IO
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| Ender IO | USE | 🟢 USE_READY | modrinth: v9.0.6-alpha | [Team-EnderIO/EnderIO](https://github.com/Team-EnderIO/EnderIO) · ветки: `26.1`, `26.3`, `port/26.2` |  | alpha — нужен QA |
+| Endergy | USE | 🧪 QA |  | [Team-EnderIO/Endergy](https://github.com/Team-EnderIO/Endergy) · ветки: `26.1` |  | upstream ветка 26.1; проверить релиз |
+| Ender IO: Evolution | OPTIONAL | 🟢 USE_READY | modrinth: 4.0.2-NeoForge-26.1.2 |  |  | ARR; сравнить tiers |
+
+## 7. AE2
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| Applied Energistics 2 | USE | 🟢 USE_READY | modrinth: 26.1.13-beta | [AppliedEnergistics/Applied-Energistics-2](https://github.com/AppliedEnergistics/Applied-Energistics-2) · ветки: `26.1` | [MehanikTMYT/Applied-Energistics-2](https://github.com/MehanikTMYT/Applied-Energistics-2) | наш fork (security/identity rounds) — сверить с upstream 26.1 |
+| AdvancedAE | USE | 🟢 USE_READY | modrinth: 26.1.7 | [pedroksl/AdvancedAE](https://github.com/pedroksl/AdvancedAE) | [MehanikTMYT/AdvancedAE](https://github.com/MehanikTMYT/AdvancedAE) |  |
+| ExpandedAE | REBASE | 🔁 REBASE |  | [AE2-Unofficial-Extended-Life-Modern/expandedae](https://github.com/AE2-Unofficial-Extended-Life-Modern/expandedae) | [MehanikTMYT/expandedae](https://github.com/MehanikTMYT/expandedae) | наш worktree round16/neo-26.1.2 |
+| ExtendedAE | USE | 🧪 QA |  | [GlodBlock/ExtendedAE](https://github.com/GlodBlock/ExtendedAE) · ветки: `26.1.2-neoforge`, `analyser/26.1-neoforge`, `appflux/26.1.2-neoforge` |  | upstream default branch 26.1.2-neoforge, опубликованной сборки 26.1.2 не найдено — собрать из ветки |
+| MEGA Cells | USE | 🔁 REBASE |  | [62832/MEGACells](https://github.com/62832/MEGACells) · ветки: `26.1` |  | upstream ветка 26.1 |
+| AE2 Things | USE | ❓ BLOCKED_SOURCE |  | [ProjectET/AE2Things](https://github.com/ProjectET/AE2Things) |  | только Fabric, неактивен с 2025-02 |
+| Better P2P | USE | 🛠️ PORT |  | [LasmGratel/BetterP2P](https://github.com/LasmGratel/BetterP2P) |  |  |
+| Applied Botanics | OPTIONAL | ⏳ WAIT |  | [ramidzkh/Applied-Botanics](https://github.com/ramidzkh/Applied-Botanics) |  | только при Botania |
+| Polymorph | MERGE | 🧩 MERGE |  | [illusivesoulworks/polymorph](https://github.com/illusivesoulworks/polymorph) | [MehanikTMYT/polymorph](https://github.com/MehanikTMYT/polymorph) | → AE Compendium / Unification |
+| Construction Sticks | MERGE | 🟢 USE_READY | modrinth: 3.2.1 | [Mrbysco/ConstructionSticks](https://github.com/Mrbysco/ConstructionSticks) · ветки: `26.1`, `26.2`, `26.3` | [MehanikTMYT/ConstructionSticks](https://github.com/MehanikTMYT/ConstructionSticks) |  |
+| Building Gadgets 2 | MERGE | 🧩 MERGE |  | [Direwolf20-MC/BuildingGadgets2](https://github.com/Direwolf20-MC/BuildingGadgets2) | [MehanikTMYT/BuildingGadgets2](https://github.com/MehanikTMYT/BuildingGadgets2) |  |
+| Applied Generators | SKIP | ⏳ WAIT | curseforge: applied-generators-0.2.5+26.1.2.jar | [sapporo1101/AppliedGenerators](https://github.com/sapporo1101/AppliedGenerators) |  | deferred; 26.1.2 есть |
+
+## 8–11. MineColonies
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| BlockUI | REBASE | 🔁 REBASE |  | [ldtteam/BlockUI](https://github.com/ldtteam/BlockUI) · ветки: `port/26`, `version/26` | [MehanikTMYT/BlockUI](https://github.com/MehanikTMYT/BlockUI) | наш порт ветка work/26.1.2; sync→rebase→semantic compare→runtime |
+| Domum Ornamentum | REBASE | 🔁 REBASE |  | [ldtteam/Domum-Ornamentum](https://github.com/ldtteam/Domum-Ornamentum) · ветки: `port/26.1` | [MehanikTMYT/Domum-Ornamentum](https://github.com/MehanikTMYT/Domum-Ornamentum) | наш порт ветка work/26.1.2-native-emi-plugin; sync→rebase→semantic compare→runtime |
+| Structurize | REBASE | 🔁 REBASE |  | [ldtteam/Structurize](https://github.com/ldtteam/Structurize) | [MehanikTMYT/Structurize](https://github.com/MehanikTMYT/Structurize) | наш порт ветка version/26.1.2---port; sync→rebase→semantic compare→runtime |
+| Multi-Piston | REBASE | 🔁 REBASE |  | [ldtteam/Piston-Unlimited](https://github.com/ldtteam/Piston-Unlimited) | [MehanikTMYT/Piston-Unlimited](https://github.com/MehanikTMYT/Piston-Unlimited) | наш порт ветка port/26.1; sync→rebase→semantic compare→runtime |
+| MineColonies | REBASE | 🔁 REBASE |  | [ldtteam/minecolonies](https://github.com/ldtteam/minecolonies) | [MehanikTMYT/minecolonies](https://github.com/MehanikTMYT/minecolonies) | наш порт ветка port/26.1; sync→rebase→semantic compare→runtime |
+| Trade Post | REBASE | 🔁 REBASE |  | [armele/mctradepost-retro](https://github.com/armele/mctradepost-retro) | [MehanikTMYT/mctradepost-retro](https://github.com/MehanikTMYT/mctradepost-retro) | port/26.1.2 |
+| Warehouse Workshop | REBASE | 🔁 REBASE |  | [armele/warehouseWorkshop](https://github.com/armele/warehouseWorkshop) | [MehanikTMYT/warehouseWorkshop](https://github.com/MehanikTMYT/warehouseWorkshop) | завести ветку port/26.1.2 |
+| Volcanic Mason | PORT | 🛠️ PORT |  | [ferriarnus/VolcanicMason](https://github.com/ferriarnus/VolcanicMason) |  |  |
+| Pathfinding Edition | PORT | 🛠️ PORT |  | [ARxyt/ColonyPathingEdition](https://github.com/ARxyt/ColonyPathingEdition) | [MehanikTMYT/ColonyPathingEdition](https://github.com/MehanikTMYT/ColonyPathingEdition) | deep PORT после стабилизации core; ветка port/26.1.2 |
+| JadeColonies | MERGE | 🧩 MERGE |  | [uecasm/jadecolonies](https://github.com/uecasm/jadecolonies) | [MehanikTMYT/jadecolonies](https://github.com/MehanikTMYT/jadecolonies) | → Colonial Integrations |
+| MineColonies Jade Crops | MERGE | 🧩 MERGE |  | [alexkond12/MineColonies-Jade-crops](https://github.com/alexkond12/MineColonies-Jade-crops) | [MehanikTMYT/MineColonies-Jade-crops](https://github.com/MehanikTMYT/MineColonies-Jade-crops) |  |
+| colony4cc | MERGE | 🧩 MERGE |  | [uecasm/colony4cc](https://github.com/uecasm/colony4cc) | [MehanikTMYT/colony4cc](https://github.com/MehanikTMYT/colony4cc) |  |
+| MineColonies Compatibility | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Compatibility](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility) | [MehanikTMYT/MineColonies_Compatibility](https://github.com/MehanikTMYT/MineColonies_Compatibility) | selective |
+| MineColonies Tweaks | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Tweaks](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks) |  | selective |
+| Civillis | USE | 🟢 USE_READY | modrinth: 1.4.0-release | [MaoxnZ/Civillis](https://github.com/MaoxnZ/Civillis) |  |  |
+| War N Taxes | PORT | 🔒 BLOCKED_LICENSE |  | [mchivelli/War-N-Taxes-Mod-Minecolonies-Addon](https://github.com/mchivelli/War-N-Taxes-Mod-Minecolonies-Addon) |  | license/permission path |
+| War 'n Nobility | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
+| Talking Colonists | OPTIONAL | ➖ OPTIONAL |  | [talking-colonists/talking-colonists](https://github.com/talking-colonists/talking-colonists) |  | experimental |
+| EasyColony | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
+| Better With MineColonies | MERGE | 🧩 MERGE |  | [kreezxil/better-with-minecolonies](https://gitlab.com/kreezxil/better-with-minecolonies) |  | recipes |
+| Extra Additions Revamped | MERGE | 🧩 MERGE |  |  |  | только выбранные recipes |
+| Byzantine / Shogun / Nile styles | QA | 🧪 QA |  |  |  | content migration; проверить лицензии стилей |
+
+## 12. Draconic Evolution
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| CodeChickenLib | PORT | 🛠️ PORT |  | [TheCBProject/CodeChickenLib](https://github.com/TheCBProject/CodeChickenLib) |  |  |
+| Brandon's Core | PORT | 🛠️ PORT |  | [Draconic-Inc/BrandonsCore](https://github.com/Draconic-Inc/BrandonsCore) |  | CoFH DBaJ license |
+| Draconic Evolution | PORT | 🛠️ PORT |  | [Draconic-Inc/Draconic-Evolution](https://github.com/Draconic-Inc/Draconic-Evolution) |  | CoFH DBaJ; MobGrinder fixes; expert rebalance |
+| Chaotic Energy Crystal | PORT | 🛠️ PORT |  | [lostmyself8/Chaotic-Energy-Crystal](https://github.com/lostmyself8/Chaotic-Energy-Crystal) |  | PORT или MERGE |
+| Retro Draconic | REF | 📚 REF |  | [Ocle42/Retro-Draconic](https://github.com/Ocle42/Retro-Draconic) |  |  |
+| Draconic Additions | OPTIONAL | ➖ OPTIONAL |  | [FoxMcloud5655/Draconic-Additions](https://github.com/FoxMcloud5655/Draconic-Additions) |  | license + balance |
+| Draconic Insight | REF | 📚 REF |  | [tassis/draconic-insight](https://github.com/tassis/draconic-insight) |  | идеи → EMI Compendium/Jade |
+
+## 13. Avaritia
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| Re:Avaritia | USE | 🟢 USE_READY | modrinth: 26.1.2-1.4.2-release | [Nova-Committee/Re-Avaritia](https://github.com/Nova-Committee/Re-Avaritia) · ветки: `neo/26.1.2` |  |  |
+| Extended Crafting | USE | 🟢 USE_READY | modrinth: 8.0.2 | [BlakeBr0/ExtendedCrafting](https://github.com/BlakeBr0/ExtendedCrafting) · ветки: `26.1` |  |  |
+| Ultimate Avaritia Additions | USE | 🟢 USE_READY | curseforge: Ultimate Avaritia Additions-26.1.2-2.0.0-NeoForge |  |  | почти полный recipe rebalance |
+| Re:Avaritia IO | MERGE | 🧩 MERGE |  | [A8T1N/Re-Avaritia-IO](https://github.com/A8T1N/Re-Avaritia-IO) |  |  |
+| Avaritia Easy | SKIP | ⛔ SKIP |  |  |  |  |
+| Avaritia Universal | SKIP | ⛔ SKIP |  |  |  |  |
+
+## 14–16. Combat
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| TaCZ Renovated | USE | 🟢 USE_READY | curseforge: tacz-1.1.8+neoforge.26.1.2.R3-hotfix2.jar | [q14433686-arch/TaCZ_Renovated](https://github.com/q14433686-arch/TaCZ_Renovated) · ветки: `26.1.2`, `26.2`, `26.3` |  | unofficial build |
+| TaCZ Addon | PORT | 🛠️ PORT |  | [Mafuyu404/TACZ-addon](https://github.com/Mafuyu404/TACZ-addon) |  |  |
+| TACZ NPCs | PORT | 🔒 BLOCKED_LICENSE |  | [Corrinedev/tacznpcs_refactor](https://github.com/Corrinedev/tacznpcs_refactor) |  | лицензия не указана |
+| TaCZ Raycast | REF | 📚 REF |  |  |  | ARR, audit |
+| Superb Warfare | PORT | ⏳ WAIT |  | [Mercurows/SuperbWarfare](https://github.com/Mercurows/SuperbWarfare) |  |  |
+| Superb Extras | REF | 📚 REF |  | [thefakedevs/superb_extras](https://github.com/thefakedevs/superb_extras) |  |  |
+| Superb Warfare Block Expansion | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
+| Better Combat | USE | 🟢 USE_READY | modrinth: 3.2.2+26.1.2-neoforge | [ZsoltMolnarrr/BetterCombat](https://github.com/ZsoltMolnarrr/BetterCombat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
+| The Hordes | USE | 🛠️ PORT |  | [SmileycorpMC/The-Hordes](https://github.com/SmileycorpMC/The-Hordes) |  | 26.1.2 нет → PORT после spawn-control решения |
+| Not Enough Creepers | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
+
+## 17. Magic
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| Occultism | USE | 🟢 USE_READY | modrinth: 26.1.2-neoforge-1.255.1 | [klikli-dev/occultism](https://github.com/klikli-dev/occultism) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
+| Theurgy | USE | 🟢 USE_READY | modrinth: 26.1.2-neoforge-1.115.1 | [klikli-dev/theurgy](https://github.com/klikli-dev/theurgy) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
+| Neo Vitae | USE | 🟢 USE_READY | modrinth: 26.1.2-1.1.29 | [breakinblocks/NeoVitae](https://github.com/breakinblocks/NeoVitae) · ветки: `26.1.2` |  |  |
+| Just Another Witchery Remake | USE | 🟢 USE_READY | modrinth: 0.5.12 |  |  | audit |
+| Ars Nouveau | PORT | ⏳ WAIT |  | [baileyholl/Ars-Nouveau](https://github.com/baileyholl/Ars-Nouveau) |  | PORT/WATCH |
+| Ars Elemental | PORT | ⏳ WAIT |  | [Lyrellion/Ars-Elemancy](https://github.com/Lyrellion/Ars-Elemancy) |  |  |
+| Ars Additions | PORT | ⏳ WAIT |  | [Jarva/Ars-Additions](https://github.com/Jarva/Ars-Additions) |  |  |
+| Starbuncle Mania | PORT | ⏳ WAIT |  | [Alexthw46/StarbuncleMania](https://github.com/Alexthw46/StarbuncleMania) |  |  |
+| Not Enough Glyphs | PORT | ⏳ WAIT |  | [Alexthw46/NotEnoughGlyphs](https://github.com/Alexthw46/NotEnoughGlyphs) |  |  |
+| Ars Technica | PORT | ⏳ WAIT |  | [zeroregard/Ars-Technica](https://github.com/zeroregard/Ars-Technica) |  |  |
+| Botania | WAIT | ⏳ WAIT |  | [VazkiiMods/Botania](https://github.com/VazkiiMods/Botania) |  |  |
+| Iron's Spells 'n Spellbooks | WAIT | ⏳ WAIT |  | [iron431/irons-spells-n-spellbooks](https://github.com/iron431/irons-spells-n-spellbooks) |  |  |
+
+## 18–22. Ecology / worldgen / loot / navigation
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| Regrowth | PORT | ✅ DONE |  | [mactso/Regrowth](https://github.com/mactso/Regrowth) | [MehanikTMYT/Regrowth](https://github.com/MehanikTMYT/Regrowth) | port/26.1.2 собран и runtime-проверен |
+| Dynamic Trees | USE | 🟢 USE_READY | modrinth: 1.8.0-BETA04 | [DynamicTreesTeam/DynamicTrees](https://github.com/DynamicTreesTeam/DynamicTrees) · ветки: `develop/26.1.2`, `feature/26.1.2/winter_leaves` |  | финальное сравнение с OTYG |
+| Oh The Trees You'll Grow | USE | 🟢 USE_READY | modrinth: 10.1.2-neoforge | [CorgiTaco/Oh-The-Trees-Youll-Grow](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow) · ветки: `26.1`, `26.1.2`, `26.2` |  |  |
+| Regions Unexplored | USE | 🟢 USE_READY | modrinth: 0.7.0+beta2-neoforge-26.1 | [Apollounknowndev/RegionsUnexplored](https://github.com/Apollounknowndev/RegionsUnexplored) · ветки: `26.1-indev` | [MehanikTMYT/RegionsUnexplored](https://github.com/MehanikTMYT/RegionsUnexplored) | upstream уже 26.1.2; наш форк — только для дельты |
+| Lithostitched | USE | 🟢 USE_READY | modrinth: 1.8.0-neoforge-26.1 | [Apollounknowndev/lithostitched](https://github.com/Apollounknowndev/lithostitched) · ветки: `26.1`, `26.2`, `26.3` |  |  |
+| Oh The Biomes We've Gone | USE | ⏳ WAIT |  | [Potion-Studios/Oh-The-Biomes-Weve-Gone](https://github.com/Potion-Studios/Oh-The-Biomes-Weve-Gone) · ветки: `26.1.2-Update`, `26.1.2-WIP` |  | upstream 26.1.2-WIP |
+| Chunky | USE | 🟢 USE_READY | modrinth: 1.5.4 | [pop4959/Chunky](https://github.com/pop4959/Chunky) |  |  |
+| YUNG's Better Mineshafts | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-6.1.1 | [YUNG-GANG/YUNGs-Better-Mineshafts](https://github.com/YUNG-GANG/YUNGs-Better-Mineshafts) · ветки: `26.1.2` |  |  |
+| YUNG's Better Dungeons | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-6.1.1 | [YUNG-GANG/YUNGs-Better-Dungeons](https://github.com/YUNG-GANG/YUNGs-Better-Dungeons) · ветки: `26.1.2` |  |  |
+| YUNG's Better Strongholds | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-6.1.1 | [YUNG-GANG/YUNGs-Better-Strongholds](https://github.com/YUNG-GANG/YUNGs-Better-Strongholds) · ветки: `26.1.2` |  |  |
+| YUNG's Better Ocean Monuments | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-5.1.1 | [YUNG-GANG/YUNGs-Better-Ocean-Monuments](https://github.com/YUNG-GANG/YUNGs-Better-Ocean-Monuments) · ветки: `26.1.2` |  |  |
+| Dungeons and Taverns | USE | 🟢 USE_READY | modrinth: 5.2.0+mod |  |  |  |
+| Sparse Structures | USE | 🟢 USE_READY | modrinth: 3.1.2 | [MaxenceDC/sparsestructures](https://github.com/MaxenceDC/sparsestructures) · ветки: `26.1`, `26.2` |  |  |
+| Lootr | USE | 🟢 USE_READY | modrinth: 1.23.38.123 | [noobanidus/lootr](https://github.com/noobanidus/lootr) · ветки: `mdg-26.1`, `mdg-26.1.2`, `mdg-26.2` |  |  |
+| GachaAddiction | USE | 🛠️ PORT |  | [Wang-Xiao-Jing/GachaAddiction](https://github.com/Wang-Xiao-Jing/GachaAddiction) |  | нет neoforge 26.1.2; ключевой для Stage Loot |
+| JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.9+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
+| JourneyMap Teams | USE | 🟢 USE_READY | modrinth: 26.1.2-1.3.1+neoforge | [mysticdrew/journeymap-teams](https://github.com/mysticdrew/journeymap-teams) · ветки: `26.1.2`, `26.2`, `26.3` |  |  |
+| Nature's Compass | USE | 🟢 USE_READY | modrinth: 26.1-3.3.0-neoforge | [MattCzyr/NaturesCompass](https://github.com/MattCzyr/NaturesCompass) · ветки: `fabric-26.1`, `fabric-26.2`, `fabric-26.3` |  |  |
+| Explorer's Compass | USE | 🟢 USE_READY | modrinth: 26.1-3.3.0-neoforge | [MattCzyr/ExplorersCompass](https://github.com/MattCzyr/ExplorersCompass) · ветки: `fabric-26.1`, `fabric-26.2`, `fabric-26.3` |  |  |
+| Waystones | USE | 🟢 USE_READY | modrinth: 26.1.2.16+neoforge-26.1.2 | [TwelveIterations/Waystones](https://github.com/TwelveIterations/Waystones) · ветки: `26.1`, `26.2`, `26.3` |  |  |
+
+## 31–33. CC / QoL / performance
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| CC: Tweaked | USE | 🟢 USE_READY | modrinth: 1.120.0 | [cc-tweaked/CC-Tweaked](https://github.com/cc-tweaked/CC-Tweaked) · ветки: `mc-26.1`, `mc-26.2`, `mc-26.3` |  |  |
+| Advanced Peripherals | OPTIONAL | 🛠️ PORT |  | [IntelligenceModding/AdvancedPeripherals](https://github.com/IntelligenceModding/AdvancedPeripherals) |  | candidate |
+| Easy Mob Spawn Control | OPTIONAL | 🟢 USE_READY | modrinth: 1.6.1 |  |  | audit для spawn-control layer |
+| Simple Voice Chat | OPTIONAL | 🟢 USE_READY | modrinth: neoforge-2.6.24+26.1.2 | [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
+| Flashback | OPTIONAL | ⛔ SKIP |  | [Moulberry/Flashback](https://github.com/Moulberry/Flashback) · ветки: `26.1`, `26.2` |  | Fabric-only |
+| AutoTrash Slot | USE | ❓ BLOCKED_SOURCE |  |  |  |  |
+| Olaf's Relatively Placed Blocks | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
+| spark | USE | 🟢 USE_READY | modrinth: 1.10.187-neoforge | [lucko/spark](https://github.com/lucko/spark) |  |  |
+| Lithium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.24.7-neoforge | [caffeinemc/lithium-fabric](https://github.com/caffeinemc/lithium-fabric) · ветки: `26.1.x`, `26.2` |  |  |
+| Sodium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.9.2-neoforge | [CaffeineMC/sodium](https://github.com/CaffeineMC/sodium) · ветки: `26.1.2/stable`, `26.2/stable` |  |  |
+| FerriteCore | USE | 🟢 USE_READY | modrinth: 9.0.0-neoforge | [malte0811/FerriteCore](https://github.com/malte0811/FerriteCore) · ветки: `26.1` |  |  |
+| ModernFix | USE | 🟢 USE_READY | modrinth: 5.27.22+mc26.1.2 | [embeddedt/ModernFix](https://github.com/embeddedt/ModernFix) · ветки: `26.1` |  |  |
+| ImmediatelyFast | USE | 🟢 USE_READY | modrinth: 1.15.3+26.1-neoforge | [RaphiMC/ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast) · ветки: `26.1`, `26.2`, `26.3` |  |  |
+| Entity Culling | USE | 🟢 USE_READY | modrinth: 1.11.2 | [tr7zw/EntityCulling](https://github.com/tr7zw/EntityCulling) |  |  |
+| More Culling | USE | 🟢 USE_READY | modrinth: 1.7.3 | [fxmorin/moreculling](https://github.com/fxmorin/moreculling) · ветки: `26.1` |  |  |
+| I'm Fast | USE | 🟢 USE_READY | modrinth: 1.0.3 | [Gabriel-Hiss/Im-Fast](https://github.com/Gabriel-Hiss/Im-Fast) · ветки: `26.1/Fabric`, `26.1/Neoforge`, `26.1.1/Fabric` |  |  |
+| Iris | USE | 🟢 USE_READY | modrinth: 1.11.4+26.1-neoforge | [IrisShaders/Iris](https://github.com/IrisShaders/Iris) · ветки: `26.1`, `26.2`, `26.3` |  |  |
+| Distant Horizons | USE | 🟢 USE_READY | modrinth: 3.3.3-26.1.2 | [distant-horizons-team/distant-horizons](https://gitlab.com/distant-horizons-team/distant-horizons) |  |  |
+| C2ME | USE | ⛔ SKIP |  | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | Fabric-only |
+| FTB Backups 3 | USE | 🧪 QA |  | [FTBTeam/FTB-Backups-3](https://github.com/FTBTeam/FTB-Backups-3) |  | проверить сборку 26.1.2 |

@@ -1,0 +1,69 @@
+# Minecraft 26.1.2 — roadmap сборки
+
+Живой roadmap модпака на **Minecraft 26.1.2 / NeoForge 26.1.2.x / Java 25**.
+
+> `Character & Wardrobe` сюда не входит — это отдельный проект.
+
+## Где что лежит
+
+| Файл | Что это | Кто меняет |
+|---|---|---|
+| [`STATUS.md`](STATUS.md) | **текущее состояние** каждого мода: план, статус, есть ли сборка neoforge 26.1.2, upstream-ветки 26.x, наш форк и расхождения | генерируется `scripts/refresh.py` |
+| [`data/mods.yaml`](data/mods.yaml) | **план** — по одной записи на мод: раздел, решение (`plan`), текущий `status`, источники, форк, заметки | вручную, через PR или commit |
+| `data/availability.json` | **факты**, собранные автоматически: Modrinth, CurseForge, GitHub | `scripts/refresh.py` |
+| [`docs/architecture.md`](docs/architecture.md) | собственные системы: Compendium-моды, Hybrid Kinetics, Progression Core/Analyzer, Unification, Colonial-* | вручную |
+| [`docs/progression.md`](docs/progression.md) | целевая progression и иерархия tiers | вручную |
+| [`docs/history/`](docs/history) | зафиксированные снимки master-list | только добавлять |
+| Issues | рабочие задачи: порт, rebase, лицензия, QA | вручную и через refresh |
+
+## Как это «живёт»
+
+1. Решения меняются в `data/mods.yaml`: поле `plan` — решение пользователя, `status` — где мы сейчас.
+2. `scripts/refresh.py` раз в неделю (GitHub Actions, см. `.github/workflows/refresh.yml`) и по кнопке
+   **Run workflow** проверяет каждый мод:
+   - **Modrinth** — есть ли версия `neoforge` для 26.1.2;
+   - **CurseForge** — то же самое (нужен секрет `CF_API_KEY`); FTB и часть модов есть только там;
+   - **GitHub** — ветки 26.x у upstream, лицензия, архивность и существует ли наш форк.
+3. `STATUS.md` пересобирается. Раздел **⚠ Расхождения** показывает, где план устарел. Например:
+   - мод в PORT, а у автора уже вышла сборка 26.1.2 → достаточно USE;
+   - у upstream появилась ветка 26.x → PORT превращается в REBASE;
+   - мод в USE, а сборка пропала.
+
+Локальный запуск:
+
+```bash
+pip install pyyaml
+GH_TOKEN=$(gh auth token) CF_API_KEY=... python3 scripts/refresh.py          # всё
+python3 scripts/refresh.py --only create-big-cannons tfmg                     # отдельные моды
+python3 scripts/refresh.py --offline                                          # только перерисовать STATUS.md
+```
+
+## Статусы
+
+| Статус | Значение |
+|---|---|
+| ✅ DONE | наш порт готов и проверен в рантайме |
+| 🟢 USE_READY | есть официальная сборка neoforge 26.1.2, нужен только QA |
+| 🟢 USE_OURS | используем нашу сборку (форк) |
+| 🧪 QA | сборка есть или порт завершён, идёт проверка |
+| 🔁 REBASE | код под 26.1 уже существует (upstream-ветка или наш порт) — синхронизируем и доводим |
+| 🛠️ PORT | нужен перенос на 26.1.2 / NeoForge |
+| 🧩 MERGE | функциональность поглощается нашим Compendium/Core |
+| 📚 REF | донор идей, механики или архитектуры |
+| ⏳ WAIT | ждём ветку или релиз либо решение по зависимости |
+| ➖ OPTIONAL | необязательная ветка |
+| ⛔ SKIP | сознательно не используем |
+| 🔒 BLOCKED_LICENSE | упирается в лицензию: ARR, нестандартная или отсутствует |
+| ❓ BLOCKED_SOURCE | нет исходников или не найден источник |
+
+`plan` хранит исходное решение из master-list (USE / PORT / REBASE / MERGE / REF / WAIT / OPTIONAL / SKIP).
+Если `status` с ним расходится, значит, его изменили факты.
+
+## Связанные репозитории
+
+- Наши форки портов — в аккаунте [MehanikTMYT](https://github.com/MehanikTMYT); ссылки на каждый — в колонке «Наш форк»
+  в `STATUS.md`.
+- Порт Create: [MehanikTMYT/Create-26.1.2](https://github.com/MehanikTMYT/Create-26.1.2).
+- EMI 26.1.2: [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi), EMI Compendium:
+  [MehanikTMYT/EMI-Compendium](https://github.com/MehanikTMYT/EMI-Compendium),
+  AE Compendium: [MehanikTMYT/AE-Compendium](https://github.com/MehanikTMYT/AE-Compendium).

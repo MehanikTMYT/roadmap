@@ -1,0 +1,1061 @@
+[
+[
+"1. Базовое ядро",
+[
+"Minecraft 26.1.2 / NeoForge 26.1.2.x / Java 25",
+"база",
+"Create-порт собран на NeoForge **26.1.2.100**; fleet baseline был 26.1.2.81",
+"**выровнять baseline** (решение пользователя)"
+]
+],
+[
+"1. Базовое ядро",
+[
+"EMI",
+"USE",
+"официальной 26.1.2 нет; наш форк `MehanikTMYT/emi` (`work/26.1.2-native-emi`, 1.1.24-4524a4bf) уже используется Create",
+"**USE (наш форк)**"
+]
+],
+[
+"1. Базовое ядро",
+[
+"Jade",
+"USE",
+"NF 26.1.2 ✓ (26.1.11)",
+"USE✓"
+]
+],
+[
+"1. Базовое ядро",
+[
+"KubeJS",
+"USE",
+"NF 26.1.2 ✓ (8.0.6)",
+"USE✓"
+]
+],
+[
+"1. Базовое ядро",
+[
+"FTB Quests / Teams / Chunks / Ranks / XMod Compat",
+"USE",
+"публикуются только на CurseForge. В dev-рантайме Create уже работают FTB Chunks 26.1.2.6, Teams 26.1.2.4, Library 26.1.2.6. Quests / Ranks / XMod — **проверить CF**",
+"USE; Quests/Ranks/XMod — проверить"
+]
+],
+[
+"1. Базовое ядро",
+[
+"Modonomicon",
+"optional",
+"NF 26.1.2 ✓ (2.16.0)",
+"USE✓ (optional)"
+]
+],
+[
+"1. Базовое ядро",
+[
+"Storage Drawers",
+"USE",
+"NF 26.1.2 ✓",
+"USE✓"
+]
+],
+[
+"2. Create ecosystem",
+[
+"**Create**",
+"наш порт → финальный QA",
+"`MehanikTMYT/Create-26.1.2` (cloud/create-26.1.2-prep). Идёт финальный клиентский QA, найдено и исправлено 15+ runtime-багов (см. `worktrees/create-26.1.2/work/final-client-qa/NOTES.md`)",
+"**QA в работе**"
+]
+],
+[
+"2. Create ecosystem",
+[
+"TFMG",
+"PORT, высокий",
+"DrMango14/Create-The_Factory_Must_Grow, ветка 1.21.1, лицензия MIT-NON-AI (custom), 26.x нет",
+"**PORT, FORK-NEW** (лицензию учесть при публикации)"
+]
+],
+[
+"2. Create ecosystem",
+[
+"The Factory Must Work!",
+"REF/audit",
+"FluffyCommando/The-Factory-Must-Work, MIT; зеркало есть в watch",
+"REF (форк не нужен)"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Steam 'n' Rails",
+"PORT",
+"Layers-of-Railways/Railway, LGPL-3.0, по умолчанию 1.20/dev, 26.x нет",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Hypertubes",
+"PORT",
+"PedroRok/CreateHypertubes, Apache-2.0",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Create Big Cannons",
+"PORT",
+"Cannoneers-of-Create/CreateBigCannons, custom license",
+"**PORT, FORK-NEW** (лицензию учесть)"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Enchantment Industry",
+"PORT",
+"DragonsPlusMinecraft/CreateEnchantmentIndustry, LGPL-3.0; на Modrinth 26.1.2 есть, но **не neoforge**",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Create: Connected",
+"PORT",
+"hlysine/create_connected, AGPL-3.0",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Copycats+",
+"permission/official",
+"copycats-plus/copycats, **ARR**",
+"**BLOCKED-LIC**, без форка до разрешения"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Integrated Farming",
+"PORT",
+"DragonsPlusMinecraft/CreateIntegratedFarming, LGPL-3.0",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Factory Logistics",
+"PORT",
+"zznty/CreateFactoryLogistics, **ARR**",
+"**PORT + BLOCKED-LIC**, FORK-NEW только для локальной работы"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Railways Navigator",
+"PORT",
+"MisterJulsen/Create-Train-Navigator, GPL-3.0, ветка 1.20.1",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Automotives",
+"USE/QA",
+"исходников нет, ARR, сборки 26.1.2 нет",
+"**WAIT** — USE невозможен (нет 26.1.2), порт невозможен (нет исходников)"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Central Kitchen",
+"PORT, если есть FD",
+"LGPL; Farmer's Delight в списке не утверждён",
+"WAIT (решение по FD)"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Slice & Dice",
+"OPTIONAL",
+"custom license",
+"OPTIONAL, BLOCKED-LIC"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Create: Atomic",
+"OPTIONAL PORT",
+"mrh0/createatomic, MIT",
+"OPTIONAL (после balance audit)"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Create: Heat",
+"OPTIONAL",
+"ffSupver/CreateHeat, GPL-3.0",
+"OPTIONAL"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Diesel Generators",
+"OPTIONAL/REF",
+"MIT",
+"REF"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Interiors / Bells & Whistles / Deco",
+"OPTIONAL",
+"MIT / GPL / CC0 (репо переехали к `aesefficio`)",
+"OPTIONAL"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Create Mob Farming",
+"OPTIONAL",
+"на Modrinth не найден",
+"OPTIONAL, источник не найден"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Create Jetpack",
+"permission/свой аналог",
+"PssbleTrngle/CreateJetpack, custom license",
+"BLOCKED-LIC → свой аналог"
+]
+],
+[
+"2. Create ecosystem",
+[
+"**Create Compendium** — Power Loader",
+"MERGE",
+"hlysine/create_power_loader (NOASSERTION; на Modrinth MIT)",
+"MERGE (донор, форк не нужен)"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Train Perspective",
+"MERGE",
+"der-fruhling/create-train-perspective, MIT",
+"MERGE"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Trading Floor",
+"optional MERGE",
+"cakeGit/Create-Trading-Floor, MIT, 1.20.1",
+"optional MERGE"
+]
+],
+[
+"2. Create ecosystem",
+[
+"Crafts & Additions / New Age / Constellation",
+"REF",
+"MIT / BSD / Constellation на Modrinth не найден",
+"REF"
+]
+],
+[
+"4. Modern Industrialization",
+[
+"Modern Industrialization",
+"REBASE/FINISH",
+"AztechMC/Modern-Industrialization, MIT, **upstream-ветка `port/26.1`**",
+"**REBASE на `port/26.1`, FORK-NEW**"
+]
+],
+[
+"4. Modern Industrialization",
+[
+"Tesseract API",
+"USE/QA",
+"NF 26.1.2 ✓ (1.13.5-alpha), ветка 26.1.2",
+"USE✓"
+]
+],
+[
+"4. Modern Industrialization",
+[
+"Extended Industrialization",
+"PORT",
+"Swedz/Extended-Industrialization, MIT",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"4. Modern Industrialization",
+[
+"Industrialization Overdrive",
+"PORT",
+"Phantom-n-Co/Industrialization-Overdrive, MIT",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"4. Modern Industrialization",
+[
+"Yet Another Industrialization",
+"PORT",
+"Luligabi1/YetAnotherIndustrialization, Apache-2.0 (на GitHub NOASSERTION)",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"4. Modern Industrialization",
+[
+"MI Tweaks",
+"MERGE",
+"Swedz/MI-Tweaks, MIT",
+"MERGE (форк не нужен)"
+]
+],
+[
+"4. Modern Industrialization",
+[
+"MI Sound Addon",
+"MERGE после license",
+"на Modrinth не найден",
+"ждёт источника"
+]
+],
+[
+"4. Modern Industrialization",
+[
+"MI Hand Crank Power",
+"REF/MERGE",
+"ARR, исходников нет",
+"REF (только идея)"
+]
+],
+[
+"5. Mekanism",
+[
+"Mekanism (+ Generators / Tools / Additions) «Version Locked»",
+"USE/forensic QA",
+"официальный mekanism/Mekanism, MIT, **ветки 26.1 / 26.2 / 26.3**",
+"USE + обязательный provenance audit: сверить «VL»-сборки с официальной веткой 26.1"
+]
+],
+[
+"5. Mekanism",
+[
+"Applied Mekanistics",
+"PORT, высокий",
+"AppliedEnergistics/Applied-Mekanistics, LGPL-3.0, dev/1.21.1, 26.x нет",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"5. Mekanism",
+[
+"Mekanism Extras / Evolved / Evolved Extras",
+"OPTIONAL",
+"Extras: 1.20.1. Evolved: git-em.iglee.fr",
+"OPTIONAL"
+]
+],
+[
+"5. Mekanism",
+[
+"Mekanism: More Machine",
+"OPTIONAL PORT",
+"lostmyself8/Mekanism-MoreMachine, **ветка 26.1 есть**",
+"OPTIONAL, **PORT→REBASE/WAIT**"
+]
+],
+[
+"5. Mekanism",
+[
+"TFMG↔Mekanism",
+"MERGE",
+"scaffold `mekanism-tfmg-compat`",
+"MERGE"
+]
+],
+[
+"6. Ender IO",
+[
+"Ender IO",
+"NF 26.1.2 ✓ (v9.0.6-alpha), upstream-ветки 26.1/26.3",
+"USE✓ (alpha — QA)"
+]
+],
+[
+"6. Ender IO",
+[
+"Endergy",
+"Team-EnderIO/Endergy, ветка 26.1 (Modrinth выдал не тот проект)",
+"USE/QA по ветке 26.1 (проверить релиз)"
+]
+],
+[
+"6. Ender IO",
+[
+"Ender IO: Evolution",
+"NF 26.1.2 ✓ (4.0.2), ARR",
+"OPTIONAL USE✓"
+]
+],
+[
+"7. AE2",
+[
+"Applied Energistics 2",
+"NF 26.1.2 ✓ (26.1.13-beta); наш порт `forks/ae-stack/core/Applied-Energistics-2` (633 dirty)",
+"USE✓ upstream; наш fork — сверить, что ещё нужно сверх upstream (security/identity rounds 25–32)"
+]
+],
+[
+"7. AE2",
+[
+"AdvancedAE",
+"NF 26.1.2 ✓ (26.1.7); FORKED",
+"USE✓"
+]
+],
+[
+"7. AE2",
+[
+"ExpandedAE",
+"наш порт `worktrees/expandedae-26.1.2`",
+"REBASE/QA"
+]
+],
+[
+"7. AE2",
+[
+"ExtendedAE",
+"upstream по умолчанию `26.1.2-neoforge`",
+"USE (собрать/взять релиз)"
+]
+],
+[
+"7. AE2",
+[
+"MEGA Cells",
+"62832/MEGACells, **ветка 26.1**",
+"**PORT→REBASE/WAIT**"
+]
+],
+[
+"7. AE2",
+[
+"AE2 Things",
+"ProjectET/AE2Things — только Fabric, без активности с 2025-02",
+"**источник под вопросом** (Neo-версии нет)"
+]
+],
+[
+"7. AE2",
+[
+"Better P2P",
+"LasmGratel/BetterP2P, GPL-3.0, 1.21",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"7. AE2",
+[
+"Applied Botanics",
+"только 1.20.1; нужен лишь при Botania",
+"WAIT (Botania)"
+]
+],
+[
+"7. AE2",
+[
+"AE Compendium: Polymorph, Construction Sticks, Building Gadgets",
+"FORKED: polymorph, ConstructionSticks (26.1), BuildingGadgets2, Applied-Construction-Sticks (26.1.2), PolymorphicEnergistics, GadgetsmeNetwork; Construction Sticks NF 26.1.2 ✓",
+"MERGE как запланировано"
+]
+],
+[
+"8–11. MineColonies",
+[
+"BlockUI → Domum Ornamentum → Structurize → Multi-Piston → MineColonies",
+"FORKED, рабочие ветки 26.1.2: BlockUI `work/26.1.2`, Domum `work/26.1.2-native-emi-plugin`, Structurize `version/26.1.2---port`, Piston-Unlimited `port/26.1`, MineColonies `port/26.1`",
+"sync → rebase → runtime (как в roadmap). У upstream Domum есть своя `port/26.1`, у BlockUI — `port/26` — **сверить с ними**"
+]
+],
+[
+"8–11. MineColonies",
+[
+"Trade Post",
+"FORKED `colonial-addons/mctradepost-retro` `port/26.1.2` (585 dirty)",
+"REBASE"
+]
+],
+[
+"8–11. MineColonies",
+[
+"Warehouse Workshop",
+"FORKED (21 dirty, ветка main)",
+"REBASE (завести ветку `port/26.1.2`)"
+]
+],
+[
+"8–11. MineColonies",
+[
+"Volcanic Mason",
+"источник не найден ни на GitHub, ни на Modrinth",
+"**нужен URL**"
+]
+],
+[
+"8–11. MineColonies",
+[
+"Pathfinding Edition",
+"FORKED ColonyPathingEdition `port/26.1.2` (66 dirty)",
+"deep PORT после стабилизации core"
+]
+],
+[
+"8–11. MineColonies",
+[
+"JadeColonies / Jade Crops / colony4cc / MineColonies Compatibility",
+"FORKED (jadecolonies `port/26.1.2`; остальные без 26-веток)",
+"MERGE в Colonial Integrations"
+]
+],
+[
+"8–11. MineColonies",
+[
+"Civillis",
+"NF 26.1.2 ✓, ARR",
+"USE✓"
+]
+],
+[
+"8–11. MineColonies",
+[
+"War N Taxes / War 'n Nobility",
+"исходников на Modrinth нет; на GitHub mchivelli/War-N-Taxes",
+"BLOCKED-LIC (license path)"
+]
+],
+[
+"8–11. MineColonies",
+[
+"Talking Colonists",
+"talking-colonists/talking-colonists, CoFH DBaJ",
+"experimental"
+]
+],
+[
+"8–11. MineColonies",
+[
+"Better With MineColonies / Extra Additions Revamped",
+"MIT; recipes only",
+"MERGE recipes (форк не нужен)"
+]
+],
+[
+"8–11. MineColonies",
+[
+"Byzantine / Shogun / Nile",
+"ARR (Byzantine) / не найдены",
+"content migration, проверить лицензии стилей"
+]
+],
+[
+"12. Draconic Evolution",
+[
+"CodeChickenLib",
+"TheCBProject/CodeChickenLib, LGPL-2.1, master",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"12. Draconic Evolution",
+[
+"Brandon's Core",
+"Draconic-Inc/BrandonsCore, CoFH DBaJ, последний push 2025-10",
+"**PORT, FORK-NEW** (лицензия DBaJ допускает форк с атрибуцией)"
+]
+],
+[
+"12. Draconic Evolution",
+[
+"Draconic Evolution",
+"Draconic-Inc/Draconic-Evolution, CoFH DBaJ, ветка 1.21",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"12. Draconic Evolution",
+[
+"Chaotic Energy Crystal",
+"lostmyself8/Chaotic-Energy-Crystal, MIT",
+"**PORT/MERGE, FORK-NEW**"
+]
+],
+[
+"12. Draconic Evolution",
+[
+"Retro Draconic / Draconic Additions / Draconic Insight",
+"не найдены на Modrinth",
+"REF, ждёт источника"
+]
+],
+[
+"13. Avaritia",
+[
+"Re:Avaritia",
+"NF 26.1.2 ✓ (1.4.2), upstream-ветка neo/26.1.2",
+"USE✓"
+]
+],
+[
+"13. Avaritia",
+[
+"Extended Crafting",
+"NF 26.1.2 ✓ (8.0.2)",
+"USE✓"
+]
+],
+[
+"13. Avaritia",
+[
+"Ultimate Avaritia Additions",
+"GitHub SrNadien/Ultimate-Avaritia-Additions (0★); сборки 26.1.2 на Modrinth нет",
+"**USE невозможен → проверить / PORT**"
+]
+],
+[
+"13. Avaritia",
+[
+"Re:Avaritia IO",
+"A8T1N/Re-Avaritia-IO, MIT",
+"MERGE"
+]
+],
+[
+"13. Avaritia",
+[
+"Avaritia Easy / Universal",
+"—",
+"SKIP"
+]
+],
+[
+"14–16. Combat",
+[
+"TaCZ Renovated",
+"на Modrinth не найден; upstream MCModderAnchor/TACZ только 1.20.1",
+"**источник уточнить**"
+]
+],
+[
+"14–16. Combat",
+[
+"TaCZ Addon",
+"Mafuyu404/TACZ-addon, GPL-3.0",
+"**PORT, FORK-NEW** (зависит от базового TaCZ на 26.1.2)"
+]
+],
+[
+"14–16. Combat",
+[
+"TACZ NPCs",
+"Corrinedev/tacznpcs_refactor, **лицензия не указана**",
+"BLOCKED-LIC"
+]
+],
+[
+"14–16. Combat",
+[
+"TaCZ Raycast",
+"ARR, исходников нет",
+"audit / REF"
+]
+],
+[
+"14–16. Combat",
+[
+"Superb Warfare",
+"Mercurows/SuperbWarfare, LGPL-3.0, upstream активен (1.21)",
+"WAIT (как в roadmap)"
+]
+],
+[
+"14–16. Combat",
+[
+"Superb Extras / Block Expansion",
+"исходник без лицензии / CC0 без исходников",
+"REF / OPTIONAL"
+]
+],
+[
+"14–16. Combat",
+[
+"Better Combat",
+"NF 26.1.2 ✓",
+"USE✓"
+]
+],
+[
+"14–16. Combat",
+[
+"The Hordes",
+"SmileycorpMC/The-Hordes, LGPL-2.1, ветка 1.20",
+"**USE невозможен → PORT** (форк — после решения по spawn-control)"
+]
+],
+[
+"17. Magic",
+[
+"Occultism / Theurgy / Neo Vitae",
+"NF 26.1.2 ✓",
+"USE✓"
+]
+],
+[
+"17. Magic",
+[
+"Just Another Witchery Remake",
+"NF 26.1.2 ✓ (0.5.12)",
+"audit → USE✓"
+]
+],
+[
+"17. Magic",
+[
+"Ars Nouveau + Elemental / Additions / Starbuncle Mania / Not Enough Glyphs / Technica",
+"26.x нет; скелеты в port-scaffolds",
+"WATCH (без форков)"
+]
+],
+[
+"17. Magic",
+[
+"Botania",
+"только 1.20.x",
+"WATCH"
+]
+],
+[
+"17. Magic",
+[
+"Iron's Spells",
+"ARR, 1.21",
+"WAIT"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"Regrowth",
+"FORKED, `port/26.1.2`, собран и проверен в рантайме",
+"готов"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"Dynamic Trees",
+"NF 26.1.2 ✓ (1.8.0-BETA04)",
+"USE✓ для сравнения"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"Oh The Trees You'll Grow",
+"NF 26.1.2 ✓",
+"USE✓ для сравнения"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"Regions Unexplored",
+"NF 26.1.2 ✓ (0.7.0 beta); наш FORKED `work/26.1.2-neoforge-only`",
+"**USE✓ upstream**, наш форк — только если upstream чего-то не покрывает"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"Lithostitched / Chunky / YUNG ×4 / Dungeons and Taverns / Sparse Structures",
+"NF 26.1.2 ✓",
+"USE✓"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"Oh The Biomes We've Gone",
+"upstream-ветки 26.1.2-WIP / 26.1.2-Update",
+"WAIT"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"D&T Mineshaft / Ocean Monument Overhaul",
+"не проверены",
+"проверить"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"Lootr",
+"NF 26.1.2 ✓",
+"USE✓"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"GachaAddiction",
+"Wang-Xiao-Jing/GachaAddiction, LGPL-3.0, ветка только fabric-26.2",
+"**PORT, FORK-NEW** (ключевой элемент Stage Loot)"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"Better Archaeology / Archaeology bridge",
+"не найдены",
+"уточнить источник"
+]
+],
+[
+"18–22. Ecology / worldgen / loot / navigation",
+[
+"JourneyMap / JourneyMap Teams / Nature's Compass / Explorer's Compass / Waystones",
+"NF 26.1.2 ✓",
+"USE✓"
+]
+],
+[
+"31–33. CC / QoL / performance",
+[
+"CC: Tweaked",
+"NF 26.1.2 ✓ (1.120.0)",
+"USE✓"
+]
+],
+[
+"31–33. CC / QoL / performance",
+[
+"Advanced Peripherals",
+"IntelligenceModding/AdvancedPeripherals, Apache-2.0, dev/1.21.1",
+"candidate PORT (без форка)"
+]
+],
+[
+"31–33. CC / QoL / performance",
+[
+"Easy Mob Spawn Control",
+"NF 26.1.2 ✓",
+"USE✓ / audit"
+]
+],
+[
+"31–33. CC / QoL / performance",
+[
+"Simple Voice Chat",
+"NF 26.1.2 ✓",
+"USE✓ optional"
+]
+],
+[
+"31–33. CC / QoL / performance",
+[
+"Flashback",
+"только Fabric",
+"**SKIP для NeoForge**"
+]
+],
+[
+"31–33. CC / QoL / performance",
+[
+"spark / Lithium / Sodium / FerriteCore / ModernFix / ImmediatelyFast / Entity Culling / More Culling / I'm Fast / Iris / Distant Horizons",
+"NF 26.1.2 ✓",
+"USE✓"
+]
+],
+[
+"31–33. CC / QoL / performance",
+[
+"C2ME",
+"только Fabric (dev/26.1.2)",
+"**SKIP для NeoForge**"
+]
+],
+[
+"31–33. CC / QoL / performance",
+[
+"FTB Backups 3",
+"CurseForge, ветки 26 нет",
+"проверить CF"
+]
+],
+[
+"31–33. CC / QoL / performance",
+[
+"AutoTrash Slot / Olaf's Relatively Placed Blocks / Not Enough Creepers",
+"источники не найдены",
+"уточнить"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"FTB Quests / Ranks / XMod Compat / Teams / Chunks / Library",
+"✓ (Quests 26.1.2.8, Ranks 26.1.2.4, XMod 26.1.2.4, Teams 26.1.2.4, Chunks 26.1.2.8, Library 26.1.2.9)",
+"FTBTeam/*",
+"**USE✓**"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"FTB Backups 3",
+"не найден (есть только Backups 2)",
+"—",
+"проверить отдельно"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"TaCZ Renovated",
+"✓ unofficial (tacz-1.1.8+neoforge.26.1.2.R3-hotfix2)",
+"q14433686-arch/TaCZ_Renovated",
+"**USE✓** (базовая TaCZ для TaCZ Addon)"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"Ultimate Avaritia Additions",
+"✓ (2.0.0-NeoForge)",
+"исходников нет",
+"**USE✓** + recipe rebalance"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"Create: Automotives",
+"файл помечен 26.1.2, но называется «1.21.1 V2»",
+"исходников нет",
+"QA: проверить, грузится ли на 26.1.2"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"Volcanic Mason",
+"✗",
+"**ferriarnus/VolcanicMason**",
+"**PORT, FORK-NEW**"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"Mekanism «Version Locked»",
+"✓ (например, MekanismTools-Version-Locked-26.1.2-1.0) — сторонние пересборки **без исходников**",
+"—",
+"USE только после forensic/provenance audit; базовый ориентир — официальные ветки mekanism/Mekanism 26.1"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"Create: Constellation",
+"✗",
+"L1kerr/create-constellation",
+"REF"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"Retro Draconic / Draconic Additions / Draconic Insight",
+"✗",
+"Ocle42/Retro-Draconic, FoxMcloud5655/Draconic-Additions, tassis/draconic-insight",
+"REF (форк — когда дойдёт до DE)"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"Starbuncle Mania / Ars Technica",
+"✗",
+"Alexthw46/StarbuncleMania, zeroregard/Ars-Technica",
+"WATCH (вместе с Ars)"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"MineColonies Tweaks",
+"✗",
+"gisellevonbingen-Minecraft/MineColonies_Tweaks",
+"selective MERGE"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"War 'n Nobility / EasyColony / Olaf's Relatively Placed Blocks / Not Enough Creepers / Create Mob Farming",
+"✗",
+"исходников нет",
+"BLOCKED (нет исходников)"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"Applied Generators",
+"✓ (0.2.5+26.1.2)",
+"sapporo1101/AppliedGenerators",
+"deferred, при необходимости USE✓"
+]
+],
+[
+"Поправки по CurseForge API (токен mccm, 2026-10-03)",
+[
+"D&T Mineshaft / Ocean Monument Overhaul, Superb Block Expansion, Better Archaeology",
+"не найдены по названию",
+"—",
+"уточнить точные названия"
+]
+]
+]

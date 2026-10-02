@@ -1,0 +1,249 @@
+# Собственные системы
+
+Перенесено из master-list от 2026-10-02 (разделы 3, 8–11, 23–35). Поштучные статусы модов — в
+[`STATUS.md`](../STATUS.md).
+
+## Modpack Core API
+
+Общий API для всех Compendium/Core-модов: модель управления, telemetry, owner/team/access control, progression-хуки.
+
+## Create Compendium
+
+```
+Create Compendium
+├── Hybrid Kinetics
+├── Power Loader-like chunkloading      ← MERGE Create: Power Loader
+├── TFMG ↔ Mekanism compatibility       ← MERGE
+├── generic energy adapters
+├── AE2 bridge
+├── CC:Tweaked bridge
+├── train QoL
+├── Train Perspective-like client       ← MERGE client-module
+├── optional Trading Floor integration  ← optional MERGE после проверки экономики MineColonies
+├── diagnostics
+└── MineColonies transport hooks
+```
+
+Небольшие QoL/compat-модули Create поглощаются по результатам license/feature audit.
+
+Доноры (REF):
+- Create Crafts & Additions — идеи motor/alternator/CC → Hybrid Kinetics;
+- Create New Age — отдельная электрическая progression сейчас избыточна;
+- Create: Constellation — progression tree, recipe gating, machine/content unlocks, datapack-driven progression.
+
+### Hybrid Kinetics
+
+Требования: Create обязателен, плюс в рантайме нужен минимум один внешний energy provider.
+
+Адаптеры: NeoForge Energy / FE · Mekanism · TFMG · Ender IO · Modern Industrialization · будущие providers.
+
+Функции:
+- transmitter → несколько receivers; общий power pool без дублирования мощности; dynamic load sharing;
+- минимальный вклад Create и минимальный вклад внешней энергии;
+- КПД и потери; защита от energy↔kinetic amplification loops;
+- optional cross-dimensional late tier;
+- owner/team/access control; общая API-модель управления и telemetry.
+
+Опциональное управление — AE2 и CC:Tweaked. CC:Tweaked получает peripherals, telemetry, policies и events, но не
+может обходить физические и балансовые ограничения системы.
+
+## MI Compendium (возможный)
+
+```
+MI Compendium
+├── tweaks              ← MERGE MI Tweaks
+├── sound integration   ← MERGE MI Sound Addon после проверки assets/license
+├── EMI integration
+├── progression metadata
+└── Create/energy compatibility  ← REF/MERGE MI Hand Crank Power
+```
+
+MI остаётся основной длинной промышленной веткой progression; Ender IO и Mekanism её не заменяют.
+
+## AE Compendium
+
+```
+AE Compendium
+├── Polymorph integration        ← Polymorphic Energistics
+├── Construction Sticks          ← Applied Construction Sticks
+├── Building Gadgets             ← Building Gadgets ↔ AE2
+├── terminal QoL
+├── progression info
+├── Hybrid Kinetics controls
+├── energy routing
+└── optional integrations
+```
+
+Поздние кандидаты: Applied Sorting, AE2 Organizer, AE2 Import Export Card, AE2 No Byproduct, Pattern Encoding
+Terminal Quick Math, Applied History-like history, Advanced Memory Card / P2P management.
+Отложены: Applied Cooking, Applied Flux, Applied Generators.
+
+Принцип: **FE-in-ME — это транспорт и инфраструктура, а не бесплатная генерация энергии.**
+
+## EMI Compendium
+
+Базовые функции:
+- villagers, professions, workstations;
+- breeding, beacons/conduits, archaeology;
+- advancements, enchantments, mob drops, trades, ore distributions;
+- Mekanism multiblock calculators.
+
+Добавляем:
+- progression tooltip, progression tree;
+- FTB Quest links, alternative crafting paths;
+- minimum tier, branch requirements, developer bypass diagnostics;
+- Fusion Crafting info, MineColonies production info;
+- функциональность Just Enough Archaeology;
+- идеи Draconic Insight.
+
+## MineColonies
+
+Основная цепочка: `BlockUI → Domum Ornamentum → Structurize → Multi-Piston → MineColonies`. Существующие порты не
+начинаем заново: sync → rebase → semantic compare → runtime → integration.
+
+- **Colonial Industries**: Trade Post · Warehouse Workshop · Volcanic Mason · будущие production jobs.
+- **Colonial Recipes**: MineColonies · Domum Ornamentum · Create · MI · Mekanism · Ender IO · AE/logistics recipes
+  (+ Better With MineColonies, выбранные рецепты Extra Additions Revamped).
+- **Colonial Integrations**:
+  - JadeColonies, MineColonies Jade Crops;
+  - colony4cc / ComputerCraft;
+  - Civillis, JourneyMap, KubeJS, Curios, food, Hordes;
+  - AE2, Create, MI, Mekanism, Ender IO.
+- **Colonial Server Tools**: MineColonies Build Mode, Colony Limitation, ColonyRank-like функциональность,
+  permissions, statistics, administration, export/API.
+- **Colonial Transit / Infrastructure API**:
+  - providers: Create trains, Steam 'n' Rails, Hypertubes, Ender IO anchors/teleport logistics, Mekanism Teleporter;
+  - cost model: walk, wait, transit, energy, access, reliability;
+  - Railways Navigator — reference для маршрутов и backend.
+
+Крупные аддоны:
+- Pathfinding Edition — глубокий PORT после стабилизации core;
+- War N Taxes — только при разрешённом license path;
+- War 'n Nobility — поверх War N Taxes;
+- Talking Colonists — experimental;
+- Compatibility/Tweaks addons — selective MERGE;
+- EasyColony — низкий приоритет.
+
+Стили (Byzantine, Shogun, Nile) — это content migration и QA, а не Java-порт.
+
+## Modpack Unification Core
+
+```
+Modpack Unification Core
+├── canonical resources
+├── tag normalization
+├── recipe-output normalization
+├── duplicate detection / hiding
+├── conflict index
+├── progression bypass detection
+└── Polymorph layer
+```
+
+| Категория | Что это | Действие |
+|---|---|---|
+| A | duplicate resource | AUTO UNIFY |
+| B | equivalent recipe | AUTO NORMALIZE |
+| C | genuine collision | KEEP BOTH + POLYMORPH |
+| D | progression bypass | recipe/gating override |
+
+Polymorph-слой: Polymorph/Polymorph+-совместимый conflict engine; поведение Polymorphic Energistics (→ AE
+Compendium), Polymorphic Extended Crafting и Polymorphic Occultism. Refined Storage — только если войдёт в сборку.
+
+**Resource Unification ≠ Polymorph**: дубликаты ресурсов канонизируются автоматически, а Polymorph нужен для
+настоящих разных рецептов.
+
+## Progression Core
+
+```
+Modpack Progression Core
+├── progression tiers / branch levels
+├── recipe gating / machine gating
+├── research / team state
+├── FTB Quests · EMI · KubeJS
+└── Progression Analyzer
+```
+
+Уровень команды — вектор, а не одно число. Пример: Global Tier 5 при Create 3 · TFMG 2 · MI 4 · Mekanism 3 · AE2 3 ·
+MineColonies 2 · Magic 1 · Draconic 0.
+
+## Progression Analyzer
+
+Ориентированный weighted hypergraph по всем источникам: crafting, furnaces, Create, TFMG, MI, Mekanism, Ender IO, AE2,
+Extended Crafting, Occultism, MineColonies, loot, trades, mob drops, worldgen, quests, research.
+
+Алгоритмы:
+- кратчайшие пути: Dijkstra, A*, Yen (K-shortest paths), Pareto frontier;
+- структура графа: SCC, positive-gain cycle detection, dominator analysis, dependency closure;
+- ограничения: CSP/SAT;
+- детекторы: tier-skip, branch-bypass.
+
+Что ищет:
+- дешёвые bypass и пропускаемые ветки;
+- циклы бесконечных ресурсов и energy amplification loops;
+- недоступные предметы и dead-end progression;
+- слишком ранние рецепты.
+
+Интеграции:
+- **EMI**: виды Craft Tree / Progression Tree / Alternative Paths / Quest Path / Dev-Balance View. В tooltip —
+  Minimum / Expected Tier, tier команды, требования веток и ⚠ «Possible progression bypass».
+- **FTB Quests** — связь двусторонняя:
+  - граф проверяет orphan, impossible и redundant квесты, нарушения порядка, обходимые gates, пропущенные
+    обязательные ветки;
+  - через dominator analysis предлагает milestones, но не генерирует тысячи мелких квестов;
+  - FTB Quests задаёт narrative и milestones, граф проверяет их реальную достижимость.
+
+FTB progression-support: Progression Core, Quest Bridge, Claims Bridge, Exploration Bridge, Stage Loot Bridge.
+References: ProgressiveStages, History Stages, Create: Constellation.
+
+## Stage Loot Bridge / Loot Progression
+
+`structure → Lootr → stage-aware loot → Gacha visual layer → artifact / blueprint / key resource → quest / research / progression unlock`
+
+## Combat Compatibility / IFF
+
+Охватывает MineColonies citizens/guards, TaCZ NPC factions, Hordes, Superb Warfare, War N Taxes и automated weapons.
+
+Роли:
+- Better Combat — ближний бой;
+- TaCZ — огнестрел;
+- Superb Warfare — тяжёлое вооружение, техника, авиация;
+- MineColonies — организованные поселения;
+- War N Taxes — стратегическая война колоний;
+- Hordes — PvE-давление.
+
+Нужен единый spawn-control layer (кандидат — Easy Mob Spawn Control).
+
+## Cinematic Process Core
+
+Шаблон — The Shooting Star (REFERENCE/DONOR, не обязательный gameplay-мод): многоэтапные анимации, charging
+sequences, beams, rings, движущиеся компоненты, трансформации, cinematic completion.
+Применение: Create, TFMG, MI, Mekanism, Draconic, Avaritia, Occultism, Theurgy, Hybrid Kinetics.
+
+Constellation служит референсом progression UX, Shooting Star — референсом cinematic-процессов.
+
+## Regrowth / Settlement Ecology
+
+Regrowth (наш порт 26.1.2 собран и проверен в рантайме) — это:
+- plant regrowth, reforestation;
+- animal-driven regrowth;
+- взаимодействия villager/environment.
+
+Связи: vanilla vegetation, Regions Unexplored, BWG, MineColonies, Civillis, Create farms, tree systems.
+Финально сравниваются Dynamic Trees и Oh The Trees You'll Grow по критериям: Forester, Create tree farms, Structurize
+blueprints, worldgen, производительность сервера, сохранение состояния деревьев.
+
+## CC:Tweaked
+
+Общая программируемая платформа. Интеграции: Hybrid Kinetics, AE2, MineColonies, MI, Mekanism, Ender IO, фабрики и
+энергетика, alerts и dashboard. Кандидаты: Advanced Peripherals, colony4cc → Colonial Integrations, наш Colonial
+Computers.
+
+## Developer tools
+
+- MineColonies Schematic Building Autoscanner;
+- Structurize Datagen / Blueprint Tools;
+- Modpack Core API;
+- Progression Analyzer CLI/export, GraphML / Graphviz / JSON export;
+- CI progression regression tests;
+- upstream-watch для портируемых модов. Этот репозиторий — его пользовательская часть, а на VPS работает
+  `mod-upstream-watch` с зеркалами.

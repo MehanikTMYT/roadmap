@@ -1,0 +1,51 @@
+name: refresh
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"   # каждый понедельник
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "ids через пробел (пусто = все моды)"
+        required: false
+  push:
+    paths:
+      - data/mods.yaml
+      - scripts/refresh.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Refresh availability
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          ONLY: ${{ github.event.inputs.only }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python3 scripts/refresh.py --offline
+          elif [ -n "$ONLY" ]; then
+            python3 scripts/refresh.py --only $ONLY
+          else
+            python3 scripts/refresh.py
+          fi
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add STATUS.md data/availability.json
+          git diff --cached --quiet || git commit -m "refresh: $(date -u +%F)"
+          git push

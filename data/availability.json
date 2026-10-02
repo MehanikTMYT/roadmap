@@ -1,0 +1,2694 @@
+{
+ "advanced-peripherals": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "dev/1.21.1",
+   "license": "Apache-2.0",
+   "port_branches": [],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "advancedae": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-08-08"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-08-16"
+  },
+  "modrinth": {
+   "date": "2026-08-08",
+   "latest": "26.1.7",
+   "neoforge": true
+  }
+ },
+ "ae2-things": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2025-02-15"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "applied-botanics": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "dev/1.20.1",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-06-22"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "applied-energistics-2": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-07-30"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": "2026-09-30",
+   "latest": "26.1.13-beta",
+   "neoforge": true
+  }
+ },
+ "applied-generators": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-07-07",
+   "latest": "applied-generators-0.2.5+26.1.2.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/applied-generators"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-07-07"
+  }
+ },
+ "applied-mekanistics": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "dev/1.21.1",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2025-11-21"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "ars-additions": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.0",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-07-16"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "ars-elemental": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-07-27"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "ars-nouveau": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-27"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "ars-technica": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ars-technica"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.X",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-02-18"
+  }
+ },
+ "automotives": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-04-25",
+   "latest": "Create: Automotives - 1.21.1 - V2",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-automotives"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "autotrash-slot": {
+  "checked": "2026-10-03"
+ },
+ "avaritia-easy": {
+  "checked": "2026-10-03"
+ },
+ "avaritia-universal": {
+  "checked": "2026-10-03"
+ },
+ "bells-whistles": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.1-forge",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-06-26"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "better-combat": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.2",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-09-17"
+  },
+  "modrinth": {
+   "date": "2026-07-22",
+   "latest": "3.2.2+26.1.2-neoforge",
+   "neoforge": true
+  }
+ },
+ "better-p2p": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2025-10-23"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "better-with-minecolonies": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "blockui": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "version/main",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26",
+    "version/26",
+    "work/26.1.2"
+   ],
+   "pushed": "2026-08-03"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "version/main",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26",
+    "version/26"
+   ],
+   "pushed": "2026-09-15"
+  }
+ },
+ "botania": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.x",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "brandon-s-core": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2025-10-20"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "building-gadgets-2": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-04-21"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-04-21"
+  }
+ },
+ "byzantine-shogun-nile-styles": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "c2me": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "dev/26.3.0",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "dev/aprilfools/26w14a",
+    "dev/26.1.0",
+    "dev/26.1.1",
+    "dev/26.1.2",
+    "dev/26.2.0",
+    "dev/26.3.0",
+    "dev/26.4.0",
+    "feat/restore-natives-accel-26.3-0"
+   ],
+   "pushed": "2026-10-01"
+  }
+ },
+ "cc-tweaked": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "mc-1.20.x",
+   "license": null,
+   "port_branches": [
+    "mc-26.1",
+    "mc-26.2",
+    "mc-26.3"
+   ],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": "2026-06-15",
+   "latest": "1.120.0",
+   "neoforge": true
+  }
+ },
+ "central-kitchen": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1/6.0.0-dev",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-22"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "chaotic-energy-crystal": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-08-14"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "chunky": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-08-29"
+  },
+  "modrinth": {
+   "date": "2026-07-23",
+   "latest": "1.5.4",
+   "neoforge": true
+  }
+ },
+ "civillis": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "contrib",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-07-20"
+  },
+  "modrinth": {
+   "date": "2026-05-16",
+   "latest": "1.4.0-release",
+   "neoforge": true
+  }
+ },
+ "codechickenlib": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "LGPL-2.1",
+   "port_branches": [],
+   "pushed": "2026-08-26"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "colony4cc": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "trunk",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2022-11-28"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "trunk",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2022-11-28"
+  }
+ },
+ "construction-sticks": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [
+    "26.1",
+    "26.2"
+   ],
+   "pushed": "2026-06-30"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [
+    "26.1",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-09-30"
+  },
+  "modrinth": {
+   "date": "2026-09-21",
+   "latest": "3.2.1",
+   "neoforge": true
+  }
+ },
+ "copycats": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "multiloader",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-06"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "create": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "cloud/create-26.1.2-prep",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "cloud/create-26.1.2-prep"
+   ],
+   "pushed": "2026-10-02"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "mc1.21.1/dev",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "create-atomic": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "neoforge-1.21.1",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-09-28"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "create-big-cannons": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "create-v6-1.21.1",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-08-23"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "create-v6-1.21.1",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-08-23"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "create-connected": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "AGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-07"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "AGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-07"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "create-constellation": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-constellation"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2026-09-24"
+  }
+ },
+ "create-crafts-additions": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.1",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-10-01"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "create-deco": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21-neo",
+   "license": "CC0-1.0",
+   "port_branches": [],
+   "pushed": "2026-04-15"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "create-heat": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-20"
+  }
+ },
+ "create-jetpack": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main/neoforge/1.21.x",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-08-11"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "create-mob-farming": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-mob-farming"
+  }
+ },
+ "create-new-age": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "create-power-loader": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-05-22"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "diesel-generators": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-09-25"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "distant-horizons": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": "2026-09-29",
+   "latest": "3.3.3-26.1.2",
+   "neoforge": true
+  }
+ },
+ "domum-ornamentum": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "version/latest",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26.1",
+    "work/26.1.2-native-emi-plugin"
+   ],
+   "pushed": "2026-08-04"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "version/latest",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26.1"
+   ],
+   "pushed": "2026-09-27"
+  }
+ },
+ "draconic-additions": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/draconicadditions"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.1",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-08-30"
+  }
+ },
+ "draconic-evolution": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-04-09"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "draconic-insight": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/draconic-insight"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-09-24"
+  }
+ },
+ "dungeons-and-taverns": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": "2026-03-26",
+   "latest": "5.2.0+mod",
+   "neoforge": true
+  }
+ },
+ "dynamic-trees": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "release/1.21.1",
+   "license": "MIT",
+   "port_branches": [
+    "develop/26.1.2",
+    "feature/26.1.2/winter_leaves"
+   ],
+   "pushed": "2026-08-27"
+  },
+  "modrinth": {
+   "date": "2026-07-11",
+   "latest": "1.8.0-BETA04",
+   "neoforge": true
+  }
+ },
+ "easy-mob-spawn-control": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": "2026-10-01",
+   "latest": "1.6.1",
+   "neoforge": true
+  }
+ },
+ "easycolony": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/easycolony-addon-for-minecolonies"
+  }
+ },
+ "emi": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "MIT",
+   "port_branches": [
+    "port26.1",
+    "work/26.1.2-native-emi"
+   ],
+   "pushed": "2026-08-04"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-08-18"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "enchantment-industry": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21.1/6.0.0-dev",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-21"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1/6.0.0-dev",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-21"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "ender-io": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "Unlicense",
+   "port_branches": [
+    "26.1",
+    "26.3",
+    "port/26.2",
+    "port/26.3"
+   ],
+   "pushed": "2026-10-01"
+  },
+  "modrinth": {
+   "date": "2026-09-07",
+   "latest": "v9.0.6-alpha",
+   "neoforge": true
+  }
+ },
+ "ender-io-evolution": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": "2026-06-12",
+   "latest": "4.0.2-NeoForge-26.1.2",
+   "neoforge": true
+  }
+ },
+ "endergy": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "Unlicense",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-05-09"
+  }
+ },
+ "entity-culling": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-21"
+  },
+  "modrinth": {
+   "date": "2026-09-21",
+   "latest": "1.11.2",
+   "neoforge": true
+  }
+ },
+ "evolved-mekanism": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "expandedae": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "forge/1.20.1",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-06-18"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "forge/1.20.1",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-30"
+  }
+ },
+ "explorer-s-compass": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "fabric-26.1",
+    "fabric-26.2",
+    "fabric-26.3",
+    "neoforge-26.1",
+    "neoforge-26.2"
+   ],
+   "pushed": "2026-09-19"
+  },
+  "modrinth": {
+   "date": "2026-03-25",
+   "latest": "26.1-3.3.0-neoforge",
+   "neoforge": true
+  }
+ },
+ "extended-crafting": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1",
+   "license": "MIT",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-09-21"
+  },
+  "modrinth": {
+   "date": "2026-09-21",
+   "latest": "8.0.2",
+   "neoforge": true
+  }
+ },
+ "extended-industrialization": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "extendedae": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "error": "project not found"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "26.1.2-neoforge",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1.2-neoforge",
+    "analyser/26.1-neoforge",
+    "appflux/26.1.2-neoforge"
+   ],
+   "pushed": "2026-10-02"
+  }
+ },
+ "extra-additions-revamped": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "factory-logistics": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-13"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-13"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "ferritecore": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1",
+   "license": "MIT",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-03-24"
+  },
+  "modrinth": {
+   "date": "2026-03-24",
+   "latest": "9.0.0-neoforge",
+   "neoforge": true
+  }
+ },
+ "flashback": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1",
+    "26.2"
+   ],
+   "pushed": "2026-09-25"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "ftb-backups-3": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-08-17"
+  }
+ },
+ "ftb-chunks": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-09-02",
+   "latest": "FTB Chunks Neoforge 26.1.2.8",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "feature/26.1"
+   ],
+   "pushed": "2026-09-18"
+  }
+ },
+ "ftb-library": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-09-29",
+   "latest": "FTB Library Neoforge 26.1.2.9",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "dev",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "feature/26.2",
+    "feature/26.3"
+   ],
+   "pushed": "2026-09-29"
+  }
+ },
+ "ftb-quests": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-09-15",
+   "latest": "FTB Quests Neoforge 26.1.2.8",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2026-10-02"
+  }
+ },
+ "ftb-ranks": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-09-14",
+   "latest": "FTB Ranks Neoforge 26.1.2.4",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-ranks-forge"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": null,
+   "port_branches": [
+    "feature/26.3"
+   ],
+   "pushed": "2026-09-16"
+  }
+ },
+ "ftb-teams": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-05-11",
+   "latest": "FTB Teams Neoforge 26.1.2.4",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": null,
+   "port_branches": [
+    "feature/26.3"
+   ],
+   "pushed": "2026-09-16"
+  }
+ },
+ "ftb-xmod-compat": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-08-18",
+   "latest": "FTB XMod Compat Neoforge 26.1.2.4",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2026-10-02"
+  }
+ },
+ "gachaaddiction": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-14"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "hypertubes": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "ver/1.21.1",
+   "license": "Apache-2.0",
+   "port_branches": [],
+   "pushed": "2026-07-30"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "ver/1.21.1",
+   "license": "Apache-2.0",
+   "port_branches": [],
+   "pushed": "2026-07-30"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "i-m-fast": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "MIT",
+   "port_branches": [
+    "26.1/Fabric",
+    "26.1/Neoforge",
+    "26.1.1/Fabric",
+    "26.1.1/Neoforge",
+    "26.1.2/Fabric",
+    "26.1.2/Neoforge",
+    "26.2/Fabric",
+    "26.2/Neoforge"
+   ],
+   "pushed": "2026-09-24"
+  },
+  "modrinth": {
+   "date": "2026-04-16",
+   "latest": "1.0.3",
+   "neoforge": true
+  }
+ },
+ "immediatelyfast": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.3",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-10-01"
+  },
+  "modrinth": {
+   "date": "2026-06-30",
+   "latest": "1.15.3+26.1-neoforge",
+   "neoforge": true
+  }
+ },
+ "industrialization-overdrive": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-09-22"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "integrated-farming": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21.1/6.0.0-dev",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-21"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1/6.0.0-dev",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-21"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "interiors": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "multiversion",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-07-27"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "iris": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-09-30"
+  },
+  "modrinth": {
+   "date": "2026-09-13",
+   "latest": "1.11.4+26.1-neoforge",
+   "neoforge": true
+  }
+ },
+ "iron-s-spells-n-spellbooks": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-24"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "jade": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.3-fabric",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26w14a",
+    "26.1-fabric",
+    "26.1-neoforge",
+    "26.2-fabric",
+    "26.2-neoforge",
+    "26.3-fabric",
+    "docs-26.1"
+   ],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": "2026-09-11",
+   "latest": "26.1.11+neoforge",
+   "neoforge": true
+  }
+ },
+ "jadecolonies": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2024-09-14"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2024-09-14"
+  }
+ },
+ "journeymap": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2026-04-10"
+  },
+  "modrinth": {
+   "date": "2026-09-19",
+   "latest": "26.1.2-6.0.9+neoforge",
+   "neoforge": true
+  }
+ },
+ "journeymap-teams": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1.2",
+   "license": "Apache-2.0",
+   "port_branches": [
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-09-19"
+  },
+  "modrinth": {
+   "date": "2026-07-09",
+   "latest": "26.1.2-1.3.1+neoforge",
+   "neoforge": true
+  }
+ },
+ "just-another-witchery-remake": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": "2026-09-17",
+   "latest": "0.5.12",
+   "neoforge": true
+  }
+ },
+ "kubejs": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "2601",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-18"
+  },
+  "modrinth": {
+   "date": "2026-09-09",
+   "latest": "26.1.2-8.0.6+neoforge",
+   "neoforge": true
+  }
+ },
+ "lithium": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "develop",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1.x",
+    "26.2"
+   ],
+   "pushed": "2026-09-28"
+  },
+  "modrinth": {
+   "date": "2026-07-29",
+   "latest": "mc26.1.2-0.24.7-neoforge",
+   "neoforge": true
+  }
+ },
+ "lithostitched": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "cloche",
+   "license": null,
+   "port_branches": [
+    "26.1",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-09-27"
+  },
+  "modrinth": {
+   "date": "2026-09-22",
+   "latest": "1.8.0-neoforge-26.1",
+   "neoforge": true
+  }
+ },
+ "lootr": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "mdg-1.21.1",
+   "license": "MIT",
+   "port_branches": [
+    "mdg-26.1",
+    "mdg-26.1.2",
+    "mdg-26.2",
+    "mdg-26.3"
+   ],
+   "pushed": "2026-09-30"
+  },
+  "modrinth": {
+   "date": "2026-09-26",
+   "latest": "1.23.38.123",
+   "neoforge": true
+  }
+ },
+ "mega-cells": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-09-20"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "mekanism-extras": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.1",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-09-13"
+  }
+ },
+ "mekanism-generators-tools-additions-version-locked": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-09-27",
+   "latest": "MekanismTools-Version-Locked-26.1.2-1.0.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-tools-version-locked"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.x",
+   "license": "MIT",
+   "port_branches": [
+    "26.1",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-10-02"
+  }
+ },
+ "mekanism-more-machine": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "MIT",
+   "port_branches": [
+    "26.1",
+    "gh/workflow-sync-26.1"
+   ],
+   "pushed": "2026-09-27"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "mi-hand-crank-power": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "mi-sound-addon": {
+  "checked": "2026-10-03"
+ },
+ "mi-tweaks": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-08-22"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "minecolonies": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "version/main",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26.1"
+   ],
+   "pushed": "2026-08-08"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "version/main",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-10-02"
+  }
+ },
+ "minecolonies-compatibility": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.19.2",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-07-04"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.19.2",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-09"
+  }
+ },
+ "minecolonies-jade-crops": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-05-08"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-05-08"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "minecolonies-tweaks": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies-tweaks"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.19.2",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-17"
+  }
+ },
+ "modern-industrialization": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21.x",
+   "license": "MIT",
+   "port_branches": [
+    "port/26.1"
+   ],
+   "pushed": "2026-10-02"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.x",
+   "license": "MIT",
+   "port_branches": [
+    "port/26.1"
+   ],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "modernfix": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": "2026-08-31",
+   "latest": "5.27.22+mc26.1.2",
+   "neoforge": true
+  }
+ },
+ "modonomicon": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "version/26.1.2",
+   "license": null,
+   "port_branches": [
+    "version/26.1",
+    "version/26.1.1",
+    "version/26.1.2",
+    "version/26.2",
+    "version/26.3"
+   ],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": "2026-10-02",
+   "latest": "26.1.2-2.16.0",
+   "neoforge": true
+  }
+ },
+ "more-culling": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-09-20"
+  },
+  "modrinth": {
+   "date": "2026-08-02",
+   "latest": "1.7.3",
+   "neoforge": true
+  }
+ },
+ "multi-piston": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "version/main",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26.1"
+   ],
+   "pushed": "2026-08-04"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "version/main",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2025-10-12"
+  }
+ },
+ "nature-s-compass": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "fabric-26.1",
+    "fabric-26.2",
+    "fabric-26.3",
+    "neoforge-26.1",
+    "neoforge-26.2"
+   ],
+   "pushed": "2026-09-19"
+  },
+  "modrinth": {
+   "date": "2026-03-25",
+   "latest": "26.1-3.3.0-neoforge",
+   "neoforge": true
+  }
+ },
+ "neo-vitae": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1.2",
+   "license": "MIT",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-09-28"
+  },
+  "modrinth": {
+   "date": "2026-09-28",
+   "latest": "26.1.2-1.1.29",
+   "neoforge": true
+  }
+ },
+ "not-enough-creepers": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/not-enough-creepers-mod"
+  }
+ },
+ "not-enough-glyphs": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2026-09-29"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "occultism": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "version/26.1.2",
+   "license": "MIT",
+   "port_branches": [
+    "version/26.1",
+    "version/26.1.1",
+    "version/26.1.2",
+    "version/26.2",
+    "version/26.3"
+   ],
+   "pushed": "2026-10-01"
+  },
+  "modrinth": {
+   "date": "2026-10-01",
+   "latest": "26.1.2-neoforge-1.255.1",
+   "neoforge": true
+  }
+ },
+ "oh-the-biomes-we-ve-gone": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1.2-Update",
+    "26.1.2-WIP"
+   ],
+   "pushed": "2026-09-27"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "oh-the-trees-you-ll-grow": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1",
+   "license": "MPL-2.0",
+   "port_branches": [
+    "26.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-09-27"
+  },
+  "modrinth": {
+   "date": "2026-09-27",
+   "latest": "10.1.2-neoforge",
+   "neoforge": true
+  }
+ },
+ "olaf-s-relatively-placed-blocks": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/olafs-relatively-placed-blocks"
+  }
+ },
+ "pathfinding-edition": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.20.1",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26.1.2"
+   ],
+   "pushed": "2026-08-08"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.1",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-27"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "polymorph": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21.x",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2025-07-21"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.x",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-10"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "railways-navigator": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "mc/1.20.1-C6-DL3",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-25"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "mc/1.20.1-C6-DL3",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-25"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "re-avaritia": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "forge/1.20.1",
+   "license": "MIT",
+   "port_branches": [
+    "neo/26.1.2"
+   ],
+   "pushed": "2026-09-08"
+  },
+  "modrinth": {
+   "date": "2026-09-08",
+   "latest": "26.1.2-1.4.2-release",
+   "neoforge": true
+  }
+ },
+ "re-avaritia-io": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2025-11-23"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "regions-unexplored": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "21.1",
+   "license": "MIT",
+   "port_branches": [
+    "26.1-indev",
+    "port/26.1.2",
+    "work/26.1.2-neoforge-only"
+   ],
+   "pushed": "2026-08-04"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "21.1",
+   "license": "MIT",
+   "port_branches": [
+    "26.1-indev"
+   ],
+   "pushed": "2026-08-30"
+  },
+  "modrinth": {
+   "date": "2026-08-06",
+   "latest": "0.7.0+beta2-neoforge-26.1",
+   "neoforge": true
+  }
+ },
+ "regrowth": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-02-24"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-02-24"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "retro-draconic": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/retro-draconic"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-07-11"
+  }
+ },
+ "simple-voice-chat": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.3",
+   "license": null,
+   "port_branches": [
+    "26.1",
+    "26.2",
+    "26.3",
+    "26.4",
+    "feat/26.2-internal-api",
+    "feat/26.2-speaker-rework",
+    "outdated/26w14a",
+    "outdated/26.3-2.6.23"
+   ],
+   "pushed": "2026-09-29"
+  },
+  "modrinth": {
+   "date": "2026-09-20",
+   "latest": "neoforge-2.6.24+26.1.2",
+   "neoforge": true
+  }
+ },
+ "slice-dice": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main/neoforge/1.21.x",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-20"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "sodium": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "dev",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1.2/stable",
+    "26.2/stable"
+   ],
+   "pushed": "2026-09-30"
+  },
+  "modrinth": {
+   "date": "2026-09-11",
+   "latest": "mc26.1.2-0.9.2-neoforge",
+   "neoforge": true
+  }
+ },
+ "spark": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-19"
+  },
+  "modrinth": {
+   "date": "2026-09-19",
+   "latest": "1.10.187-neoforge",
+   "neoforge": true
+  }
+ },
+ "sparse-structures": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1",
+    "26.2"
+   ],
+   "pushed": "2026-07-11"
+  },
+  "modrinth": {
+   "date": "2026-05-10",
+   "latest": "3.1.2",
+   "neoforge": true
+  }
+ },
+ "starbuncle-mania": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/starbunclemania"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-24"
+  }
+ },
+ "steam-n-rails": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.20/dev",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-08-27"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.20/dev",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-08-27"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "storage-drawers": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "MIT",
+   "port_branches": [
+    "26.1",
+    "26.2"
+   ],
+   "pushed": "2026-09-28"
+  },
+  "modrinth": {
+   "date": "2026-09-18",
+   "latest": "26.1.0.2+neoforge",
+   "neoforge": true
+  }
+ },
+ "structurize": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "version/main",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "version/26.1.2---port"
+   ],
+   "pushed": "2026-08-04"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "version/main",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-30"
+  }
+ },
+ "superb-extras": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2026-07-16"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "superb-warfare": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "superbwarfare",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "superb-warfare-block-expansion": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "tacz-addon": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-28"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "tacz-npcs": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2026-08-19"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "tacz-raycast": {
+  "checked": "2026-10-03",
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "tacz-renovated": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-09-13",
+   "latest": "tacz-1.1.8+neoforge.26.1.2.R3-hotfix2.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/unofficial-tacz-renovated"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "26.1.2",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-09-30"
+  }
+ },
+ "talking-colonists": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-28"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "tesseract-api": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "MIT",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": "2026-08-22",
+   "latest": "1.13.5-alpha-26.1.2",
+   "neoforge": true
+  }
+ },
+ "tfmg-mekanism": {
+  "checked": "2026-10-03"
+ },
+ "the-factory-must-grow-tfmg": {
+  "checked": "2026-10-03",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-29"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-29"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "the-factory-must-work": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/tfmw"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-10-01"
+  }
+ },
+ "the-hordes": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20",
+   "license": "LGPL-2.1",
+   "port_branches": [],
+   "pushed": "2026-09-09"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "theurgy": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "version/26.1.2",
+   "license": null,
+   "port_branches": [
+    "version/26.1",
+    "version/26.1.1",
+    "version/26.1.2",
+    "version/26.2",
+    "version/26.3"
+   ],
+   "pushed": "2026-09-18"
+  },
+  "modrinth": {
+   "date": "2026-09-13",
+   "latest": "26.1.2-neoforge-1.115.1",
+   "neoforge": true
+  }
+ },
+ "trade-post": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/mc-trade-post"
+  },
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-08-07"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-10-02"
+  }
+ },
+ "trading-floor": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.1",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-04-19"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "train-perspective": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "neo/v1.21.1",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-06-08"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "ultimate-avaritia-additions": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-08-27",
+   "latest": "Ultimate Avaritia Additions-26.1.2-2.0.0-NeoForge",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ultimate-avaritia-additions"
+  }
+ },
+ "volcanic-mason": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/volcanic-mason"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-27"
+  }
+ },
+ "war-n-nobility": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/war-n-nobility"
+  }
+ },
+ "war-n-taxes": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.1",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2026-08-29"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "warehouse-workshop": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/warehouse-workshop-a-minecolonies-add-on"
+  },
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-07-31"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-09"
+  }
+ },
+ "waystones": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.3",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-09-30"
+  },
+  "modrinth": {
+   "date": "2026-09-08",
+   "latest": "26.1.2.16+neoforge-26.1.2",
+   "neoforge": true
+  }
+ },
+ "yet-another-industrialization": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-13"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "yung-s-better-dungeons": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1.2",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-09-10"
+  },
+  "modrinth": {
+   "date": "2026-09-10",
+   "latest": "26.1.2-NeoForge-6.1.1",
+   "neoforge": true
+  }
+ },
+ "yung-s-better-mineshafts": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1.2",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-09-10"
+  },
+  "modrinth": {
+   "date": "2026-09-10",
+   "latest": "26.1.2-NeoForge-6.1.1",
+   "neoforge": true
+  }
+ },
+ "yung-s-better-ocean-monuments": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1.2",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-09-10"
+  },
+  "modrinth": {
+   "date": "2026-09-10",
+   "latest": "26.1.2-NeoForge-5.1.1",
+   "neoforge": true
+  }
+ },
+ "yung-s-better-strongholds": {
+  "checked": "2026-10-03",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1.2",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-09-10"
+  },
+  "modrinth": {
+   "date": "2026-09-10",
+   "latest": "26.1.2-NeoForge-6.1.1",
+   "neoforge": true
+  }
+ }
+}
