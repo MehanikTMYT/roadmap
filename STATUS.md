@@ -22,6 +22,7 @@
 
 ## ⚠ Расхождения плана и фактов
 
+- **Create** (QA): наш форк не найден на GitHub
 - **Applied Generators** (WAIT): вышла сборка neoforge 26.1.2 (curseforge: applied-generators-0.2.5+26.1.2.jar) — возможно, хватит USE
 
 ## 1. Базовое ядро
@@ -29,7 +30,7 @@
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
 | EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf |
-| Jade | USE | 🟢 USE_READY | modrinth: 26.1.11+neoforge | [Snownee/Jade](https://github.com/Snownee/Jade) · ветки: `26w14a`, `26.1-fabric`, `26.1-neoforge` |  |  |
+| Jade | USE | 🟢 USE_READY | modrinth: 26.1.11+neoforge | [Snownee/Jade](https://github.com/Snownee/Jade) · ветки: `26w14a`, `26.1-neoforge`, `26.2-neoforge` |  |  |
 | KubeJS | USE | 🟢 USE_READY | modrinth: 26.1.2-8.0.6+neoforge | [KubeJS-Mods/KubeJS](https://github.com/KubeJS-Mods/KubeJS) |  |  |
 | FTB Quests | USE | 🟢 USE_READY | curseforge: FTB Quests Neoforge 26.1.2.8 | [FTBTeam/FTB-Quests](https://github.com/FTBTeam/FTB-Quests) |  |  |
 | FTB Teams | USE | 🟢 USE_READY | curseforge: FTB Teams Neoforge 26.1.2.4 | [FTBTeam/FTB-Teams](https://github.com/FTBTeam/FTB-Teams) · ветки: `feature/26.3` |  |  |
@@ -226,8 +227,8 @@
 | GachaAddiction | USE | 🛠️ PORT |  | [Wang-Xiao-Jing/GachaAddiction](https://github.com/Wang-Xiao-Jing/GachaAddiction) |  | нет neoforge 26.1.2; ключевой для Stage Loot |
 | JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.9+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
 | JourneyMap Teams | USE | 🟢 USE_READY | modrinth: 26.1.2-1.3.1+neoforge | [mysticdrew/journeymap-teams](https://github.com/mysticdrew/journeymap-teams) · ветки: `26.1.2`, `26.2`, `26.3` |  |  |
-| Nature's Compass | USE | 🟢 USE_READY | modrinth: 26.1-3.3.0-neoforge | [MattCzyr/NaturesCompass](https://github.com/MattCzyr/NaturesCompass) · ветки: `fabric-26.1`, `fabric-26.2`, `fabric-26.3` |  |  |
-| Explorer's Compass | USE | 🟢 USE_READY | modrinth: 26.1-3.3.0-neoforge | [MattCzyr/ExplorersCompass](https://github.com/MattCzyr/ExplorersCompass) · ветки: `fabric-26.1`, `fabric-26.2`, `fabric-26.3` |  |  |
+| Nature's Compass | USE | 🟢 USE_READY | modrinth: 26.1-3.3.0-neoforge | [MattCzyr/NaturesCompass](https://github.com/MattCzyr/NaturesCompass) · ветки: `neoforge-26.1`, `neoforge-26.2` |  |  |
+| Explorer's Compass | USE | 🟢 USE_READY | modrinth: 26.1-3.3.0-neoforge | [MattCzyr/ExplorersCompass](https://github.com/MattCzyr/ExplorersCompass) · ветки: `neoforge-26.1`, `neoforge-26.2` |  |  |
 | Waystones | USE | 🟢 USE_READY | modrinth: 26.1.2.16+neoforge-26.1.2 | [TwelveIterations/Waystones](https://github.com/TwelveIterations/Waystones) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 
 ## 31–33. CC / QoL / performance
@@ -249,7 +250,7 @@
 | ImmediatelyFast | USE | 🟢 USE_READY | modrinth: 1.15.3+26.1-neoforge | [RaphiMC/ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Entity Culling | USE | 🟢 USE_READY | modrinth: 1.11.2 | [tr7zw/EntityCulling](https://github.com/tr7zw/EntityCulling) |  |  |
 | More Culling | USE | 🟢 USE_READY | modrinth: 1.7.3 | [fxmorin/moreculling](https://github.com/fxmorin/moreculling) · ветки: `26.1` |  |  |
-| I'm Fast | USE | 🟢 USE_READY | modrinth: 1.0.3 | [Gabriel-Hiss/Im-Fast](https://github.com/Gabriel-Hiss/Im-Fast) · ветки: `26.1/Fabric`, `26.1/Neoforge`, `26.1.1/Fabric` |  |  |
+| I'm Fast | USE | 🟢 USE_READY | modrinth: 1.0.3 | [Gabriel-Hiss/Im-Fast](https://github.com/Gabriel-Hiss/Im-Fast) · ветки: `26.1/Neoforge`, `26.1.1/Neoforge`, `26.1.2/Neoforge` |  |  |
 | Iris | USE | 🟢 USE_READY | modrinth: 1.11.4+26.1-neoforge | [IrisShaders/Iris](https://github.com/IrisShaders/Iris) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Distant Horizons | USE | 🟢 USE_READY | modrinth: 3.3.3-26.1.2 | [distant-horizons-team/distant-horizons](https://gitlab.com/distant-horizons-team/distant-horizons) |  |  |
 | C2ME | USE | ⛔ SKIP |  | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | Fabric-only |
