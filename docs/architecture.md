@@ -134,7 +134,7 @@ Delight (MIT, upstream-ветка `26.1`).
 ```
 Culinary Compendium
 ├── Create ↔ FD              ← Central Kitchen (LGPL-3.0); Delightful Creators / Ratatouille — только идеи
-├── worldgen ↔ FD            ← Farmer's Cutting: Regions Unexplored / Oh The Biomes We've Gone (/ BOP — если войдёт)
+├── worldgen ↔ FD            ← Farmer's Cutting: Regions Unexplored / Oh The Biomes We've Gone (/ BOP — опционально)
 ├── End                      ← End's Delight
 ├── Ars Nouveau ↔ FD         ← Ars Nouveau's Flavors & Delight (LGPL-2.1, после Ars 26.1.2)
 ├── Avaritia ↔ FD            ← Avaritia's Delight
@@ -142,7 +142,7 @@ Culinary Compendium
 ├── Mekanism ↔ FD            ← MekanismDelight (1.20.1 → переписать)
 ├── MineColonies ↔ FD        ← FD × MineColonies patch (GPL-3.0 → переписать)
 ├── KubeJS / Jade / EMI      ← KubeJS Delight; Jade-провайдеры; EMI и progression metadata
-└── «прочие»                 ← кандидаты: Ocean's Delight, Expanded Delight; ARR (My Nether's, Miner's) — только с разрешения
+└── «прочие»                 ← Ocean's Delight, Expanded Delight (утверждены); ARR (My Nether's, Miner's) — только с разрешения
 ```
 
 Поштучные статусы — раздел «2a. Еда / Culinary Compendium» в STATUS.md и на доске.

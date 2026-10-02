@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-02. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-03. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -14,8 +14,8 @@
 | 🛠️ PORT | 23 |
 | 🧩 MERGE | 26 |
 | 📚 REF | 11 |
-| ⏳ WAIT | 14 |
-| ➖ OPTIONAL | 9 |
+| ⏳ WAIT | 13 |
+| ➖ OPTIONAL | 11 |
 | ⛔ SKIP | 4 |
 | 🔒 BLOCKED_LICENSE | 9 |
 | ❓ BLOCKED_SOURCE | 10 |
@@ -83,7 +83,7 @@
 | End's Delight | MERGE | 🧩 MERGE |  | [FoggyHillside/End-s-Delight](https://github.com/FoggyHillside/End-s-Delight) |  | → Culinary Compendium. MIT; последняя 1.21.1 |
 | Farmer's Cutting: Regions Unexplored | MERGE | 🧩 MERGE |  | [Joshcraft2002/farmers-cutting](https://github.com/Joshcraft2002/farmers-cutting) |  | → Culinary Compendium (рецепты разделочной доски для дерева RU — данные, не код). MIT; последняя 1.21.1 |
 | Farmer's Cutting: Oh The Biomes We've Gone | MERGE | 🧩 MERGE |  | [Joshcraft2002/farmers-cutting](https://github.com/Joshcraft2002/farmers-cutting) |  | → Culinary Compendium. MIT; последняя 1.21.11 |
-| Farmer's Cutting: Biomes O' Plenty | MERGE | ⏳ WAIT |  | [Joshcraft2002/farmers-cutting](https://github.com/Joshcraft2002/farmers-cutting) |  | → Culinary Compendium. MIT. Biomes O' Plenty сейчас НЕТ в roadmap — нужно решение, добавляем ли BOP |
+| Farmer's Cutting: Biomes O' Plenty | OPTIONAL | ➖ OPTIONAL |  | [Joshcraft2002/farmers-cutting](https://github.com/Joshcraft2002/farmers-cutting) |  | → Culinary Compendium, только вместе с Biomes O' Plenty (BOP опционален, решение 2026-10-03). MIT |
 | Ars Nouveau's Flavors & Delight | MERGE | ⏳ WAIT |  | [Minecraft-LightLand/Ars-Nouveau-Flavors-Delight](https://github.com/Minecraft-LightLand/Ars-Nouveau-Flavors-Delight) |  | → Culinary Compendium. LGPL-2.1; ждёт Ars Nouveau 26.1.2 |
 | Avaritia's Delight | MERGE | 🧩 MERGE |  | [Nova-Committee/AvaritiaDelight](https://github.com/Nova-Committee/AvaritiaDelight) |  | → Culinary Compendium. MIT; последняя 1.21.1; учесть Avaritia rebalance |
 | Occult Delight | MERGE | 🧩 MERGE |  | [Sebastrn/OccultDelight](https://github.com/Sebastrn/OccultDelight) |  | → Culinary Compendium. MIT; последняя 1.21.1 |
@@ -93,8 +93,8 @@
 | Jade / Farmer's Delight Compatibility | MERGE | ❓ BLOCKED_SOURCE |  |  |  | → Culinary Compendium: переписать (Jade-провайдеры), исходников нет |
 | Delightful Creators | REF | 📚 REF |  | [Flomik10002/DelightfulCreatorsForge](https://github.com/Flomik10002/DelightfulCreatorsForge) |  | Create + FD — пересекается с Central Kitchen; лицензия не указана → только идеи |
 | Create: Ratatouille Fried Delights | REF | 🔒 BLOCKED_LICENSE |  | [TeamStarfruit/RatatouilleFriedDelights](https://github.com/TeamStarfruit/RatatouilleFriedDelights) |  | Modrinth: ARR, GitHub: MIT — уточнить; пересекается с Central Kitchen |
-| Ocean's Delight | MERGE | 🧩 MERGE |  | [Scouter456/Oceans_Delight](https://github.com/Scouter456/Oceans_Delight) |  | кандидат «прочие» (ванильный контент) → Culinary Compendium. MIT |
-| Expanded Delight | MERGE | 🧩 MERGE |  | [ianm1647/expandeddelight](https://github.com/ianm1647/expandeddelight) |  | кандидат «прочие» → Culinary Compendium. MIT |
+| Ocean's Delight | MERGE | 🧩 MERGE |  | [Scouter456/Oceans_Delight](https://github.com/Scouter456/Oceans_Delight) |  | → Culinary Compendium. MIT; утверждён 2026-10-03 |
+| Expanded Delight | MERGE | 🧩 MERGE |  | [ianm1647/expandeddelight](https://github.com/ianm1647/expandeddelight) |  | → Culinary Compendium. MIT; утверждён 2026-10-03 |
 | My Nether's Delight | MERGE | 🔒 BLOCKED_LICENSE |  | [SoyTutta/MyNethersDelight](https://github.com/SoyTutta/MyNethersDelight) |  | кандидат «прочие»; ARR — только с разрешения или своя реализация |
 | Miner's Delight | MERGE | 🔒 BLOCKED_LICENSE |  | [SammySemicolon/MinersDelight](https://github.com/SammySemicolon/MinersDelight) |  | кандидат «прочие»; ARR |
 | Storage Delight / Crate Delight | USE | 🟢 USE_READY | modrinth: 26.07.01-26.1-neoforge | [axperty/storagedelight](https://github.com/axperty/storagedelight) · ветки: `26.1-forge`, `26.1-neoforge`, `26.2-forge` |  | блоки хранения в стиле FD; neoforge 26.1.2 уже есть (без кода FD) |
@@ -240,6 +240,7 @@
 | Regions Unexplored | USE | 🟢 USE_READY | modrinth: 0.7.0+beta2-neoforge-26.1 | [Apollounknowndev/RegionsUnexplored](https://github.com/Apollounknowndev/RegionsUnexplored) · ветки: `26.1-indev` | [MehanikTMYT/RegionsUnexplored](https://github.com/MehanikTMYT/RegionsUnexplored) | upstream уже 26.1.2; наш форк — только для дельты |
 | Lithostitched | USE | 🟢 USE_READY | modrinth: 1.8.0-neoforge-26.1 | [Apollounknowndev/lithostitched](https://github.com/Apollounknowndev/lithostitched) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Oh The Biomes We've Gone | USE | ⏳ WAIT |  | [Potion-Studios/Oh-The-Biomes-Weve-Gone](https://github.com/Potion-Studios/Oh-The-Biomes-Weve-Gone) · ветки: `26.1.2-Update`, `26.1.2-WIP` |  | upstream 26.1.2-WIP |
+| Biomes O' Plenty | OPTIONAL | ➖ OPTIONAL | modrinth: 26.1.2.0.22 | [Glitchfiend/BiomesOPlenty](https://github.com/Glitchfiend/BiomesOPlenty) · ветки: `26.1`, `26.1.1`, `26.1.2` |  | опционален (решение 2026-10-03), сборка 26.1.2 есть; тянет Farmer's Cutting: BOP в Culinary Compendium |
 | Chunky | USE | 🟢 USE_READY | modrinth: 1.5.4 | [pop4959/Chunky](https://github.com/pop4959/Chunky) |  |  |
 | YUNG's Better Mineshafts | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-6.1.1 | [YUNG-GANG/YUNGs-Better-Mineshafts](https://github.com/YUNG-GANG/YUNGs-Better-Mineshafts) · ветки: `26.1.2` |  |  |
 | YUNG's Better Dungeons | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-6.1.1 | [YUNG-GANG/YUNGs-Better-Dungeons](https://github.com/YUNG-GANG/YUNGs-Better-Dungeons) · ветки: `26.1.2` |  |  |

@@ -298,6 +298,33 @@
    "neoforge": false
   }
  },
+ "biomes-o-plenty": {
+  "checked": "2026-10-03",
+  "curseforge": {
+   "date": "2026-06-13",
+   "latest": "Biomes O' Plenty NeoForge 26.1.2-26.1.2.0.21",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "26.3",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "pushed": "2026-10-02"
+  },
+  "modrinth": {
+   "date": "2026-06-20",
+   "latest": "26.1.2.0.22",
+   "neoforge": true
+  }
+ },
  "blockui": {
   "checked": "2026-10-02",
   "fork": {

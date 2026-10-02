@@ -444,13 +444,13 @@
   id: farmer-s-cutting-oh-the-biomes-we-ve-gone
 - section: food
   name: 'Farmer''s Cutting: Biomes O'' Plenty'
-  plan: MERGE
-  status: WAIT
+  plan: OPTIONAL
+  status: OPTIONAL
   source: Joshcraft2002/farmers-cutting
   modrinth: farmers-cutting-biomes-o-plenty
   curseforge: farmers-cutting-biomes-o-plenty
   fork: ''
-  notes: → Culinary Compendium. MIT. Biomes O' Plenty сейчас НЕТ в roadmap — нужно решение, добавляем ли BOP
+  notes: → Culinary Compendium, только вместе с Biomes O' Plenty (BOP опционален, решение 2026-10-03). MIT
   id: farmer-s-cutting-biomes-o-plenty
 - section: food
   name: Ars Nouveau's Flavors & Delight
@@ -550,7 +550,7 @@
   modrinth: oceans-delight
   curseforge: oceans-delight
   fork: ''
-  notes: кандидат «прочие» (ванильный контент) → Culinary Compendium. MIT
+  notes: → Culinary Compendium. MIT; утверждён 2026-10-03
   id: ocean-s-delight
 - section: food
   name: Expanded Delight
@@ -560,7 +560,7 @@
   modrinth: expanded-delight
   curseforge: expanded-delight
   fork: ''
-  notes: кандидат «прочие» → Culinary Compendium. MIT
+  notes: → Culinary Compendium. MIT; утверждён 2026-10-03
   id: expanded-delight
 - section: food
   name: My Nether's Delight
@@ -1512,6 +1512,16 @@
   fork: ''
   notes: upstream 26.1.2-WIP
   id: oh-the-biomes-we-ve-gone
+- section: world
+  name: Biomes O' Plenty
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: Glitchfiend/BiomesOPlenty
+  modrinth: biomes-o-plenty
+  curseforge: biomes-o-plenty
+  fork: ''
+  notes: 'опционален (решение 2026-10-03), сборка 26.1.2 есть; тянет Farmer''s Cutting: BOP в Culinary Compendium'
+  id: biomes-o-plenty
 - section: world
   name: Chunky
   plan: USE
