@@ -399,7 +399,7 @@
   source: vectorwing/FarmersDelight
   modrinth: farmers-delight
   curseforge: farmers-delight
-  fork: ''
+  fork: MehanikTMYT/FarmersDelight
   notes: добавлен 2026-10-03. MIT; upstream ведёт ветку 26.1 (последний коммит 2026-05-03), релиза 26.1.2 нет. Совместимость с выбранными модами — только через Culinary Compendium, без россыпи мелких FD-аддонов
   id: farmers-delight
 - section: food
@@ -409,7 +409,7 @@
   source: DragonsPlusMinecraft/CreateCentralKitchen
   modrinth: create-central-kitchen
   curseforge: create-central-kitchen
-  fork: ''
+  fork: MehanikTMYT/CreateCentralKitchen
   notes: '→ Culinary Compendium (Create ↔ Farmer''s Delight). LGPL-3.0: код можно вливать, перенесённая часть остаётся под LGPL. Отдельно не портируем'
   id: central-kitchen
 - section: food
@@ -619,7 +619,7 @@
   source: Swedz/Extended-Industrialization
   modrinth: extended-industrialization
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/Extended-Industrialization
   notes: ''
   id: extended-industrialization
 - section: mi
@@ -629,7 +629,7 @@
   source: Phantom-n-Co/Industrialization-Overdrive
   modrinth: industrialization-overdrive
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/Industrialization-Overdrive
   notes: ''
   id: industrialization-overdrive
 - section: mi
@@ -639,7 +639,7 @@
   source: Luligabi1/YetAnotherIndustrialization
   modrinth: yet-another-industrialization
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/YetAnotherIndustrialization
   notes: ''
   id: yet-another-industrialization
 - section: mi
@@ -689,7 +689,7 @@
   source: AppliedEnergistics/Applied-Mekanistics
   modrinth: applied-mekanistics
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/Applied-Mekanistics
   notes: высокий приоритет
   id: applied-mekanistics
 - section: mekanism
@@ -829,7 +829,7 @@
   source: LasmGratel/BetterP2P
   modrinth: betterp2p
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/BetterP2P
   notes: ''
   id: better-p2p
 - section: ae2
@@ -959,7 +959,7 @@
   source: ferriarnus/VolcanicMason
   modrinth: ''
   curseforge: volcanic-mason
-  fork: ''
+  fork: MehanikTMYT/VolcanicMason
   notes: ''
   id: volcanic-mason
 - section: minecolonies
@@ -1109,7 +1109,7 @@
   source: TheCBProject/CodeChickenLib
   modrinth: codechicken-lib
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/CodeChickenLib
   notes: ''
   id: codechickenlib
 - section: draconic
@@ -1119,7 +1119,7 @@
   source: Draconic-Inc/BrandonsCore
   modrinth: brandons-core
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/BrandonsCore
   notes: CoFH DBaJ license
   id: brandon-s-core
 - section: draconic
@@ -1129,7 +1129,7 @@
   source: Draconic-Inc/Draconic-Evolution
   modrinth: draconic-evolution
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/Draconic-Evolution
   notes: CoFH DBaJ; MobGrinder fixes; expert rebalance
   id: draconic-evolution
 - section: draconic
@@ -1139,7 +1139,7 @@
   source: lostmyself8/Chaotic-Energy-Crystal
   modrinth: chaotic-energy-crystal
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/Chaotic-Energy-Crystal
   notes: PORT или MERGE
   id: chaotic-energy-crystal
 - section: draconic
@@ -1249,7 +1249,7 @@
   source: Mafuyu404/TACZ-addon
   modrinth: taczaddon
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/TACZ-addon
   notes: ''
   id: tacz-addon
 - section: combat
@@ -1609,7 +1609,7 @@
   source: Wang-Xiao-Jing/GachaAddiction
   modrinth: gachaaddiction
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/GachaAddiction
   notes: нет neoforge 26.1.2; ключевой для Stage Loot
   id: gachaaddiction
 - section: world
