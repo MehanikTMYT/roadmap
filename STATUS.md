@@ -9,9 +9,9 @@
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 71 |
 | 🟢 USE_OURS | 1 |
-| 🧪 QA | 13 |
+| 🧪 QA | 14 |
 | 🔁 REBASE | 12 |
-| 🛠️ PORT | 27 |
+| 🛠️ PORT | 26 |
 | 🧩 MERGE | 35 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 12 |
@@ -39,7 +39,7 @@
 | FTB Library | USE | 🟢 USE_READY | curseforge: FTB Library Neoforge 26.1.2.9 | [FTBTeam/FTB-GUI-Library](https://github.com/FTBTeam/FTB-GUI-Library) · ветки: `feature/26.2`, `feature/26.3` |  |  |
 | Modonomicon | OPTIONAL | 🟢 USE_READY | modrinth: 26.1.2-2.16.0 | [klikli-dev/modonomicon](https://github.com/klikli-dev/modonomicon) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
 | Storage Drawers | USE | 🟢 USE_READY | modrinth: 26.1.0.2+neoforge | [jaquadro/StorageDrawers](https://github.com/jaquadro/StorageDrawers) · ветки: `26.1`, `26.2` |  |  |
-| Modpack RU Localization | MERGE | 🛠️ PORT |  |  |  | наш: полная русская локализация сборки — ru_ru в наших форках + ресурспак для чужих модов + аудит покрытия en_us/ru_ru. См. docs/architecture.md |
+| Modpack RU Localization | MERGE | 🧪 QA |  |  |  | наш: этап 1 выполнен 2026-10-03 — все наши форки ~100% ru_ru (docs/localization.md, scripts/lang_*.py). Этап 2: ресурспак «Modpack RU» для чужих модов; этап 3: квесты FTB/KubeJS/книги |
 
 ## 2. Create ecosystem
 

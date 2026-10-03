@@ -113,12 +113,12 @@
 - section: core
   name: Modpack RU Localization
   plan: MERGE
-  status: PORT
+  status: QA
   source: ''
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: 'наш: полная русская локализация сборки — ru_ru в наших форках + ресурспак для чужих модов + аудит покрытия en_us/ru_ru. См. docs/architecture.md'
+  notes: 'наш: этап 1 выполнен 2026-10-03 — все наши форки ~100% ru_ru (docs/localization.md, scripts/lang_*.py). Этап 2: ресурспак «Modpack RU» для чужих модов; этап 3: квесты FTB/KubeJS/книги'
   id: modpack-ru-localization
 - section: create
   name: Create
