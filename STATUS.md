@@ -24,7 +24,6 @@
 
 - **Avaritia's Delight** (MERGE): upstream архивирован
 - **Applied Generators** (WAIT): вышла сборка neoforge 26.1.2 (curseforge: applied-generators-0.2.5+26.1.2.jar) — возможно, хватит USE
-- **Observable Remake** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
 
 ## 1. Базовое ядро
 
@@ -306,7 +305,7 @@
 | Dynamic FPS | OPTIONAL | 🟢 USE_READY | modrinth: 3.11.7 | [juliand665/Dynamic-FPS](https://github.com/juliand665/Dynamic-FPS) · ветки: `26.1`, `26.2` |  | Client-only; снижает нагрузку в фоне/свёрнутом окне |
 | AI Improvements | OPTIONAL | 🧪 QA | modrinth: 0.5.4 | [BuiltBrokenModding/AI-Improvements](https://github.com/BuiltBrokenModding/AI-Improvements) · ветки: `26.1.1`, `26.3` |  | Только после сравнения с Lithium + ColonyPathingEdition + Hordes |
 | Neruina | USE | 🟢 USE_READY | modrinth: 3.3.3 | [Benjamin-Norton/Neruina](https://github.com/Benjamin-Norton/Neruina) |  | Защита мира от ticking entity/block/item crashes · профиль: `stable` |
-| Observable Remake | REF | 🟢 USE_READY |  |  |  | Dev/stress-server profiler для entities/block entities/chunks; дополняет spark. 1.0.2, NeoForge 26.1.2.74 (slug уточнить) |
+| Observable Remake | REF | 🟢 USE_READY | curseforge: Observable-Remake-V1.0.3-NeoForge-26.1.2.74.jar |  |  | Dev/stress-server profiler для entities/block entities/chunks; дополняет spark. Только CurseForge |
 | Packet Fixer | USE | 🟢 USE_READY | modrinth: 3.3.4 | [TonimatasDEV/PacketFixer](https://github.com/TonimatasDEV/PacketFixer) · ветки: `dev/26.1` |  | Стабильность для больших NBT/packet/payload/timeouts · профиль: `stable` |
 
 ## 33a. Startup / bootstrap и собственные performance-модули

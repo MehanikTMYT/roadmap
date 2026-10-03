@@ -2137,9 +2137,9 @@
   status: USE_READY
   source: ''
   modrinth: ''
-  curseforge: ''
+  curseforge: observable-remake
   fork: ''
-  notes: Dev/stress-server profiler для entities/block entities/chunks; дополняет spark. 1.0.2, NeoForge 26.1.2.74 (slug уточнить)
+  notes: Dev/stress-server profiler для entities/block entities/chunks; дополняет spark. Только CurseForge
   id: observable-remake
 - section: tools
   name: Packet Fixer
