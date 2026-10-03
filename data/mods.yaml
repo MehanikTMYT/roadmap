@@ -885,13 +885,13 @@
   id: building-gadgets-2
 - section: ae2
   name: Applied Generators
-  plan: SKIP
-  status: WAIT
+  plan: USE
+  status: USE_READY
   source: sapporo1101/AppliedGenerators
   modrinth: ''
   curseforge: applied-generators
   fork: ''
-  notes: deferred; 26.1.2 есть
+  notes: 'USE (решение 2026-10-03): готовая сборка 26.1.2 на CurseForge (0.2.5+26.1.2). FE-генерация внутри ME — проверить баланс по принципу «FE-in-ME — транспорт, а не бесплатная энергия»'
   id: applied-generators
 - section: ae2
   name: Polymorphic Energistics

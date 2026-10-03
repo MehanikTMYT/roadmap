@@ -7,14 +7,14 @@
 | Статус | Кол-во |
 |---|---|
 | ✅ DONE | 1 |
-| 🟢 USE_READY | 70 |
+| 🟢 USE_READY | 71 |
 | 🟢 USE_OURS | 1 |
 | 🧪 QA | 13 |
 | 🔁 REBASE | 12 |
 | 🛠️ PORT | 27 |
 | 🧩 MERGE | 35 |
 | 📚 REF | 14 |
-| ⏳ WAIT | 13 |
+| ⏳ WAIT | 12 |
 | ➖ OPTIONAL | 11 |
 | ⛔ SKIP | 4 |
 | 🔒 BLOCKED_LICENSE | 9 |
@@ -22,7 +22,7 @@
 
 ## ⚠ Расхождения плана и фактов
 
-- **Applied Generators** (WAIT): вышла сборка neoforge 26.1.2 (curseforge: applied-generators-0.2.5+26.1.2.jar) — возможно, хватит USE
+Нет.
 
 ## 1. Базовое ядро
 
@@ -146,7 +146,7 @@
 | Polymorph | MERGE | 🧩 MERGE |  | [illusivesoulworks/polymorph](https://github.com/illusivesoulworks/polymorph) | [MehanikTMYT/polymorph](https://github.com/MehanikTMYT/polymorph) | → AE Compendium / Unification |
 | Construction Sticks | MERGE | 🟢 USE_READY | modrinth: 3.2.1 | [Mrbysco/ConstructionSticks](https://github.com/Mrbysco/ConstructionSticks) · ветки: `26.1`, `26.2`, `26.3` | [MehanikTMYT/ConstructionSticks](https://github.com/MehanikTMYT/ConstructionSticks) |  |
 | Building Gadgets 2 | MERGE | 🧩 MERGE |  | [Direwolf20-MC/BuildingGadgets2](https://github.com/Direwolf20-MC/BuildingGadgets2) | [MehanikTMYT/BuildingGadgets2](https://github.com/MehanikTMYT/BuildingGadgets2) |  |
-| Applied Generators | SKIP | ⏳ WAIT | curseforge: applied-generators-0.2.5+26.1.2.jar | [sapporo1101/AppliedGenerators](https://github.com/sapporo1101/AppliedGenerators) |  | deferred; 26.1.2 есть |
+| Applied Generators | USE | 🟢 USE_READY | curseforge: applied-generators-0.2.5+26.1.2.jar | [sapporo1101/AppliedGenerators](https://github.com/sapporo1101/AppliedGenerators) |  | USE (решение 2026-10-03): готовая сборка 26.1.2 на CurseForge (0.2.5+26.1.2). FE-генерация внутри ME — проверить баланс по принципу «FE-in-ME — транспорт, а не бесплатная энергия» |
 | Polymorphic Energistics | MERGE | 🧩 MERGE |  | [62832/PolymorphicEnergistics](https://github.com/62832/PolymorphicEnergistics) | [MehanikTMYT/PolymorphicEnergistics](https://github.com/MehanikTMYT/PolymorphicEnergistics) | → AE Compendium. Polymorph в AE2 Crafting/Pattern terminals; при переносе сохранить конкретную recipe identity в encoded pattern. LGPL-3.0 |
 
 ## 8–11. MineColonies
