@@ -141,6 +141,30 @@ Terminal Quick Math, Applied History-like history, Advanced Memory Card / P2P ma
 
 Решение по набору вариантов — за владельцем. Предлагаемый минимум: 1 + 3 + 5.
 
+### Логическая структура MineColonies suite
+
+```
+MINECOLONIES ECOSYSTEM
+│
+├── Core:  MineColonies · Structurize · BlockUI · Domum Ornamentum · Multi-Piston
+├── Colonial Industries:  Trade Post · Warehouse Workshop · Volcanic Mason · будущие профессии
+├── Colonial Logistics:  ColonyLink · AE2 autocrafting · Warehouse ↔ ME · Universal Resources · logistics providers
+├── Colonial Construction:  Palette Swap · подмена материалов blueprint · интеграция Domum Ornamentum · progression-aware палитры
+├── Colonial Computers:  colony4cc · CC:Tweaked API · совместимость с Advanced Peripherals · идеи AE2 Colony Exporter
+├── Colonial Integrations:  JadeColonies · Jade Crops · MineColonies Compatibility · Civillis · JourneyMap · KubeJS · Hordes ·
+│                           AE2 · Create · MI · Mekanism · Ender IO · Regions Unexplored · Oh The Biomes We've Gone (BYG) · FTB Chunks · FTB Quests
+├── Colonial AI & Performance:  ColonyPathingEdition
+├── Colonial Borders:  межевой столб · покупка чанков · радиусы по типам зданий · research · мост FTB Chunks
+├── Colonial Server Tools:  Build Mode · Colony Limitation · рейтинги · права · статистика
+├── Colonial Warfare:  War N Taxes · War 'n Nobility · Combat/IFF
+├── Colonial Transit:  Create trains · Steam 'n' Rails · Hypertubes · Mekanism Teleporter · route-cost API
+└── Content:  Byzantine · Shogun · Nile · прочие style packs
+```
+
+ColonialSuite — зонтичный репозиторий, а не один монолитный JAR. Крупные аддоны (ColonyLink, Pathfinding Edition) остаются
+отдельными JAR. Совместимость с worldgen (Regions Unexplored, BYG/OTBWG) — это поддержка их блоков в стилях, Palette Swap
+и рецептах колонии; с картой — JourneyMap (границы, жители, здания); с FTB Chunks — общий claims-слой (Colonial Borders).
+
 Крупные аддоны:
 - Pathfinding Edition — глубокий PORT после стабилизации core;
 - War N Taxes — только при разрешённом license path;
@@ -301,3 +325,17 @@ Computers.
 - CI progression regression tests;
 - upstream-watch для портируемых модов. Этот репозиторий — его пользовательская часть, а на VPS работает
   `mod-upstream-watch` с зеркалами.
+
+## Локализация на русский (запрос 2026-10-03)
+
+Цель: вся сборка полностью на русском — предметы, блоки, GUI, подсказки, квесты, сообщения в чате.
+
+- **Наши порты и форки** (MineColonies, Structurize, BlockUI, Domum, Create-порт, Colonial Suite и т.д.): дополнять
+  `ru_ru.json` в самом моде. Сразу найдено непереведённое в MineColonies: «We suggest using the build tool…», «Assign to
+  Builder», «Settlement Covenant», «You cannot place a building outside of your colony…».
+- **Чужие моды без нашего форка:** отдельный ресурспак сборки «Modpack RU» (`assets/<modid>/lang/ru_ru.json`) с
+  приоритетом над модами.
+- **Инструмент:** скрипт-аудит — по каждому JAR сравнивает ключи `en_us` и `ru_ru`, выдаёт отчёт о покрытии и шаблон
+  недостающих строк. Отчёт о покрытии — колонка в STATUS.
+- **Квесты FTB, KubeJS, книги (Modonomicon/Patchouli)** — локализовать через их собственные lang-механизмы.
+- Перевод не должен ломать форматные коды (`%s`, `%1$s`, `§`) — проверка в аудите.

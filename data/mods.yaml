@@ -110,6 +110,16 @@
   fork: ''
   notes: ''
   id: storage-drawers
+- section: core
+  name: Modpack RU Localization
+  plan: MERGE
+  status: PORT
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: 'наш: полная русская локализация сборки — ru_ru в наших форках + ресурспак для чужих модов + аудит покрытия en_us/ru_ru. См. docs/architecture.md'
+  id: modpack-ru-localization
 - section: create
   name: Create
   plan: PORT
@@ -319,8 +329,8 @@
   modrinth: ''
   curseforge: create-mob-farming
   fork: ''
-  notes: 'обязательный (решение 2026-10-03). Последняя сборка 1.21.1 (1.1.0), 26.1.2 нет; исходников и лицензии нет, автор Ethane. Путь: запросить исходники/разрешение у автора, иначе — своя реализация механик (Entity Filter,
-    Mob Gate, Entity Observer, Critterport, Mechanical Blade) в Create Compendium'
+  notes: 'обязательный (решение 2026-10-03). Последняя сборка 1.21.1 (1.1.0), 26.1.2 нет; исходников и лицензии нет, автор Ethane. Путь: запросить исходники/разрешение у автора, иначе — своя реализация механик (Entity Filter, Mob Gate, Entity
+    Observer, Critterport, Mechanical Blade) в Create Compendium'
   id: create-mob-farming
 - section: create
   name: Create Jetpack
@@ -882,6 +892,16 @@
   fork: ''
   notes: deferred; 26.1.2 есть
   id: applied-generators
+- section: ae2
+  name: Polymorphic Energistics
+  plan: MERGE
+  status: MERGE
+  source: 62832/PolymorphicEnergistics
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/PolymorphicEnergistics
+  notes: → AE Compendium. Polymorph в AE2 Crafting/Pattern terminals; при переносе сохранить конкретную recipe identity в encoded pattern. LGPL-3.0
+  id: polymorphic-energistics
 - section: minecolonies
   name: BlockUI
   plan: REBASE
@@ -970,7 +990,8 @@
   modrinth: pathfinding-edition-for-minecolonies
   curseforge: ''
   fork: MehanikTMYT/ColonyPathingEdition
-  notes: deep PORT после стабилизации core; ветка port/26.1.2
+  notes: 'deep PORT после стабилизации core; ветка port/26.1.2. Не только pathfinding: предпочтение дорог, маршруты по сложному рельефу, AI еды, ресторан/кухня, болезни/больница, каменотёс, оптимизации строителя/лесоруба/профессий. Связать с
+    Colonial AI & Performance и Modpack Performance Core'
   id: pathfinding-edition
 - section: minecolonies
   name: JadeColonies
@@ -1102,6 +1123,116 @@
   fork: ''
   notes: content migration; проверить лицензии стилей
   id: byzantine-shogun-nile-styles
+- section: minecolonies
+  name: ColonyLink
+  plan: PORT
+  status: PORT
+  source: am0rphe/ColonyLink
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/ColonyLink
+  notes: 'Крупный мост MineColonies ↔ AE2: Builder requests, AE2 autocrafting, Warehouse ↔ ME, Domum Ornamentum patterns. Upstream 1.21.1; GPL-3.0. Оставить отдельным модом, не растворять в AE Compendium'
+  id: colonylink
+- section: minecolonies
+  name: 'MineColonies: Universal Resources'
+  plan: PORT
+  status: PORT
+  source: AymanDev/MineColonies-Universal-Resources
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/MineColonies-Universal-Resources
+  notes: 1.21.1 NeoForge 1.3.4, MPL-2.0. Универсальные строительные ресурсы. Нужен сильный rebalance через Progression Analyzer, чтобы механика не стала progression bypass
+  id: minecolonies-universal-resources
+- section: minecolonies
+  name: Palette Swap for MineColonies
+  plan: PORT
+  status: PORT
+  source: DarkAges773/minecolonies-tfc
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/minecolonies-tfc
+  notes: Портировать только subproject :replacements / structurizereplacements; TFC-часть не нужна. Подмена материалов blueprint без изменения исходной схемы, GUI + datapack rules + Domum Ornamentum-aware builder integration. GPL-3.0
+  id: palette-swap-for-minecolonies
+- section: minecolonies
+  name: MineColonies × TerraFirmaCraft
+  plan: SKIP
+  status: SKIP
+  source: DarkAges773/minecolonies-tfc
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/minecolonies-tfc
+  notes: subproject :compat; не нужен, пока TerraFirmaCraft не входит в сборку
+  id: minecolonies-terrafirmacraft
+- section: minecolonies
+  name: AE2 MineColonies Colony Exporter
+  plan: REF
+  status: REF
+  source: Lysdex/AE2-Minecolonies-Integrator-MC-1.21.1-v2
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/AE2-Minecolonies-Integrator-MC-1.21.1-v2
+  notes: 'CC:Tweaked + Advanced Peripherals + AE2: colony requests → AE2 stock/autocrafting → delivery. MIT. Reference для Colonial Computers / ColonyLink, не обязательный runtime-мод'
+  id: ae2-minecolonies-colony-exporter
+- section: minecolonies
+  name: ColonialSuite
+  plan: MERGE
+  status: MERGE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/ColonialSuite
+  notes: 'наш. Зонтичный repo/suite, а не один монолитный JAR: Colonial Industries, Logistics, Integrations, Computers, AI, Server Tools, Transit, Borders'
+  id: colonialsuite
+- section: minecolonies
+  name: Colonial Computers
+  plan: MERGE
+  status: MERGE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/ColonialSuite
+  notes: 'наш модуль: функциональность colony4cc + CC:Tweaked API + requests/buildings/citizens/warehouse API + ColonyLink/AE2 controls'
+  id: colonial-computers
+- section: minecolonies
+  name: Colonial Logistics
+  plan: MERGE
+  status: MERGE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/ColonialSuite
+  notes: 'наш: общий слой ColonyLink + Warehouse Workshop + Trade Post + Universal Resources; крупные аддоны при необходимости остаются отдельными JAR'
+  id: colonial-logistics
+- section: minecolonies
+  name: Colonial Construction
+  plan: MERGE
+  status: MERGE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/ColonialSuite
+  notes: 'наш: Palette Swap, progression-aware material substitution, интеграция Domum Ornamentum/Structurize'
+  id: colonial-construction
+- section: minecolonies
+  name: Colonial AI & Performance
+  plan: MERGE
+  status: MERGE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/ColonialSuite
+  notes: 'наш: общая архитектура для ColonyPathingEdition — path cache, дороги, worker scheduling, оптимизации еды/больницы/профессий'
+  id: colonial-ai-performance
+- section: minecolonies
+  name: Colonial Borders
+  plan: MERGE
+  status: MERGE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/ColonialSuite
+  notes: 'наш: расширение территории колонии помимо ратуши и башен (межевой столб, покупка чанков, радиусы по типам зданий, research, мост FTB Chunks). См. docs/architecture.md'
+  id: colonial-borders
 - section: draconic
   name: CodeChickenLib
   plan: PORT
@@ -1752,6 +1883,7 @@
   fork: ''
   notes: ''
   id: lithium
+  profile: stable
 - section: tools
   name: Sodium
   plan: USE
@@ -1762,6 +1894,7 @@
   fork: ''
   notes: ''
   id: sodium
+  profile: stable
 - section: tools
   name: FerriteCore
   plan: USE
@@ -1772,6 +1905,7 @@
   fork: ''
   notes: ''
   id: ferritecore
+  profile: stable
 - section: tools
   name: ModernFix
   plan: USE
@@ -1782,6 +1916,7 @@
   fork: ''
   notes: ''
   id: modernfix
+  profile: stable
 - section: tools
   name: ImmediatelyFast
   plan: USE
@@ -1792,6 +1927,7 @@
   fork: ''
   notes: ''
   id: immediatelyfast
+  profile: stable
 - section: tools
   name: Entity Culling
   plan: USE
@@ -1802,6 +1938,7 @@
   fork: ''
   notes: ''
   id: entity-culling
+  profile: stable
 - section: tools
   name: More Culling
   plan: USE
@@ -1812,6 +1949,7 @@
   fork: ''
   notes: ''
   id: more-culling
+  profile: stable
 - section: tools
   name: I'm Fast
   plan: USE
@@ -1845,13 +1983,14 @@
 - section: tools
   name: C2ME
   plan: USE
-  status: WAIT
+  status: QA
   source: RelativityMC/C2ME-fabric
   modrinth: c2me-neoforge
   curseforge: ''
   fork: ''
-  notes: есть NeoForge-порт c2me-neoforge 0.4.0-alpha.0.99+26.1.2 (alpha) — только после отдельного теста с нашим worldgen; решение по оптимизации в обсуждении
+  notes: NeoForge-артефакт 26.1.2 есть (c2me-neoforge 0.4.0-alpha). Блокер — совместимость с Regions Unexplored, BWG, YUNG, Lithostitched, MineColonies, Structurize, Create, Chunky, ScalableLux
   id: c2me
+  profile: experimental
 - section: tools
   name: FTB Backups 3
   plan: USE
@@ -1862,3 +2001,227 @@
   fork: ''
   notes: проверить сборку 26.1.2
   id: ftb-backups-3
+- section: tools
+  name: ServerCore
+  plan: USE
+  status: USE_READY
+  source: Wesley1808/ServerCore
+  modrinth: servercore
+  curseforge: ''
+  fork: ''
+  notes: Server TPS; особенно важен для MineColonies + Hordes + фабрик
+  id: servercore
+  profile: stable
+- section: tools
+  name: BadOptimizations
+  plan: USE
+  status: USE_READY
+  source: ItsThosea/BadOpitmizations
+  modrinth: badoptimizations
+  curseforge: ''
+  fork: ''
+  notes: Client micro-optimizations / lightmap cache
+  id: badoptimizations
+  profile: stable
+- section: tools
+  name: FastSuite
+  plan: USE
+  status: USE_READY
+  source: Shadows-of-Fire/FastSuite
+  modrinth: fastsuite
+  curseforge: ''
+  fork: ''
+  notes: Индексирование JSON recipe system; важен для большого числа cross-mod recipes
+  id: fastsuite
+  profile: stable
+- section: tools
+  name: FastWorkbench
+  plan: USE
+  status: USE_READY
+  source: Shadows-of-Fire/FastWorkbench
+  modrinth: fastworkbench
+  curseforge: ''
+  fork: ''
+  notes: Кэш поиска рецептов верстака
+  id: fastworkbench
+  profile: stable
+- section: tools
+  name: FastFurnace
+  plan: USE
+  status: USE_READY
+  source: Shadows-of-Fire/FastFurnace
+  modrinth: fastfurnace
+  curseforge: ''
+  fork: ''
+  notes: Кэш поиска рецептов печи
+  id: fastfurnace
+  profile: stable
+- section: tools
+  name: Clumps
+  plan: USE
+  status: USE_READY
+  source: jaredlll08/Clumps
+  modrinth: clumps
+  curseforge: ''
+  fork: ''
+  notes: Объединение XP orb; полезно для ферм/Hordes
+  id: clumps
+  profile: stable
+- section: tools
+  name: Alternate Current
+  plan: USE
+  status: QA
+  source: SpaceWalkerRS/alternate-current
+  modrinth: alternate-current
+  curseforge: ''
+  fork: ''
+  notes: Сильная оптимизация редстоуна, но меняет update-order; обязательны regression tests с Create/TFMG
+  id: alternate-current
+  profile: experimental
+- section: tools
+  name: ScalableLux
+  plan: USE
+  status: QA
+  source: RelativityMC/ScalableLux
+  modrinth: scalablelux
+  curseforge: ''
+  fork: ''
+  notes: Освещение/генерация чанков; проверять вместе с C2ME/worldgen
+  id: scalablelux
+  profile: experimental
+- section: tools
+  name: C2ME OpenCL
+  plan: OPTIONAL
+  status: QA
+  source: ''
+  modrinth: c2me-ocl
+  curseforge: ''
+  fork: ''
+  notes: Experimental GPU worldgen; требует C2ME, Java 25; ScalableLux рекомендуется. Не baseline
+  id: c2me-opencl
+  profile: experimental-gpu
+- section: tools
+  name: Dynamic FPS
+  plan: OPTIONAL
+  status: USE_READY
+  source: juliand665/Dynamic-FPS
+  modrinth: dynamic-fps
+  curseforge: ''
+  fork: ''
+  notes: Client-only; снижает нагрузку в фоне/свёрнутом окне
+  id: dynamic-fps
+- section: tools
+  name: AI Improvements
+  plan: OPTIONAL
+  status: QA
+  source: BuiltBrokenModding/AI-Improvements
+  modrinth: ai-improvements
+  curseforge: ''
+  fork: ''
+  notes: Только после сравнения с Lithium + ColonyPathingEdition + Hordes
+  id: ai-improvements
+- section: tools
+  name: Neruina
+  plan: USE
+  status: USE_READY
+  source: Benjamin-Norton/Neruina
+  modrinth: neruina
+  curseforge: ''
+  fork: ''
+  notes: Защита мира от ticking entity/block/item crashes
+  id: neruina
+  profile: stable
+- section: tools
+  name: Observable Remake
+  plan: REF
+  status: USE_READY
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: Dev/stress-server profiler для entities/block entities/chunks; дополняет spark. 1.0.2, NeoForge 26.1.2.74 (slug уточнить)
+  id: observable-remake
+- section: tools
+  name: Packet Fixer
+  plan: USE
+  status: USE_READY
+  source: TonimatasDEV/PacketFixer
+  modrinth: packet-fixer
+  curseforge: ''
+  fork: ''
+  notes: Стабильность для больших NBT/packet/payload/timeouts
+  id: packet-fixer
+  profile: stable
+- section: bootstrap
+  name: quick pack
+  plan: USE
+  status: USE_READY
+  source: DrexHD/quick-pack
+  modrinth: quick-pack
+  curseforge: ''
+  fork: ''
+  notes: Ускоряет чтение ZIP datapack/resourcepack; полезен при огромном числе assets/ и data/
+  id: quick-pack
+  profile: stable
+- section: bootstrap
+  name: Carbonfast
+  plan: USE
+  status: QA
+  source: 0x1bd/Carbon
+  modrinth: carbonfast
+  curseforge: ''
+  fork: ''
+  notes: Client-only; откладывает часть resource-loading за main menu. Проверить Create/EMI/model reload
+  id: carbonfast
+  profile: experimental
+- section: bootstrap
+  name: Ksyxis
+  plan: OPTIONAL
+  status: QA
+  source: VidTu/Ksyxis
+  modrinth: ksyxis
+  curseforge: ''
+  fork: ''
+  notes: Ускоряет вход в мир, убирая часть spawn-chunk загрузки; проверить FTB Chunks/Create/MineColonies chunkloading
+  id: ksyxis
+  profile: experimental
+- section: bootstrap
+  name: HyperLaunch
+  plan: REF
+  status: REF
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: Молодой ARR-мод; только audit/reference, не baseline. 0.1.0, 26.1.2 NeoForge
+  id: hyperlaunch
+- section: bootstrap
+  name: FastCraft (1.7.10)
+  plan: REF
+  status: REF
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: 'Исторический архитектурный reference: широкий client/server optimization layer для тяжёлых сборок. Код не портировать'
+  id: fastcraft-1-7-10
+- section: bootstrap
+  name: Modpack Performance Core
+  plan: MERGE
+  status: MERGE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: 'наш, будущий модуль: pack-specific caches, dirty recomputation, network batching, compat profiles, benchmarks; не заменяет Sodium/Lithium'
+  id: modpack-performance-core
+- section: bootstrap
+  name: Modpack Performance Bootstrap
+  plan: MERGE
+  status: MERGE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: 'наш, будущий модуль: early boot profiler, persistent mod/resource indexes, cache fingerprinting, deferred initialization, optional CDS'
+  id: modpack-performance-bootstrap

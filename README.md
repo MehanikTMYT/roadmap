@@ -13,6 +13,7 @@
 | `data/availability.json` | **факты**, собранные автоматически: Modrinth, CurseForge, GitHub | `scripts/refresh.py` |
 | [`docs/architecture.md`](docs/architecture.md) | собственные системы: Compendium-моды, Hybrid Kinetics, Progression Core/Analyzer, Unification, Colonial-* | вручную |
 | [`docs/progression.md`](docs/progression.md) | целевая progression и иерархия tiers | вручную |
+| [`docs/performance.md`](docs/performance.md) | профили stable/experimental, собственный Performance Suite, regression-метрики | вручную |
 | [`docs/history/`](docs/history) | зафиксированные снимки master-list | только добавлять |
 | [**Доска (GitHub Projects)**](https://github.com/users/MehanikTMYT/projects/1) | kanban по статусам, фильтр «Нужна работа», таблица — по карточке на мод | `scripts/sync_project.py` из `data/mods.yaml` |
 | Issues | рабочие задачи: порт, rebase, лицензия, QA (карточку на доске можно превратить в issue) | вручную |

@@ -43,6 +43,7 @@ SECTIONS = {
     "magic": "17. Magic",
     "world": "18–22. Ecology / worldgen / loot / navigation",
     "tools": "31–33. CC / QoL / performance",
+    "bootstrap": "33a. Startup / bootstrap и собственные performance-модули",
 }
 
 STATUS_ICON = {
@@ -214,7 +215,8 @@ def render(mods, avail):
             if gh.get("port_branches"):
                 up += " · ветки: " + ", ".join(f"`{b}`" for b in gh["port_branches"][:3])
             lines.append("| " + " | ".join([cell(m["name"]), m["plan"], f"{STATUS_ICON.get(m['status'], '')} {m['status']}",
-                                              cell(build), cell(up), cell(link(m.get("fork"))), cell(m.get("notes"))]) + " |")
+                                              cell(build), cell(up), cell(link(m.get("fork"))),
+                                              cell(m.get("notes")) + (f" · профиль: `{m['profile']}`" if m.get("profile") else "")]) + " |")
     return "\n".join(lines) + "\n"
 
 

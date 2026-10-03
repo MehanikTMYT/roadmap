@@ -7,16 +7,16 @@
 | Статус | Кол-во |
 |---|---|
 | ✅ DONE | 1 |
-| 🟢 USE_READY | 59 |
+| 🟢 USE_READY | 70 |
 | 🟢 USE_OURS | 1 |
-| 🧪 QA | 6 |
+| 🧪 QA | 13 |
 | 🔁 REBASE | 12 |
-| 🛠️ PORT | 23 |
-| 🧩 MERGE | 26 |
-| 📚 REF | 11 |
-| ⏳ WAIT | 14 |
+| 🛠️ PORT | 27 |
+| 🧩 MERGE | 35 |
+| 📚 REF | 14 |
+| ⏳ WAIT | 13 |
 | ➖ OPTIONAL | 11 |
-| ⛔ SKIP | 3 |
+| ⛔ SKIP | 4 |
 | 🔒 BLOCKED_LICENSE | 9 |
 | ❓ BLOCKED_SOURCE | 10 |
 
@@ -24,7 +24,7 @@
 
 - **Avaritia's Delight** (MERGE): upstream архивирован
 - **Applied Generators** (WAIT): вышла сборка neoforge 26.1.2 (curseforge: applied-generators-0.2.5+26.1.2.jar) — возможно, хватит USE
-- **C2ME** (WAIT): вышла сборка neoforge 26.1.2 (modrinth: 0.4.0-alpha.0.99+26.1.2) — возможно, хватит USE
+- **Observable Remake** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
 
 ## 1. Базовое ядро
 
@@ -41,6 +41,7 @@
 | FTB Library | USE | 🟢 USE_READY | curseforge: FTB Library Neoforge 26.1.2.9 | [FTBTeam/FTB-GUI-Library](https://github.com/FTBTeam/FTB-GUI-Library) · ветки: `feature/26.2`, `feature/26.3` |  |  |
 | Modonomicon | OPTIONAL | 🟢 USE_READY | modrinth: 26.1.2-2.16.0 | [klikli-dev/modonomicon](https://github.com/klikli-dev/modonomicon) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
 | Storage Drawers | USE | 🟢 USE_READY | modrinth: 26.1.0.2+neoforge | [jaquadro/StorageDrawers](https://github.com/jaquadro/StorageDrawers) · ветки: `26.1`, `26.2` |  |  |
+| Modpack RU Localization | MERGE | 🛠️ PORT |  |  |  | наш: полная русская локализация сборки — ru_ru в наших форках + ресурспак для чужих модов + аудит покрытия en_us/ru_ru. См. docs/architecture.md |
 
 ## 2. Create ecosystem
 
@@ -148,6 +149,7 @@
 | Construction Sticks | MERGE | 🟢 USE_READY | modrinth: 3.2.1 | [Mrbysco/ConstructionSticks](https://github.com/Mrbysco/ConstructionSticks) · ветки: `26.1`, `26.2`, `26.3` | [MehanikTMYT/ConstructionSticks](https://github.com/MehanikTMYT/ConstructionSticks) |  |
 | Building Gadgets 2 | MERGE | 🧩 MERGE |  | [Direwolf20-MC/BuildingGadgets2](https://github.com/Direwolf20-MC/BuildingGadgets2) | [MehanikTMYT/BuildingGadgets2](https://github.com/MehanikTMYT/BuildingGadgets2) |  |
 | Applied Generators | SKIP | ⏳ WAIT | curseforge: applied-generators-0.2.5+26.1.2.jar | [sapporo1101/AppliedGenerators](https://github.com/sapporo1101/AppliedGenerators) |  | deferred; 26.1.2 есть |
+| Polymorphic Energistics | MERGE | 🧩 MERGE |  | [62832/PolymorphicEnergistics](https://github.com/62832/PolymorphicEnergistics) | [MehanikTMYT/PolymorphicEnergistics](https://github.com/MehanikTMYT/PolymorphicEnergistics) | → AE Compendium. Polymorph в AE2 Crafting/Pattern terminals; при переносе сохранить конкретную recipe identity в encoded pattern. LGPL-3.0 |
 
 ## 8–11. MineColonies
 
@@ -161,7 +163,7 @@
 | Trade Post | REBASE | 🔁 REBASE |  | [armele/mctradepost-retro](https://github.com/armele/mctradepost-retro) | [MehanikTMYT/mctradepost-retro](https://github.com/MehanikTMYT/mctradepost-retro) | port/26.1.2 |
 | Warehouse Workshop | REBASE | 🔁 REBASE |  | [armele/warehouseWorkshop](https://github.com/armele/warehouseWorkshop) | [MehanikTMYT/warehouseWorkshop](https://github.com/MehanikTMYT/warehouseWorkshop) | завести ветку port/26.1.2 |
 | Volcanic Mason | PORT | 🛠️ PORT |  | [ferriarnus/VolcanicMason](https://github.com/ferriarnus/VolcanicMason) | [MehanikTMYT/VolcanicMason](https://github.com/MehanikTMYT/VolcanicMason) |  |
-| Pathfinding Edition | PORT | 🛠️ PORT |  | [ARxyt/ColonyPathingEdition](https://github.com/ARxyt/ColonyPathingEdition) | [MehanikTMYT/ColonyPathingEdition](https://github.com/MehanikTMYT/ColonyPathingEdition) | deep PORT после стабилизации core; ветка port/26.1.2 |
+| Pathfinding Edition | PORT | 🛠️ PORT |  | [ARxyt/ColonyPathingEdition](https://github.com/ARxyt/ColonyPathingEdition) | [MehanikTMYT/ColonyPathingEdition](https://github.com/MehanikTMYT/ColonyPathingEdition) | deep PORT после стабилизации core; ветка port/26.1.2. Не только pathfinding: предпочтение дорог, маршруты по сложному рельефу, AI еды, ресторан/кухня, болезни/больница, каменотёс, оптимизации строителя/лесоруба/профессий. Связать с Colonial AI & Performance и Modpack Performance Core |
 | JadeColonies | MERGE | 🧩 MERGE |  | [uecasm/jadecolonies](https://github.com/uecasm/jadecolonies) | [MehanikTMYT/jadecolonies](https://github.com/MehanikTMYT/jadecolonies) | → Colonial Integrations |
 | MineColonies Jade Crops | MERGE | 🧩 MERGE |  | [alexkond12/MineColonies-Jade-crops](https://github.com/alexkond12/MineColonies-Jade-crops) | [MehanikTMYT/MineColonies-Jade-crops](https://github.com/MehanikTMYT/MineColonies-Jade-crops) |  |
 | colony4cc | MERGE | 🧩 MERGE |  | [uecasm/colony4cc](https://github.com/uecasm/colony4cc) | [MehanikTMYT/colony4cc](https://github.com/MehanikTMYT/colony4cc) |  |
@@ -175,6 +177,17 @@
 | Better With MineColonies | MERGE | 🧩 MERGE |  | [kreezxil/better-with-minecolonies](https://gitlab.com/kreezxil/better-with-minecolonies) |  | recipes |
 | Extra Additions Revamped | MERGE | 🧩 MERGE |  |  |  | только выбранные recipes |
 | Byzantine / Shogun / Nile styles | QA | 🧪 QA |  |  |  | content migration; проверить лицензии стилей |
+| ColonyLink | PORT | 🛠️ PORT |  | [am0rphe/ColonyLink](https://github.com/am0rphe/ColonyLink) | [MehanikTMYT/ColonyLink](https://github.com/MehanikTMYT/ColonyLink) | Крупный мост MineColonies ↔ AE2: Builder requests, AE2 autocrafting, Warehouse ↔ ME, Domum Ornamentum patterns. Upstream 1.21.1; GPL-3.0. Оставить отдельным модом, не растворять в AE Compendium |
+| MineColonies: Universal Resources | PORT | 🛠️ PORT |  | [AymanDev/MineColonies-Universal-Resources](https://github.com/AymanDev/MineColonies-Universal-Resources) | [MehanikTMYT/MineColonies-Universal-Resources](https://github.com/MehanikTMYT/MineColonies-Universal-Resources) | 1.21.1 NeoForge 1.3.4, MPL-2.0. Универсальные строительные ресурсы. Нужен сильный rebalance через Progression Analyzer, чтобы механика не стала progression bypass |
+| Palette Swap for MineColonies | PORT | 🛠️ PORT |  | [DarkAges773/minecolonies-tfc](https://github.com/DarkAges773/minecolonies-tfc) | [MehanikTMYT/minecolonies-tfc](https://github.com/MehanikTMYT/minecolonies-tfc) | Портировать только subproject :replacements / structurizereplacements; TFC-часть не нужна. Подмена материалов blueprint без изменения исходной схемы, GUI + datapack rules + Domum Ornamentum-aware builder integration. GPL-3.0 |
+| MineColonies × TerraFirmaCraft | SKIP | ⛔ SKIP |  | [DarkAges773/minecolonies-tfc](https://github.com/DarkAges773/minecolonies-tfc) | [MehanikTMYT/minecolonies-tfc](https://github.com/MehanikTMYT/minecolonies-tfc) | subproject :compat; не нужен, пока TerraFirmaCraft не входит в сборку |
+| AE2 MineColonies Colony Exporter | REF | 📚 REF |  | [Lysdex/AE2-Minecolonies-Integrator-MC-1.21.1-v2](https://github.com/Lysdex/AE2-Minecolonies-Integrator-MC-1.21.1-v2) | [MehanikTMYT/AE2-Minecolonies-Integrator-MC-1.21.1-v2](https://github.com/MehanikTMYT/AE2-Minecolonies-Integrator-MC-1.21.1-v2) | CC:Tweaked + Advanced Peripherals + AE2: colony requests → AE2 stock/autocrafting → delivery. MIT. Reference для Colonial Computers / ColonyLink, не обязательный runtime-мод |
+| ColonialSuite | MERGE | 🧩 MERGE |  |  | [MehanikTMYT/ColonialSuite](https://github.com/MehanikTMYT/ColonialSuite) | наш. Зонтичный repo/suite, а не один монолитный JAR: Colonial Industries, Logistics, Integrations, Computers, AI, Server Tools, Transit, Borders |
+| Colonial Computers | MERGE | 🧩 MERGE |  |  | [MehanikTMYT/ColonialSuite](https://github.com/MehanikTMYT/ColonialSuite) | наш модуль: функциональность colony4cc + CC:Tweaked API + requests/buildings/citizens/warehouse API + ColonyLink/AE2 controls |
+| Colonial Logistics | MERGE | 🧩 MERGE |  |  | [MehanikTMYT/ColonialSuite](https://github.com/MehanikTMYT/ColonialSuite) | наш: общий слой ColonyLink + Warehouse Workshop + Trade Post + Universal Resources; крупные аддоны при необходимости остаются отдельными JAR |
+| Colonial Construction | MERGE | 🧩 MERGE |  |  | [MehanikTMYT/ColonialSuite](https://github.com/MehanikTMYT/ColonialSuite) | наш: Palette Swap, progression-aware material substitution, интеграция Domum Ornamentum/Structurize |
+| Colonial AI & Performance | MERGE | 🧩 MERGE |  |  | [MehanikTMYT/ColonialSuite](https://github.com/MehanikTMYT/ColonialSuite) | наш: общая архитектура для ColonyPathingEdition — path cache, дороги, worker scheduling, оптимизации еды/больницы/профессий |
+| Colonial Borders | MERGE | 🧩 MERGE |  |  | [MehanikTMYT/ColonialSuite](https://github.com/MehanikTMYT/ColonialSuite) | наш: расширение территории колонии помимо ратуши и башен (межевой столб, покупка чанков, радиусы по типам зданий, research, мост FTB Chunks). См. docs/architecture.md |
 
 ## 12. Draconic Evolution
 
@@ -269,15 +282,41 @@
 | AutoTrash Slot | USE | ❓ BLOCKED_SOURCE |  |  |  |  |
 | Olaf's Relatively Placed Blocks | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
 | spark | USE | 🟢 USE_READY | modrinth: 1.10.187-neoforge | [lucko/spark](https://github.com/lucko/spark) |  |  |
-| Lithium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.24.7-neoforge | [caffeinemc/lithium-fabric](https://github.com/caffeinemc/lithium-fabric) · ветки: `26.1.x`, `26.2` |  |  |
-| Sodium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.9.2-neoforge | [CaffeineMC/sodium](https://github.com/CaffeineMC/sodium) · ветки: `26.1.2/stable`, `26.2/stable` |  |  |
-| FerriteCore | USE | 🟢 USE_READY | modrinth: 9.0.0-neoforge | [malte0811/FerriteCore](https://github.com/malte0811/FerriteCore) · ветки: `26.1` |  |  |
-| ModernFix | USE | 🟢 USE_READY | modrinth: 5.27.22+mc26.1.2 | [embeddedt/ModernFix](https://github.com/embeddedt/ModernFix) · ветки: `26.1` |  |  |
-| ImmediatelyFast | USE | 🟢 USE_READY | modrinth: 1.15.3+26.1-neoforge | [RaphiMC/ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast) · ветки: `26.1`, `26.2`, `26.3` |  |  |
-| Entity Culling | USE | 🟢 USE_READY | modrinth: 1.11.2 | [tr7zw/EntityCulling](https://github.com/tr7zw/EntityCulling) |  |  |
-| More Culling | USE | 🟢 USE_READY | modrinth: 1.7.3 | [fxmorin/moreculling](https://github.com/fxmorin/moreculling) · ветки: `26.1` |  |  |
+| Lithium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.24.7-neoforge | [caffeinemc/lithium-fabric](https://github.com/caffeinemc/lithium-fabric) · ветки: `26.1.x`, `26.2` |  |  · профиль: `stable` |
+| Sodium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.9.2-neoforge | [CaffeineMC/sodium](https://github.com/CaffeineMC/sodium) · ветки: `26.1.2/stable`, `26.2/stable` |  |  · профиль: `stable` |
+| FerriteCore | USE | 🟢 USE_READY | modrinth: 9.0.0-neoforge | [malte0811/FerriteCore](https://github.com/malte0811/FerriteCore) · ветки: `26.1` |  |  · профиль: `stable` |
+| ModernFix | USE | 🟢 USE_READY | modrinth: 5.27.22+mc26.1.2 | [embeddedt/ModernFix](https://github.com/embeddedt/ModernFix) · ветки: `26.1` |  |  · профиль: `stable` |
+| ImmediatelyFast | USE | 🟢 USE_READY | modrinth: 1.15.3+26.1-neoforge | [RaphiMC/ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast) · ветки: `26.1`, `26.2`, `26.3` |  |  · профиль: `stable` |
+| Entity Culling | USE | 🟢 USE_READY | modrinth: 1.11.2 | [tr7zw/EntityCulling](https://github.com/tr7zw/EntityCulling) |  |  · профиль: `stable` |
+| More Culling | USE | 🟢 USE_READY | modrinth: 1.7.3 | [fxmorin/moreculling](https://github.com/fxmorin/moreculling) · ветки: `26.1` |  |  · профиль: `stable` |
 | I'm Fast | USE | 🟢 USE_READY | modrinth: 1.0.3 | [Gabriel-Hiss/Im-Fast](https://github.com/Gabriel-Hiss/Im-Fast) · ветки: `26.1/Neoforge`, `26.1.1/Neoforge`, `26.1.2/Neoforge` |  |  |
 | Iris | USE | 🟢 USE_READY | modrinth: 1.11.4+26.1-neoforge | [IrisShaders/Iris](https://github.com/IrisShaders/Iris) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Distant Horizons | USE | 🟢 USE_READY | modrinth: 3.3.3-26.1.2 | [distant-horizons-team/distant-horizons](https://gitlab.com/distant-horizons-team/distant-horizons) |  |  |
-| C2ME | USE | ⏳ WAIT | modrinth: 0.4.0-alpha.0.99+26.1.2 | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | есть NeoForge-порт c2me-neoforge 0.4.0-alpha.0.99+26.1.2 (alpha) — только после отдельного теста с нашим worldgen; решение по оптимизации в обсуждении |
+| C2ME | USE | 🧪 QA | modrinth: 0.4.0-alpha.0.99+26.1.2 | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | NeoForge-артефакт 26.1.2 есть (c2me-neoforge 0.4.0-alpha). Блокер — совместимость с Regions Unexplored, BWG, YUNG, Lithostitched, MineColonies, Structurize, Create, Chunky, ScalableLux · профиль: `experimental` |
 | FTB Backups 3 | USE | 🧪 QA |  | [FTBTeam/FTB-Backups-3](https://github.com/FTBTeam/FTB-Backups-3) |  | проверить сборку 26.1.2 |
+| ServerCore | USE | 🟢 USE_READY | modrinth: 1.5.19+26.1.2 | [Wesley1808/ServerCore](https://github.com/Wesley1808/ServerCore) · ветки: `ver/26.1`, `ver/26.2`, `ver/26.3` |  | Server TPS; особенно важен для MineColonies + Hordes + фабрик · профиль: `stable` |
+| BadOptimizations | USE | 🟢 USE_READY | modrinth: 2.4.1 | [ItsThosea/BadOpitmizations](https://github.com/ItsThosea/BadOpitmizations) · ветки: `26.1`, `26.2`, `26.3` |  | Client micro-optimizations / lightmap cache · профиль: `stable` |
+| FastSuite | USE | 🟢 USE_READY | modrinth: 26.1.2-7.0.0 | [Shadows-of-Fire/FastSuite](https://github.com/Shadows-of-Fire/FastSuite) · ветки: `26.1` |  | Индексирование JSON recipe system; важен для большого числа cross-mod recipes · профиль: `stable` |
+| FastWorkbench | USE | 🟢 USE_READY | modrinth: 26.1.2-10.0.0 | [Shadows-of-Fire/FastWorkbench](https://github.com/Shadows-of-Fire/FastWorkbench) · ветки: `26.1` |  | Кэш поиска рецептов верстака · профиль: `stable` |
+| FastFurnace | USE | 🟢 USE_READY | modrinth: 26.1.2-10.0.0 | [Shadows-of-Fire/FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) · ветки: `26.1` |  | Кэш поиска рецептов печи · профиль: `stable` |
+| Clumps | USE | 🟢 USE_READY | modrinth: 26.1.2.1 | [jaredlll08/Clumps](https://github.com/jaredlll08/Clumps) · ветки: `26.1`, `26.1.1`, `26.1.2` |  | Объединение XP orb; полезно для ферм/Hordes · профиль: `stable` |
+| Alternate Current | USE | 🧪 QA | modrinth: neoforge-mc26.1-1.9.0 | [SpaceWalkerRS/alternate-current](https://github.com/SpaceWalkerRS/alternate-current) · ветки: `26.1`, `26.2`, `neoforge-26.1` |  | Сильная оптимизация редстоуна, но меняет update-order; обязательны regression tests с Create/TFMG · профиль: `experimental` |
+| ScalableLux | USE | 🧪 QA | modrinth: 0.3.0-alpha.0.18+26.1.2 | [RelativityMC/ScalableLux](https://github.com/RelativityMC/ScalableLux) · ветки: `backports/26.1.2`, `port/neoforge/26.1.0`, `port/neoforge/26.1.2` |  | Освещение/генерация чанков; проверять вместе с C2ME/worldgen · профиль: `experimental` |
+| C2ME OpenCL | OPTIONAL | 🧪 QA | modrinth: 0.4.0-alpha.0.99+26.1.2 |  |  | Experimental GPU worldgen; требует C2ME, Java 25; ScalableLux рекомендуется. Не baseline · профиль: `experimental-gpu` |
+| Dynamic FPS | OPTIONAL | 🟢 USE_READY | modrinth: 3.11.7 | [juliand665/Dynamic-FPS](https://github.com/juliand665/Dynamic-FPS) · ветки: `26.1`, `26.2` |  | Client-only; снижает нагрузку в фоне/свёрнутом окне |
+| AI Improvements | OPTIONAL | 🧪 QA | modrinth: 0.5.4 | [BuiltBrokenModding/AI-Improvements](https://github.com/BuiltBrokenModding/AI-Improvements) · ветки: `26.1.1`, `26.3` |  | Только после сравнения с Lithium + ColonyPathingEdition + Hordes |
+| Neruina | USE | 🟢 USE_READY | modrinth: 3.3.3 | [Benjamin-Norton/Neruina](https://github.com/Benjamin-Norton/Neruina) |  | Защита мира от ticking entity/block/item crashes · профиль: `stable` |
+| Observable Remake | REF | 🟢 USE_READY |  |  |  | Dev/stress-server profiler для entities/block entities/chunks; дополняет spark. 1.0.2, NeoForge 26.1.2.74 (slug уточнить) |
+| Packet Fixer | USE | 🟢 USE_READY | modrinth: 3.3.4 | [TonimatasDEV/PacketFixer](https://github.com/TonimatasDEV/PacketFixer) · ветки: `dev/26.1` |  | Стабильность для больших NBT/packet/payload/timeouts · профиль: `stable` |
+
+## 33a. Startup / bootstrap и собственные performance-модули
+
+| Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
+|---|---|---|---|---|---|---|
+| quick pack | USE | 🟢 USE_READY | modrinth: neoforge-1.5.1+26.1.2 | [DrexHD/quick-pack](https://github.com/DrexHD/quick-pack) · ветки: `26.1` |  | Ускоряет чтение ZIP datapack/resourcepack; полезен при огромном числе assets/ и data/ · профиль: `stable` |
+| Carbonfast | USE | 🧪 QA | modrinth: 0.1.0-26.1.2 | [0x1bd/Carbon](https://github.com/0x1bd/Carbon) · ветки: `0.1.0-26.1.2` |  | Client-only; откладывает часть resource-loading за main menu. Проверить Create/EMI/model reload · профиль: `experimental` |
+| Ksyxis | OPTIONAL | 🧪 QA | modrinth: 1.4.5 | [VidTu/Ksyxis](https://github.com/VidTu/Ksyxis) |  | Ускоряет вход в мир, убирая часть spawn-chunk загрузки; проверить FTB Chunks/Create/MineColonies chunkloading · профиль: `experimental` |
+| HyperLaunch | REF | 📚 REF |  |  |  | Молодой ARR-мод; только audit/reference, не baseline. 0.1.0, 26.1.2 NeoForge |
+| FastCraft (1.7.10) | REF | 📚 REF |  |  |  | Исторический архитектурный reference: широкий client/server optimization layer для тяжёлых сборок. Код не портировать |
+| Modpack Performance Core | MERGE | 🧩 MERGE |  |  |  | наш, будущий модуль: pack-specific caches, dirty recomputation, network batching, compat profiles, benchmarks; не заменяет Sodium/Lithium |
+| Modpack Performance Bootstrap | MERGE | 🧩 MERGE |  |  |  | наш, будущий модуль: early boot profiler, persistent mod/resource indexes, cache fingerprinting, deferred initialization, optional CDS |
