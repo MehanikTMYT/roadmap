@@ -22,7 +22,6 @@
 
 ## ⚠ Расхождения плана и фактов
 
-- **Avaritia's Delight** (MERGE): upstream архивирован
 - **Applied Generators** (WAIT): вышла сборка neoforge 26.1.2 (curseforge: applied-generators-0.2.5+26.1.2.jar) — возможно, хватит USE
 
 ## 1. Базовое ядро
@@ -86,7 +85,7 @@
 | Farmer's Cutting: Oh The Biomes We've Gone | MERGE | 🧩 MERGE |  | [Joshcraft2002/farmers-cutting](https://github.com/Joshcraft2002/farmers-cutting) |  | → Culinary Compendium. MIT; последняя 1.21.11 |
 | Farmer's Cutting: Biomes O' Plenty | OPTIONAL | ➖ OPTIONAL |  | [Joshcraft2002/farmers-cutting](https://github.com/Joshcraft2002/farmers-cutting) |  | → Culinary Compendium, только вместе с Biomes O' Plenty (BOP опционален, решение 2026-10-03). MIT |
 | Ars Nouveau's Flavors & Delight | MERGE | ⏳ WAIT |  | [Minecraft-LightLand/Ars-Nouveau-Flavors-Delight](https://github.com/Minecraft-LightLand/Ars-Nouveau-Flavors-Delight) |  | → Culinary Compendium. LGPL-2.1; ждёт Ars Nouveau 26.1.2 |
-| Avaritia's Delight | MERGE | 🧩 MERGE |  | [Nova-Committee/AvaritiaDelight](https://github.com/Nova-Committee/AvaritiaDelight) |  | → Culinary Compendium. MIT; последняя 1.21.1; учесть Avaritia rebalance |
+| Avaritia's Delight | MERGE | 🧩 MERGE |  | [Nova-Committee/Avaritia-Delight](https://github.com/Nova-Committee/Avaritia-Delight) |  | → Culinary Compendium. Активный upstream Nova-Committee/Avaritia-Delight (старый AvaritiaDelight архивирован): 1.21.1 NeoForge 1.6.3 (2026-05-23), ветка только master. Лицензия: mod_license=MIT в gradle.properties, файла LICENSE нет. Учесть Avaritia rebalance |
 | Occult Delight | MERGE | 🧩 MERGE |  | [Sebastrn/OccultDelight](https://github.com/Sebastrn/OccultDelight) |  | → Culinary Compendium. MIT; последняя 1.21.1 |
 | MekanismDelight | MERGE | 🧩 MERGE |  | [mochi-753/MekanismDelight](https://github.com/mochi-753/MekanismDelight) |  | → Culinary Compendium. MIT; только 1.20.1 Forge — переписать, а не портировать |
 | Farmer's Delight × MineColonies Compatibility Patch | MERGE | 🧩 MERGE |  | [anclyakeks/minecolonies-farmers-delight-compat](https://github.com/anclyakeks/minecolonies-farmers-delight-compat) |  | → Culinary Compendium. GPL-3.0: прямой перенос кода сделает весь Compendium GPL — брать идеи/данные или переписать |

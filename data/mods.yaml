@@ -476,11 +476,12 @@
   name: Avaritia's Delight
   plan: MERGE
   status: MERGE
-  source: Nova-Committee/AvaritiaDelight
+  source: Nova-Committee/Avaritia-Delight
   modrinth: avaritias-delight
   curseforge: avaritias-delight
   fork: ''
-  notes: → Culinary Compendium. MIT; последняя 1.21.1; учесть Avaritia rebalance
+  notes: '→ Culinary Compendium. Активный upstream Nova-Committee/Avaritia-Delight (старый AvaritiaDelight архивирован): 1.21.1 NeoForge 1.6.3 (2026-05-23), ветка только master. Лицензия: mod_license=MIT в gradle.properties, файла LICENSE нет.
+    Учесть Avaritia rebalance'
   id: avaritia-s-delight
 - section: food
   name: Occult Delight

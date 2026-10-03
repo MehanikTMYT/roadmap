@@ -282,11 +282,11 @@
    "url": "https://www.curseforge.com/minecraft/mc-mods/avaritias-delight"
   },
   "github": {
-   "archived": true,
+   "archived": false,
    "default_branch": "master",
-   "license": "MIT",
+   "license": null,
    "port_branches": [],
-   "pushed": "2025-11-14"
+   "pushed": "2026-05-23"
   },
   "modrinth": {
    "date": null,
