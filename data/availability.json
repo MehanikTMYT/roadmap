@@ -1,12 +1,12 @@
 {
  "advanced-peripherals": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "dev/1.21.1",
    "license": "Apache-2.0",
    "port_branches": [],
-   "pushed": "2026-10-02"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
    "date": null,
@@ -15,7 +15,7 @@
   }
  },
  "advancedae": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -37,7 +37,7 @@
   }
  },
  "ae2-minecolonies-colony-exporter": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -54,7 +54,7 @@
   }
  },
  "ae2-things": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -69,7 +69,7 @@
   }
  },
  "ai-improvements": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.18",
@@ -78,7 +78,7 @@
     "26.1.1",
     "26.3"
    ],
-   "pushed": "2026-09-19"
+   "pushed": "2026-10-03"
   },
   "modrinth": {
    "date": "2026-04-05",
@@ -87,7 +87,7 @@
   }
  },
  "alternate-current": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -108,7 +108,7 @@
   }
  },
  "applied-botanics": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "dev/1.20.1",
@@ -123,7 +123,7 @@
   }
  },
  "applied-energistics-2": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -138,7 +138,7 @@
    "port_branches": [
     "26.1"
    ],
-   "pushed": "2026-10-02"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
    "date": "2026-09-30",
@@ -147,7 +147,7 @@
   }
  },
  "applied-generators": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-07-07",
    "latest": "applied-generators-0.2.5+26.1.2.jar",
@@ -163,7 +163,14 @@
   }
  },
  "applied-mekanistics": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
+  "fork": {
+   "archived": false,
+   "default_branch": "dev/1.21.1",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2025-11-21"
+  },
   "github": {
    "archived": false,
    "default_branch": "dev/1.21.1",
@@ -178,7 +185,7 @@
   }
  },
  "ars-additions": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21.0",
@@ -193,7 +200,7 @@
   }
  },
  "ars-elemental": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -208,13 +215,13 @@
   }
  },
  "ars-nouveau": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
    "license": "NOASSERTION",
    "port_branches": [],
-   "pushed": "2026-09-27"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
    "date": null,
@@ -223,13 +230,13 @@
   }
  },
  "ars-nouveau-s-flavors-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
    "license": "LGPL-2.1",
    "port_branches": [],
-   "pushed": "2026-06-22"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
    "date": null,
@@ -238,7 +245,7 @@
   }
  },
  "ars-technica": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -254,7 +261,7 @@
   }
  },
  "automotives": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-04-25",
    "latest": "Create: Automotives - 1.21.1 - V2",
@@ -268,13 +275,13 @@
   }
  },
  "autotrash-slot": {
-  "checked": "2026-10-02"
+  "checked": "2026-10-05"
  },
  "avaritia-easy": {
-  "checked": "2026-10-02"
+  "checked": "2026-10-05"
  },
  "avaritia-s-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -295,10 +302,10 @@
   }
  },
  "avaritia-universal": {
-  "checked": "2026-10-02"
+  "checked": "2026-10-05"
  },
  "badoptimizations": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.2",
@@ -317,7 +324,7 @@
   }
  },
  "bells-whistles": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.20.1-forge",
@@ -332,7 +339,7 @@
   }
  },
  "better-combat": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.2",
@@ -351,7 +358,14 @@
   }
  },
  "better-p2p": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2025-10-23"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -366,7 +380,7 @@
   }
  },
  "better-with-minecolonies": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -374,7 +388,7 @@
   }
  },
  "biomes-o-plenty": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-06-13",
    "latest": "Biomes O' Plenty NeoForge 26.1.2-26.1.2.0.21",
@@ -401,7 +415,7 @@
   }
  },
  "blockui": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "version/main",
@@ -425,13 +439,13 @@
   }
  },
  "botania": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
    "license": "NOASSERTION",
    "port_branches": [],
-   "pushed": "2026-10-02"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
    "date": null,
@@ -440,7 +454,14 @@
   }
  },
  "brandon-s-core": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
+  "fork": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2025-10-20"
+  },
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -455,7 +476,7 @@
   }
  },
  "building-gadgets-2": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -472,7 +493,7 @@
   }
  },
  "byzantine-shogun-nile-styles": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -480,7 +501,7 @@
   }
  },
  "c2me": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "dev/26.3.0",
@@ -495,24 +516,24 @@
     "dev/26.4.0",
     "feat/restore-natives-accel-26.3-0"
    ],
-   "pushed": "2026-10-01"
+   "pushed": "2026-10-03"
   },
   "modrinth": {
-   "date": "2026-09-16",
-   "latest": "0.4.0-alpha.0.99+26.1.2",
+   "date": "2026-10-03",
+   "latest": "0.4.0-alpha.0.100+26.1.2",
    "neoforge": true
   }
  },
  "c2me-opencl": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "modrinth": {
-   "date": "2026-09-16",
-   "latest": "0.4.0-alpha.0.99+26.1.2",
+   "date": "2026-10-03",
+   "latest": "0.4.0-alpha.0.100+26.1.2",
    "neoforge": true
   }
  },
  "carbonfast": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "0.1.0-26.1.2",
@@ -529,7 +550,7 @@
   }
  },
  "cc-tweaked": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "mc-1.20.x",
@@ -539,7 +560,7 @@
     "mc-26.2",
     "mc-26.3"
    ],
-   "pushed": "2026-10-02"
+   "pushed": "2026-10-03"
   },
   "modrinth": {
    "date": "2026-06-15",
@@ -548,12 +569,19 @@
   }
  },
  "central-kitchen": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
    "neoforge": false,
    "url": "https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen"
+  },
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21.1/6.0.0-dev",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-22"
   },
   "github": {
    "archived": false,
@@ -569,7 +597,14 @@
   }
  },
  "chaotic-energy-crystal": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
+  "fork": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-08-14"
+  },
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -584,7 +619,7 @@
   }
  },
  "chunky": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -599,7 +634,7 @@
   }
  },
  "civillis": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "contrib",
@@ -614,7 +649,7 @@
   }
  },
  "clumps": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -635,7 +670,14 @@
   }
  },
  "codechickenlib": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
+  "fork": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "LGPL-2.1",
+   "port_branches": [],
+   "pushed": "2026-08-26"
+  },
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -650,7 +692,7 @@
   }
  },
  "colonial-ai-performance": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -660,7 +702,7 @@
   }
  },
  "colonial-borders": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -670,7 +712,7 @@
   }
  },
  "colonial-computers": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -680,7 +722,7 @@
   }
  },
  "colonial-construction": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -690,7 +732,7 @@
   }
  },
  "colonial-logistics": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -700,7 +742,7 @@
   }
  },
  "colonialsuite": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -710,7 +752,7 @@
   }
  },
  "colony4cc": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "trunk",
@@ -727,7 +769,7 @@
   }
  },
  "colonylink": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -744,7 +786,7 @@
   }
  },
  "construction-sticks": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -773,7 +815,7 @@
   }
  },
  "copycats": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "multiloader",
@@ -788,7 +830,7 @@
   }
  },
  "create": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "error": "repository not found"
   },
@@ -806,13 +848,13 @@
   }
  },
  "create-atomic": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "neoforge-1.21.1",
    "license": "MIT",
    "port_branches": [],
-   "pushed": "2026-09-28"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
    "date": null,
@@ -821,7 +863,7 @@
   }
  },
  "create-big-cannons": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "create-v6-1.21.1",
@@ -843,7 +885,7 @@
   }
  },
  "create-connected": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -865,7 +907,7 @@
   }
  },
  "create-constellation": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -881,7 +923,7 @@
   }
  },
  "create-crafts-additions": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -896,7 +938,7 @@
   }
  },
  "create-deco": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21-neo",
@@ -911,7 +953,7 @@
   }
  },
  "create-heat": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -921,7 +963,7 @@
   }
  },
  "create-jetpack": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main/neoforge/1.21.x",
@@ -936,7 +978,7 @@
   }
  },
  "create-mob-farming": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -945,7 +987,7 @@
   }
  },
  "create-new-age": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -953,7 +995,7 @@
   }
  },
  "create-power-loader": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -968,7 +1010,7 @@
   }
  },
  "create-ratatouille-fried-delights": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -989,7 +1031,7 @@
   }
  },
  "delightful-creators": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1005,7 +1047,7 @@
   }
  },
  "diesel-generators": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1020,7 +1062,7 @@
   }
  },
  "distant-horizons": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": "2026-09-29",
    "latest": "3.3.3-26.1.2",
@@ -1028,7 +1070,7 @@
   }
  },
  "domum-ornamentum": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "version/latest",
@@ -1050,7 +1092,7 @@
   }
  },
  "draconic-additions": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1066,7 +1108,14 @@
   }
  },
  "draconic-evolution": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-04-09"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -1081,7 +1130,7 @@
   }
  },
  "draconic-insight": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1097,7 +1146,7 @@
   }
  },
  "dungeons-and-taverns": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": "2026-03-26",
    "latest": "5.2.0+mod",
@@ -1105,7 +1154,7 @@
   }
  },
  "dynamic-fps": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1123,7 +1172,7 @@
   }
  },
  "dynamic-trees": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "release/1.21.1",
@@ -1141,7 +1190,7 @@
   }
  },
  "easy-mob-spawn-control": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": "2026-10-01",
    "latest": "1.6.1",
@@ -1149,7 +1198,7 @@
   }
  },
  "easycolony": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1158,7 +1207,7 @@
   }
  },
  "emi": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "1.21",
@@ -1183,7 +1232,7 @@
   }
  },
  "enchantment-industry": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "1.21.1/6.0.0-dev",
@@ -1205,7 +1254,7 @@
   }
  },
  "end-s-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1226,7 +1275,7 @@
   }
  },
  "ender-io": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1237,7 +1286,7 @@
     "port/26.2",
     "port/26.3"
    ],
-   "pushed": "2026-10-01"
+   "pushed": "2026-10-03"
   },
   "modrinth": {
    "date": "2026-09-07",
@@ -1246,7 +1295,7 @@
   }
  },
  "ender-io-evolution": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": "2026-06-12",
    "latest": "4.0.2-NeoForge-26.1.2",
@@ -1254,7 +1303,7 @@
   }
  },
  "endergy": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1266,7 +1315,7 @@
   }
  },
  "entity-culling": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1281,7 +1330,7 @@
   }
  },
  "evolved-mekanism": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -1289,7 +1338,7 @@
   }
  },
  "expanded-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1310,7 +1359,7 @@
   }
  },
  "expandedae": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1338,7 +1387,7 @@
   }
  },
  "explorer-s-compass": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1347,7 +1396,7 @@
     "neoforge-26.1",
     "neoforge-26.2"
    ],
-   "pushed": "2026-09-19"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
    "date": "2026-03-25",
@@ -1356,7 +1405,7 @@
   }
  },
  "extended-crafting": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -1364,22 +1413,29 @@
    "port_branches": [
     "26.1"
    ],
-   "pushed": "2026-09-21"
+   "pushed": "2026-10-02"
   },
   "modrinth": {
-   "date": "2026-09-21",
-   "latest": "8.0.2",
+   "date": "2026-10-02",
+   "latest": "8.0.3",
    "neoforge": true
   }
  },
  "extended-industrialization": {
-  "checked": "2026-10-02",
-  "github": {
+  "checked": "2026-10-05",
+  "fork": {
    "archived": false,
    "default_branch": "1.21.1",
    "license": "MIT",
    "port_branches": [],
    "pushed": "2026-10-02"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-10-05"
   },
   "modrinth": {
    "date": null,
@@ -1388,7 +1444,7 @@
   }
  },
  "extendedae": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-08-21",
    "latest": "ExtendedAE-26.1-1.0.4-neoforge.jar",
@@ -1404,11 +1460,11 @@
     "analyser/26.1-neoforge",
     "appflux/26.1.2-neoforge"
    ],
-   "pushed": "2026-10-02"
+   "pushed": "2026-10-05"
   }
  },
  "extra-additions-revamped": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -1416,7 +1472,7 @@
   }
  },
  "factory-logistics": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "1.21",
@@ -1438,7 +1494,7 @@
   }
  },
  "farmer-s-cutting-biomes-o-plenty": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1459,7 +1515,7 @@
   }
  },
  "farmer-s-cutting-oh-the-biomes-we-ve-gone": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1480,7 +1536,7 @@
   }
  },
  "farmer-s-cutting-regions-unexplored": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1501,7 +1557,7 @@
   }
  },
  "farmer-s-delight-minecolonies-compatibility-patch": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1517,12 +1573,21 @@
   }
  },
  "farmers-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
    "neoforge": false,
    "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight"
+  },
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "MIT",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-09-17"
   },
   "github": {
    "archived": false,
@@ -1540,10 +1605,10 @@
   }
  },
  "fastcraft-1-7-10": {
-  "checked": "2026-10-03"
+  "checked": "2026-10-05"
  },
  "fastfurnace": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -1560,7 +1625,7 @@
   }
  },
  "fastsuite": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -1577,7 +1642,7 @@
   }
  },
  "fastworkbench": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -1594,7 +1659,7 @@
   }
  },
  "ferritecore": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -1611,7 +1676,7 @@
   }
  },
  "flashback": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -1629,17 +1694,17 @@
   }
  },
  "ftb-backups-3": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
    "license": "NOASSERTION",
    "port_branches": [],
-   "pushed": "2026-08-17"
+   "pushed": "2026-10-05"
   }
  },
  "ftb-chunks": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-09-02",
    "latest": "FTB Chunks Neoforge 26.1.2.8",
@@ -1657,7 +1722,7 @@
   }
  },
  "ftb-library": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-09-29",
    "latest": "FTB Library Neoforge 26.1.2.9",
@@ -1676,7 +1741,7 @@
   }
  },
  "ftb-quests": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-09-15",
    "latest": "FTB Quests Neoforge 26.1.2.8",
@@ -1692,7 +1757,7 @@
   }
  },
  "ftb-ranks": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-09-14",
    "latest": "FTB Ranks Neoforge 26.1.2.4",
@@ -1710,7 +1775,7 @@
   }
  },
  "ftb-teams": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-05-11",
    "latest": "FTB Teams Neoforge 26.1.2.4",
@@ -1728,7 +1793,7 @@
   }
  },
  "ftb-xmod-compat": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-08-18",
    "latest": "FTB XMod Compat Neoforge 26.1.2.4",
@@ -1744,7 +1809,14 @@
   }
  },
  "gachaaddiction": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-14"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1759,10 +1831,10 @@
   }
  },
  "hyperlaunch": {
-  "checked": "2026-10-03"
+  "checked": "2026-10-05"
  },
  "hypertubes": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "ver/1.21.1",
@@ -1784,7 +1856,7 @@
   }
  },
  "i-m-fast": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -1806,7 +1878,7 @@
   }
  },
  "immediatelyfast": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -1825,7 +1897,14 @@
   }
  },
  "industrialization-overdrive": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
+  "fork": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-09-22"
+  },
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -1840,7 +1919,7 @@
   }
  },
  "integrated-farming": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "1.21.1/6.0.0-dev",
@@ -1862,7 +1941,7 @@
   }
  },
  "interiors": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "multiversion",
@@ -1877,7 +1956,7 @@
   }
  },
  "iris": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -1887,7 +1966,7 @@
     "26.2",
     "26.3"
    ],
-   "pushed": "2026-09-30"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
    "date": "2026-09-13",
@@ -1896,7 +1975,7 @@
   }
  },
  "iron-s-spells-n-spellbooks": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -1911,7 +1990,7 @@
   }
  },
  "jade": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.3-fabric",
@@ -1920,9 +1999,10 @@
     "26w14a",
     "26.1-neoforge",
     "26.2-neoforge",
+    "26.3-neoforge",
     "docs-26.1"
    ],
-   "pushed": "2026-10-02"
+   "pushed": "2026-10-03"
   },
   "modrinth": {
    "date": "2026-09-11",
@@ -1931,7 +2011,7 @@
   }
  },
  "jade-farmer-s-delight-compatibility": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -1940,7 +2020,7 @@
   }
  },
  "jadecolonies": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "master",
@@ -1957,7 +2037,7 @@
   }
  },
  "journeymap": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -1966,13 +2046,13 @@
    "pushed": "2026-04-10"
   },
   "modrinth": {
-   "date": "2026-09-19",
-   "latest": "26.1.2-6.0.9+neoforge",
+   "date": "2026-10-03",
+   "latest": "26.1.2-6.0.10+neoforge",
    "neoforge": true
   }
  },
  "journeymap-teams": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -1991,7 +2071,7 @@
   }
  },
  "just-another-witchery-remake": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": "2026-09-17",
    "latest": "0.5.12",
@@ -1999,7 +2079,7 @@
   }
  },
  "ksyxis": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2014,7 +2094,7 @@
   }
  },
  "kubejs": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "2601",
@@ -2029,7 +2109,7 @@
   }
  },
  "kubejs-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -2050,7 +2130,7 @@
   }
  },
  "lithium": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "develop",
@@ -2068,7 +2148,7 @@
   }
  },
  "lithostitched": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "cloche",
@@ -2087,18 +2167,21 @@
   }
  },
  "lootr": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "mdg-1.21.1",
    "license": "MIT",
    "port_branches": [
+    "l10n_mdg-26.1.2",
+    "l10n_mdg-26.2",
+    "l10n_mdg-26.3",
     "mdg-26.1",
     "mdg-26.1.2",
     "mdg-26.2",
     "mdg-26.3"
    ],
-   "pushed": "2026-09-30"
+   "pushed": "2026-10-05"
   },
   "modrinth": {
    "date": "2026-09-26",
@@ -2107,7 +2190,7 @@
   }
  },
  "mega-cells": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -2124,7 +2207,7 @@
   }
  },
  "mekanism-extras": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -2134,7 +2217,7 @@
   }
  },
  "mekanism-generators-tools-additions-version-locked": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-09-27",
    "latest": "MekanismTools-Version-Locked-26.1.2-1.0.jar",
@@ -2150,11 +2233,11 @@
     "26.2",
     "26.3"
    ],
-   "pushed": "2026-10-02"
+   "pushed": "2026-10-04"
   }
  },
  "mekanism-more-machine": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -2163,7 +2246,7 @@
     "26.1",
     "gh/workflow-sync-26.1"
    ],
-   "pushed": "2026-09-27"
+   "pushed": "2026-10-03"
   },
   "modrinth": {
    "date": null,
@@ -2172,7 +2255,7 @@
   }
  },
  "mekanismdelight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -2188,7 +2271,7 @@
   }
  },
  "mi-hand-crank-power": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -2196,10 +2279,10 @@
   }
  },
  "mi-sound-addon": {
-  "checked": "2026-10-02"
+  "checked": "2026-10-05"
  },
  "mi-tweaks": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -2214,7 +2297,7 @@
   }
  },
  "minecolonies": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "version/main",
@@ -2229,11 +2312,11 @@
    "default_branch": "version/main",
    "license": "GPL-3.0",
    "port_branches": [],
-   "pushed": "2026-10-02"
+   "pushed": "2026-10-04"
   }
  },
  "minecolonies-compatibility": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "1.19.2",
@@ -2250,7 +2333,7 @@
   }
  },
  "minecolonies-jade-crops": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -2272,7 +2355,7 @@
   }
  },
  "minecolonies-terrafirmacraft": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -2289,7 +2372,7 @@
   }
  },
  "minecolonies-tweaks": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -2305,7 +2388,7 @@
   }
  },
  "minecolonies-universal-resources": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "master",
@@ -2322,7 +2405,7 @@
   }
  },
  "miner-s-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2337,7 +2420,7 @@
   }
  },
  "modern-industrialization": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "1.21.x",
@@ -2363,7 +2446,7 @@
   }
  },
  "modernfix": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.20",
@@ -2380,7 +2463,7 @@
   }
  },
  "modonomicon": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "version/26.1.2",
@@ -2401,16 +2484,16 @@
   }
  },
  "modpack-performance-bootstrap": {
-  "checked": "2026-10-03"
+  "checked": "2026-10-05"
  },
  "modpack-performance-core": {
-  "checked": "2026-10-03"
+  "checked": "2026-10-05"
  },
  "modpack-ru-localization": {
-  "checked": "2026-10-03"
+  "checked": "2026-10-05"
  },
  "more-culling": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -2418,7 +2501,7 @@
    "port_branches": [
     "26.1"
    ],
-   "pushed": "2026-09-20"
+   "pushed": "2026-10-03"
   },
   "modrinth": {
    "date": "2026-08-02",
@@ -2427,7 +2510,7 @@
   }
  },
  "multi-piston": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "version/main",
@@ -2446,7 +2529,7 @@
   }
  },
  "my-nether-s-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -2467,7 +2550,7 @@
   }
  },
  "nature-s-compass": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2476,7 +2559,7 @@
     "neoforge-26.1",
     "neoforge-26.2"
    ],
-   "pushed": "2026-09-19"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
    "date": "2026-03-25",
@@ -2485,7 +2568,7 @@
   }
  },
  "neo-vitae": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -2493,16 +2576,16 @@
    "port_branches": [
     "26.1.2"
    ],
-   "pushed": "2026-09-28"
+   "pushed": "2026-10-03"
   },
   "modrinth": {
-   "date": "2026-09-28",
-   "latest": "26.1.2-1.1.29",
+   "date": "2026-10-03",
+   "latest": "26.1.2-1.1.31",
    "neoforge": true
   }
  },
  "neruina": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "stonecutter",
@@ -2517,7 +2600,7 @@
   }
  },
  "not-enough-creepers": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -2526,7 +2609,7 @@
   }
  },
  "not-enough-glyphs": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -2541,7 +2624,7 @@
   }
  },
  "observable-remake": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-09-14",
    "latest": "Observable-Remake-V1.0.3-NeoForge-26.1.2.74.jar",
@@ -2550,7 +2633,7 @@
   }
  },
  "occult-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -2571,7 +2654,7 @@
   }
  },
  "occultism": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "version/26.1.2",
@@ -2592,7 +2675,7 @@
   }
  },
  "ocean-s-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -2613,7 +2696,7 @@
   }
  },
  "oh-the-biomes-we-ve-gone": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -2622,7 +2705,7 @@
     "26.1.2-Update",
     "26.1.2-WIP"
    ],
-   "pushed": "2026-09-27"
+   "pushed": "2026-10-05"
   },
   "modrinth": {
    "date": null,
@@ -2631,10 +2714,10 @@
   }
  },
  "oh-the-trees-you-ll-grow": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
-   "default_branch": "26.1",
+   "default_branch": "26.1.2",
    "license": "MPL-2.0",
    "port_branches": [
     "26.1",
@@ -2642,16 +2725,16 @@
     "26.2",
     "26.3"
    ],
-   "pushed": "2026-09-27"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
-   "date": "2026-09-27",
-   "latest": "10.1.2-neoforge",
+   "date": "2026-10-04",
+   "latest": "10.1.3-neoforge",
    "neoforge": true
   }
  },
  "olaf-s-relatively-placed-blocks": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -2660,7 +2743,7 @@
   }
  },
  "packet-fixer": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -2677,7 +2760,7 @@
   }
  },
  "palette-swap-for-minecolonies": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -2694,7 +2777,7 @@
   }
  },
  "pathfinding-edition": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -2718,7 +2801,7 @@
   }
  },
  "polymorph": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "1.21.x",
@@ -2740,7 +2823,7 @@
   }
  },
  "polymorphic-energistics": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "master",
@@ -2757,7 +2840,7 @@
   }
  },
  "quick-pack": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2774,7 +2857,7 @@
   }
  },
  "railways-navigator": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "mc/1.20.1-C6-DL3",
@@ -2796,7 +2879,7 @@
   }
  },
  "re-avaritia": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "forge/1.20.1",
@@ -2813,7 +2896,7 @@
   }
  },
  "re-avaritia-io": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2828,7 +2911,7 @@
   }
  },
  "regions-unexplored": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "21.1",
@@ -2856,7 +2939,7 @@
   }
  },
  "regrowth": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -2878,7 +2961,7 @@
   }
  },
  "retro-draconic": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -2894,7 +2977,7 @@
   }
  },
  "scalablelux": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "ver/26.2.0",
@@ -2918,7 +3001,7 @@
   }
  },
  "servercore": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2937,7 +3020,7 @@
   }
  },
  "simple-voice-chat": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -2961,7 +3044,7 @@
   }
  },
  "slice-dice": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main/neoforge/1.21.x",
@@ -2976,7 +3059,7 @@
   }
  },
  "sodium": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "dev",
@@ -2994,13 +3077,13 @@
   }
  },
  "spark": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
    "license": "GPL-3.0",
    "port_branches": [],
-   "pushed": "2026-09-19"
+   "pushed": "2026-10-04"
   },
   "modrinth": {
    "date": "2026-09-19",
@@ -3009,16 +3092,17 @@
   }
  },
  "sparse-structures": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1",
    "license": "NOASSERTION",
    "port_branches": [
     "26.1",
-    "26.2"
+    "26.2",
+    "26.3"
    ],
-   "pushed": "2026-07-11"
+   "pushed": "2026-10-03"
   },
   "modrinth": {
    "date": "2026-05-10",
@@ -3027,7 +3111,7 @@
   }
  },
  "starbuncle-mania": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -3043,7 +3127,7 @@
   }
  },
  "steam-n-rails": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "1.20/dev",
@@ -3065,7 +3149,7 @@
   }
  },
  "storage-delight-crate-delight": {
-  "checked": "2026-10-03",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21.11-neoforge",
@@ -3086,7 +3170,7 @@
   }
  },
  "storage-drawers": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -3104,7 +3188,7 @@
   }
  },
  "structurize": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "version/main",
@@ -3123,7 +3207,7 @@
   }
  },
  "superb-extras": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3138,13 +3222,13 @@
   }
  },
  "superb-warfare": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "superbwarfare",
    "license": "LGPL-3.0",
    "port_branches": [],
-   "pushed": "2026-10-02"
+   "pushed": "2026-10-05"
   },
   "modrinth": {
    "date": null,
@@ -3153,7 +3237,7 @@
   }
  },
  "superb-warfare-block-expansion": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -3161,13 +3245,20 @@
   }
  },
  "tacz-addon": {
-  "checked": "2026-10-02",
-  "github": {
+  "checked": "2026-10-05",
+  "fork": {
    "archived": false,
    "default_branch": "main",
    "license": "GPL-3.0",
    "port_branches": [],
    "pushed": "2026-09-28"
+  },
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-10-05"
   },
   "modrinth": {
    "date": null,
@@ -3176,7 +3267,7 @@
   }
  },
  "tacz-npcs": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -3191,7 +3282,7 @@
   }
  },
  "tacz-raycast": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -3199,7 +3290,7 @@
   }
  },
  "tacz-renovated": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-09-13",
    "latest": "tacz-1.1.8+neoforge.26.1.2.R3-hotfix2.jar",
@@ -3215,11 +3306,11 @@
     "26.2",
     "26.3"
    ],
-   "pushed": "2026-09-30"
+   "pushed": "2026-10-05"
   }
  },
  "talking-colonists": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3234,7 +3325,7 @@
   }
  },
  "tesseract-api": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -3251,10 +3342,10 @@
   }
  },
  "tfmg-mekanism": {
-  "checked": "2026-10-02"
+  "checked": "2026-10-05"
  },
  "the-factory-must-grow-tfmg": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "fork": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -3276,7 +3367,7 @@
   }
  },
  "the-factory-must-work": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -3288,11 +3379,11 @@
    "default_branch": "main",
    "license": "MIT",
    "port_branches": [],
-   "pushed": "2026-10-01"
+   "pushed": "2026-10-04"
   }
  },
  "the-hordes": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.20",
@@ -3307,7 +3398,7 @@
   }
  },
  "theurgy": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "version/26.1.2",
@@ -3328,7 +3419,7 @@
   }
  },
  "trade-post": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -3347,11 +3438,11 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "port_branches": [],
-   "pushed": "2026-10-02"
+   "pushed": "2026-10-04"
   }
  },
  "trading-floor": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -3366,7 +3457,7 @@
   }
  },
  "train-perspective": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "neo/v1.21.1",
@@ -3381,7 +3472,7 @@
   }
  },
  "ultimate-avaritia-additions": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": "2026-08-27",
    "latest": "Ultimate Avaritia Additions-26.1.2-2.0.0-NeoForge",
@@ -3390,12 +3481,19 @@
   }
  },
  "volcanic-mason": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
    "neoforge": false,
    "url": "https://www.curseforge.com/minecraft/mc-mods/volcanic-mason"
+  },
+  "fork": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-27"
   },
   "github": {
    "archived": false,
@@ -3406,7 +3504,7 @@
   }
  },
  "war-n-nobility": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -3415,7 +3513,7 @@
   }
  },
  "war-n-taxes": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -3430,7 +3528,7 @@
   }
  },
  "warehouse-workshop": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "curseforge": {
    "date": null,
    "latest": null,
@@ -3453,7 +3551,7 @@
   }
  },
  "waystones": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -3472,7 +3570,14 @@
   }
  },
  "yet-another-industrialization": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
+  "fork": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-13"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -3487,7 +3592,7 @@
   }
  },
  "yung-s-better-dungeons": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -3504,7 +3609,7 @@
   }
  },
  "yung-s-better-mineshafts": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -3521,7 +3626,7 @@
   }
  },
  "yung-s-better-ocean-monuments": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -3538,7 +3643,7 @@
   }
  },
  "yung-s-better-strongholds": {
-  "checked": "2026-10-02",
+  "checked": "2026-10-05",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",

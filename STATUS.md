@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-03. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-05. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -204,7 +204,7 @@
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
 | Re:Avaritia | USE | 🟢 USE_READY | modrinth: 26.1.2-1.4.2-release | [Nova-Committee/Re-Avaritia](https://github.com/Nova-Committee/Re-Avaritia) · ветки: `neo/26.1.2` |  |  |
-| Extended Crafting | USE | 🟢 USE_READY | modrinth: 8.0.2 | [BlakeBr0/ExtendedCrafting](https://github.com/BlakeBr0/ExtendedCrafting) · ветки: `26.1` |  |  |
+| Extended Crafting | USE | 🟢 USE_READY | modrinth: 8.0.3 | [BlakeBr0/ExtendedCrafting](https://github.com/BlakeBr0/ExtendedCrafting) · ветки: `26.1` |  |  |
 | Ultimate Avaritia Additions | USE | 🟢 USE_READY | curseforge: Ultimate Avaritia Additions-26.1.2-2.0.0-NeoForge |  |  | почти полный recipe rebalance |
 | Re:Avaritia IO | MERGE | 🧩 MERGE |  | [A8T1N/Re-Avaritia-IO](https://github.com/A8T1N/Re-Avaritia-IO) |  |  |
 | Avaritia Easy | SKIP | ⛔ SKIP |  |  |  |  |
@@ -231,7 +231,7 @@
 |---|---|---|---|---|---|---|
 | Occultism | USE | 🟢 USE_READY | modrinth: 26.1.2-neoforge-1.255.1 | [klikli-dev/occultism](https://github.com/klikli-dev/occultism) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
 | Theurgy | USE | 🟢 USE_READY | modrinth: 26.1.2-neoforge-1.115.1 | [klikli-dev/theurgy](https://github.com/klikli-dev/theurgy) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
-| Neo Vitae | USE | 🟢 USE_READY | modrinth: 26.1.2-1.1.29 | [breakinblocks/NeoVitae](https://github.com/breakinblocks/NeoVitae) · ветки: `26.1.2` |  |  |
+| Neo Vitae | USE | 🟢 USE_READY | modrinth: 26.1.2-1.1.31 | [breakinblocks/NeoVitae](https://github.com/breakinblocks/NeoVitae) · ветки: `26.1.2` |  |  |
 | Just Another Witchery Remake | USE | 🟢 USE_READY | modrinth: 0.5.12 |  |  | audit |
 | Ars Nouveau | PORT | ⏳ WAIT |  | [baileyholl/Ars-Nouveau](https://github.com/baileyholl/Ars-Nouveau) |  | PORT/WATCH |
 | Ars Elemental | PORT | ⏳ WAIT |  | [Lyrellion/Ars-Elemancy](https://github.com/Lyrellion/Ars-Elemancy) |  |  |
@@ -248,7 +248,7 @@
 |---|---|---|---|---|---|---|
 | Regrowth | PORT | ✅ DONE |  | [mactso/Regrowth](https://github.com/mactso/Regrowth) | [MehanikTMYT/Regrowth](https://github.com/MehanikTMYT/Regrowth) | port/26.1.2 собран и runtime-проверен |
 | Dynamic Trees | USE | 🟢 USE_READY | modrinth: 1.8.0-BETA04 | [DynamicTreesTeam/DynamicTrees](https://github.com/DynamicTreesTeam/DynamicTrees) · ветки: `develop/26.1.2`, `feature/26.1.2/winter_leaves` |  | финальное сравнение с OTYG |
-| Oh The Trees You'll Grow | USE | 🟢 USE_READY | modrinth: 10.1.2-neoforge | [CorgiTaco/Oh-The-Trees-Youll-Grow](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow) · ветки: `26.1`, `26.1.2`, `26.2` |  |  |
+| Oh The Trees You'll Grow | USE | 🟢 USE_READY | modrinth: 10.1.3-neoforge | [CorgiTaco/Oh-The-Trees-Youll-Grow](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow) · ветки: `26.1`, `26.1.2`, `26.2` |  |  |
 | Regions Unexplored | USE | 🟢 USE_READY | modrinth: 0.7.0+beta2-neoforge-26.1 | [Apollounknowndev/RegionsUnexplored](https://github.com/Apollounknowndev/RegionsUnexplored) · ветки: `26.1-indev` | [MehanikTMYT/RegionsUnexplored](https://github.com/MehanikTMYT/RegionsUnexplored) | upstream уже 26.1.2; наш форк — только для дельты |
 | Lithostitched | USE | 🟢 USE_READY | modrinth: 1.8.0-neoforge-26.1 | [Apollounknowndev/lithostitched](https://github.com/Apollounknowndev/lithostitched) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Oh The Biomes We've Gone | USE | ⏳ WAIT |  | [Potion-Studios/Oh-The-Biomes-Weve-Gone](https://github.com/Potion-Studios/Oh-The-Biomes-Weve-Gone) · ветки: `26.1.2-Update`, `26.1.2-WIP` |  | upstream 26.1.2-WIP |
@@ -259,10 +259,10 @@
 | YUNG's Better Strongholds | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-6.1.1 | [YUNG-GANG/YUNGs-Better-Strongholds](https://github.com/YUNG-GANG/YUNGs-Better-Strongholds) · ветки: `26.1.2` |  |  |
 | YUNG's Better Ocean Monuments | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-5.1.1 | [YUNG-GANG/YUNGs-Better-Ocean-Monuments](https://github.com/YUNG-GANG/YUNGs-Better-Ocean-Monuments) · ветки: `26.1.2` |  |  |
 | Dungeons and Taverns | USE | 🟢 USE_READY | modrinth: 5.2.0+mod |  |  |  |
-| Sparse Structures | USE | 🟢 USE_READY | modrinth: 3.1.2 | [MaxenceDC/sparsestructures](https://github.com/MaxenceDC/sparsestructures) · ветки: `26.1`, `26.2` |  |  |
-| Lootr | USE | 🟢 USE_READY | modrinth: 1.23.38.123 | [noobanidus/lootr](https://github.com/noobanidus/lootr) · ветки: `mdg-26.1`, `mdg-26.1.2`, `mdg-26.2` |  |  |
+| Sparse Structures | USE | 🟢 USE_READY | modrinth: 3.1.2 | [MaxenceDC/sparsestructures](https://github.com/MaxenceDC/sparsestructures) · ветки: `26.1`, `26.2`, `26.3` |  |  |
+| Lootr | USE | 🟢 USE_READY | modrinth: 1.23.38.123 | [noobanidus/lootr](https://github.com/noobanidus/lootr) · ветки: `l10n_mdg-26.1.2`, `l10n_mdg-26.2`, `l10n_mdg-26.3` |  |  |
 | GachaAddiction | USE | 🛠️ PORT |  | [Wang-Xiao-Jing/GachaAddiction](https://github.com/Wang-Xiao-Jing/GachaAddiction) | [MehanikTMYT/GachaAddiction](https://github.com/MehanikTMYT/GachaAddiction) | нет neoforge 26.1.2; ключевой для Stage Loot |
-| JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.9+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
+| JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.10+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
 | JourneyMap Teams | USE | 🟢 USE_READY | modrinth: 26.1.2-1.3.1+neoforge | [mysticdrew/journeymap-teams](https://github.com/mysticdrew/journeymap-teams) · ветки: `26.1.2`, `26.2`, `26.3` |  |  |
 | Nature's Compass | USE | 🟢 USE_READY | modrinth: 26.1-3.3.0-neoforge | [MattCzyr/NaturesCompass](https://github.com/MattCzyr/NaturesCompass) · ветки: `neoforge-26.1`, `neoforge-26.2` |  |  |
 | Explorer's Compass | USE | 🟢 USE_READY | modrinth: 26.1-3.3.0-neoforge | [MattCzyr/ExplorersCompass](https://github.com/MattCzyr/ExplorersCompass) · ветки: `neoforge-26.1`, `neoforge-26.2` |  |  |
@@ -290,7 +290,7 @@
 | I'm Fast | USE | 🟢 USE_READY | modrinth: 1.0.3 | [Gabriel-Hiss/Im-Fast](https://github.com/Gabriel-Hiss/Im-Fast) · ветки: `26.1/Neoforge`, `26.1.1/Neoforge`, `26.1.2/Neoforge` |  |  |
 | Iris | USE | 🟢 USE_READY | modrinth: 1.11.4+26.1-neoforge | [IrisShaders/Iris](https://github.com/IrisShaders/Iris) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Distant Horizons | USE | 🟢 USE_READY | modrinth: 3.3.3-26.1.2 | [distant-horizons-team/distant-horizons](https://gitlab.com/distant-horizons-team/distant-horizons) |  |  |
-| C2ME | USE | 🧪 QA | modrinth: 0.4.0-alpha.0.99+26.1.2 | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | NeoForge-артефакт 26.1.2 есть (c2me-neoforge 0.4.0-alpha). Блокер — совместимость с Regions Unexplored, BWG, YUNG, Lithostitched, MineColonies, Structurize, Create, Chunky, ScalableLux · профиль: `experimental` |
+| C2ME | USE | 🧪 QA | modrinth: 0.4.0-alpha.0.100+26.1.2 | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | NeoForge-артефакт 26.1.2 есть (c2me-neoforge 0.4.0-alpha). Блокер — совместимость с Regions Unexplored, BWG, YUNG, Lithostitched, MineColonies, Structurize, Create, Chunky, ScalableLux · профиль: `experimental` |
 | FTB Backups 3 | USE | 🧪 QA |  | [FTBTeam/FTB-Backups-3](https://github.com/FTBTeam/FTB-Backups-3) |  | проверить сборку 26.1.2 |
 | ServerCore | USE | 🟢 USE_READY | modrinth: 1.5.19+26.1.2 | [Wesley1808/ServerCore](https://github.com/Wesley1808/ServerCore) · ветки: `ver/26.1`, `ver/26.2`, `ver/26.3` |  | Server TPS; особенно важен для MineColonies + Hordes + фабрик · профиль: `stable` |
 | BadOptimizations | USE | 🟢 USE_READY | modrinth: 2.4.1 | [ItsThosea/BadOpitmizations](https://github.com/ItsThosea/BadOpitmizations) · ветки: `26.1`, `26.2`, `26.3` |  | Client micro-optimizations / lightmap cache · профиль: `stable` |
@@ -300,7 +300,7 @@
 | Clumps | USE | 🟢 USE_READY | modrinth: 26.1.2.1 | [jaredlll08/Clumps](https://github.com/jaredlll08/Clumps) · ветки: `26.1`, `26.1.1`, `26.1.2` |  | Объединение XP orb; полезно для ферм/Hordes · профиль: `stable` |
 | Alternate Current | USE | 🧪 QA | modrinth: neoforge-mc26.1-1.9.0 | [SpaceWalkerRS/alternate-current](https://github.com/SpaceWalkerRS/alternate-current) · ветки: `26.1`, `26.2`, `neoforge-26.1` |  | Сильная оптимизация редстоуна, но меняет update-order; обязательны regression tests с Create/TFMG · профиль: `experimental` |
 | ScalableLux | USE | 🧪 QA | modrinth: 0.3.0-alpha.0.18+26.1.2 | [RelativityMC/ScalableLux](https://github.com/RelativityMC/ScalableLux) · ветки: `backports/26.1.2`, `port/neoforge/26.1.0`, `port/neoforge/26.1.2` |  | Освещение/генерация чанков; проверять вместе с C2ME/worldgen · профиль: `experimental` |
-| C2ME OpenCL | OPTIONAL | 🧪 QA | modrinth: 0.4.0-alpha.0.99+26.1.2 |  |  | Experimental GPU worldgen; требует C2ME, Java 25; ScalableLux рекомендуется. Не baseline · профиль: `experimental-gpu` |
+| C2ME OpenCL | OPTIONAL | 🧪 QA | modrinth: 0.4.0-alpha.0.100+26.1.2 |  |  | Experimental GPU worldgen; требует C2ME, Java 25; ScalableLux рекомендуется. Не baseline · профиль: `experimental-gpu` |
 | Dynamic FPS | OPTIONAL | 🟢 USE_READY | modrinth: 3.11.7 | [juliand665/Dynamic-FPS](https://github.com/juliand665/Dynamic-FPS) · ветки: `26.1`, `26.2` |  | Client-only; снижает нагрузку в фоне/свёрнутом окне |
 | AI Improvements | OPTIONAL | 🧪 QA | modrinth: 0.5.4 | [BuiltBrokenModding/AI-Improvements](https://github.com/BuiltBrokenModding/AI-Improvements) · ветки: `26.1.1`, `26.3` |  | Только после сравнения с Lithium + ColonyPathingEdition + Hordes |
 | Neruina | USE | 🟢 USE_READY | modrinth: 3.3.3 | [Benjamin-Norton/Neruina](https://github.com/Benjamin-Norton/Neruina) |  | Защита мира от ticking entity/block/item crashes · профиль: `stable` |
