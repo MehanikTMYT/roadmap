@@ -21,18 +21,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from refresh import ROOT, SECTIONS, TARGET_MC, alerts, link, official_build  # noqa: E402
 
 STATUSES = [  # (name, colour, description) — order is the column order on the board
-    ("PORT", "RED", "нужен перенос на 26.1.2 / NeoForge"),
-    ("REBASE", "ORANGE", "код под 26.1 уже есть — синхронизировать и довести"),
+    ("USE_READY", "GREEN", "официальная сборка 26.1.2 есть"),
+    ("DONE", "GREEN", "наш порт готов и проверен"),
+    ("USE_OURS", "GREEN", "используем нашу сборку"),
     ("QA", "YELLOW", "сборка или порт есть, идёт проверка"),
+    ("REBASE", "ORANGE", "код под 26.1 уже есть — синхронизировать и довести"),
+    ("PORT", "RED", "нужен перенос на 26.1.2 / NeoForge"),
+    ("MERGE", "PURPLE", "поглощается нашим Compendium/Core"),
+    ("REF", "BLUE", "донор идей"),
     ("WAIT", "GRAY", "ждём ветку, релиз или решение по зависимости"),
     ("BLOCKED_LICENSE", "PINK", "ARR, нестандартная или отсутствующая лицензия"),
     ("BLOCKED_SOURCE", "PINK", "нет исходников"),
-    ("MERGE", "PURPLE", "поглощается нашим Compendium/Core"),
-    ("REF", "BLUE", "донор идей"),
     ("OPTIONAL", "GRAY", "необязательная ветка"),
-    ("USE_READY", "GREEN", "официальная сборка 26.1.2 есть"),
-    ("USE_OURS", "GREEN", "используем нашу сборку"),
-    ("DONE", "GREEN", "наш порт готов и проверен"),
     ("SKIP", "GRAY", "сознательно не используем"),
 ]
 PLANS = ["USE", "PORT", "REBASE", "MERGE", "REF", "WAIT", "OPTIONAL", "QA", "SKIP"]

@@ -665,12 +665,12 @@
 - section: mi
   name: MI Sound Addon
   plan: MERGE
-  status: BLOCKED_SOURCE
-  source: ''
+  status: MERGE
+  source: TheStaticVoid/MI-Sound-Addon
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: источник не найден
+  notes: 'источник найден: MIT, ветка 1.21 (NeoForge 1.21.1, по умолчанию), активен (2026-08). Звуки частично с Freesound под CC BY 4.0 — при переносе сохранить атрибуцию из README. → MI Compendium'
   id: mi-sound-addon
 - section: mi
   name: MI Hand Crank Power
@@ -843,14 +843,14 @@
   notes: upstream ветка 26.1
   id: mega-cells
 - section: ae2
-  name: AE2 Things
-  plan: USE
-  status: BLOCKED_SOURCE
-  source: ProjectET/AE2Things
+  name: AE2 Things (AE2Things-Forge)
+  plan: PORT
+  status: PORT
+  source: Technici4n/AE2Things-Forge
   modrinth: ae2things
   curseforge: ''
   fork: ''
-  notes: только Fabric, неактивен с 2025-02
+  notes: 'заменён источник (решение 2026-10-08): вместо Fabric-only ProjectET/AE2Things — Technici4n/AE2Things-Forge, MIT; ветка master на NeoForge 1.21.1 / AE2 19.0.20, последний push 2024-08. Порт на 26.1.2 поверх нашего AE2-форка; ИИ-запретов нет'
   id: ae2-things
 - section: ae2
   name: Better P2P

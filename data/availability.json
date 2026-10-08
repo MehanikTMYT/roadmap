@@ -60,7 +60,7 @@
    "default_branch": "master",
    "license": "MIT",
    "port_branches": [],
-   "pushed": "2025-02-15"
+   "pushed": "2024-08-17"
   },
   "modrinth": {
    "date": null,
@@ -2309,7 +2309,14 @@
   }
  },
  "mi-sound-addon": {
-  "checked": "2026-10-08"
+  "checked": "2026-10-08",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-08-28"
+  }
  },
  "mi-tweaks": {
   "checked": "2026-10-08",

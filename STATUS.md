@@ -11,14 +11,14 @@
 | 🟢 USE_OURS | 2 |
 | 🧪 QA | 19 |
 | 🔁 REBASE | 11 |
-| 🛠️ PORT | 26 |
-| 🧩 MERGE | 34 |
+| 🛠️ PORT | 27 |
+| 🧩 MERGE | 35 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 12 |
 | ➖ OPTIONAL | 12 |
 | ⛔ SKIP | 4 |
 | 🔒 BLOCKED_LICENSE | 11 |
-| ❓ BLOCKED_SOURCE | 12 |
+| ❓ BLOCKED_SOURCE | 10 |
 
 ## ⚠ Расхождения плана и фактов
 
@@ -109,7 +109,7 @@
 | Industrialization Overdrive | PORT | 🛠️ PORT |  | [Phantom-n-Co/Industrialization-Overdrive](https://github.com/Phantom-n-Co/Industrialization-Overdrive) | [MehanikTMYT/Industrialization-Overdrive](https://github.com/MehanikTMYT/Industrialization-Overdrive) |  |
 | Yet Another Industrialization | PORT | 🛠️ PORT |  | [Luligabi1/YetAnotherIndustrialization](https://github.com/Luligabi1/YetAnotherIndustrialization) | [MehanikTMYT/YetAnotherIndustrialization](https://github.com/MehanikTMYT/YetAnotherIndustrialization) |  |
 | MI Tweaks | MERGE | 🧩 MERGE |  | [Swedz/MI-Tweaks](https://github.com/Swedz/MI-Tweaks) |  | → MI Compendium |
-| MI Sound Addon | MERGE | ❓ BLOCKED_SOURCE |  |  |  | источник не найден |
+| MI Sound Addon | MERGE | 🧩 MERGE |  | [TheStaticVoid/MI-Sound-Addon](https://github.com/TheStaticVoid/MI-Sound-Addon) |  | источник найден: MIT, ветка 1.21 (NeoForge 1.21.1, по умолчанию), активен (2026-08). Звуки частично с Freesound под CC BY 4.0 — при переносе сохранить атрибуцию из README. → MI Compendium |
 | MI Hand Crank Power | REF | 📚 REF |  |  |  | ARR, без исходников — только идея |
 
 ## 5. Mekanism
@@ -142,7 +142,7 @@
 | Expanded AE (expandedae) | REBASE | 🔁 REBASE |  | [AE2-Unofficial-Extended-Life-Modern/expandedae](https://github.com/AE2-Unofficial-Extended-Life-Modern/expandedae) | [MehanikTMYT/expandedae](https://github.com/MehanikTMYT/expandedae) | НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0. Наш порт worktrees/expandedae-26.1.2 (26.1.2-2.1.2); 2026-10-08 перенесены upstream 002/003 (mixin rework, modid advanced_ae); 001 (tape whitelist) — после компиляции |
 | ExtendedAE (extendedae) | USE | 🟢 USE_READY | curseforge: ExtendedAE-26.1-1.0.4-neoforge.jar | [GlodBlock/ExtendedAE](https://github.com/GlodBlock/ExtendedAE) · ветки: `26.1.2-neoforge`, `analyser/26.1-neoforge`, `appflux/26.1.2-neoforge` |  | НЕ путать с Expanded AE. modId extendedae (CF slug ex-pattern-provider), LGPL-3.0; официальная сборка ExtendedAE-26.1-1.0.4-neoforge на CurseForge; upstream ветка 26.1.2-neoforge |
 | MEGA Cells | USE | 🔁 REBASE |  | [62832/MEGACells](https://github.com/62832/MEGACells) · ветки: `26.1` |  | upstream ветка 26.1 |
-| AE2 Things | USE | ❓ BLOCKED_SOURCE |  | [ProjectET/AE2Things](https://github.com/ProjectET/AE2Things) |  | только Fabric, неактивен с 2025-02 |
+| AE2 Things (AE2Things-Forge) | PORT | 🛠️ PORT |  | [Technici4n/AE2Things-Forge](https://github.com/Technici4n/AE2Things-Forge) |  | заменён источник (решение 2026-10-08): вместо Fabric-only ProjectET/AE2Things — Technici4n/AE2Things-Forge, MIT; ветка master на NeoForge 1.21.1 / AE2 19.0.20, последний push 2024-08. Порт на 26.1.2 поверх нашего AE2-форка; ИИ-запретов нет |
 | Better P2P | USE | 🛠️ PORT |  | [LasmGratel/BetterP2P](https://github.com/LasmGratel/BetterP2P) | [MehanikTMYT/BetterP2P](https://github.com/MehanikTMYT/BetterP2P) |  |
 | Applied Botanics | OPTIONAL | ⏳ WAIT |  | [ramidzkh/Applied-Botanics](https://github.com/ramidzkh/Applied-Botanics) |  | только при Botania |
 | Polymorph | MERGE | 🧩 MERGE |  | [illusivesoulworks/polymorph](https://github.com/illusivesoulworks/polymorph) | [MehanikTMYT/polymorph](https://github.com/MehanikTMYT/polymorph) | → AE Compendium / Unification |
