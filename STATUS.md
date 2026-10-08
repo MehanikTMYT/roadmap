@@ -11,14 +11,14 @@
 | 🟢 USE_OURS | 2 |
 | 🧪 QA | 19 |
 | 🔁 REBASE | 11 |
-| 🛠️ PORT | 25 |
+| 🛠️ PORT | 26 |
 | 🧩 MERGE | 34 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 12 |
 | ➖ OPTIONAL | 12 |
 | ⛔ SKIP | 4 |
 | 🔒 BLOCKED_LICENSE | 11 |
-| ❓ BLOCKED_SOURCE | 13 |
+| ❓ BLOCKED_SOURCE | 12 |
 
 ## ⚠ Расхождения плана и фактов
 
@@ -65,8 +65,8 @@
 | Interiors | OPTIONAL | ➖ OPTIONAL |  | [aesefficio/CreateInteriorsMod](https://github.com/aesefficio/CreateInteriorsMod) |  |  |
 | Bells & Whistles | OPTIONAL | ➖ OPTIONAL |  | [aesefficio/BellsAndWhistlesMod](https://github.com/aesefficio/BellsAndWhistlesMod) |  |  |
 | Create Deco | OPTIONAL | ➖ OPTIONAL |  | [talrey/CreateDeco](https://github.com/talrey/CreateDeco) |  | низкий приоритет (Domum Ornamentum) |
-| Create Mob Farming | USE | ❓ BLOCKED_SOURCE |  |  |  | обязательный (решение 2026-10-03). Последняя сборка 1.21.1 (1.1.0), 26.1.2 нет; исходников и лицензии нет, автор Ethane. Путь: запросить исходники/разрешение у автора, иначе — своя реализация механик (Entity Filter, Mob Gate, Entity Observer, Critterport, Mechanical Blade) в Create Compendium |
-| Create Jetpack | PORT | 🔒 BLOCKED_LICENSE |  | [PssbleTrngle/CreateJetpack](https://github.com/PssbleTrngle/CreateJetpack) |  | custom license → свой аналог |
+| Create Mob Farming | USE | 🔒 BLOCKED_LICENSE |  |  |  | обязательный (решение 2026-10-03). Лицензия All Rights Reserved, исходников нет (автор Ethane); последняя сборка 1.21.1 (1.1.0), 26.1.2 нет. Без разрешения автора нельзя ни форкать, ни переупаковывать. Путь: запросить у автора порт/разрешение, иначе — своя реализация механик (Entity Filter, Mob Gate, Entity Observer, Critterport, Mechanical Blade) в Create Compendium без использования кода и ассетов оригинала |
+| Create Jetpack | PORT | 🛠️ PORT |  | [PssbleTrngle/CreateJetpack](https://github.com/PssbleTrngle/CreateJetpack) |  | лицензия двойная (NOASSERTION на GitHub): код — MIT, ресурсы src/main/resources/assets/ (текстуры, модели, звуки, lang) — All Rights Reserved. Код портировать и распространять можно; ассеты — только с разрешения автора, иначе свои ассеты. ИИ-запретов в CONTRIBUTING нет (проверка 2026-10-08) |
 | Create: Power Loader | MERGE | 🧩 MERGE |  | [hlysine/create_power_loader](https://github.com/hlysine/create_power_loader) |  | → Create Compendium |
 | Train Perspective | MERGE | 🧩 MERGE |  | [der-fruhling/create-train-perspective](https://github.com/der-fruhling/create-train-perspective) |  | → Create Compendium (client module) |
 | Trading Floor | OPTIONAL | 🧩 MERGE |  | [cakeGit/Create-Trading-Floor](https://github.com/cakeGit/Create-Trading-Floor) |  | optional MERGE после проверки экономики MineColonies |

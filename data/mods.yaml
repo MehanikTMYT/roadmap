@@ -324,23 +324,22 @@
 - section: create
   name: Create Mob Farming
   plan: USE
-  status: BLOCKED_SOURCE
+  status: BLOCKED_LICENSE
   source: ''
   modrinth: ''
   curseforge: create-mob-farming
   fork: ''
-  notes: 'обязательный (решение 2026-10-03). Последняя сборка 1.21.1 (1.1.0), 26.1.2 нет; исходников и лицензии нет, автор Ethane. Путь: запросить исходники/разрешение у автора, иначе — своя реализация механик (Entity Filter, Mob Gate, Entity
-    Observer, Critterport, Mechanical Blade) в Create Compendium'
+  notes: 'обязательный (решение 2026-10-03). Лицензия All Rights Reserved, исходников нет (автор Ethane); последняя сборка 1.21.1 (1.1.0), 26.1.2 нет. Без разрешения автора нельзя ни форкать, ни переупаковывать. Путь: запросить у автора порт/разрешение, иначе — своя реализация механик (Entity Filter, Mob Gate, Entity Observer, Critterport, Mechanical Blade) в Create Compendium без использования кода и ассетов оригинала'
   id: create-mob-farming
 - section: create
   name: Create Jetpack
   plan: PORT
-  status: BLOCKED_LICENSE
+  status: PORT
   source: PssbleTrngle/CreateJetpack
   modrinth: create-jetpack
   curseforge: ''
   fork: ''
-  notes: custom license → свой аналог
+  notes: 'лицензия двойная (NOASSERTION на GitHub): код — MIT, ресурсы src/main/resources/assets/ (текстуры, модели, звуки, lang) — All Rights Reserved. Код портировать и распространять можно; ассеты — только с разрешения автора, иначе свои ассеты. ИИ-запретов в CONTRIBUTING нет (проверка 2026-10-08)'
   id: create-jetpack
 - section: create
   name: 'Create: Power Loader'
