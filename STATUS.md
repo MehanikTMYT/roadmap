@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-08. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-09. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -12,13 +12,13 @@
 | 🧪 QA | 19 |
 | 🔁 REBASE | 11 |
 | 🛠️ PORT | 29 |
-| 🧩 MERGE | 35 |
+| 🧩 MERGE | 36 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 12 |
 | ➖ OPTIONAL | 10 |
 | ⛔ SKIP | 7 |
 | 🔒 BLOCKED_LICENSE | 14 |
-| ❓ BLOCKED_SOURCE | 3 |
+| ❓ BLOCKED_SOURCE | 2 |
 
 ## ⚠ Расхождения плана и фактов
 
@@ -270,7 +270,7 @@
 | Sparse Structures | USE | 🟢 USE_READY | modrinth: 3.1.2 | [MaxenceDC/sparsestructures](https://github.com/MaxenceDC/sparsestructures) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Lootr | USE | 🟢 USE_READY | modrinth: 1.23.38.123 | [noobanidus/lootr](https://github.com/noobanidus/lootr) · ветки: `mdg-26.1`, `mdg-26.1.2`, `mdg-26.2` |  |  |
 | Better Archeology | USE | 🟢 USE_READY |  |  |  | MIT; сборка 26.1.2 для NeoForge есть на Modrinth (better-archeology). Связан с Archaeology bridge и Stage Loot |
-| Archaeology bridge | MERGE | ❓ BLOCKED_SOURCE |  |  |  | из master-list 10-02: связка археологии с Lost knowledge / World archive и Stage Loot; источник не найден — вероятно, собственный модуль |
+| Archaeology bridge | MERGE | 🧩 MERGE |  |  |  | наш, будущий модуль: связка археологии (Better Archeology) с Lost knowledge / World archive и Stage Loot — находки как фрагменты знаний и лут по стадиям прогрессии. Проект в docs/architecture.md (проектные ветки); зависит от Progression Core и Better Archeology 26.1.2 (USE✓) |
 | GachaAddiction | USE | 🛠️ PORT |  | [Wang-Xiao-Jing/GachaAddiction](https://github.com/Wang-Xiao-Jing/GachaAddiction) | [MehanikTMYT/GachaAddiction](https://github.com/MehanikTMYT/GachaAddiction) | нет neoforge 26.1.2; ключевой для Stage Loot |
 | JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.10+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
 | JourneyMap Teams | USE | 🟢 USE_READY | modrinth: 26.1.2-1.3.1+neoforge | [mysticdrew/journeymap-teams](https://github.com/mysticdrew/journeymap-teams) · ветки: `26.1.2`, `26.2`, `26.3` |  |  |

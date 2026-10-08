@@ -1806,12 +1806,12 @@
 - section: world
   name: Archaeology bridge
   plan: MERGE
-  status: BLOCKED_SOURCE
+  status: MERGE
   source: ''
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: 'из master-list 10-02: связка археологии с Lost knowledge / World archive и Stage Loot; источник не найден — вероятно, собственный модуль'
+  notes: 'наш, будущий модуль: связка археологии (Better Archeology) с Lost knowledge / World archive и Stage Loot — находки как фрагменты знаний и лут по стадиям прогрессии. Проект в docs/architecture.md (проектные ветки); зависит от Progression Core и Better Archeology 26.1.2 (USE✓)'
   id: archaeology-bridge
 - section: world
   name: GachaAddiction
