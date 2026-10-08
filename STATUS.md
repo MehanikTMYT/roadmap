@@ -31,7 +31,7 @@
 | EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку |
 | Jade | USE | 🟢 USE_READY | modrinth: 26.1.11+neoforge | [Snownee/Jade](https://github.com/Snownee/Jade) · ветки: `26w14a`, `26.1-neoforge`, `26.2-neoforge` |  |  |
 | KubeJS | USE | 🟢 USE_READY | modrinth: 26.1.2-8.0.6+neoforge | [KubeJS-Mods/KubeJS](https://github.com/KubeJS-Mods/KubeJS) |  |  |
-| FTB Quests | USE | 🟢 USE_READY | curseforge: FTB Quests Neoforge 26.1.2.8 | [FTBTeam/FTB-Quests](https://github.com/FTBTeam/FTB-Quests) |  |  |
+| FTB Quests | USE | 🟢 USE_READY | curseforge: FTB Quests Neoforge 26.1.2.9 | [FTBTeam/FTB-Quests](https://github.com/FTBTeam/FTB-Quests) |  |  |
 | FTB Teams | USE | 🟢 USE_READY | curseforge: FTB Teams Neoforge 26.1.2.4 | [FTBTeam/FTB-Teams](https://github.com/FTBTeam/FTB-Teams) · ветки: `feature/26.3` |  |  |
 | FTB Chunks | USE | 🟢 USE_READY | curseforge: FTB Chunks Neoforge 26.1.2.8 | [FTBTeam/FTB-Chunks](https://github.com/FTBTeam/FTB-Chunks) · ветки: `feature/26.1` |  | только чанки/команды: интеграция карты FTB Chunks удалена из Create (карта — только JourneyMap) |
 | FTB Ranks | USE | 🟢 USE_READY | curseforge: FTB Ranks Neoforge 26.1.2.4 | [FTBTeam/FTB-Ranks](https://github.com/FTBTeam/FTB-Ranks) · ветки: `feature/26.3` |  |  |
@@ -147,7 +147,7 @@
 | Polymorph | MERGE | 🧩 MERGE |  | [illusivesoulworks/polymorph](https://github.com/illusivesoulworks/polymorph) | [MehanikTMYT/polymorph](https://github.com/MehanikTMYT/polymorph) | → AE Compendium / Unification |
 | Construction Sticks | MERGE | 🟢 USE_READY | modrinth: 3.2.1 | [Mrbysco/ConstructionSticks](https://github.com/Mrbysco/ConstructionSticks) · ветки: `26.1`, `26.2`, `26.3` | [MehanikTMYT/ConstructionSticks](https://github.com/MehanikTMYT/ConstructionSticks) | наш форк: EMI-плагин; 2026-10-08 перенесены upstream-теги чёрного списка; нужен runData |
 | Building Gadgets 2 | MERGE | 🧩 MERGE |  | [Direwolf20-MC/BuildingGadgets2](https://github.com/Direwolf20-MC/BuildingGadgets2) | [MehanikTMYT/BuildingGadgets2](https://github.com/MehanikTMYT/BuildingGadgets2) |  |
-| Applied Generators | USE | 🟢 USE_READY | curseforge: applied-generators-0.2.5+26.1.2.jar | [sapporo1101/AppliedGenerators](https://github.com/sapporo1101/AppliedGenerators) |  | USE (решение 2026-10-03): готовая сборка 26.1.2 на CurseForge (0.2.5+26.1.2). FE-генерация внутри ME — проверить баланс по принципу «FE-in-ME — транспорт, а не бесплатная энергия» |
+| Applied Generators | USE | 🟢 USE_READY | curseforge: applied-generators-0.2.6+26.1.2.jar | [sapporo1101/AppliedGenerators](https://github.com/sapporo1101/AppliedGenerators) |  | USE (решение 2026-10-03): готовая сборка 26.1.2 на CurseForge (0.2.5+26.1.2). FE-генерация внутри ME — проверить баланс по принципу «FE-in-ME — транспорт, а не бесплатная энергия» |
 | Polymorphic Energistics | MERGE | 🧩 MERGE |  | [62832/PolymorphicEnergistics](https://github.com/62832/PolymorphicEnergistics) | [MehanikTMYT/PolymorphicEnergistics](https://github.com/MehanikTMYT/PolymorphicEnergistics) | → AE Compendium. Polymorph в AE2 Crafting/Pattern terminals; при переносе сохранить конкретную recipe identity в encoded pattern. LGPL-3.0 |
 
 ## 8–11. MineColonies
@@ -205,7 +205,7 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| Re:Avaritia | USE | 🟢 USE_READY | modrinth: 26.1.2-1.4.2-release | [Nova-Committee/Re-Avaritia](https://github.com/Nova-Committee/Re-Avaritia) · ветки: `neo/26.1.2` |  |  |
+| Re:Avaritia | USE | 🟢 USE_READY | modrinth: 26.1.2-1.4.2-release | [Nova-Committee/Re-Avaritia](https://github.com/Nova-Committee/Re-Avaritia) · ветки: `neo/26.1.2`, `neo/26.3` |  |  |
 | Extended Crafting | USE | 🟢 USE_READY | modrinth: 8.0.3 | [BlakeBr0/ExtendedCrafting](https://github.com/BlakeBr0/ExtendedCrafting) · ветки: `26.1` |  |  |
 | Ultimate Avaritia Additions | USE | 🟢 USE_READY | curseforge: Ultimate Avaritia Additions-26.1.2-2.0.0-NeoForge |  |  | почти полный recipe rebalance |
 | Re:Avaritia IO | MERGE | 🧩 MERGE |  | [A8T1N/Re-Avaritia-IO](https://github.com/A8T1N/Re-Avaritia-IO) |  |  |
@@ -231,10 +231,10 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| Occultism | USE | 🟢 USE_READY | modrinth: 26.1.2-neoforge-1.255.1 | [klikli-dev/occultism](https://github.com/klikli-dev/occultism) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
-| Theurgy | USE | 🟢 USE_READY | modrinth: 26.1.2-neoforge-1.115.1 | [klikli-dev/theurgy](https://github.com/klikli-dev/theurgy) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
-| Neo Vitae | USE | 🟢 USE_READY | modrinth: 26.1.2-1.1.31 | [breakinblocks/NeoVitae](https://github.com/breakinblocks/NeoVitae) · ветки: `26.1.2` |  |  |
-| Just Another Witchery Remake | USE | 🟢 USE_READY | modrinth: 0.5.12 |  |  | audit |
+| Occultism | USE | 🟢 USE_READY | modrinth: 26.1.2-neoforge-1.256.0 | [klikli-dev/occultism](https://github.com/klikli-dev/occultism) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
+| Theurgy | USE | 🟢 USE_READY | modrinth: 26.1.2-neoforge-1.116.0 | [klikli-dev/theurgy](https://github.com/klikli-dev/theurgy) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
+| Neo Vitae | USE | 🟢 USE_READY | modrinth: 26.1.2-1.1.34 | [breakinblocks/NeoVitae](https://github.com/breakinblocks/NeoVitae) · ветки: `26.1.2` |  |  |
+| Just Another Witchery Remake | USE | 🟢 USE_READY | modrinth: 0.5.13.1 |  |  | audit |
 | Ars Nouveau | PORT | ⏳ WAIT |  | [baileyholl/Ars-Nouveau](https://github.com/baileyholl/Ars-Nouveau) |  | PORT/WATCH |
 | Ars Elemental | PORT | ⏳ WAIT |  | [Lyrellion/Ars-Elemancy](https://github.com/Lyrellion/Ars-Elemancy) |  |  |
 | Ars Additions | PORT | ⏳ WAIT |  | [Jarva/Ars-Additions](https://github.com/Jarva/Ars-Additions) |  |  |
@@ -262,7 +262,7 @@
 | YUNG's Better Ocean Monuments | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-5.1.1 | [YUNG-GANG/YUNGs-Better-Ocean-Monuments](https://github.com/YUNG-GANG/YUNGs-Better-Ocean-Monuments) · ветки: `26.1.2` |  |  |
 | Dungeons and Taverns | USE | 🟢 USE_READY | modrinth: 5.2.0+mod |  |  |  |
 | Sparse Structures | USE | 🟢 USE_READY | modrinth: 3.1.2 | [MaxenceDC/sparsestructures](https://github.com/MaxenceDC/sparsestructures) · ветки: `26.1`, `26.2`, `26.3` |  |  |
-| Lootr | USE | 🟢 USE_READY | modrinth: 1.23.38.123 | [noobanidus/lootr](https://github.com/noobanidus/lootr) · ветки: `l10n_mdg-26.1.2`, `l10n_mdg-26.2`, `l10n_mdg-26.3` |  |  |
+| Lootr | USE | 🟢 USE_READY | modrinth: 1.23.38.123 | [noobanidus/lootr](https://github.com/noobanidus/lootr) · ветки: `mdg-26.1`, `mdg-26.1.2`, `mdg-26.2` |  |  |
 | GachaAddiction | USE | 🛠️ PORT |  | [Wang-Xiao-Jing/GachaAddiction](https://github.com/Wang-Xiao-Jing/GachaAddiction) | [MehanikTMYT/GachaAddiction](https://github.com/MehanikTMYT/GachaAddiction) | нет neoforge 26.1.2; ключевой для Stage Loot |
 | JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.10+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
 | JourneyMap Teams | USE | 🟢 USE_READY | modrinth: 26.1.2-1.3.1+neoforge | [mysticdrew/journeymap-teams](https://github.com/mysticdrew/journeymap-teams) · ветки: `26.1.2`, `26.2`, `26.3` |  |  |
@@ -277,7 +277,7 @@
 | ModUpdater | USE | 🧪 QA |  |  |  | собственный мод (forks/ModUpdater): один jar — выделенный сервер раздаёт набор модов по HTTP, клиент при запуске до загрузки модов приводит mods/ в полное соответствие (mirror); канал распространения сборки. Проверен dev-сервер+клиент 2026-10-08 |
 | CC: Tweaked | USE | 🟢 USE_READY | modrinth: 1.120.0 | [cc-tweaked/CC-Tweaked](https://github.com/cc-tweaked/CC-Tweaked) · ветки: `mc-26.1`, `mc-26.2`, `mc-26.3` |  |  |
 | Advanced Peripherals | OPTIONAL | 🛠️ PORT |  | [IntelligenceModding/AdvancedPeripherals](https://github.com/IntelligenceModding/AdvancedPeripherals) |  | candidate |
-| Easy Mob Spawn Control | OPTIONAL | 🟢 USE_READY | modrinth: 1.6.1 |  |  | audit для spawn-control layer |
+| Easy Mob Spawn Control | OPTIONAL | 🟢 USE_READY | modrinth: 1.6.1-3 |  |  | audit для spawn-control layer |
 | Simple Voice Chat | OPTIONAL | 🟢 USE_READY | modrinth: neoforge-2.6.24+26.1.2 | [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Flashback | OPTIONAL | ⛔ SKIP |  | [Moulberry/Flashback](https://github.com/Moulberry/Flashback) · ветки: `26.1`, `26.2` |  | Fabric-only |
 | AutoTrash Slot | USE | ❓ BLOCKED_SOURCE |  |  |  |  |
@@ -288,7 +288,7 @@
 | FerriteCore | USE | 🟢 USE_READY | modrinth: 9.0.0-neoforge | [malte0811/FerriteCore](https://github.com/malte0811/FerriteCore) · ветки: `26.1` |  |  · профиль: `stable` |
 | ModernFix | USE | 🟢 USE_READY | modrinth: 5.27.22+mc26.1.2 | [embeddedt/ModernFix](https://github.com/embeddedt/ModernFix) · ветки: `26.1` |  |  · профиль: `stable` |
 | ImmediatelyFast | USE | 🟢 USE_READY | modrinth: 1.15.3+26.1-neoforge | [RaphiMC/ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast) · ветки: `26.1`, `26.2`, `26.3` |  |  · профиль: `stable` |
-| Entity Culling | USE | 🟢 USE_READY | modrinth: 1.11.2 | [tr7zw/EntityCulling](https://github.com/tr7zw/EntityCulling) |  |  · профиль: `stable` |
+| Entity Culling | USE | 🟢 USE_READY | modrinth: 1.11.3 | [tr7zw/EntityCulling](https://github.com/tr7zw/EntityCulling) |  |  · профиль: `stable` |
 | More Culling | USE | 🟢 USE_READY | modrinth: 1.7.3 | [fxmorin/moreculling](https://github.com/fxmorin/moreculling) · ветки: `26.1` |  |  · профиль: `stable` |
 | I'm Fast | USE | 🟢 USE_READY | modrinth: 1.0.3 | [Gabriel-Hiss/Im-Fast](https://github.com/Gabriel-Hiss/Im-Fast) · ветки: `26.1/Neoforge`, `26.1.1/Neoforge`, `26.1.2/Neoforge` |  |  |
 | Iris | USE | 🟢 USE_READY | modrinth: 1.11.4+26.1-neoforge | [IrisShaders/Iris](https://github.com/IrisShaders/Iris) · ветки: `26.1`, `26.2`, `26.3` |  |  |
