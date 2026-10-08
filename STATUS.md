@@ -11,13 +11,13 @@
 | 🟢 USE_OURS | 2 |
 | 🧪 QA | 19 |
 | 🔁 REBASE | 11 |
-| 🛠️ PORT | 30 |
+| 🛠️ PORT | 29 |
 | 🧩 MERGE | 35 |
 | 📚 REF | 14 |
-| ⏳ WAIT | 13 |
+| ⏳ WAIT | 12 |
 | ➖ OPTIONAL | 10 |
-| ⛔ SKIP | 4 |
-| 🔒 BLOCKED_LICENSE | 15 |
+| ⛔ SKIP | 7 |
+| 🔒 BLOCKED_LICENSE | 14 |
 | ❓ BLOCKED_SOURCE | 3 |
 
 ## ⚠ Расхождения плана и фактов
@@ -172,7 +172,7 @@
 | colony4cc | MERGE | 🧩 MERGE |  | [uecasm/colony4cc](https://github.com/uecasm/colony4cc) | [MehanikTMYT/colony4cc](https://github.com/MehanikTMYT/colony4cc) |  |
 | MineColonies Compatibility | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Compatibility](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility) | [MehanikTMYT/MineColonies_Compatibility](https://github.com/MehanikTMYT/MineColonies_Compatibility) | selective |
 | MineColonies Tweaks | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Tweaks](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks) |  | selective; лицензия GPL-3.0, ветка 1.21.1 есть. Вливание кода в наш модуль делает этот модуль GPL-3.0 (copyleft) — держать отдельным GPL-модулем ColonialSuite или переписывать нужное. Несовместим с MineColonies Gun Tweaks |
-| MineColonies Gun Tweaks | OPTIONAL | ⏳ WAIT |  |  |  | лицензия MIT, автор TiyunSol (CurseForge, allowModDistribution=false). Автор подтвердил (Discord, 2026-10-09): публичного репозитория нет; порт на 26.1.2 планирует сам — когда мод стабилизируется, выйдет более качественный порт TaCZ и официальная MineColonies 26.1.2. Ждём его сборку. Несовместим с MineColonies Tweaks (подтверждено автором 2026-08-22) — в сборке либо один, либо другой; раздавать через ModUpdater нельзя |
+| MineColonies Gun Tweaks | SKIP | ⛔ SKIP |  |  |  | SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера. Также: MIT, исходников нет, автор TiyunSol сам планирует порт на 26.1.2 (после стабилизации, лучшего порта TaCZ и MineColonies 26.1.2); несовместим с MineColonies Tweaks. Пересмотреть, если автор разрешит раздачу |
 | Civillis | USE | 🟢 USE_READY | modrinth: 1.4.0-release | [MaoxnZ/Civillis](https://github.com/MaoxnZ/Civillis) |  |  |
 | War N Taxes | PORT | 🔒 BLOCKED_LICENSE |  | [mchivelli/War-N-Taxes-Mod-Minecolonies-Addon](https://github.com/mchivelli/War-N-Taxes-Mod-Minecolonies-Addon) |  | license/permission path |
 | War 'n Nobility | OPTIONAL | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved, исходников нет — только с разрешения автора |
@@ -229,7 +229,7 @@
 | Superb Warfare Block Expansion | OPTIONAL | ➖ OPTIONAL |  |  |  | лицензия CC0-1.0 (общественное достояние): можно свободно портировать, включать и распространять, даже из jar без исходников. Последняя сборка 1.21.1; аддон Superb Warfare (WAIT) |
 | Better Combat | USE | 🟢 USE_READY | modrinth: 3.2.2+26.1.2-neoforge | [ZsoltMolnarrr/BetterCombat](https://github.com/ZsoltMolnarrr/BetterCombat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | The Hordes | USE | 🛠️ PORT |  | [SmileycorpMC/The-Hordes](https://github.com/SmileycorpMC/The-Hordes) |  | 26.1.2 нет → PORT после spawn-control решения |
-| Not Enough Creepers | OPTIONAL | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved — порт/форк только с разрешения автора; использовать можно только официальную сборку, если появится 26.1.2 |
+| Not Enough Creepers | SKIP | ⛔ SKIP |  |  |  | SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера. Также: All Rights Reserved, исходников нет, сборки 26.1.2 нет |
 
 ## 17. Magic
 
@@ -290,7 +290,7 @@
 | Simple Voice Chat | OPTIONAL | 🟢 USE_READY | modrinth: neoforge-2.6.24+26.1.2 | [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Flashback | OPTIONAL | ⛔ SKIP |  | [Moulberry/Flashback](https://github.com/Moulberry/Flashback) · ветки: `26.1`, `26.2` |  | Fabric-only |
 | AutoTrash Slot | USE | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved — порт/форк только с разрешения автора; использовать можно только официальную сборку, если появится 26.1.2 |
-| Olafs Relatively Placed Blocks (Unofficial Neoforge Port) | OPTIONAL | 🛠️ PORT |  |  |  | официальный мод (lukeolafp, Apache-2.0) на CurseForge/Modrinth для 26.1.2 только Fabric; неофициальный NeoForge-порт (EvolvedPhoenix, CurseForge) только 1.21.1. Исходники ни у одного не опубликованы — порт на NeoForge 26.1.2 делаем сами по jar официального мода (Apache-2.0 это разрешает; сохранить NOTICE/атрибуцию). Оба проекта на CurseForge запрещают стороннюю раздачу jar (allowModDistribution=false) |
+| Olafs Relatively Placed Blocks (Unofficial Neoforge Port) | SKIP | ⛔ SKIP |  |  |  | SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера (и у официального мода lukeolafp, и у неофициального NeoForge-порта EvolvedPhoenix). Также: Apache-2.0, исходников нет; официальный 26.1.2 только Fabric, порт NeoForge только 1.21.1. Свой порт по jar технически допустим лицензией, но конечный jar всё равно нельзя было бы брать с CurseForge — пересмотреть, если понадобится функционал |
 | spark | USE | 🟢 USE_READY | modrinth: 1.10.187-neoforge | [lucko/spark](https://github.com/lucko/spark) |  |  |
 | Lithium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.24.7-neoforge | [caffeinemc/lithium-fabric](https://github.com/caffeinemc/lithium-fabric) · ветки: `26.1.x`, `26.2` |  |  · профиль: `stable` |
 | Sodium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.9.2-neoforge | [CaffeineMC/sodium](https://github.com/CaffeineMC/sodium) · ветки: `26.1.2/stable`, `26.2/stable` |  | upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream · профиль: `stable` |

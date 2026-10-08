@@ -1075,13 +1075,13 @@
   id: minecolonies-tweaks
 - section: minecolonies
   name: MineColonies Gun Tweaks
-  plan: OPTIONAL
-  status: WAIT
+  plan: SKIP
+  status: SKIP
   source: ''
   modrinth: ''
   curseforge: minecolonies-gun-tweaks
   fork: ''
-  notes: 'лицензия MIT, автор TiyunSol (CurseForge, allowModDistribution=false). Автор подтвердил (Discord, 2026-10-09): публичного репозитория нет; порт на 26.1.2 планирует сам — когда мод стабилизируется, выйдет более качественный порт TaCZ и официальная MineColonies 26.1.2. Ждём его сборку. Несовместим с MineColonies Tweaks (подтверждено автором 2026-08-22) — в сборке либо один, либо другой; раздавать через ModUpdater нельзя'
+  notes: 'SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера. Также: MIT, исходников нет, автор TiyunSol сам планирует порт на 26.1.2 (после стабилизации, лучшего порта TaCZ и MineColonies 26.1.2); несовместим с MineColonies Tweaks. Пересмотреть, если автор разрешит раздачу'
   id: minecolonies-gun-tweaks
 - section: minecolonies
   name: Civillis
@@ -1495,13 +1495,13 @@
   id: the-hordes
 - section: combat
   name: Not Enough Creepers
-  plan: OPTIONAL
-  status: BLOCKED_LICENSE
+  plan: SKIP
+  status: SKIP
   source: ''
   modrinth: ''
   curseforge: not-enough-creepers-mod
   fork: ''
-  notes: лицензия All Rights Reserved — порт/форк только с разрешения автора; использовать можно только официальную сборку, если появится 26.1.2
+  notes: 'SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера. Также: All Rights Reserved, исходников нет, сборки 26.1.2 нет'
   id: not-enough-creepers
 - section: magic
   name: Occultism
@@ -1955,13 +1955,13 @@
   id: autotrash-slot
 - section: tools
   name: Olafs Relatively Placed Blocks (Unofficial Neoforge Port)
-  plan: OPTIONAL
-  status: PORT
+  plan: SKIP
+  status: SKIP
   source: ''
   modrinth: ''
   curseforge: olafs-relatively-placed-blocks-unofficial-neoforge
   fork: ''
-  notes: официальный мод (lukeolafp, Apache-2.0) на CurseForge/Modrinth для 26.1.2 только Fabric; неофициальный NeoForge-порт (EvolvedPhoenix, CurseForge) только 1.21.1. Исходники ни у одного не опубликованы — порт на NeoForge 26.1.2 делаем сами по jar официального мода (Apache-2.0 это разрешает; сохранить NOTICE/атрибуцию). Оба проекта на CurseForge запрещают стороннюю раздачу jar (allowModDistribution=false)
+  notes: 'SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера (и у официального мода lukeolafp, и у неофициального NeoForge-порта EvolvedPhoenix). Также: Apache-2.0, исходников нет; официальный 26.1.2 только Fabric, порт NeoForge только 1.21.1. Свой порт по jar технически допустим лицензией, но конечный jar всё равно нельзя было бы брать с CurseForge — пересмотреть, если понадобится функционал'
   id: olaf-s-relatively-placed-blocks
 - section: tools
   name: spark
