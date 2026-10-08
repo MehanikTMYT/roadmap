@@ -8,7 +8,7 @@
   modrinth: emi
   curseforge: ''
   fork: MehanikTMYT/emi
-  notes: наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf
+  notes: 'наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку'
   id: emi
 - section: core
   name: Jade
@@ -58,7 +58,7 @@
   modrinth: ''
   curseforge: ftb-chunks-forge
   fork: ''
-  notes: ''
+  notes: 'только чанки/команды: интеграция карты FTB Chunks удалена из Create (карта — только JourneyMap)'
   id: ftb-chunks
 - section: core
   name: FTB Ranks
@@ -128,7 +128,7 @@
   modrinth: create
   curseforge: ''
   fork: MehanikTMYT/Create-26.1.2
-  notes: финальный client QA; см. work/final-client-qa/NOTES.md в репо порта
+  notes: 'финальный client QA; 2026-10-08: выделенный сервер исправлен, все @OnlyIn удалены, FTB Chunks map удалён, бэкпорт mc1.21.1/dev (compile ✓), опубликован в mavenLocal'
   id: create
   fork_private: true
 - section: create
@@ -606,12 +606,12 @@
 - section: mi
   name: Modern Industrialization
   plan: REBASE
-  status: REBASE
+  status: QA
   source: AztechMC/Modern-Industrialization
   modrinth: modern-industrialization
   curseforge: ''
   fork: MehanikTMYT/Modern-Industrialization
-  notes: upstream ветка port/26.1
+  notes: rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован
   id: modern-industrialization
 - section: mi
   name: Tesseract API
@@ -776,13 +776,23 @@
 - section: ae2
   name: Applied Energistics 2
   plan: USE
-  status: USE_READY
+  status: USE_OURS
   source: AppliedEnergistics/Applied-Energistics-2
   modrinth: ae2
   curseforge: ''
   fork: MehanikTMYT/Applied-Energistics-2
-  notes: наш fork (security/identity rounds) — сверить с upstream 26.1
+  notes: 'наш fork: 2026-10-08 бэкпорт upstream ветки 26.1 (22 коммита); JEI/REI удалены, EMI-модуль восстановлен'
   id: applied-energistics-2
+- section: ae2
+  name: Create Stock Bridge
+  plan: PORT
+  status: QA
+  source: tom5454/Create-Stock-Bridge
+  modrinth: ''
+  curseforge: create-stock-bridge
+  fork: MehanikTMYT/Create-Stock-Bridge
+  notes: MIT; порт на 26.1.2 (compile, runClientData, выделенный сервер ✓); JEI/REI удалены; осталось — клиентский QA потока AE ↔ Create
+  id: create-stock-bridge
 - section: ae2
   name: AdvancedAE
   plan: USE
@@ -801,7 +811,7 @@
   modrinth: expanded-ae
   curseforge: expanded-ae
   fork: MehanikTMYT/expandedae
-  notes: 'НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0; upstream последняя neo/1.21.1 (2.1.1), 26.1.2 нет. Наш порт: worktrees/expandedae-26.1.2, ветка round16/neo-26.1.2 (26.1.2-2.1.2). ExtendedAE — optional dependency'
+  notes: НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0. Наш порт worktrees/expandedae-26.1.2 (26.1.2-2.1.2); 2026-10-08 перенесены upstream 002/003 (mixin rework, modid advanced_ae); 001 (tape whitelist) — после компиляции
   id: expandedae
 - section: ae2
   name: ExtendedAE (extendedae)
@@ -871,7 +881,7 @@
   modrinth: construction-sticks
   curseforge: ''
   fork: MehanikTMYT/ConstructionSticks
-  notes: ''
+  notes: 'наш форк: EMI-плагин; 2026-10-08 перенесены upstream-теги чёрного списка; нужен runData'
   id: construction-sticks
 - section: ae2
   name: Building Gadgets 2
@@ -931,7 +941,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/Structurize
-  notes: наш порт ветка version/26.1.2---port; sync→rebase→semantic compare→runtime
+  notes: 'наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; нужна компиляция'
   id: structurize
 - section: minecolonies
   name: Multi-Piston
@@ -946,12 +956,12 @@
 - section: minecolonies
   name: MineColonies
   plan: REBASE
-  status: REBASE
+  status: QA
   source: ldtteam/minecolonies
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/minecolonies
-  notes: наш порт ветка port/26.1; sync→rebase→semantic compare→runtime
+  notes: наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA
   id: minecolonies
 - section: minecolonies
   name: Trade Post
@@ -961,7 +971,7 @@
   modrinth: ''
   curseforge: mc-trade-post
   fork: MehanikTMYT/mctradepost-retro
-  notes: port/26.1.2
+  notes: port/26.1.2; 2026-10-08 пересобран 3-way merge HEAD..upstream (Stew plus, ритуал knowledge, поощрения, rare finds blacklist) — доводится компиляция
   id: trade-post
 - section: minecolonies
   name: Warehouse Workshop
@@ -971,8 +981,18 @@
   modrinth: ''
   curseforge: warehouse-workshop-a-minecolonies-add-on
   fork: MehanikTMYT/warehouseWorkshop
-  notes: завести ветку port/26.1.2
+  notes: 2026-10-08 влита недостающая функция Research Supplies + breadcrumbs + research delivery tuning; компиляция впереди; завести ветку port/26.1.2
   id: warehouse-workshop
+- section: minecolonies
+  name: Greenhouse Gardener
+  plan: REBASE
+  status: REBASE
+  source: armele/greenhousegardener
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: порт в colonial-addons/greenhousegardener; 2026-10-08 бэкпорт (горчица, блюда, maintenance window, c:foods/bread); компиляция впереди
+  id: greenhouse-gardener
 - section: minecolonies
   name: Volcanic Mason
   plan: PORT
@@ -992,7 +1012,7 @@
   curseforge: ''
   fork: MehanikTMYT/ColonyPathingEdition
   notes: 'deep PORT после стабилизации core; ветка port/26.1.2. Не только pathfinding: предпочтение дорог, маршруты по сложному рельефу, AI еды, ресторан/кухня, болезни/больница, каменотёс, оптимизации строителя/лесоруба/профессий. Связать с
-    Colonial AI & Performance и Modpack Performance Core'
+    Colonial AI & Performance и Modpack Performance Core. 2026-10-08: бэкпорт upstream (pickup-накопление, вода в севообороте, healer); компиляция впереди'
   id: pathfinding-edition
 - section: minecolonies
   name: JadeColonies
@@ -1764,6 +1784,16 @@
   fork: ''
   notes: ''
   id: journeymap-teams
+- section: tools
+  name: ModUpdater
+  plan: USE
+  status: QA
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: 'собственный мод (forks/ModUpdater): один jar — выделенный сервер раздаёт набор модов по HTTP, клиент при запуске до загрузки модов приводит mods/ в полное соответствие (mirror); канал распространения сборки. Проверен dev-сервер+клиент 2026-10-08'
+  id: modupdater
 - section: world
   name: Nature's Compass
   plan: USE

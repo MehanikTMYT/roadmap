@@ -16,6 +16,7 @@
 | [`docs/localization.md`](docs/localization.md) | русская локализация: инструменты и покрытие по форкам | `scripts/lang_audit.py` |
 | [`docs/performance.md`](docs/performance.md) | профили stable/experimental, собственный Performance Suite, regression-метрики | вручную |
 | [`docs/history/`](docs/history) | зафиксированные снимки master-list | только добавлять |
+| [**Граф плана**](https://graph.mehhost.ru/overview/plan/graph.html) | шаги работ, статусы и зависимости (Graphify, узлы `plan::*`); исходник — `graphs/plan/plan.dot` в Graphify workspace | вручную + `scripts/plan-graph.py` |
 | [**Доска (GitHub Projects)**](https://github.com/users/MehanikTMYT/projects/1) | kanban по статусам, фильтр «Нужна работа», таблица — по карточке на мод | `scripts/sync_project.py` из `data/mods.yaml` |
 | Issues | рабочие задачи: порт, rebase, лицензия, QA (карточку на доске можно превратить в issue) | вручную |
 

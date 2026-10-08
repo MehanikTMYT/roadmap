@@ -1,16 +1,16 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-05. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-08. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
 | Статус | Кол-во |
 |---|---|
 | ✅ DONE | 1 |
-| 🟢 USE_READY | 71 |
-| 🟢 USE_OURS | 1 |
-| 🧪 QA | 14 |
-| 🔁 REBASE | 12 |
+| 🟢 USE_READY | 70 |
+| 🟢 USE_OURS | 2 |
+| 🧪 QA | 18 |
+| 🔁 REBASE | 11 |
 | 🛠️ PORT | 26 |
 | 🧩 MERGE | 35 |
 | 📚 REF | 14 |
@@ -28,12 +28,12 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf |
+| EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку |
 | Jade | USE | 🟢 USE_READY | modrinth: 26.1.11+neoforge | [Snownee/Jade](https://github.com/Snownee/Jade) · ветки: `26w14a`, `26.1-neoforge`, `26.2-neoforge` |  |  |
 | KubeJS | USE | 🟢 USE_READY | modrinth: 26.1.2-8.0.6+neoforge | [KubeJS-Mods/KubeJS](https://github.com/KubeJS-Mods/KubeJS) |  |  |
 | FTB Quests | USE | 🟢 USE_READY | curseforge: FTB Quests Neoforge 26.1.2.8 | [FTBTeam/FTB-Quests](https://github.com/FTBTeam/FTB-Quests) |  |  |
 | FTB Teams | USE | 🟢 USE_READY | curseforge: FTB Teams Neoforge 26.1.2.4 | [FTBTeam/FTB-Teams](https://github.com/FTBTeam/FTB-Teams) · ветки: `feature/26.3` |  |  |
-| FTB Chunks | USE | 🟢 USE_READY | curseforge: FTB Chunks Neoforge 26.1.2.8 | [FTBTeam/FTB-Chunks](https://github.com/FTBTeam/FTB-Chunks) · ветки: `feature/26.1` |  |  |
+| FTB Chunks | USE | 🟢 USE_READY | curseforge: FTB Chunks Neoforge 26.1.2.8 | [FTBTeam/FTB-Chunks](https://github.com/FTBTeam/FTB-Chunks) · ветки: `feature/26.1` |  | только чанки/команды: интеграция карты FTB Chunks удалена из Create (карта — только JourneyMap) |
 | FTB Ranks | USE | 🟢 USE_READY | curseforge: FTB Ranks Neoforge 26.1.2.4 | [FTBTeam/FTB-Ranks](https://github.com/FTBTeam/FTB-Ranks) · ветки: `feature/26.3` |  |  |
 | FTB XMod Compat | USE | 🟢 USE_READY | curseforge: FTB XMod Compat Neoforge 26.1.2.4 | [FTBTeam/FTB-XMod-Compat](https://github.com/FTBTeam/FTB-XMod-Compat) |  |  |
 | FTB Library | USE | 🟢 USE_READY | curseforge: FTB Library Neoforge 26.1.2.9 | [FTBTeam/FTB-GUI-Library](https://github.com/FTBTeam/FTB-GUI-Library) · ветки: `feature/26.2`, `feature/26.3` |  |  |
@@ -45,7 +45,7 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| Create | PORT | 🧪 QA |  | [Creators-of-Create/Create](https://github.com/Creators-of-Create/Create) | [MehanikTMYT/Create-26.1.2](https://github.com/MehanikTMYT/Create-26.1.2) | финальный client QA; см. work/final-client-qa/NOTES.md в репо порта |
+| Create | PORT | 🧪 QA |  | [Creators-of-Create/Create](https://github.com/Creators-of-Create/Create) | [MehanikTMYT/Create-26.1.2](https://github.com/MehanikTMYT/Create-26.1.2) | финальный client QA; 2026-10-08: выделенный сервер исправлен, все @OnlyIn удалены, FTB Chunks map удалён, бэкпорт mc1.21.1/dev (compile ✓), опубликован в mavenLocal |
 | The Factory Must Grow (TFMG) | PORT | 🛠️ PORT |  | [DrMango14/Create-The_Factory_Must_Grow](https://github.com/DrMango14/Create-The_Factory_Must_Grow) | [MehanikTMYT/Create-The_Factory_Must_Grow](https://github.com/MehanikTMYT/Create-The_Factory_Must_Grow) | высокий приоритет; лицензия MIT-NON-AI (custom) |
 | The Factory Must Work! | REF | 📚 REF |  | [FluffyCommando/The-Factory-Must-Work](https://github.com/FluffyCommando/The-Factory-Must-Work) |  | audit fixes → наш TFMG |
 | Steam 'n' Rails | PORT | 🛠️ PORT |  | [Layers-of-Railways/Railway](https://github.com/Layers-of-Railways/Railway) | [MehanikTMYT/Railway](https://github.com/MehanikTMYT/Railway) |  |
@@ -103,7 +103,7 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| Modern Industrialization | REBASE | 🔁 REBASE |  | [AztechMC/Modern-Industrialization](https://github.com/AztechMC/Modern-Industrialization) · ветки: `port/26.1` | [MehanikTMYT/Modern-Industrialization](https://github.com/MehanikTMYT/Modern-Industrialization) | upstream ветка port/26.1 |
+| Modern Industrialization | REBASE | 🧪 QA |  | [AztechMC/Modern-Industrialization](https://github.com/AztechMC/Modern-Industrialization) · ветки: `port/26.1` | [MehanikTMYT/Modern-Industrialization](https://github.com/MehanikTMYT/Modern-Industrialization) | rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован |
 | Tesseract API | USE | 🟢 USE_READY | modrinth: 1.13.5-alpha-26.1.2 | [Swedz/tesseract-neoforge](https://github.com/Swedz/tesseract-neoforge) · ветки: `26.1.2` |  |  |
 | Extended Industrialization | PORT | 🛠️ PORT |  | [Swedz/Extended-Industrialization](https://github.com/Swedz/Extended-Industrialization) | [MehanikTMYT/Extended-Industrialization](https://github.com/MehanikTMYT/Extended-Industrialization) |  |
 | Industrialization Overdrive | PORT | 🛠️ PORT |  | [Phantom-n-Co/Industrialization-Overdrive](https://github.com/Phantom-n-Co/Industrialization-Overdrive) | [MehanikTMYT/Industrialization-Overdrive](https://github.com/MehanikTMYT/Industrialization-Overdrive) |  |
@@ -135,16 +135,17 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| Applied Energistics 2 | USE | 🟢 USE_READY | modrinth: 26.1.13-beta | [AppliedEnergistics/Applied-Energistics-2](https://github.com/AppliedEnergistics/Applied-Energistics-2) · ветки: `26.1` | [MehanikTMYT/Applied-Energistics-2](https://github.com/MehanikTMYT/Applied-Energistics-2) | наш fork (security/identity rounds) — сверить с upstream 26.1 |
+| Applied Energistics 2 | USE | 🟢 USE_OURS | modrinth: 26.1.13-beta | [AppliedEnergistics/Applied-Energistics-2](https://github.com/AppliedEnergistics/Applied-Energistics-2) · ветки: `26.1` | [MehanikTMYT/Applied-Energistics-2](https://github.com/MehanikTMYT/Applied-Energistics-2) | наш fork: 2026-10-08 бэкпорт upstream ветки 26.1 (22 коммита); JEI/REI удалены, EMI-модуль восстановлен |
+| Create Stock Bridge | PORT | 🧪 QA |  | [tom5454/Create-Stock-Bridge](https://github.com/tom5454/Create-Stock-Bridge) | [MehanikTMYT/Create-Stock-Bridge](https://github.com/MehanikTMYT/Create-Stock-Bridge) | MIT; порт на 26.1.2 (compile, runClientData, выделенный сервер ✓); JEI/REI удалены; осталось — клиентский QA потока AE ↔ Create |
 | AdvancedAE | USE | 🟢 USE_READY | modrinth: 26.1.7 | [pedroksl/AdvancedAE](https://github.com/pedroksl/AdvancedAE) | [MehanikTMYT/AdvancedAE](https://github.com/MehanikTMYT/AdvancedAE) |  |
-| Expanded AE (expandedae) | REBASE | 🔁 REBASE |  | [AE2-Unofficial-Extended-Life-Modern/expandedae](https://github.com/AE2-Unofficial-Extended-Life-Modern/expandedae) | [MehanikTMYT/expandedae](https://github.com/MehanikTMYT/expandedae) | НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0; upstream последняя neo/1.21.1 (2.1.1), 26.1.2 нет. Наш порт: worktrees/expandedae-26.1.2, ветка round16/neo-26.1.2 (26.1.2-2.1.2). ExtendedAE — optional dependency |
+| Expanded AE (expandedae) | REBASE | 🔁 REBASE |  | [AE2-Unofficial-Extended-Life-Modern/expandedae](https://github.com/AE2-Unofficial-Extended-Life-Modern/expandedae) | [MehanikTMYT/expandedae](https://github.com/MehanikTMYT/expandedae) | НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0. Наш порт worktrees/expandedae-26.1.2 (26.1.2-2.1.2); 2026-10-08 перенесены upstream 002/003 (mixin rework, modid advanced_ae); 001 (tape whitelist) — после компиляции |
 | ExtendedAE (extendedae) | USE | 🟢 USE_READY | curseforge: ExtendedAE-26.1-1.0.4-neoforge.jar | [GlodBlock/ExtendedAE](https://github.com/GlodBlock/ExtendedAE) · ветки: `26.1.2-neoforge`, `analyser/26.1-neoforge`, `appflux/26.1.2-neoforge` |  | НЕ путать с Expanded AE. modId extendedae (CF slug ex-pattern-provider), LGPL-3.0; официальная сборка ExtendedAE-26.1-1.0.4-neoforge на CurseForge; upstream ветка 26.1.2-neoforge |
 | MEGA Cells | USE | 🔁 REBASE |  | [62832/MEGACells](https://github.com/62832/MEGACells) · ветки: `26.1` |  | upstream ветка 26.1 |
 | AE2 Things | USE | ❓ BLOCKED_SOURCE |  | [ProjectET/AE2Things](https://github.com/ProjectET/AE2Things) |  | только Fabric, неактивен с 2025-02 |
 | Better P2P | USE | 🛠️ PORT |  | [LasmGratel/BetterP2P](https://github.com/LasmGratel/BetterP2P) | [MehanikTMYT/BetterP2P](https://github.com/MehanikTMYT/BetterP2P) |  |
 | Applied Botanics | OPTIONAL | ⏳ WAIT |  | [ramidzkh/Applied-Botanics](https://github.com/ramidzkh/Applied-Botanics) |  | только при Botania |
 | Polymorph | MERGE | 🧩 MERGE |  | [illusivesoulworks/polymorph](https://github.com/illusivesoulworks/polymorph) | [MehanikTMYT/polymorph](https://github.com/MehanikTMYT/polymorph) | → AE Compendium / Unification |
-| Construction Sticks | MERGE | 🟢 USE_READY | modrinth: 3.2.1 | [Mrbysco/ConstructionSticks](https://github.com/Mrbysco/ConstructionSticks) · ветки: `26.1`, `26.2`, `26.3` | [MehanikTMYT/ConstructionSticks](https://github.com/MehanikTMYT/ConstructionSticks) |  |
+| Construction Sticks | MERGE | 🟢 USE_READY | modrinth: 3.2.1 | [Mrbysco/ConstructionSticks](https://github.com/Mrbysco/ConstructionSticks) · ветки: `26.1`, `26.2`, `26.3` | [MehanikTMYT/ConstructionSticks](https://github.com/MehanikTMYT/ConstructionSticks) | наш форк: EMI-плагин; 2026-10-08 перенесены upstream-теги чёрного списка; нужен runData |
 | Building Gadgets 2 | MERGE | 🧩 MERGE |  | [Direwolf20-MC/BuildingGadgets2](https://github.com/Direwolf20-MC/BuildingGadgets2) | [MehanikTMYT/BuildingGadgets2](https://github.com/MehanikTMYT/BuildingGadgets2) |  |
 | Applied Generators | USE | 🟢 USE_READY | curseforge: applied-generators-0.2.5+26.1.2.jar | [sapporo1101/AppliedGenerators](https://github.com/sapporo1101/AppliedGenerators) |  | USE (решение 2026-10-03): готовая сборка 26.1.2 на CurseForge (0.2.5+26.1.2). FE-генерация внутри ME — проверить баланс по принципу «FE-in-ME — транспорт, а не бесплатная энергия» |
 | Polymorphic Energistics | MERGE | 🧩 MERGE |  | [62832/PolymorphicEnergistics](https://github.com/62832/PolymorphicEnergistics) | [MehanikTMYT/PolymorphicEnergistics](https://github.com/MehanikTMYT/PolymorphicEnergistics) | → AE Compendium. Polymorph в AE2 Crafting/Pattern terminals; при переносе сохранить конкретную recipe identity в encoded pattern. LGPL-3.0 |
@@ -155,13 +156,14 @@
 |---|---|---|---|---|---|---|
 | BlockUI | REBASE | 🔁 REBASE |  | [ldtteam/BlockUI](https://github.com/ldtteam/BlockUI) · ветки: `port/26`, `version/26` | [MehanikTMYT/BlockUI](https://github.com/MehanikTMYT/BlockUI) | наш порт ветка work/26.1.2; sync→rebase→semantic compare→runtime |
 | Domum Ornamentum | REBASE | 🔁 REBASE |  | [ldtteam/Domum-Ornamentum](https://github.com/ldtteam/Domum-Ornamentum) · ветки: `port/26.1` | [MehanikTMYT/Domum-Ornamentum](https://github.com/MehanikTMYT/Domum-Ornamentum) | наш порт ветка work/26.1.2-native-emi-plugin; sync→rebase→semantic compare→runtime |
-| Structurize | REBASE | 🔁 REBASE |  | [ldtteam/Structurize](https://github.com/ldtteam/Structurize) | [MehanikTMYT/Structurize](https://github.com/MehanikTMYT/Structurize) | наш порт ветка version/26.1.2---port; sync→rebase→semantic compare→runtime |
+| Structurize | REBASE | 🔁 REBASE |  | [ldtteam/Structurize](https://github.com/ldtteam/Structurize) | [MehanikTMYT/Structurize](https://github.com/MehanikTMYT/Structurize) | наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; нужна компиляция |
 | Multi-Piston | REBASE | 🔁 REBASE |  | [ldtteam/Piston-Unlimited](https://github.com/ldtteam/Piston-Unlimited) | [MehanikTMYT/Piston-Unlimited](https://github.com/MehanikTMYT/Piston-Unlimited) | наш порт ветка port/26.1; sync→rebase→semantic compare→runtime |
-| MineColonies | REBASE | 🔁 REBASE |  | [ldtteam/minecolonies](https://github.com/ldtteam/minecolonies) | [MehanikTMYT/minecolonies](https://github.com/MehanikTMYT/minecolonies) | наш порт ветка port/26.1; sync→rebase→semantic compare→runtime |
-| Trade Post | REBASE | 🔁 REBASE |  | [armele/mctradepost-retro](https://github.com/armele/mctradepost-retro) | [MehanikTMYT/mctradepost-retro](https://github.com/MehanikTMYT/mctradepost-retro) | port/26.1.2 |
-| Warehouse Workshop | REBASE | 🔁 REBASE |  | [armele/warehouseWorkshop](https://github.com/armele/warehouseWorkshop) | [MehanikTMYT/warehouseWorkshop](https://github.com/MehanikTMYT/warehouseWorkshop) | завести ветку port/26.1.2 |
+| MineColonies | REBASE | 🧪 QA |  | [ldtteam/minecolonies](https://github.com/ldtteam/minecolonies) | [MehanikTMYT/minecolonies](https://github.com/MehanikTMYT/minecolonies) | наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA |
+| Trade Post | REBASE | 🔁 REBASE |  | [armele/mctradepost-retro](https://github.com/armele/mctradepost-retro) | [MehanikTMYT/mctradepost-retro](https://github.com/MehanikTMYT/mctradepost-retro) | port/26.1.2; 2026-10-08 пересобран 3-way merge HEAD..upstream (Stew plus, ритуал knowledge, поощрения, rare finds blacklist) — доводится компиляция |
+| Warehouse Workshop | REBASE | 🔁 REBASE |  | [armele/warehouseWorkshop](https://github.com/armele/warehouseWorkshop) | [MehanikTMYT/warehouseWorkshop](https://github.com/MehanikTMYT/warehouseWorkshop) | 2026-10-08 влита недостающая функция Research Supplies + breadcrumbs + research delivery tuning; компиляция впереди; завести ветку port/26.1.2 |
+| Greenhouse Gardener | REBASE | 🔁 REBASE |  | [armele/greenhousegardener](https://github.com/armele/greenhousegardener) |  | порт в colonial-addons/greenhousegardener; 2026-10-08 бэкпорт (горчица, блюда, maintenance window, c:foods/bread); компиляция впереди |
 | Volcanic Mason | PORT | 🛠️ PORT |  | [ferriarnus/VolcanicMason](https://github.com/ferriarnus/VolcanicMason) | [MehanikTMYT/VolcanicMason](https://github.com/MehanikTMYT/VolcanicMason) |  |
-| Pathfinding Edition | PORT | 🛠️ PORT |  | [ARxyt/ColonyPathingEdition](https://github.com/ARxyt/ColonyPathingEdition) | [MehanikTMYT/ColonyPathingEdition](https://github.com/MehanikTMYT/ColonyPathingEdition) | deep PORT после стабилизации core; ветка port/26.1.2. Не только pathfinding: предпочтение дорог, маршруты по сложному рельефу, AI еды, ресторан/кухня, болезни/больница, каменотёс, оптимизации строителя/лесоруба/профессий. Связать с Colonial AI & Performance и Modpack Performance Core |
+| Pathfinding Edition | PORT | 🛠️ PORT |  | [ARxyt/ColonyPathingEdition](https://github.com/ARxyt/ColonyPathingEdition) | [MehanikTMYT/ColonyPathingEdition](https://github.com/MehanikTMYT/ColonyPathingEdition) | deep PORT после стабилизации core; ветка port/26.1.2. Не только pathfinding: предпочтение дорог, маршруты по сложному рельефу, AI еды, ресторан/кухня, болезни/больница, каменотёс, оптимизации строителя/лесоруба/профессий. Связать с Colonial AI & Performance и Modpack Performance Core. 2026-10-08: бэкпорт upstream (pickup-накопление, вода в севообороте, healer); компиляция впереди |
 | JadeColonies | MERGE | 🧩 MERGE |  | [uecasm/jadecolonies](https://github.com/uecasm/jadecolonies) | [MehanikTMYT/jadecolonies](https://github.com/MehanikTMYT/jadecolonies) | → Colonial Integrations |
 | MineColonies Jade Crops | MERGE | 🧩 MERGE |  | [alexkond12/MineColonies-Jade-crops](https://github.com/alexkond12/MineColonies-Jade-crops) | [MehanikTMYT/MineColonies-Jade-crops](https://github.com/MehanikTMYT/MineColonies-Jade-crops) |  |
 | colony4cc | MERGE | 🧩 MERGE |  | [uecasm/colony4cc](https://github.com/uecasm/colony4cc) | [MehanikTMYT/colony4cc](https://github.com/MehanikTMYT/colony4cc) |  |
@@ -272,6 +274,7 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
+| ModUpdater | USE | 🧪 QA |  |  |  | собственный мод (forks/ModUpdater): один jar — выделенный сервер раздаёт набор модов по HTTP, клиент при запуске до загрузки модов приводит mods/ в полное соответствие (mirror); канал распространения сборки. Проверен dev-сервер+клиент 2026-10-08 |
 | CC: Tweaked | USE | 🟢 USE_READY | modrinth: 1.120.0 | [cc-tweaked/CC-Tweaked](https://github.com/cc-tweaked/CC-Tweaked) · ветки: `mc-26.1`, `mc-26.2`, `mc-26.3` |  |  |
 | Advanced Peripherals | OPTIONAL | 🛠️ PORT |  | [IntelligenceModding/AdvancedPeripherals](https://github.com/IntelligenceModding/AdvancedPeripherals) |  | candidate |
 | Easy Mob Spawn Control | OPTIONAL | 🟢 USE_READY | modrinth: 1.6.1 |  |  | audit для spawn-control layer |
