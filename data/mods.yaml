@@ -704,33 +704,33 @@
   id: applied-mekanistics
 - section: mekanism
   name: Mekanism Extras
-  plan: OPTIONAL
-  status: OPTIONAL
+  plan: USE
+  status: PORT
   source: lostmyself8/Mekanism-Extras
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: брать в сборку (решение 2026-10-09). MIT, upstream доведён до 1.21.1 (ветки до 1.21.1, 26.x нет) — порт на 26.1.2
   id: mekanism-extras
 - section: mekanism
   name: Evolved Mekanism
-  plan: OPTIONAL
-  status: OPTIONAL
+  plan: USE
+  status: PORT
   source: git-em.iglee.fr
   modrinth: evolved-mekanism
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: брать в сборку (решение 2026-10-09). MIT, последняя версия 1.21.1; исходники на self-hosted git-em.iglee.fr (не GitHub — политику по ИИ проверить вручную перед портом)
   id: evolved-mekanism
 - section: mekanism
   name: Evolved Mekanism Extras
-  plan: OPTIONAL
-  status: OPTIONAL
+  plan: USE
+  status: BLOCKED_SOURCE
   source: ''
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: из master-list 10-02 (Mekanism Extras / Evolved / Evolved Extras); исходники на git-em.iglee.fr, как у Evolved Mekanism
+  notes: брать в сборку (решение 2026-10-09); источник не найден — уточнить (вероятно, рядом с Evolved Mekanism на git-em.iglee.fr)
   id: evolved-mekanism-extras
 - section: mekanism
   name: 'Mekanism: More Machine'
@@ -1466,12 +1466,12 @@
 - section: combat
   name: Superb Warfare Block Expansion
   plan: OPTIONAL
-  status: BLOCKED_SOURCE
+  status: OPTIONAL
   source: ''
   modrinth: superb-warfare-block-expansion
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: 'лицензия CC0-1.0 (общественное достояние): можно свободно портировать, включать и распространять, даже из jar без исходников. Последняя сборка 1.21.1; аддон Superb Warfare (WAIT)'
   id: superb-warfare-block-expansion
 - section: combat
   name: Better Combat
@@ -1496,12 +1496,12 @@
 - section: combat
   name: Not Enough Creepers
   plan: OPTIONAL
-  status: BLOCKED_SOURCE
+  status: BLOCKED_LICENSE
   source: ''
   modrinth: ''
   curseforge: not-enough-creepers-mod
   fork: ''
-  notes: ''
+  notes: лицензия All Rights Reserved — порт/форк только с разрешения автора; использовать можно только официальную сборку, если появится 26.1.2
   id: not-enough-creepers
 - section: magic
   name: Occultism
@@ -1744,15 +1744,25 @@
   notes: ''
   id: yung-s-better-ocean-monuments
 - section: world
-  name: D&T Mineshaft / Ocean Monument Overhaul
+  name: Dungeons and Taverns Mineshaft Overhaul
   plan: USE
-  status: BLOCKED_SOURCE
+  status: USE_READY
   source: ''
-  modrinth: ''
+  modrinth: dungeons-and-taverns-mineshaft-overhaul
   curseforge: ''
   fork: ''
-  notes: 'из master-list 10-02: варианты Dungeons & Taverns (не YUNG''s); на Modrinth/CF по названию не найдены — уточнить точные названия'
-  id: dt-mineshaft-ocean-monument
+  notes: датапак/мод серии Dungeons and Taverns (NovaWostra), All Rights Reserved — используем официальную сборку; 26.1.2 для NeoForge есть
+  id: dungeons-and-taverns-mineshaft-overhaul
+- section: world
+  name: Dungeons and Taverns Ocean Monument Overhaul
+  plan: USE
+  status: USE_READY
+  source: ''
+  modrinth: dungeons-and-taverns-ocean-monument-overhaul
+  curseforge: ''
+  fork: ''
+  notes: датапак/мод серии Dungeons and Taverns (NovaWostra), All Rights Reserved — используем официальную сборку; 26.1.2 для NeoForge есть
+  id: dungeons-and-taverns-ocean-monument-overhaul
 - section: world
   name: Dungeons and Taverns
   plan: USE
@@ -1784,14 +1794,14 @@
   notes: ''
   id: lootr
 - section: world
-  name: Better Archaeology
+  name: Better Archeology
   plan: USE
-  status: BLOCKED_SOURCE
+  status: USE_READY
   source: ''
-  modrinth: ''
+  modrinth: better-archeology
   curseforge: ''
   fork: ''
-  notes: из master-list 10-02; по названию не найден — уточнить источник. Связан с Archaeology bridge и Stage Loot
+  notes: MIT; сборка 26.1.2 для NeoForge есть на Modrinth (better-archeology). Связан с Archaeology bridge и Stage Loot
   id: better-archaeology
 - section: world
   name: Archaeology bridge
@@ -1936,22 +1946,22 @@
 - section: tools
   name: AutoTrash Slot
   plan: USE
-  status: BLOCKED_SOURCE
+  status: BLOCKED_LICENSE
   source: ''
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: лицензия All Rights Reserved — порт/форк только с разрешения автора; использовать можно только официальную сборку, если появится 26.1.2
   id: autotrash-slot
 - section: tools
-  name: Olaf's Relatively Placed Blocks
+  name: Olafs Relatively Placed Blocks (Unofficial Neoforge Port)
   plan: OPTIONAL
-  status: BLOCKED_SOURCE
+  status: QA
   source: ''
   modrinth: ''
-  curseforge: olafs-relatively-placed-blocks
+  curseforge: ''
   fork: ''
-  notes: ''
+  notes: 'замена (2026-10-09): официальный мод (lukeolafp, Apache-2.0, Modrinth olafs-relatively-placed-blocks) для 26.1.2 выпущен только под Fabric — берём неофициальный порт на NeoForge (CurseForge); Apache-2.0 такие порты разрешает. Проверить наличие сборки 26.1.2'
   id: olaf-s-relatively-placed-blocks
 - section: tools
   name: spark

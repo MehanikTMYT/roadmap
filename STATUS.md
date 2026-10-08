@@ -1,28 +1,30 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-08. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-09. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
 | Статус | Кол-во |
 |---|---|
 | ✅ DONE | 1 |
-| 🟢 USE_READY | 70 |
+| 🟢 USE_READY | 73 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 19 |
+| 🧪 QA | 20 |
 | 🔁 REBASE | 11 |
-| 🛠️ PORT | 27 |
+| 🛠️ PORT | 29 |
 | 🧩 MERGE | 35 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 12 |
-| ➖ OPTIONAL | 12 |
+| ➖ OPTIONAL | 10 |
 | ⛔ SKIP | 4 |
-| 🔒 BLOCKED_LICENSE | 13 |
-| ❓ BLOCKED_SOURCE | 9 |
+| 🔒 BLOCKED_LICENSE | 15 |
+| ❓ BLOCKED_SOURCE | 4 |
 
 ## ⚠ Расхождения плана и фактов
 
-Нет.
+- **Dungeons and Taverns Mineshaft Overhaul** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
+- **Dungeons and Taverns Ocean Monument Overhaul** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
+- **Better Archeology** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
 
 ## 1. Базовое ядро
 
@@ -118,9 +120,9 @@
 |---|---|---|---|---|---|---|
 | Mekanism (+Generators/Tools/Additions) Version Locked | USE | 🧪 QA | curseforge: MekanismTools-Version-Locked-26.1.2-1.0.jar | [mekanism/Mekanism](https://github.com/mekanism/Mekanism) · ветки: `26.1`, `26.2`, `26.3` |  | CF-пересборки без исходников → forensic audit; эталон — официальные ветки 26.1 |
 | Applied Mekanistics | PORT | 🛠️ PORT |  | [AppliedEnergistics/Applied-Mekanistics](https://github.com/AppliedEnergistics/Applied-Mekanistics) | [MehanikTMYT/Applied-Mekanistics](https://github.com/MehanikTMYT/Applied-Mekanistics) | высокий приоритет |
-| Mekanism Extras | OPTIONAL | ➖ OPTIONAL |  | [lostmyself8/Mekanism-Extras](https://github.com/lostmyself8/Mekanism-Extras) |  |  |
-| Evolved Mekanism | OPTIONAL | ➖ OPTIONAL |  | git-em.iglee.fr |  |  |
-| Evolved Mekanism Extras | OPTIONAL | ➖ OPTIONAL |  |  |  | из master-list 10-02 (Mekanism Extras / Evolved / Evolved Extras); исходники на git-em.iglee.fr, как у Evolved Mekanism |
+| Mekanism Extras | USE | 🛠️ PORT |  | [lostmyself8/Mekanism-Extras](https://github.com/lostmyself8/Mekanism-Extras) |  | брать в сборку (решение 2026-10-09). MIT, upstream доведён до 1.21.1 (ветки до 1.21.1, 26.x нет) — порт на 26.1.2 |
+| Evolved Mekanism | USE | 🛠️ PORT |  | git-em.iglee.fr |  | брать в сборку (решение 2026-10-09). MIT, последняя версия 1.21.1; исходники на self-hosted git-em.iglee.fr (не GitHub — политику по ИИ проверить вручную перед портом) |
+| Evolved Mekanism Extras | USE | ❓ BLOCKED_SOURCE |  |  |  | брать в сборку (решение 2026-10-09); источник не найден — уточнить (вероятно, рядом с Evolved Mekanism на git-em.iglee.fr) |
 | Mekanism: More Machine | OPTIONAL | 🔁 REBASE |  | [lostmyself8/Mekanism-MoreMachine](https://github.com/lostmyself8/Mekanism-MoreMachine) · ветки: `26.1`, `gh/workflow-sync-26.1` |  | upstream ветка 26.1 |
 | TFMG ↔ Mekanism | MERGE | 🔒 BLOCKED_LICENSE |  |  |  | → Create Compendium; зависит от кода TFMG, на который распространяется запрет ИИ (см. TFMG) — интеграцию писать только вручную человеком или по публичному API без использования кода TFMG агентами |
 
@@ -224,10 +226,10 @@
 | TaCZ Raycast | REF | 📚 REF |  |  |  | ARR, audit |
 | Superb Warfare | PORT | ⏳ WAIT |  | [Mercurows/SuperbWarfare](https://github.com/Mercurows/SuperbWarfare) |  |  |
 | Superb Extras | REF | 📚 REF |  | [thefakedevs/superb_extras](https://github.com/thefakedevs/superb_extras) |  |  |
-| Superb Warfare Block Expansion | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
+| Superb Warfare Block Expansion | OPTIONAL | ➖ OPTIONAL |  |  |  | лицензия CC0-1.0 (общественное достояние): можно свободно портировать, включать и распространять, даже из jar без исходников. Последняя сборка 1.21.1; аддон Superb Warfare (WAIT) |
 | Better Combat | USE | 🟢 USE_READY | modrinth: 3.2.2+26.1.2-neoforge | [ZsoltMolnarrr/BetterCombat](https://github.com/ZsoltMolnarrr/BetterCombat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | The Hordes | USE | 🛠️ PORT |  | [SmileycorpMC/The-Hordes](https://github.com/SmileycorpMC/The-Hordes) |  | 26.1.2 нет → PORT после spawn-control решения |
-| Not Enough Creepers | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
+| Not Enough Creepers | OPTIONAL | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved — порт/форк только с разрешения автора; использовать можно только официальную сборку, если появится 26.1.2 |
 
 ## 17. Magic
 
@@ -262,11 +264,12 @@
 | YUNG's Better Dungeons | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-6.1.1 | [YUNG-GANG/YUNGs-Better-Dungeons](https://github.com/YUNG-GANG/YUNGs-Better-Dungeons) · ветки: `26.1.2` |  |  |
 | YUNG's Better Strongholds | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-6.1.1 | [YUNG-GANG/YUNGs-Better-Strongholds](https://github.com/YUNG-GANG/YUNGs-Better-Strongholds) · ветки: `26.1.2` |  |  |
 | YUNG's Better Ocean Monuments | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-5.1.1 | [YUNG-GANG/YUNGs-Better-Ocean-Monuments](https://github.com/YUNG-GANG/YUNGs-Better-Ocean-Monuments) · ветки: `26.1.2` |  |  |
-| D&T Mineshaft / Ocean Monument Overhaul | USE | ❓ BLOCKED_SOURCE |  |  |  | из master-list 10-02: варианты Dungeons & Taverns (не YUNG's); на Modrinth/CF по названию не найдены — уточнить точные названия |
+| Dungeons and Taverns Mineshaft Overhaul | USE | 🟢 USE_READY |  |  |  | датапак/мод серии Dungeons and Taverns (NovaWostra), All Rights Reserved — используем официальную сборку; 26.1.2 для NeoForge есть |
+| Dungeons and Taverns Ocean Monument Overhaul | USE | 🟢 USE_READY |  |  |  | датапак/мод серии Dungeons and Taverns (NovaWostra), All Rights Reserved — используем официальную сборку; 26.1.2 для NeoForge есть |
 | Dungeons and Taverns | USE | 🟢 USE_READY | modrinth: 5.2.0+mod |  |  |  |
 | Sparse Structures | USE | 🟢 USE_READY | modrinth: 3.1.2 | [MaxenceDC/sparsestructures](https://github.com/MaxenceDC/sparsestructures) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Lootr | USE | 🟢 USE_READY | modrinth: 1.23.38.123 | [noobanidus/lootr](https://github.com/noobanidus/lootr) · ветки: `mdg-26.1`, `mdg-26.1.2`, `mdg-26.2` |  |  |
-| Better Archaeology | USE | ❓ BLOCKED_SOURCE |  |  |  | из master-list 10-02; по названию не найден — уточнить источник. Связан с Archaeology bridge и Stage Loot |
+| Better Archeology | USE | 🟢 USE_READY |  |  |  | MIT; сборка 26.1.2 для NeoForge есть на Modrinth (better-archeology). Связан с Archaeology bridge и Stage Loot |
 | Archaeology bridge | MERGE | ❓ BLOCKED_SOURCE |  |  |  | из master-list 10-02: связка археологии с Lost knowledge / World archive и Stage Loot; источник не найден — вероятно, собственный модуль |
 | GachaAddiction | USE | 🛠️ PORT |  | [Wang-Xiao-Jing/GachaAddiction](https://github.com/Wang-Xiao-Jing/GachaAddiction) | [MehanikTMYT/GachaAddiction](https://github.com/MehanikTMYT/GachaAddiction) | нет neoforge 26.1.2; ключевой для Stage Loot |
 | JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.10+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
@@ -286,8 +289,8 @@
 | Easy Mob Spawn Control | OPTIONAL | 🟢 USE_READY | modrinth: 1.6.1-3 |  |  | audit для spawn-control layer |
 | Simple Voice Chat | OPTIONAL | 🟢 USE_READY | modrinth: neoforge-2.6.24+26.1.2 | [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Flashback | OPTIONAL | ⛔ SKIP |  | [Moulberry/Flashback](https://github.com/Moulberry/Flashback) · ветки: `26.1`, `26.2` |  | Fabric-only |
-| AutoTrash Slot | USE | ❓ BLOCKED_SOURCE |  |  |  |  |
-| Olaf's Relatively Placed Blocks | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
+| AutoTrash Slot | USE | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved — порт/форк только с разрешения автора; использовать можно только официальную сборку, если появится 26.1.2 |
+| Olafs Relatively Placed Blocks (Unofficial Neoforge Port) | OPTIONAL | 🧪 QA |  |  |  | замена (2026-10-09): официальный мод (lukeolafp, Apache-2.0, Modrinth olafs-relatively-placed-blocks) для 26.1.2 выпущен только под Fabric — берём неофициальный порт на NeoForge (CurseForge); Apache-2.0 такие порты разрешает. Проверить наличие сборки 26.1.2 |
 | spark | USE | 🟢 USE_READY | modrinth: 1.10.187-neoforge | [lucko/spark](https://github.com/lucko/spark) |  |  |
 | Lithium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.24.7-neoforge | [caffeinemc/lithium-fabric](https://github.com/caffeinemc/lithium-fabric) · ветки: `26.1.x`, `26.2` |  |  · профиль: `stable` |
 | Sodium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.9.2-neoforge | [CaffeineMC/sodium](https://github.com/CaffeineMC/sodium) · ветки: `26.1.2/stable`, `26.2/stable` |  | upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream · профиль: `stable` |
