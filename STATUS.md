@@ -11,14 +11,14 @@
 | 🟢 USE_OURS | 2 |
 | 🧪 QA | 19 |
 | 🔁 REBASE | 11 |
-| 🛠️ PORT | 29 |
+| 🛠️ PORT | 30 |
 | 🧩 MERGE | 36 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 12 |
 | ➖ OPTIONAL | 10 |
 | ⛔ SKIP | 7 |
 | 🔒 BLOCKED_LICENSE | 14 |
-| ❓ BLOCKED_SOURCE | 2 |
+| ❓ BLOCKED_SOURCE | 1 |
 
 ## ⚠ Расхождения плана и фактов
 
@@ -122,7 +122,7 @@
 | Applied Mekanistics | PORT | 🛠️ PORT |  | [AppliedEnergistics/Applied-Mekanistics](https://github.com/AppliedEnergistics/Applied-Mekanistics) | [MehanikTMYT/Applied-Mekanistics](https://github.com/MehanikTMYT/Applied-Mekanistics) | высокий приоритет |
 | Mekanism Extras | USE | 🛠️ PORT |  | [lostmyself8/Mekanism-Extras](https://github.com/lostmyself8/Mekanism-Extras) |  | брать в сборку (решение 2026-10-09). MIT, upstream доведён до 1.21.1 (ветки до 1.21.1, 26.x нет) — порт на 26.1.2 |
 | Evolved Mekanism | USE | 🛠️ PORT |  | git-em.iglee.fr |  | брать в сборку (решение 2026-10-09). MIT, последняя версия 1.21.1; исходники на self-hosted git-em.iglee.fr (не GitHub — политику по ИИ проверить вручную перед портом) |
-| Evolved Mekanism Extras | USE | ❓ BLOCKED_SOURCE |  |  |  | брать в сборку (решение 2026-10-09); источник не найден — уточнить (вероятно, рядом с Evolved Mekanism на git-em.iglee.fr) |
+| Evolved Mekanism Extras | USE | 🛠️ PORT |  | [masyumero/EvolvedMekanismExtras](https://github.com/masyumero/EvolvedMekanismExtras) |  | брать в сборку (решение 2026-10-09). Источник masyumero/EvolvedMekanismExtras, ветка neoforge1.21.1 (последняя — NeoForge 1.21.1, v1.2.2, modid emextras); лицензия MIT заявлена в метаданных мода (mod_license), отдельного LICENSE-файла в репозитории нет. CurseForge разрешает раздачу; ИИ-запретов нет. Порт на 26.1.2 после Evolved Mekanism (зависимость) |
 | Mekanism: More Machine | OPTIONAL | 🔁 REBASE |  | [lostmyself8/Mekanism-MoreMachine](https://github.com/lostmyself8/Mekanism-MoreMachine) · ветки: `26.1`, `gh/workflow-sync-26.1` |  | upstream ветка 26.1 |
 | TFMG ↔ Mekanism | MERGE | 🔒 BLOCKED_LICENSE |  |  |  | → Create Compendium; зависит от кода TFMG, на который распространяется запрет ИИ (см. TFMG) — интеграцию писать только вручную человеком или по публичному API без использования кода TFMG агентами |
 

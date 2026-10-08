@@ -725,12 +725,12 @@
 - section: mekanism
   name: Evolved Mekanism Extras
   plan: USE
-  status: BLOCKED_SOURCE
-  source: ''
+  status: PORT
+  source: masyumero/EvolvedMekanismExtras
   modrinth: ''
-  curseforge: ''
+  curseforge: evolved-mekanism-extras
   fork: ''
-  notes: брать в сборку (решение 2026-10-09); источник не найден — уточнить (вероятно, рядом с Evolved Mekanism на git-em.iglee.fr)
+  notes: брать в сборку (решение 2026-10-09). Источник masyumero/EvolvedMekanismExtras, ветка neoforge1.21.1 (последняя — NeoForge 1.21.1, v1.2.2, modid emextras); лицензия MIT заявлена в метаданных мода (mod_license), отдельного LICENSE-файла в репозитории нет. CurseForge разрешает раздачу; ИИ-запретов нет. Порт на 26.1.2 после Evolved Mekanism (зависимость)
   id: evolved-mekanism-extras
 - section: mekanism
   name: 'Mekanism: More Machine'
