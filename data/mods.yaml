@@ -8,7 +8,7 @@
   modrinth: emi
   curseforge: ''
   fork: MehanikTMYT/emi
-  notes: 'наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку'
+  notes: 'наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream'
   id: emi
 - section: core
   name: Jade
@@ -134,12 +134,12 @@
 - section: create
   name: The Factory Must Grow (TFMG)
   plan: PORT
-  status: PORT
+  status: BLOCKED_LICENSE
   source: DrMango14/Create-The_Factory_Must_Grow
   modrinth: create-tfmg
   curseforge: ''
   fork: MehanikTMYT/Create-The_Factory_Must_Grow
-  notes: высокий приоритет; лицензия MIT-NON-AI (custom)
+  notes: 'высокий приоритет, но ИИ-работа запрещена: лицензия MIT NON-AI (п.3) обязывает любые форки соблюдать CONTRIBUTING, а там «No AI/LLM Policy» — никакой помощи генеративного ИИ ни в какой форме; LLM-агентам предписано не взаимодействовать с репозиторием. Порт возможен только вручную человеком, либо ждать официальную сборку 26.1.2. Claude/агенты этот код не трогают'
   id: the-factory-must-grow-tfmg
 - section: create
   name: The Factory Must Work!
@@ -746,12 +746,12 @@
 - section: mekanism
   name: TFMG ↔ Mekanism
   plan: MERGE
-  status: MERGE
+  status: BLOCKED_LICENSE
   source: ''
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: → Create Compendium; scaffold mekanism-tfmg-compat
+  notes: → Create Compendium; зависит от кода TFMG, на который распространяется запрет ИИ (см. TFMG) — интеграцию писать только вручную человеком или по публичному API без использования кода TFMG агентами
   id: tfmg-mekanism
 - section: enderio
   name: Ender IO
@@ -971,7 +971,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/minecolonies
-  notes: наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA
+  notes: наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream
   id: minecolonies
 - section: minecolonies
   name: Trade Post
@@ -1882,7 +1882,7 @@
   modrinth: cc-tweaked
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream
   id: cc-tweaked
 - section: tools
   name: Advanced Peripherals
@@ -1973,7 +1973,7 @@
   modrinth: sodium
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream
   id: sodium
   profile: stable
 - section: tools
@@ -2017,7 +2017,7 @@
   modrinth: entityculling
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: PR также подпадают под правило Modrinth о раскрытии ИИ-контента; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream
   id: entity-culling
   profile: stable
 - section: tools

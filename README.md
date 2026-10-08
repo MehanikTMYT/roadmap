@@ -14,6 +14,7 @@
 | [`docs/architecture.md`](docs/architecture.md) | собственные системы: Compendium-моды, Hybrid Kinetics, Progression Core/Analyzer, Unification, Colonial-* | вручную |
 | [`docs/progression.md`](docs/progression.md) | целевая progression и иерархия tiers | вручную |
 | [`docs/localization.md`](docs/localization.md) | русская локализация: инструменты и покрытие по форкам | `scripts/lang_audit.py` |
+| [`docs/ai-policy.md`](docs/ai-policy.md) | политики upstream по ИИ: где ИИ-работа запрещена (TFMG), где нельзя отправлять ИИ-код в PR | вручную, при добавлении модов |
 | [`docs/performance.md`](docs/performance.md) | профили stable/experimental, собственный Performance Suite, regression-метрики | вручную |
 | [`docs/history/`](docs/history) | зафиксированные снимки master-list | только добавлять |
 | [**Граф плана**](https://graph.mehhost.ru/overview/plan/graph.html) | шаги работ, статусы и зависимости (Graphify, узлы `plan::*`); исходник — `graphs/plan/plan.dot` в Graphify workspace | вручную + `scripts/plan-graph.py` |

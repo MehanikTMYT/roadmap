@@ -13,7 +13,7 @@
 Create Compendium
 ├── Hybrid Kinetics
 ├── Power Loader-like chunkloading      ← MERGE Create: Power Loader
-├── TFMG ↔ Mekanism compatibility       ← MERGE
+├── TFMG ↔ Mekanism compatibility       ← MERGE (⚠ запрет ИИ-работы с TFMG, см. docs/ai-policy.md)
 ├── generic energy adapters
 ├── AE2 bridge
 ├── CC:Tweaked bridge
@@ -368,5 +368,12 @@ Computers.
 | **Hidden investigations** (`HIDDEN_INVESTIGATIONS_DESIGN_2026-09-04.md`) | необязательные расследования вне критического пути; канон — авторский и одинаковый во всех мирах, получение улик может быть частично случайным (поправка Round 32.1) | проект |
 | **Magic stack** (`MAGIC_STACK_ARCHITECTURE_2026-09-04.md`) | пять магических модов как одна система с пятью гранями: слои Foundation → Practice (Theurgy, NeoVitae) → Expression (аддоны Ars) → Bridges (Ars Technica — шов magic ↔ industrial power) | проект; ждёт Ars Nouveau на 26.1 (WATCH) |
 | **Industrial Fluid Unification** (`INDUSTRIAL_FLUID_UNIFICATION_2026-09-04.md`) | три слоя: common tags (нефть, дизель, бензин, керосин, LPG, нафта, смазки, этанол, пар…) → каноническая Fluid ID на выходе → lossless-нормализация дубликатов; жёсткая граница с Mekanism | матрица не заполнена: нужны реальные ID из TFMG/MI/Mekanism/Ender IO (MI уже портирован — можно начать) |
-| **TFMG как владелец нефтехимии** (`TFMG_PETROLEUM_UNIFICATION.md`) | гипотеза: TFMG — канонический поставщик нефтехимии; Diesel Generators — потребитель, а не вторая нефтяная экономика | не проверено; после порта TFMG |
+| **TFMG как владелец нефтехимии** (`TFMG_PETROLEUM_UNIFICATION.md`) | гипотеза: TFMG — канонический поставщик нефтехимии; Diesel Generators — потребитель, а не вторая нефтяная экономика | ⚠ **ИИ-работа с кодом TFMG запрещена** лицензией/CONTRIBUTING (см. `docs/ai-policy.md`): проверять гипотезу и писать интеграцию может только человек, либо по официальной сборке 26.1.2. Запасной вариант владельца нефтехимии — MI (своя нефтепереработка, порт уже есть) |
 | Energy Conversion / Material Unification | уже описаны выше (Modpack Unification Core, Hybrid Kinetics): величины FE/SU/тепло/топливо не смешиваются, конверсия через КПД | матрица материалов не заполнена (процедура заполнения в `INDUSTRIAL_MATERIAL_UNIFICATION_2026-09-04.md`) |
+
+## Риск: TFMG в прогрессии
+
+TFMG заложен в ярус «Create / TFMG» (`docs/progression.md`), в Hybrid Kinetics (адаптер) и в унификацию нефтехимии.
+С 2026-10-08 известно, что ИИ-порт TFMG запрещён (`docs/ai-policy.md`). Пока нет официальной сборки 26.1.2 или
+ручного порта, эти части плана считаются заблокированными. Решение — за пользователем: ждать TFMG, портировать
+вручную или отдать роль нефтехимии MI.

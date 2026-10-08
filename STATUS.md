@@ -11,13 +11,13 @@
 | 🟢 USE_OURS | 2 |
 | 🧪 QA | 19 |
 | 🔁 REBASE | 11 |
-| 🛠️ PORT | 26 |
-| 🧩 MERGE | 35 |
+| 🛠️ PORT | 25 |
+| 🧩 MERGE | 34 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 12 |
 | ➖ OPTIONAL | 12 |
 | ⛔ SKIP | 4 |
-| 🔒 BLOCKED_LICENSE | 9 |
+| 🔒 BLOCKED_LICENSE | 11 |
 | ❓ BLOCKED_SOURCE | 13 |
 
 ## ⚠ Расхождения плана и фактов
@@ -28,7 +28,7 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку |
+| EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream |
 | Jade | USE | 🟢 USE_READY | modrinth: 26.1.11+neoforge | [Snownee/Jade](https://github.com/Snownee/Jade) · ветки: `26w14a`, `26.1-neoforge`, `26.2-neoforge` |  |  |
 | KubeJS | USE | 🟢 USE_READY | modrinth: 26.1.2-8.0.6+neoforge | [KubeJS-Mods/KubeJS](https://github.com/KubeJS-Mods/KubeJS) |  |  |
 | FTB Quests | USE | 🟢 USE_READY | curseforge: FTB Quests Neoforge 26.1.2.9 | [FTBTeam/FTB-Quests](https://github.com/FTBTeam/FTB-Quests) |  |  |
@@ -46,7 +46,7 @@
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
 | Create | PORT | 🧪 QA |  | [Creators-of-Create/Create](https://github.com/Creators-of-Create/Create) | [MehanikTMYT/Create-26.1.2](https://github.com/MehanikTMYT/Create-26.1.2) | финальный client QA; 2026-10-08: выделенный сервер исправлен, все @OnlyIn удалены, FTB Chunks map удалён, бэкпорт mc1.21.1/dev (compile ✓), опубликован в mavenLocal |
-| The Factory Must Grow (TFMG) | PORT | 🛠️ PORT |  | [DrMango14/Create-The_Factory_Must_Grow](https://github.com/DrMango14/Create-The_Factory_Must_Grow) | [MehanikTMYT/Create-The_Factory_Must_Grow](https://github.com/MehanikTMYT/Create-The_Factory_Must_Grow) | высокий приоритет; лицензия MIT-NON-AI (custom) |
+| The Factory Must Grow (TFMG) | PORT | 🔒 BLOCKED_LICENSE |  | [DrMango14/Create-The_Factory_Must_Grow](https://github.com/DrMango14/Create-The_Factory_Must_Grow) | [MehanikTMYT/Create-The_Factory_Must_Grow](https://github.com/MehanikTMYT/Create-The_Factory_Must_Grow) | высокий приоритет, но ИИ-работа запрещена: лицензия MIT NON-AI (п.3) обязывает любые форки соблюдать CONTRIBUTING, а там «No AI/LLM Policy» — никакой помощи генеративного ИИ ни в какой форме; LLM-агентам предписано не взаимодействовать с репозиторием. Порт возможен только вручную человеком, либо ждать официальную сборку 26.1.2. Claude/агенты этот код не трогают |
 | The Factory Must Work! | REF | 📚 REF |  | [FluffyCommando/The-Factory-Must-Work](https://github.com/FluffyCommando/The-Factory-Must-Work) |  | audit fixes → наш TFMG |
 | Steam 'n' Rails | PORT | 🛠️ PORT |  | [Layers-of-Railways/Railway](https://github.com/Layers-of-Railways/Railway) | [MehanikTMYT/Railway](https://github.com/MehanikTMYT/Railway) |  |
 | Hypertubes | PORT | 🛠️ PORT |  | [PedroRok/CreateHypertubes](https://github.com/PedroRok/CreateHypertubes) | [MehanikTMYT/CreateHypertubes](https://github.com/MehanikTMYT/CreateHypertubes) |  |
@@ -122,7 +122,7 @@
 | Evolved Mekanism | OPTIONAL | ➖ OPTIONAL |  | git-em.iglee.fr |  |  |
 | Evolved Mekanism Extras | OPTIONAL | ➖ OPTIONAL |  |  |  | из master-list 10-02 (Mekanism Extras / Evolved / Evolved Extras); исходники на git-em.iglee.fr, как у Evolved Mekanism |
 | Mekanism: More Machine | OPTIONAL | 🔁 REBASE |  | [lostmyself8/Mekanism-MoreMachine](https://github.com/lostmyself8/Mekanism-MoreMachine) · ветки: `26.1`, `gh/workflow-sync-26.1` |  | upstream ветка 26.1 |
-| TFMG ↔ Mekanism | MERGE | 🧩 MERGE |  |  |  | → Create Compendium; scaffold mekanism-tfmg-compat |
+| TFMG ↔ Mekanism | MERGE | 🔒 BLOCKED_LICENSE |  |  |  | → Create Compendium; зависит от кода TFMG, на который распространяется запрет ИИ (см. TFMG) — интеграцию писать только вручную человеком или по публичному API без использования кода TFMG агентами |
 
 ## 6. Ender IO
 
@@ -159,7 +159,7 @@
 | Domum Ornamentum | REBASE | 🔁 REBASE |  | [ldtteam/Domum-Ornamentum](https://github.com/ldtteam/Domum-Ornamentum) · ветки: `port/26.1` | [MehanikTMYT/Domum-Ornamentum](https://github.com/MehanikTMYT/Domum-Ornamentum) | наш порт ветка work/26.1.2-native-emi-plugin; sync→rebase→semantic compare→runtime |
 | Structurize | REBASE | 🔁 REBASE |  | [ldtteam/Structurize](https://github.com/ldtteam/Structurize) | [MehanikTMYT/Structurize](https://github.com/MehanikTMYT/Structurize) | наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; нужна компиляция |
 | Multi-Piston | REBASE | 🔁 REBASE |  | [ldtteam/Piston-Unlimited](https://github.com/ldtteam/Piston-Unlimited) | [MehanikTMYT/Piston-Unlimited](https://github.com/MehanikTMYT/Piston-Unlimited) | наш порт ветка port/26.1; sync→rebase→semantic compare→runtime |
-| MineColonies | REBASE | 🧪 QA |  | [ldtteam/minecolonies](https://github.com/ldtteam/minecolonies) | [MehanikTMYT/minecolonies](https://github.com/MehanikTMYT/minecolonies) | наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA |
+| MineColonies | REBASE | 🧪 QA |  | [ldtteam/minecolonies](https://github.com/ldtteam/minecolonies) | [MehanikTMYT/minecolonies](https://github.com/MehanikTMYT/minecolonies) | наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream |
 | Trade Post | REBASE | 🔁 REBASE |  | [armele/mctradepost-retro](https://github.com/armele/mctradepost-retro) | [MehanikTMYT/mctradepost-retro](https://github.com/MehanikTMYT/mctradepost-retro) | port/26.1.2; 2026-10-08 пересобран 3-way merge HEAD..upstream (Stew plus, ритуал knowledge, поощрения, rare finds blacklist) — доводится компиляция |
 | Warehouse Workshop | REBASE | 🔁 REBASE |  | [armele/warehouseWorkshop](https://github.com/armele/warehouseWorkshop) | [MehanikTMYT/warehouseWorkshop](https://github.com/MehanikTMYT/warehouseWorkshop) | 2026-10-08 влита недостающая функция Research Supplies + breadcrumbs + research delivery tuning; компиляция впереди; завести ветку port/26.1.2 |
 | Greenhouse Gardener | REBASE | 🔁 REBASE |  | [armele/greenhousegardener](https://github.com/armele/greenhousegardener) |  | порт в colonial-addons/greenhousegardener; 2026-10-08 бэкпорт (горчица, блюда, maintenance window, c:foods/bread); компиляция впереди |
@@ -280,7 +280,7 @@
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
 | ModUpdater | USE | 🧪 QA |  |  |  | собственный мод (forks/ModUpdater): один jar — выделенный сервер раздаёт набор модов по HTTP, клиент при запуске до загрузки модов приводит mods/ в полное соответствие (mirror); канал распространения сборки. Проверен dev-сервер+клиент 2026-10-08 |
-| CC: Tweaked | USE | 🟢 USE_READY | modrinth: 1.120.0 | [cc-tweaked/CC-Tweaked](https://github.com/cc-tweaked/CC-Tweaked) · ветки: `mc-26.1`, `mc-26.2`, `mc-26.3` |  |  |
+| CC: Tweaked | USE | 🟢 USE_READY | modrinth: 1.120.0 | [cc-tweaked/CC-Tweaked](https://github.com/cc-tweaked/CC-Tweaked) · ветки: `mc-26.1`, `mc-26.2`, `mc-26.3` |  | upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream |
 | Advanced Peripherals | OPTIONAL | 🛠️ PORT |  | [IntelligenceModding/AdvancedPeripherals](https://github.com/IntelligenceModding/AdvancedPeripherals) |  | candidate |
 | Easy Mob Spawn Control | OPTIONAL | 🟢 USE_READY | modrinth: 1.6.1-3 |  |  | audit для spawn-control layer |
 | Simple Voice Chat | OPTIONAL | 🟢 USE_READY | modrinth: neoforge-2.6.24+26.1.2 | [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
@@ -289,11 +289,11 @@
 | Olaf's Relatively Placed Blocks | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  |  |
 | spark | USE | 🟢 USE_READY | modrinth: 1.10.187-neoforge | [lucko/spark](https://github.com/lucko/spark) |  |  |
 | Lithium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.24.7-neoforge | [caffeinemc/lithium-fabric](https://github.com/caffeinemc/lithium-fabric) · ветки: `26.1.x`, `26.2` |  |  · профиль: `stable` |
-| Sodium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.9.2-neoforge | [CaffeineMC/sodium](https://github.com/CaffeineMC/sodium) · ветки: `26.1.2/stable`, `26.2/stable` |  |  · профиль: `stable` |
+| Sodium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.9.2-neoforge | [CaffeineMC/sodium](https://github.com/CaffeineMC/sodium) · ветки: `26.1.2/stable`, `26.2/stable` |  | upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream · профиль: `stable` |
 | FerriteCore | USE | 🟢 USE_READY | modrinth: 9.0.0-neoforge | [malte0811/FerriteCore](https://github.com/malte0811/FerriteCore) · ветки: `26.1` |  |  · профиль: `stable` |
 | ModernFix | USE | 🟢 USE_READY | modrinth: 5.27.22+mc26.1.2 | [embeddedt/ModernFix](https://github.com/embeddedt/ModernFix) · ветки: `26.1` |  |  · профиль: `stable` |
 | ImmediatelyFast | USE | 🟢 USE_READY | modrinth: 1.15.3+26.1-neoforge | [RaphiMC/ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast) · ветки: `26.1`, `26.2`, `26.3` |  |  · профиль: `stable` |
-| Entity Culling | USE | 🟢 USE_READY | modrinth: 1.11.3 | [tr7zw/EntityCulling](https://github.com/tr7zw/EntityCulling) |  |  · профиль: `stable` |
+| Entity Culling | USE | 🟢 USE_READY | modrinth: 1.11.3 | [tr7zw/EntityCulling](https://github.com/tr7zw/EntityCulling) |  | PR также подпадают под правило Modrinth о раскрытии ИИ-контента; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream · профиль: `stable` |
 | More Culling | USE | 🟢 USE_READY | modrinth: 1.7.3 | [fxmorin/moreculling](https://github.com/fxmorin/moreculling) · ветки: `26.1` |  |  · профиль: `stable` |
 | I'm Fast | USE | 🟢 USE_READY | modrinth: 1.0.3 | [Gabriel-Hiss/Im-Fast](https://github.com/Gabriel-Hiss/Im-Fast) · ветки: `26.1/Neoforge`, `26.1.1/Neoforge`, `26.1.2/Neoforge` |  |  |
 | Iris | USE | 🟢 USE_READY | modrinth: 1.11.4+26.1-neoforge | [IrisShaders/Iris](https://github.com/IrisShaders/Iris) · ветки: `26.1`, `26.2`, `26.3` |  |  |
