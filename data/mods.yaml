@@ -1076,12 +1076,12 @@
 - section: minecolonies
   name: MineColonies Gun Tweaks
   plan: OPTIONAL
-  status: BLOCKED_SOURCE
+  status: WAIT
   source: ''
   modrinth: ''
   curseforge: minecolonies-gun-tweaks
   fork: ''
-  notes: новый (2026-10-08). Лицензия MIT; публичный репозиторий не найден (только CurseForge). НЕ совместим с MineColonies Tweaks — в сборке либо один, либо другой; автор на CurseForge — TiyunSol, ссылки на исходники нет
+  notes: 'лицензия MIT, автор TiyunSol (CurseForge, allowModDistribution=false). Автор подтвердил (Discord, 2026-10-09): публичного репозитория нет; порт на 26.1.2 планирует сам — когда мод стабилизируется, выйдет более качественный порт TaCZ и официальная MineColonies 26.1.2. Ждём его сборку. Несовместим с MineColonies Tweaks (подтверждено автором 2026-08-22) — в сборке либо один, либо другой; раздавать через ModUpdater нельзя'
   id: minecolonies-gun-tweaks
 - section: minecolonies
   name: Civillis

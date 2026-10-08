@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-08. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-09. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -14,11 +14,11 @@
 | 🛠️ PORT | 30 |
 | 🧩 MERGE | 35 |
 | 📚 REF | 14 |
-| ⏳ WAIT | 12 |
+| ⏳ WAIT | 13 |
 | ➖ OPTIONAL | 10 |
 | ⛔ SKIP | 4 |
 | 🔒 BLOCKED_LICENSE | 15 |
-| ❓ BLOCKED_SOURCE | 4 |
+| ❓ BLOCKED_SOURCE | 3 |
 
 ## ⚠ Расхождения плана и фактов
 
@@ -172,7 +172,7 @@
 | colony4cc | MERGE | 🧩 MERGE |  | [uecasm/colony4cc](https://github.com/uecasm/colony4cc) | [MehanikTMYT/colony4cc](https://github.com/MehanikTMYT/colony4cc) |  |
 | MineColonies Compatibility | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Compatibility](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility) | [MehanikTMYT/MineColonies_Compatibility](https://github.com/MehanikTMYT/MineColonies_Compatibility) | selective |
 | MineColonies Tweaks | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Tweaks](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks) |  | selective; лицензия GPL-3.0, ветка 1.21.1 есть. Вливание кода в наш модуль делает этот модуль GPL-3.0 (copyleft) — держать отдельным GPL-модулем ColonialSuite или переписывать нужное. Несовместим с MineColonies Gun Tweaks |
-| MineColonies Gun Tweaks | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  | новый (2026-10-08). Лицензия MIT; публичный репозиторий не найден (только CurseForge). НЕ совместим с MineColonies Tweaks — в сборке либо один, либо другой; автор на CurseForge — TiyunSol, ссылки на исходники нет |
+| MineColonies Gun Tweaks | OPTIONAL | ⏳ WAIT |  |  |  | лицензия MIT, автор TiyunSol (CurseForge, allowModDistribution=false). Автор подтвердил (Discord, 2026-10-09): публичного репозитория нет; порт на 26.1.2 планирует сам — когда мод стабилизируется, выйдет более качественный порт TaCZ и официальная MineColonies 26.1.2. Ждём его сборку. Несовместим с MineColonies Tweaks (подтверждено автором 2026-08-22) — в сборке либо один, либо другой; раздавать через ModUpdater нельзя |
 | Civillis | USE | 🟢 USE_READY | modrinth: 1.4.0-release | [MaoxnZ/Civillis](https://github.com/MaoxnZ/Civillis) |  |  |
 | War N Taxes | PORT | 🔒 BLOCKED_LICENSE |  | [mchivelli/War-N-Taxes-Mod-Minecolonies-Addon](https://github.com/mchivelli/War-N-Taxes-Mod-Minecolonies-Addon) |  | license/permission path |
 | War 'n Nobility | OPTIONAL | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved, исходников нет — только с разрешения автора |
