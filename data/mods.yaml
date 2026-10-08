@@ -724,6 +724,16 @@
   notes: ''
   id: evolved-mekanism
 - section: mekanism
+  name: Evolved Mekanism Extras
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: из master-list 10-02 (Mekanism Extras / Evolved / Evolved Extras); исходники на git-em.iglee.fr, как у Evolved Mekanism
+  id: evolved-mekanism-extras
+- section: mekanism
   name: 'Mekanism: More Machine'
   plan: OPTIONAL
   status: REBASE
@@ -1725,6 +1735,16 @@
   notes: ''
   id: yung-s-better-ocean-monuments
 - section: world
+  name: D&T Mineshaft / Ocean Monument Overhaul
+  plan: USE
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: 'из master-list 10-02: варианты Dungeons & Taverns (не YUNG''s); на Modrinth/CF по названию не найдены — уточнить точные названия'
+  id: dt-mineshaft-ocean-monument
+- section: world
   name: Dungeons and Taverns
   plan: USE
   status: USE_READY
@@ -1755,6 +1775,26 @@
   notes: ''
   id: lootr
 - section: world
+  name: Better Archaeology
+  plan: USE
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: из master-list 10-02; по названию не найден — уточнить источник. Связан с Archaeology bridge и Stage Loot
+  id: better-archaeology
+- section: world
+  name: Archaeology bridge
+  plan: MERGE
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: 'из master-list 10-02: связка археологии с Lost knowledge / World archive и Stage Loot; источник не найден — вероятно, собственный модуль'
+  id: archaeology-bridge
+- section: world
   name: GachaAddiction
   plan: USE
   status: PORT
@@ -1784,6 +1824,16 @@
   fork: ''
   notes: ''
   id: journeymap-teams
+- section: world
+  name: MapFrontiers
+  plan: USE
+  status: QA
+  source: ''
+  modrinth: mapfrontiers
+  curseforge: mapfrontiers
+  fork: ''
+  notes: аддон JourneyMap (границы/фронтиры); политика «карта — только JourneyMap» его сохраняет. Проверить сборку 26.1.2 (refresh)
+  id: mapfrontiers
 - section: tools
   name: ModUpdater
   plan: USE

@@ -353,3 +353,20 @@ Computers.
   а сам `@Mod` вложен и подключается locator'ом.
 
 Это канал выпуска сборки: финальный узел плана «Релиз».
+
+## Проектные ветки из старого плана (design only, сверка 2026-10-08)
+
+Эти направления были зафиксированы в раундах 31–41 (сентябрь 2026) как проектные решения и до сих пор не
+реализованы. Полные документы лежат в рабочем каталоге форков (`/root/home/forks/*.md`); здесь — суть и статус,
+чтобы ничего не потерялось.
+
+| Ветка | Суть | Статус / когда браться |
+|---|---|---|
+| **AE ↔ Create Supply Federation** (`AE_CREATE_SUPPLY_FEDERATION_DESIGN.md`) | связка сетей AE2 и логистики Create. Согласованные инварианты: удалённо хранимое ≠ изготовимое (`REMOTE_STORED != CRAFTABLE`); перенос предшествует крафту | только проект; начинать после клиентского QA Create. Create Stock Bridge (tom5454) уже даёт базовый мост — сверить инварианты с ним |
+| **Lost knowledge** (`LOST_KNOWLEDGE_DESIGN_2026-09-04.md`) | мир был индустриальным; знания не изобретаются, а восстанавливаются. Гейт = «ещё не вспомнил», а не «запрещено». Четыре класса и четыре области знаний; передаваемость задаётся на запись | проект; опирается на Progression Core / Analyzer |
+| **World archive** (`WORLD_ARCHIVE_DESIGN_2026-09-04.md`) | физический слой Lost knowledge: места, хранящие информацию (waypoints, works и др.), которые игрок «опрашивает ногами» | проект; структуры/лут не созданы. Связан с Archaeology bridge, Stage Loot, Regrowth |
+| **Hidden investigations** (`HIDDEN_INVESTIGATIONS_DESIGN_2026-09-04.md`) | необязательные расследования вне критического пути; канон — авторский и одинаковый во всех мирах, получение улик может быть частично случайным (поправка Round 32.1) | проект |
+| **Magic stack** (`MAGIC_STACK_ARCHITECTURE_2026-09-04.md`) | пять магических модов как одна система с пятью гранями: слои Foundation → Practice (Theurgy, NeoVitae) → Expression (аддоны Ars) → Bridges (Ars Technica — шов magic ↔ industrial power) | проект; ждёт Ars Nouveau на 26.1 (WATCH) |
+| **Industrial Fluid Unification** (`INDUSTRIAL_FLUID_UNIFICATION_2026-09-04.md`) | три слоя: common tags (нефть, дизель, бензин, керосин, LPG, нафта, смазки, этанол, пар…) → каноническая Fluid ID на выходе → lossless-нормализация дубликатов; жёсткая граница с Mekanism | матрица не заполнена: нужны реальные ID из TFMG/MI/Mekanism/Ender IO (MI уже портирован — можно начать) |
+| **TFMG как владелец нефтехимии** (`TFMG_PETROLEUM_UNIFICATION.md`) | гипотеза: TFMG — канонический поставщик нефтехимии; Diesel Generators — потребитель, а не вторая нефтяная экономика | не проверено; после порта TFMG |
+| Energy Conversion / Material Unification | уже описаны выше (Modpack Unification Core, Hybrid Kinetics): величины FE/SU/тепло/топливо не смешиваются, конверсия через КПД | матрица материалов не заполнена (процедура заполнения в `INDUSTRIAL_MATERIAL_UNIFICATION_2026-09-04.md`) |

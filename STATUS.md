@@ -9,16 +9,16 @@
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 70 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 18 |
+| 🧪 QA | 19 |
 | 🔁 REBASE | 11 |
 | 🛠️ PORT | 26 |
 | 🧩 MERGE | 35 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 12 |
-| ➖ OPTIONAL | 11 |
+| ➖ OPTIONAL | 12 |
 | ⛔ SKIP | 4 |
 | 🔒 BLOCKED_LICENSE | 9 |
-| ❓ BLOCKED_SOURCE | 10 |
+| ❓ BLOCKED_SOURCE | 13 |
 
 ## ⚠ Расхождения плана и фактов
 
@@ -120,6 +120,7 @@
 | Applied Mekanistics | PORT | 🛠️ PORT |  | [AppliedEnergistics/Applied-Mekanistics](https://github.com/AppliedEnergistics/Applied-Mekanistics) | [MehanikTMYT/Applied-Mekanistics](https://github.com/MehanikTMYT/Applied-Mekanistics) | высокий приоритет |
 | Mekanism Extras | OPTIONAL | ➖ OPTIONAL |  | [lostmyself8/Mekanism-Extras](https://github.com/lostmyself8/Mekanism-Extras) |  |  |
 | Evolved Mekanism | OPTIONAL | ➖ OPTIONAL |  | git-em.iglee.fr |  |  |
+| Evolved Mekanism Extras | OPTIONAL | ➖ OPTIONAL |  |  |  | из master-list 10-02 (Mekanism Extras / Evolved / Evolved Extras); исходники на git-em.iglee.fr, как у Evolved Mekanism |
 | Mekanism: More Machine | OPTIONAL | 🔁 REBASE |  | [lostmyself8/Mekanism-MoreMachine](https://github.com/lostmyself8/Mekanism-MoreMachine) · ветки: `26.1`, `gh/workflow-sync-26.1` |  | upstream ветка 26.1 |
 | TFMG ↔ Mekanism | MERGE | 🧩 MERGE |  |  |  | → Create Compendium; scaffold mekanism-tfmg-compat |
 
@@ -260,12 +261,16 @@
 | YUNG's Better Dungeons | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-6.1.1 | [YUNG-GANG/YUNGs-Better-Dungeons](https://github.com/YUNG-GANG/YUNGs-Better-Dungeons) · ветки: `26.1.2` |  |  |
 | YUNG's Better Strongholds | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-6.1.1 | [YUNG-GANG/YUNGs-Better-Strongholds](https://github.com/YUNG-GANG/YUNGs-Better-Strongholds) · ветки: `26.1.2` |  |  |
 | YUNG's Better Ocean Monuments | USE | 🟢 USE_READY | modrinth: 26.1.2-NeoForge-5.1.1 | [YUNG-GANG/YUNGs-Better-Ocean-Monuments](https://github.com/YUNG-GANG/YUNGs-Better-Ocean-Monuments) · ветки: `26.1.2` |  |  |
+| D&T Mineshaft / Ocean Monument Overhaul | USE | ❓ BLOCKED_SOURCE |  |  |  | из master-list 10-02: варианты Dungeons & Taverns (не YUNG's); на Modrinth/CF по названию не найдены — уточнить точные названия |
 | Dungeons and Taverns | USE | 🟢 USE_READY | modrinth: 5.2.0+mod |  |  |  |
 | Sparse Structures | USE | 🟢 USE_READY | modrinth: 3.1.2 | [MaxenceDC/sparsestructures](https://github.com/MaxenceDC/sparsestructures) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Lootr | USE | 🟢 USE_READY | modrinth: 1.23.38.123 | [noobanidus/lootr](https://github.com/noobanidus/lootr) · ветки: `mdg-26.1`, `mdg-26.1.2`, `mdg-26.2` |  |  |
+| Better Archaeology | USE | ❓ BLOCKED_SOURCE |  |  |  | из master-list 10-02; по названию не найден — уточнить источник. Связан с Archaeology bridge и Stage Loot |
+| Archaeology bridge | MERGE | ❓ BLOCKED_SOURCE |  |  |  | из master-list 10-02: связка археологии с Lost knowledge / World archive и Stage Loot; источник не найден — вероятно, собственный модуль |
 | GachaAddiction | USE | 🛠️ PORT |  | [Wang-Xiao-Jing/GachaAddiction](https://github.com/Wang-Xiao-Jing/GachaAddiction) | [MehanikTMYT/GachaAddiction](https://github.com/MehanikTMYT/GachaAddiction) | нет neoforge 26.1.2; ключевой для Stage Loot |
 | JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.10+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
 | JourneyMap Teams | USE | 🟢 USE_READY | modrinth: 26.1.2-1.3.1+neoforge | [mysticdrew/journeymap-teams](https://github.com/mysticdrew/journeymap-teams) · ветки: `26.1.2`, `26.2`, `26.3` |  |  |
+| MapFrontiers | USE | 🧪 QA |  |  |  | аддон JourneyMap (границы/фронтиры); политика «карта — только JourneyMap» его сохраняет. Проверить сборку 26.1.2 (refresh) |
 | Nature's Compass | USE | 🟢 USE_READY | modrinth: 26.1-3.3.0-neoforge | [MattCzyr/NaturesCompass](https://github.com/MattCzyr/NaturesCompass) · ветки: `neoforge-26.1`, `neoforge-26.2` |  |  |
 | Explorer's Compass | USE | 🟢 USE_READY | modrinth: 26.1-3.3.0-neoforge | [MattCzyr/ExplorersCompass](https://github.com/MattCzyr/ExplorersCompass) · ветки: `neoforge-26.1`, `neoforge-26.2` |  |  |
 | Waystones | USE | 🟢 USE_READY | modrinth: 26.1.2.16+neoforge-26.1.2 | [TwelveIterations/Waystones](https://github.com/TwelveIterations/Waystones) · ветки: `26.1`, `26.2`, `26.3` |  |  |
