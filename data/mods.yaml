@@ -525,12 +525,12 @@
 - section: food
   name: Jade / Farmer's Delight Compatibility
   plan: MERGE
-  status: BLOCKED_SOURCE
+  status: BLOCKED_LICENSE
   source: ''
   modrinth: ''
   curseforge: jade-farmers-delight-compatibility
   fork: ''
-  notes: '→ Culinary Compendium: переписать (Jade-провайдеры), исходников нет'
+  notes: 'лицензия All Rights Reserved, исходников нет — код и ассеты брать нельзя. → Culinary Compendium: свои Jade-провайдеры для Farmer''s Delight, написанные с нуля без использования оригинала'
   id: jade-farmer-s-delight-compatibility
 - section: food
   name: Delightful Creators
@@ -1071,8 +1071,18 @@
   modrinth: ''
   curseforge: minecolonies-tweaks
   fork: ''
-  notes: selective
+  notes: selective; лицензия GPL-3.0, ветка 1.21.1 есть. Вливание кода в наш модуль делает этот модуль GPL-3.0 (copyleft) — держать отдельным GPL-модулем ColonialSuite или переписывать нужное. Несовместим с MineColonies Gun Tweaks
   id: minecolonies-tweaks
+- section: minecolonies
+  name: MineColonies Gun Tweaks
+  plan: OPTIONAL
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: minecolonies-gun-tweaks
+  fork: ''
+  notes: новый (2026-10-08). Лицензия MIT; публичный репозиторий не найден (только CurseForge). НЕ совместим с MineColonies Tweaks — в сборке либо один, либо другой
+  id: minecolonies-gun-tweaks
 - section: minecolonies
   name: Civillis
   plan: USE
@@ -1096,12 +1106,12 @@
 - section: minecolonies
   name: War 'n Nobility
   plan: OPTIONAL
-  status: BLOCKED_SOURCE
+  status: BLOCKED_LICENSE
   source: ''
   modrinth: ''
   curseforge: war-n-nobility
   fork: ''
-  notes: ''
+  notes: лицензия All Rights Reserved, исходников нет — только с разрешения автора
   id: war-n-nobility
 - section: minecolonies
   name: Talking Colonists
@@ -1121,7 +1131,7 @@
   modrinth: ''
   curseforge: easycolony-addon-for-minecolonies
   fork: ''
-  notes: ''
+  notes: лицензия MIT (форк/порт разрешены), но публичный репозиторий не найден (только CurseForge) — запросить исходники у автора
   id: easycolony
 - section: minecolonies
   name: Better With MineColonies

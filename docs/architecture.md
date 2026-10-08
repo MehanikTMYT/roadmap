@@ -168,6 +168,8 @@ ColonialSuite — зонтичный репозиторий, а не один м
 Крупные аддоны:
 - Pathfinding Edition — глубокий PORT после стабилизации core;
 - War N Taxes — только при разрешённом license path;
+- War 'n Nobility, Jade / Farmer's Delight Compatibility — All Rights Reserved: только с разрешения автора или своя реализация с нуля;
+- MineColonies Tweaks — GPL-3.0: держать отдельным GPL-модулем (вливание делает модуль GPL), несовместим с MineColonies Gun Tweaks (MIT) — выбрать один из двух;
 - War 'n Nobility — поверх War N Taxes;
 - Talking Colonists — experimental;
 - Compatibility/Tweaks addons — selective MERGE;
