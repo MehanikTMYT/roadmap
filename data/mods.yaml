@@ -550,7 +550,7 @@
   modrinth: create-ratatouille-fried-delights
   curseforge: create-ratatouille-fried-delights
   fork: ''
-  notes: 'Modrinth: ARR, GitHub: MIT — уточнить; пересекается с Central Kitchen'
+  notes: 'Modrinth: ARR, GitHub: MIT — уточнить; пересекается с Central Kitchen; CurseForge указывает GitHub TeamStarfruit/RatatouilleFriedDelights — в репозитории LICENSE MIT, ветка 1.21.1'
   id: create-ratatouille-fried-delights
 - section: food
   name: Ocean's Delight
@@ -580,7 +580,7 @@
   modrinth: my-nethers-delight
   curseforge: my-nethers-delight
   fork: ''
-  notes: кандидат «прочие»; ARR — только с разрешения или своя реализация
+  notes: кандидат «прочие»; ARR — только с разрешения или своя реализация; GitHub SoyTutta/MyNethersDelight без файла лицензии (= все права защищены)
   id: my-nether-s-delight
 - section: food
   name: Miner's Delight
@@ -1081,7 +1081,7 @@
   modrinth: ''
   curseforge: minecolonies-gun-tweaks
   fork: ''
-  notes: новый (2026-10-08). Лицензия MIT; публичный репозиторий не найден (только CurseForge). НЕ совместим с MineColonies Tweaks — в сборке либо один, либо другой
+  notes: новый (2026-10-08). Лицензия MIT; публичный репозиторий не найден (только CurseForge). НЕ совместим с MineColonies Tweaks — в сборке либо один, либо другой; автор на CurseForge — TiyunSol, ссылки на исходники нет
   id: minecolonies-gun-tweaks
 - section: minecolonies
   name: Civillis
@@ -1131,7 +1131,7 @@
   modrinth: ''
   curseforge: easycolony-addon-for-minecolonies
   fork: ''
-  notes: лицензия MIT (форк/порт разрешены), но публичный репозиторий не найден (только CurseForge) — запросить исходники у автора
+  notes: лицензия MIT (форк/порт разрешены), но публичный репозиторий не найден (только CurseForge) — запросить исходники у автора; автор на CurseForge — Sxtkl123, ссылки на исходники нет и там
   id: easycolony
 - section: minecolonies
   name: Better With MineColonies
@@ -1956,12 +1956,12 @@
 - section: tools
   name: Olafs Relatively Placed Blocks (Unofficial Neoforge Port)
   plan: OPTIONAL
-  status: QA
+  status: PORT
   source: ''
   modrinth: ''
-  curseforge: ''
+  curseforge: olafs-relatively-placed-blocks-unofficial-neoforge
   fork: ''
-  notes: 'замена (2026-10-09): официальный мод (lukeolafp, Apache-2.0, Modrinth olafs-relatively-placed-blocks) для 26.1.2 выпущен только под Fabric — берём неофициальный порт на NeoForge (CurseForge); Apache-2.0 такие порты разрешает. Проверить наличие сборки 26.1.2'
+  notes: официальный мод (lukeolafp, Apache-2.0) на CurseForge/Modrinth для 26.1.2 только Fabric; неофициальный NeoForge-порт (EvolvedPhoenix, CurseForge) только 1.21.1. Исходники ни у одного не опубликованы — порт на NeoForge 26.1.2 делаем сами по jar официального мода (Apache-2.0 это разрешает; сохранить NOTICE/атрибуцию). Оба проекта на CurseForge запрещают стороннюю раздачу jar (allowModDistribution=false)
   id: olaf-s-relatively-placed-blocks
 - section: tools
   name: spark

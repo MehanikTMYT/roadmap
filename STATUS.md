@@ -9,9 +9,9 @@
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 73 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 20 |
+| 🧪 QA | 19 |
 | 🔁 REBASE | 11 |
-| 🛠️ PORT | 29 |
+| 🛠️ PORT | 30 |
 | 🧩 MERGE | 35 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 12 |
@@ -94,10 +94,10 @@
 | KubeJS Delight | MERGE | 🧩 MERGE |  | [QinomeD/kubejsdelight](https://github.com/QinomeD/kubejsdelight) |  | → Culinary Compendium (KubeJS-биндинги для рецептов FD). LGPL-3.0-or-later |
 | Jade / Farmer's Delight Compatibility | MERGE | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved, исходников нет — код и ассеты брать нельзя. → Culinary Compendium: свои Jade-провайдеры для Farmer's Delight, написанные с нуля без использования оригинала |
 | Delightful Creators | REF | 📚 REF |  | [Flomik10002/DelightfulCreatorsForge](https://github.com/Flomik10002/DelightfulCreatorsForge) |  | Create + FD — пересекается с Central Kitchen; лицензия не указана → только идеи |
-| Create: Ratatouille Fried Delights | REF | 🔒 BLOCKED_LICENSE |  | [TeamStarfruit/RatatouilleFriedDelights](https://github.com/TeamStarfruit/RatatouilleFriedDelights) |  | Modrinth: ARR, GitHub: MIT — уточнить; пересекается с Central Kitchen |
+| Create: Ratatouille Fried Delights | REF | 🔒 BLOCKED_LICENSE |  | [TeamStarfruit/RatatouilleFriedDelights](https://github.com/TeamStarfruit/RatatouilleFriedDelights) |  | Modrinth: ARR, GitHub: MIT — уточнить; пересекается с Central Kitchen; CurseForge указывает GitHub TeamStarfruit/RatatouilleFriedDelights — в репозитории LICENSE MIT, ветка 1.21.1 |
 | Ocean's Delight | MERGE | 🧩 MERGE |  | [Scouter456/Oceans_Delight](https://github.com/Scouter456/Oceans_Delight) |  | → Culinary Compendium. MIT; утверждён 2026-10-03 |
 | Expanded Delight | MERGE | 🧩 MERGE |  | [ianm1647/expandeddelight](https://github.com/ianm1647/expandeddelight) |  | → Culinary Compendium. MIT; утверждён 2026-10-03 |
-| My Nether's Delight | MERGE | 🔒 BLOCKED_LICENSE |  | [SoyTutta/MyNethersDelight](https://github.com/SoyTutta/MyNethersDelight) |  | кандидат «прочие»; ARR — только с разрешения или своя реализация |
+| My Nether's Delight | MERGE | 🔒 BLOCKED_LICENSE |  | [SoyTutta/MyNethersDelight](https://github.com/SoyTutta/MyNethersDelight) |  | кандидат «прочие»; ARR — только с разрешения или своя реализация; GitHub SoyTutta/MyNethersDelight без файла лицензии (= все права защищены) |
 | Miner's Delight | MERGE | 🔒 BLOCKED_LICENSE |  | [SammySemicolon/MinersDelight](https://github.com/SammySemicolon/MinersDelight) |  | кандидат «прочие»; ARR |
 | Storage Delight / Crate Delight | USE | 🟢 USE_READY | modrinth: 26.07.01-26.1-neoforge | [axperty/storagedelight](https://github.com/axperty/storagedelight) · ветки: `26.1-forge`, `26.1-neoforge`, `26.2-forge` |  | блоки хранения в стиле FD; neoforge 26.1.2 уже есть (без кода FD) |
 
@@ -172,12 +172,12 @@
 | colony4cc | MERGE | 🧩 MERGE |  | [uecasm/colony4cc](https://github.com/uecasm/colony4cc) | [MehanikTMYT/colony4cc](https://github.com/MehanikTMYT/colony4cc) |  |
 | MineColonies Compatibility | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Compatibility](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility) | [MehanikTMYT/MineColonies_Compatibility](https://github.com/MehanikTMYT/MineColonies_Compatibility) | selective |
 | MineColonies Tweaks | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Tweaks](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks) |  | selective; лицензия GPL-3.0, ветка 1.21.1 есть. Вливание кода в наш модуль делает этот модуль GPL-3.0 (copyleft) — держать отдельным GPL-модулем ColonialSuite или переписывать нужное. Несовместим с MineColonies Gun Tweaks |
-| MineColonies Gun Tweaks | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  | новый (2026-10-08). Лицензия MIT; публичный репозиторий не найден (только CurseForge). НЕ совместим с MineColonies Tweaks — в сборке либо один, либо другой |
+| MineColonies Gun Tweaks | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  | новый (2026-10-08). Лицензия MIT; публичный репозиторий не найден (только CurseForge). НЕ совместим с MineColonies Tweaks — в сборке либо один, либо другой; автор на CurseForge — TiyunSol, ссылки на исходники нет |
 | Civillis | USE | 🟢 USE_READY | modrinth: 1.4.0-release | [MaoxnZ/Civillis](https://github.com/MaoxnZ/Civillis) |  |  |
 | War N Taxes | PORT | 🔒 BLOCKED_LICENSE |  | [mchivelli/War-N-Taxes-Mod-Minecolonies-Addon](https://github.com/mchivelli/War-N-Taxes-Mod-Minecolonies-Addon) |  | license/permission path |
 | War 'n Nobility | OPTIONAL | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved, исходников нет — только с разрешения автора |
 | Talking Colonists | OPTIONAL | ➖ OPTIONAL |  | [talking-colonists/talking-colonists](https://github.com/talking-colonists/talking-colonists) |  | experimental |
-| EasyColony | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  | лицензия MIT (форк/порт разрешены), но публичный репозиторий не найден (только CurseForge) — запросить исходники у автора |
+| EasyColony | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  | лицензия MIT (форк/порт разрешены), но публичный репозиторий не найден (только CurseForge) — запросить исходники у автора; автор на CurseForge — Sxtkl123, ссылки на исходники нет и там |
 | Better With MineColonies | MERGE | 🧩 MERGE |  | [kreezxil/better-with-minecolonies](https://gitlab.com/kreezxil/better-with-minecolonies) |  | recipes |
 | Extra Additions Revamped | MERGE | 🧩 MERGE |  |  |  | только выбранные recipes |
 | Byzantine / Shogun / Nile styles | QA | 🧪 QA |  |  |  | content migration; проверить лицензии стилей |
@@ -290,7 +290,7 @@
 | Simple Voice Chat | OPTIONAL | 🟢 USE_READY | modrinth: neoforge-2.6.24+26.1.2 | [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Flashback | OPTIONAL | ⛔ SKIP |  | [Moulberry/Flashback](https://github.com/Moulberry/Flashback) · ветки: `26.1`, `26.2` |  | Fabric-only |
 | AutoTrash Slot | USE | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved — порт/форк только с разрешения автора; использовать можно только официальную сборку, если появится 26.1.2 |
-| Olafs Relatively Placed Blocks (Unofficial Neoforge Port) | OPTIONAL | 🧪 QA |  |  |  | замена (2026-10-09): официальный мод (lukeolafp, Apache-2.0, Modrinth olafs-relatively-placed-blocks) для 26.1.2 выпущен только под Fabric — берём неофициальный порт на NeoForge (CurseForge); Apache-2.0 такие порты разрешает. Проверить наличие сборки 26.1.2 |
+| Olafs Relatively Placed Blocks (Unofficial Neoforge Port) | OPTIONAL | 🛠️ PORT |  |  |  | официальный мод (lukeolafp, Apache-2.0) на CurseForge/Modrinth для 26.1.2 только Fabric; неофициальный NeoForge-порт (EvolvedPhoenix, CurseForge) только 1.21.1. Исходники ни у одного не опубликованы — порт на NeoForge 26.1.2 делаем сами по jar официального мода (Apache-2.0 это разрешает; сохранить NOTICE/атрибуцию). Оба проекта на CurseForge запрещают стороннюю раздачу jar (allowModDistribution=false) |
 | spark | USE | 🟢 USE_READY | modrinth: 1.10.187-neoforge | [lucko/spark](https://github.com/lucko/spark) |  |  |
 | Lithium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.24.7-neoforge | [caffeinemc/lithium-fabric](https://github.com/caffeinemc/lithium-fabric) · ветки: `26.1.x`, `26.2` |  |  · профиль: `stable` |
 | Sodium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.9.2-neoforge | [CaffeineMC/sodium](https://github.com/CaffeineMC/sodium) · ветки: `26.1.2/stable`, `26.2/stable` |  | upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream · профиль: `stable` |
