@@ -2004,6 +2004,16 @@
   notes: 'Fabric-only; 26.1.2 есть (Modrinth 0.43.3). Проверено 2026-10-10: запуск на NeoForge возможен только через Sinytra Connector + Forgified Fabric API + Connector Extras (все есть для 26.1.2), но Flashback NeoForge Compat — только 1.21.1, а LICENSE Flashback: «Do not redistribute. All rights reserved.» → ModUpdater раздавать не может; по правилу сборки остаётся SKIP'
   id: flashback
 - section: tools
+  name: Replay (аналог Flashback)
+  plan: PORT
+  status: PORT
+  source: ReplayMod/ReplayMod
+  modrinth: replaymod
+  curseforge: ''
+  fork: ''
+  notes: 'предложение 2026-10-10 вместо Flashback (ARR, запрет раздачи): своя реализация записи/воспроизведения. Основа — ReplayMod (GPL-3.0-or-later), уже обновлён под 26.1.2, но только Fabric/Forge: порт загрузочного слоя на NeoForge 26.1.2 (миксины в основном переносимы) — GPL-модуль. Альтернатива — clean-room модуль с нуля (без кода Flashback). Ждёт решения владельца'
+  id: replay-module
+- section: tools
   name: Sinytra Connector
   plan: OPTIONAL
   status: OPTIONAL
