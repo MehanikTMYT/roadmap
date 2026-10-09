@@ -14,10 +14,10 @@
 | 🛠️ PORT | 29 |
 | 🧩 MERGE | 36 |
 | 📚 REF | 14 |
-| ⏳ WAIT | 12 |
+| ⏳ WAIT | 14 |
 | ➖ OPTIONAL | 10 |
 | ⛔ SKIP | 7 |
-| 🔒 BLOCKED_LICENSE | 16 |
+| 🔒 BLOCKED_LICENSE | 14 |
 | ❓ BLOCKED_SOURCE | 1 |
 
 ## ⚠ Расхождения плана и фактов
@@ -48,7 +48,7 @@
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
 | Create | PORT | 🧪 QA |  | [Creators-of-Create/Create](https://github.com/Creators-of-Create/Create) | [MehanikTMYT/Create-26.1.2](https://github.com/MehanikTMYT/Create-26.1.2) | финальный client QA; 2026-10-08: выделенный сервер исправлен, все @OnlyIn удалены, FTB Chunks map удалён, бэкпорт mc1.21.1/dev (compile ✓), опубликован в mavenLocal |
-| The Factory Must Grow (TFMG) | PORT | 🔒 BLOCKED_LICENSE |  | [DrMango14/Create-The_Factory_Must_Grow](https://github.com/DrMango14/Create-The_Factory_Must_Grow) | [MehanikTMYT/Create-The_Factory_Must_Grow](https://github.com/MehanikTMYT/Create-The_Factory_Must_Grow) | высокий приоритет, но ИИ-работа запрещена: лицензия MIT NON-AI (п.3) обязывает любые форки соблюдать CONTRIBUTING, а там «No AI/LLM Policy» — никакой помощи генеративного ИИ ни в какой форме; LLM-агентам предписано не взаимодействовать с репозиторием. Порт возможен только вручную человеком, либо ждать официальную сборку 26.1.2. Claude/агенты этот код не трогают |
+| The Factory Must Grow (TFMG) | USE | ⏳ WAIT |  | [DrMango14/Create-The_Factory_Must_Grow](https://github.com/DrMango14/Create-The_Factory_Must_Grow) | [MehanikTMYT/Create-The_Factory_Must_Grow](https://github.com/MehanikTMYT/Create-The_Factory_Must_Grow) | высокий приоритет, но ИИ-работа запрещена: лицензия MIT NON-AI (п.3) обязывает любые форки соблюдать CONTRIBUTING, а там «No AI/LLM Policy» — никакой помощи генеративного ИИ ни в какой форме; LLM-агентам предписано не взаимодействовать с репозиторием. Порт возможен только вручную человеком, либо ждать официальную сборку 26.1.2. Claude/агенты этот код не трогают; решение 2026-10-09: ждём официальную сборку 26.1.2 (свой ИИ-порт запрещён лицензией); нефтехимию пока закрывает MI |
 | The Factory Must Work! | REF | 📚 REF |  | [FluffyCommando/The-Factory-Must-Work](https://github.com/FluffyCommando/The-Factory-Must-Work) |  | audit fixes → наш TFMG |
 | Steam 'n' Rails | PORT | 🛠️ PORT |  | [Layers-of-Railways/Railway](https://github.com/Layers-of-Railways/Railway) | [MehanikTMYT/Railway](https://github.com/MehanikTMYT/Railway) |  |
 | Hypertubes | PORT | 🛠️ PORT |  | [PedroRok/CreateHypertubes](https://github.com/PedroRok/CreateHypertubes) | [MehanikTMYT/CreateHypertubes](https://github.com/MehanikTMYT/CreateHypertubes) |  |
@@ -105,7 +105,7 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| Modern Industrialization | REBASE | 🧪 QA |  | [AztechMC/Modern-Industrialization](https://github.com/AztechMC/Modern-Industrialization) · ветки: `port/26.1` | [MehanikTMYT/Modern-Industrialization](https://github.com/MehanikTMYT/Modern-Industrialization) | rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован |
+| Modern Industrialization | REBASE | 🧪 QA |  | [AztechMC/Modern-Industrialization](https://github.com/AztechMC/Modern-Industrialization) · ветки: `port/26.1` | [MehanikTMYT/Modern-Industrialization](https://github.com/MehanikTMYT/Modern-Industrialization) | rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован; решение 2026-10-09: MI временно отвечает за нефтехимию сборки (вместо TFMG до его официальной 26.1.2) |
 | Tesseract API | USE | 🟢 USE_READY | modrinth: 1.13.5-alpha-26.1.2 | [Swedz/tesseract-neoforge](https://github.com/Swedz/tesseract-neoforge) · ветки: `26.1.2` |  |  |
 | Extended Industrialization | PORT | 🛠️ PORT |  | [Swedz/Extended-Industrialization](https://github.com/Swedz/Extended-Industrialization) | [MehanikTMYT/Extended-Industrialization](https://github.com/MehanikTMYT/Extended-Industrialization) |  |
 | Industrialization Overdrive | PORT | 🛠️ PORT |  | [Phantom-n-Co/Industrialization-Overdrive](https://github.com/Phantom-n-Co/Industrialization-Overdrive) | [MehanikTMYT/Industrialization-Overdrive](https://github.com/MehanikTMYT/Industrialization-Overdrive) |  |
@@ -124,7 +124,7 @@
 | Evolved Mekanism | USE | 🛠️ PORT |  | git-em.iglee.fr |  | брать в сборку (решение 2026-10-09). MIT, последняя версия 1.21.1; исходники на self-hosted git-em.iglee.fr (не GitHub — политику по ИИ проверить вручную перед портом) |
 | Evolved Mekanism Extras | USE | 🛠️ PORT |  | [masyumero/EvolvedMekanismExtras](https://github.com/masyumero/EvolvedMekanismExtras) |  | брать в сборку (решение 2026-10-09). Источник masyumero/EvolvedMekanismExtras, ветка neoforge1.21.1 (последняя — NeoForge 1.21.1, v1.2.2, modid emextras); лицензия MIT заявлена в метаданных мода (mod_license), отдельного LICENSE-файла в репозитории нет. CurseForge разрешает раздачу; ИИ-запретов нет. Порт на 26.1.2 после Evolved Mekanism (зависимость) |
 | Mekanism: More Machine | OPTIONAL | 🔁 REBASE |  | [lostmyself8/Mekanism-MoreMachine](https://github.com/lostmyself8/Mekanism-MoreMachine) · ветки: `26.1`, `gh/workflow-sync-26.1` |  | upstream ветка 26.1 |
-| TFMG ↔ Mekanism | MERGE | 🔒 BLOCKED_LICENSE |  |  |  | → Create Compendium; зависит от кода TFMG, на который распространяется запрет ИИ (см. TFMG) — интеграцию писать только вручную человеком или по публичному API без использования кода TFMG агентами |
+| TFMG ↔ Mekanism | MERGE | ⏳ WAIT |  |  |  | → Create Compendium; зависит от кода TFMG, на который распространяется запрет ИИ (см. TFMG) — интеграцию писать только вручную человеком или по публичному API без использования кода TFMG агентами; решение 2026-10-09: после официального TFMG 26.1.2 |
 
 ## 6. Ender IO
 
@@ -158,7 +158,7 @@
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
 | BlockUI | REBASE | 🔁 REBASE |  | [ldtteam/BlockUI](https://github.com/ldtteam/BlockUI) · ветки: `port/26`, `version/26` | [MehanikTMYT/BlockUI](https://github.com/MehanikTMYT/BlockUI) | наш порт ветка work/26.1.2; sync→rebase→semantic compare→runtime |
-| Domum Ornamentum | REBASE | 🔁 REBASE |  | [ldtteam/Domum-Ornamentum](https://github.com/ldtteam/Domum-Ornamentum) · ветки: `port/26.1` | [MehanikTMYT/Domum-Ornamentum](https://github.com/MehanikTMYT/Domum-Ornamentum) | наш порт ветка work/26.1.2-native-emi-plugin; sync→rebase→semantic compare→runtime |
+| Domum Ornamentum | REBASE | 🔁 REBASE |  | [ldtteam/Domum-Ornamentum](https://github.com/ldtteam/Domum-Ornamentum) · ветки: `port/26.1` | [MehanikTMYT/Domum-Ornamentum](https://github.com/MehanikTMYT/Domum-Ornamentum) | наш порт ветка work/26.1.2-native-emi-plugin; sync→rebase→semantic compare→runtime; решение 2026-10-09: перейти на новую upstream-ветку ldtteam port/26.1 (rebase наших правок) |
 | Structurize | REBASE | 🔁 REBASE |  | [ldtteam/Structurize](https://github.com/ldtteam/Structurize) | [MehanikTMYT/Structurize](https://github.com/MehanikTMYT/Structurize) | наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; нужна компиляция |
 | Multi-Piston | REBASE | 🔁 REBASE |  | [ldtteam/Piston-Unlimited](https://github.com/ldtteam/Piston-Unlimited) | [MehanikTMYT/Piston-Unlimited](https://github.com/MehanikTMYT/Piston-Unlimited) | наш порт ветка port/26.1; sync→rebase→semantic compare→runtime |
 | MineColonies | REBASE | 🧪 QA |  | [ldtteam/minecolonies](https://github.com/ldtteam/minecolonies) | [MehanikTMYT/minecolonies](https://github.com/MehanikTMYT/minecolonies) | наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream |
@@ -171,7 +171,7 @@
 | MineColonies Jade Crops | MERGE | 🧩 MERGE |  | [alexkond12/MineColonies-Jade-crops](https://github.com/alexkond12/MineColonies-Jade-crops) | [MehanikTMYT/MineColonies-Jade-crops](https://github.com/MehanikTMYT/MineColonies-Jade-crops) |  |
 | colony4cc | MERGE | 🧩 MERGE |  | [uecasm/colony4cc](https://github.com/uecasm/colony4cc) | [MehanikTMYT/colony4cc](https://github.com/MehanikTMYT/colony4cc) |  |
 | MineColonies Compatibility | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Compatibility](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility) | [MehanikTMYT/MineColonies_Compatibility](https://github.com/MehanikTMYT/MineColonies_Compatibility) | selective |
-| MineColonies Tweaks | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Tweaks](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks) |  | selective; лицензия GPL-3.0, ветка 1.21.1 есть. Вливание кода в наш модуль делает этот модуль GPL-3.0 (copyleft) — держать отдельным GPL-модулем ColonialSuite или переписывать нужное. Несовместим с MineColonies Gun Tweaks |
+| MineColonies Tweaks | MERGE | 🧩 MERGE |  | [gisellevonbingen-Minecraft/MineColonies_Tweaks](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks) |  | selective; лицензия GPL-3.0, ветка 1.21.1 есть. Вливание кода в наш модуль делает этот модуль GPL-3.0 (copyleft) — держать отдельным GPL-модулем ColonialSuite или переписывать нужное. Несовместим с MineColonies Gun Tweaks; решение 2026-10-09: берём только нужные твики (selective), отдельным GPL-модулем |
 | MineColonies Gun Tweaks | SKIP | ⛔ SKIP |  |  |  | SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера. Также: MIT, исходников нет, автор TiyunSol сам планирует порт на 26.1.2 (после стабилизации, лучшего порта TaCZ и MineColonies 26.1.2); несовместим с MineColonies Tweaks. Пересмотреть, если автор разрешит раздачу |
 | Civillis | USE | 🟢 USE_READY | modrinth: 1.4.0-release | [MaoxnZ/Civillis](https://github.com/MaoxnZ/Civillis) |  |  |
 | War N Taxes | PORT | 🔒 BLOCKED_LICENSE |  | [mchivelli/War-N-Taxes-Mod-Minecolonies-Addon](https://github.com/mchivelli/War-N-Taxes-Mod-Minecolonies-Addon) |  | license/permission path |
@@ -276,7 +276,7 @@
 | Loot Bundles | PORT | 🔒 BLOCKED_LICENSE |  | [JDKDigital/lootbundles](https://github.com/JDKDigital/lootbundles) |  | зависимость GachaAddiction. LICENSE.txt = ARR: локальный порт 26.1.2 (forks/gacha-deps/lootbundles) собран, но распространять его нельзя — нужна официальная 26.1.2 от автора, его разрешение или замена (Treasure Bags покрывает похожее) |
 | ColorTooltips | PORT | 🧪 QA |  | [Yanbwe/ColorTooltips](https://github.com/Yanbwe/ColorTooltips) |  | GPL-3.0; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/ColorTooltips: компиляция, JUnit ✓; отрисовка крупных предметов (PiP) требует визуальной проверки |
 | Confluence Magic Lib | USE | 🧪 QA |  | [Magic-team-jvav/Confluence-Magic-Lib](https://github.com/Magic-team-jvav/Confluence-Magic-Lib) |  | MIT; зависимость GachaAddiction. У автора есть ветка neoforge/26.1.2 — собрана локально (forks/gacha-deps) |
-| Clavis | USE | 🔒 BLOCKED_LICENSE |  | [Octo-Studios/clavis](https://github.com/Octo-Studios/clavis) |  | интеграция GachaAddiction (мини-игра вскрытия сундуков). Исходники найдены 2026-10-09: Octo-Studios/clavis (master, 0.2.13, только 1.21.1, Architectury + OctoLib), но mod_license = All Rights Reserved и файла LICENSE нет → свой порт раздавать нельзя. Авторы (SSKirillSS, catboybinary) активно ведут OctoLib: в Octo-Studios/octo-lib уже есть ветки 26.1.2/26.2/26.3 — вероятна официальная сборка Clavis 26.1.2. Варианты: ждать / попросить разрешение на порт. Gacha работает без Clavis |
+| Clavis | USE | 🔒 BLOCKED_LICENSE |  | [Octo-Studios/clavis](https://github.com/Octo-Studios/clavis) |  | интеграция GachaAddiction (мини-игра вскрытия сундуков). Исходники найдены 2026-10-09: Octo-Studios/clavis (master, 0.2.13, только 1.21.1, Architectury + OctoLib), но mod_license = All Rights Reserved и файла LICENSE нет → свой порт раздавать нельзя. Авторы (SSKirillSS, catboybinary) активно ведут OctoLib: в Octo-Studios/octo-lib уже есть ветки 26.1.2/26.2/26.3 — вероятна официальная сборка Clavis 26.1.2. Варианты: ждать / попросить разрешение на порт. Gacha работает без Clavis; решение 2026-10-09: пользователь написал авторам и ждёт ответа о разрешении на порт |
 | JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.10+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
 | JourneyMap Teams | USE | 🟢 USE_READY | modrinth: 26.1.2-1.3.1+neoforge | [mysticdrew/journeymap-teams](https://github.com/mysticdrew/journeymap-teams) · ветки: `26.1.2`, `26.2`, `26.3` |  |  |
 | MapFrontiers | USE | 🧪 QA |  |  |  | аддон JourneyMap (границы/фронтиры); политика «карта — только JourneyMap» его сохраняет. Проверить сборку 26.1.2 (refresh) |

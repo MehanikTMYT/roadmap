@@ -133,13 +133,13 @@
   fork_private: true
 - section: create
   name: The Factory Must Grow (TFMG)
-  plan: PORT
-  status: BLOCKED_LICENSE
+  plan: USE
+  status: WAIT
   source: DrMango14/Create-The_Factory_Must_Grow
   modrinth: create-tfmg
   curseforge: ''
   fork: MehanikTMYT/Create-The_Factory_Must_Grow
-  notes: 'высокий приоритет, но ИИ-работа запрещена: лицензия MIT NON-AI (п.3) обязывает любые форки соблюдать CONTRIBUTING, а там «No AI/LLM Policy» — никакой помощи генеративного ИИ ни в какой форме; LLM-агентам предписано не взаимодействовать с репозиторием. Порт возможен только вручную человеком, либо ждать официальную сборку 26.1.2. Claude/агенты этот код не трогают'
+  notes: 'высокий приоритет, но ИИ-работа запрещена: лицензия MIT NON-AI (п.3) обязывает любые форки соблюдать CONTRIBUTING, а там «No AI/LLM Policy» — никакой помощи генеративного ИИ ни в какой форме; LLM-агентам предписано не взаимодействовать с репозиторием. Порт возможен только вручную человеком, либо ждать официальную сборку 26.1.2. Claude/агенты этот код не трогают; решение 2026-10-09: ждём официальную сборку 26.1.2 (свой ИИ-порт запрещён лицензией); нефтехимию пока закрывает MI'
   id: the-factory-must-grow-tfmg
 - section: create
   name: The Factory Must Work!
@@ -610,7 +610,7 @@
   modrinth: modern-industrialization
   curseforge: ''
   fork: MehanikTMYT/Modern-Industrialization
-  notes: rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован
+  notes: 'rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован; решение 2026-10-09: MI временно отвечает за нефтехимию сборки (вместо TFMG до его официальной 26.1.2)'
   id: modern-industrialization
 - section: mi
   name: Tesseract API
@@ -745,12 +745,12 @@
 - section: mekanism
   name: TFMG ↔ Mekanism
   plan: MERGE
-  status: BLOCKED_LICENSE
+  status: WAIT
   source: ''
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: → Create Compendium; зависит от кода TFMG, на который распространяется запрет ИИ (см. TFMG) — интеграцию писать только вручную человеком или по публичному API без использования кода TFMG агентами
+  notes: '→ Create Compendium; зависит от кода TFMG, на который распространяется запрет ИИ (см. TFMG) — интеграцию писать только вручную человеком или по публичному API без использования кода TFMG агентами; решение 2026-10-09: после официального TFMG 26.1.2'
   id: tfmg-mekanism
 - section: enderio
   name: Ender IO
@@ -940,7 +940,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/Domum-Ornamentum
-  notes: наш порт ветка work/26.1.2-native-emi-plugin; sync→rebase→semantic compare→runtime
+  notes: 'наш порт ветка work/26.1.2-native-emi-plugin; sync→rebase→semantic compare→runtime; решение 2026-10-09: перейти на новую upstream-ветку ldtteam port/26.1 (rebase наших правок)'
   id: domum-ornamentum
 - section: minecolonies
   name: Structurize
@@ -1071,7 +1071,7 @@
   modrinth: ''
   curseforge: minecolonies-tweaks
   fork: ''
-  notes: selective; лицензия GPL-3.0, ветка 1.21.1 есть. Вливание кода в наш модуль делает этот модуль GPL-3.0 (copyleft) — держать отдельным GPL-модулем ColonialSuite или переписывать нужное. Несовместим с MineColonies Gun Tweaks
+  notes: 'selective; лицензия GPL-3.0, ветка 1.21.1 есть. Вливание кода в наш модуль делает этот модуль GPL-3.0 (copyleft) — держать отдельным GPL-модулем ColonialSuite или переписывать нужное. Несовместим с MineColonies Gun Tweaks; решение 2026-10-09: берём только нужные твики (selective), отдельным GPL-модулем'
   id: minecolonies-tweaks
 - section: minecolonies
   name: MineColonies Gun Tweaks
@@ -1871,7 +1871,7 @@
   modrinth: ''
   curseforge: clavis
   fork: ''
-  notes: 'интеграция GachaAddiction (мини-игра вскрытия сундуков). Исходники найдены 2026-10-09: Octo-Studios/clavis (master, 0.2.13, только 1.21.1, Architectury + OctoLib), но mod_license = All Rights Reserved и файла LICENSE нет → свой порт раздавать нельзя. Авторы (SSKirillSS, catboybinary) активно ведут OctoLib: в Octo-Studios/octo-lib уже есть ветки 26.1.2/26.2/26.3 — вероятна официальная сборка Clavis 26.1.2. Варианты: ждать / попросить разрешение на порт. Gacha работает без Clavis'
+  notes: 'интеграция GachaAddiction (мини-игра вскрытия сундуков). Исходники найдены 2026-10-09: Octo-Studios/clavis (master, 0.2.13, только 1.21.1, Architectury + OctoLib), но mod_license = All Rights Reserved и файла LICENSE нет → свой порт раздавать нельзя. Авторы (SSKirillSS, catboybinary) активно ведут OctoLib: в Octo-Studios/octo-lib уже есть ветки 26.1.2/26.2/26.3 — вероятна официальная сборка Clavis 26.1.2. Варианты: ждать / попросить разрешение на порт. Gacha работает без Clavis; решение 2026-10-09: пользователь написал авторам и ждёт ответа о разрешении на порт'
   id: clavis
 - section: world
   name: JourneyMap
