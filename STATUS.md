@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-09. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-10. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -9,9 +9,9 @@
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 74 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 27 |
+| 🧪 QA | 28 |
 | 🔁 REBASE | 9 |
-| 🛠️ PORT | 41 |
+| 🛠️ PORT | 40 |
 | 🧩 MERGE | 36 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 14 |
@@ -307,7 +307,7 @@
 | Easy Mob Spawn Control | OPTIONAL | 🟢 USE_READY | modrinth: 1.6.1-3 |  |  | audit для spawn-control layer |
 | Simple Voice Chat | OPTIONAL | 🟢 USE_READY | modrinth: neoforge-2.6.24+26.1.2 | [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Flashback | OPTIONAL | ⛔ SKIP |  | [Moulberry/Flashback](https://github.com/Moulberry/Flashback) · ветки: `26.1`, `26.2` |  | Fabric-only; 26.1.2 есть (Modrinth 0.43.3). Проверено 2026-10-10: запуск на NeoForge возможен только через Sinytra Connector + Forgified Fabric API + Connector Extras (все есть для 26.1.2), но Flashback NeoForge Compat — только 1.21.1, а LICENSE Flashback: «Do not redistribute. All rights reserved.» → ModUpdater раздавать не может; по правилу сборки остаётся SKIP |
-| Replay (аналог Flashback) | PORT | 🛠️ PORT |  | [ReplayMod/ReplayMod](https://github.com/ReplayMod/ReplayMod) |  | предложение 2026-10-10 вместо Flashback (ARR, запрет раздачи): своя реализация записи/воспроизведения. Основа — ReplayMod (GPL-3.0-or-later), уже обновлён под 26.1.2, но только Fabric/Forge: порт загрузочного слоя на NeoForge 26.1.2 (миксины в основном переносимы) — GPL-модуль. Альтернатива — clean-room модуль с нуля (без кода Flashback). Ждёт решения владельца |
+| Replay Mod (NeoForge-порт, вместо Flashback) | PORT | 🧪 QA |  | [ReplayMod/ReplayMod](https://github.com/ReplayMod/ReplayMod) | [forks/client-mods/ReplayMod/neoforge](https://github.com/forks/client-mods/ReplayMod/neoforge) | порт 2026-10-10: ReplayMod 2.6.27 (stable @ 4361ec95, GPL-3.0-or-later) на NeoForge 26.1.2 из вывода препроцессора upstream для 26.1; Fabric-слой заменён на NeoForge (клавиши, канал ограничений, кнопка меню, экран настроек). Необязательный jar replaymod_ffmpeg (~64 МБ): FFmpeg 8.1.2 GPL (bytedeco) для Linux/Windows x64, используется, если в системе нет ffmpeg. build ✓, клиент ✓ (кнопка Replay Viewer, распаковка и кодирование H.264). Осталось: запись мира, просмотр, рендер видео, Iris/Sodium в игре |
 | Sinytra Connector | OPTIONAL | ➖ OPTIONAL |  | [Sinytra/Connector](https://github.com/Sinytra/Connector) |  | MIT; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности |
 | Forgified Fabric API | OPTIONAL | ➖ OPTIONAL |  | [Sinytra/ForgifiedFabricAPI](https://github.com/Sinytra/ForgifiedFabricAPI) |  | Apache-2.0; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности |
 | Connector Extras | OPTIONAL | ➖ OPTIONAL |  | [Sinytra/ConnectorExtras](https://github.com/Sinytra/ConnectorExtras) |  | MIT; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности |
