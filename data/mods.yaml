@@ -935,12 +935,12 @@
 - section: minecolonies
   name: Domum Ornamentum
   plan: REBASE
-  status: REBASE
+  status: QA
   source: ldtteam/Domum-Ornamentum
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/Domum-Ornamentum
-  notes: 'наш порт ветка work/26.1.2-native-emi-plugin; sync→rebase→semantic compare→runtime; решение 2026-10-09: перейти на новую upstream-ветку ldtteam port/26.1 (rebase наших правок)'
+  notes: '2026-10-09: переведён на upstream-ветку ldtteam port/26.1 (71d91c6: их новый рендер/датаген) — 3-way merge, конфликты в пользу upstream; сохранены наш EMI-плагин, ru_ru, 2 исправления. Сборка на MC 26.1.2 / NeoForge 26.1.2.114, опубликованный Tableau 0.0.107 (+явные аргументы датагена). compile, datagen (идентичен upstream), junit, publishToMavenLocal ✓. Осталось: рендер блоков и резчик в клиенте. Подробно: forks/Domum-Ornamentum/PORT-FORK-NOTES.md'
   id: domum-ornamentum
 - section: minecolonies
   name: Structurize

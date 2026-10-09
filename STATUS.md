@@ -9,8 +9,8 @@
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 73 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 23 |
-| 🔁 REBASE | 11 |
+| 🧪 QA | 24 |
+| 🔁 REBASE | 10 |
 | 🛠️ PORT | 29 |
 | 🧩 MERGE | 36 |
 | 📚 REF | 14 |
@@ -158,7 +158,7 @@
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
 | BlockUI | REBASE | 🔁 REBASE |  | [ldtteam/BlockUI](https://github.com/ldtteam/BlockUI) · ветки: `port/26`, `version/26` | [MehanikTMYT/BlockUI](https://github.com/MehanikTMYT/BlockUI) | наш порт ветка work/26.1.2; sync→rebase→semantic compare→runtime |
-| Domum Ornamentum | REBASE | 🔁 REBASE |  | [ldtteam/Domum-Ornamentum](https://github.com/ldtteam/Domum-Ornamentum) · ветки: `port/26.1` | [MehanikTMYT/Domum-Ornamentum](https://github.com/MehanikTMYT/Domum-Ornamentum) | наш порт ветка work/26.1.2-native-emi-plugin; sync→rebase→semantic compare→runtime; решение 2026-10-09: перейти на новую upstream-ветку ldtteam port/26.1 (rebase наших правок) |
+| Domum Ornamentum | REBASE | 🧪 QA |  | [ldtteam/Domum-Ornamentum](https://github.com/ldtteam/Domum-Ornamentum) · ветки: `port/26.1` | [MehanikTMYT/Domum-Ornamentum](https://github.com/MehanikTMYT/Domum-Ornamentum) | 2026-10-09: переведён на upstream-ветку ldtteam port/26.1 (71d91c6: их новый рендер/датаген) — 3-way merge, конфликты в пользу upstream; сохранены наш EMI-плагин, ru_ru, 2 исправления. Сборка на MC 26.1.2 / NeoForge 26.1.2.114, опубликованный Tableau 0.0.107 (+явные аргументы датагена). compile, datagen (идентичен upstream), junit, publishToMavenLocal ✓. Осталось: рендер блоков и резчик в клиенте. Подробно: forks/Domum-Ornamentum/PORT-FORK-NOTES.md |
 | Structurize | REBASE | 🔁 REBASE |  | [ldtteam/Structurize](https://github.com/ldtteam/Structurize) | [MehanikTMYT/Structurize](https://github.com/MehanikTMYT/Structurize) | наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; нужна компиляция |
 | Multi-Piston | REBASE | 🔁 REBASE |  | [ldtteam/Piston-Unlimited](https://github.com/ldtteam/Piston-Unlimited) | [MehanikTMYT/Piston-Unlimited](https://github.com/MehanikTMYT/Piston-Unlimited) | наш порт ветка port/26.1; sync→rebase→semantic compare→runtime |
 | MineColonies | REBASE | 🧪 QA |  | [ldtteam/minecolonies](https://github.com/ldtteam/minecolonies) | [MehanikTMYT/minecolonies](https://github.com/MehanikTMYT/minecolonies) | наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream |
