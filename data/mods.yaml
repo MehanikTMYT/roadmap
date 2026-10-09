@@ -835,12 +835,12 @@
 - section: ae2
   name: MEGA Cells
   plan: USE
-  status: REBASE
+  status: QA
   source: 62832/MEGACells
   modrinth: mega
   curseforge: ''
   fork: ''
-  notes: upstream ветка 26.1
+  notes: 'upstream ветка 26.1 (dc31314) собрана на нашем AE2 26.1.11-SNAPSHOT и NeoForge 26.1.2.114 без правок кода (2026-10-09), локально forks/ae-stack/addons/MEGACells; LGPL-3.0. Осталось: игровой QA'
   id: mega-cells
 - section: ae2
   name: AE2 Things (AE2Things-Forge)
@@ -855,13 +855,23 @@
 - section: ae2
   name: Better P2P
   plan: USE
-  status: PORT
+  status: QA
   source: LasmGratel/BetterP2P
   modrinth: betterp2p
   curseforge: ''
   fork: MehanikTMYT/BetterP2P
-  notes: ''
+  notes: 'порт на 26.1.2 (2026-10-09): ModDevGradle, Kotlin 2.4 + Kotlin for Forge 6.3.0 (нужен в сборке), наш AE2; GUI/сеть/рендер переведены; build ✓, клиент грузится без ошибок; подсветка туннелей больше не видна сквозь стены. Осталось: GUI карты памяти и связывание туннелей в игре. GPL-3.0, локально forks/ae-stack/addons/BetterP2P'
   id: better-p2p
+- section: ae2
+  name: Kotlin for Forge
+  plan: USE
+  status: USE_READY
+  source: thedarkcolour/KotlinForForge
+  modrinth: kotlin-for-forge
+  curseforge: kotlin-for-forge
+  fork: ''
+  notes: библиотека (LGPL-2.1), нужна Better P2P; 6.3.0 есть для NeoForge 26.1.2, раздача на CurseForge разрешена
+  id: kotlin-for-forge
 - section: ae2
   name: Applied Botanics
   plan: OPTIONAL

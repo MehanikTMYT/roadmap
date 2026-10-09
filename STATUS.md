@@ -7,11 +7,11 @@
 | Статус | Кол-во |
 |---|---|
 | ✅ DONE | 1 |
-| 🟢 USE_READY | 73 |
+| 🟢 USE_READY | 74 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 24 |
-| 🔁 REBASE | 10 |
-| 🛠️ PORT | 29 |
+| 🧪 QA | 26 |
+| 🔁 REBASE | 9 |
+| 🛠️ PORT | 28 |
 | 🧩 MERGE | 36 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 14 |
@@ -22,6 +22,7 @@
 
 ## ⚠ Расхождения плана и фактов
 
+- **Kotlin for Forge** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
 - **Dungeons and Taverns Mineshaft Overhaul** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
 - **Dungeons and Taverns Ocean Monument Overhaul** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
 - **Better Archeology** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
@@ -143,9 +144,10 @@
 | AdvancedAE | USE | 🟢 USE_READY | modrinth: 26.1.7 | [pedroksl/AdvancedAE](https://github.com/pedroksl/AdvancedAE) | [MehanikTMYT/AdvancedAE](https://github.com/MehanikTMYT/AdvancedAE) |  |
 | Expanded AE (expandedae) | REBASE | 🔁 REBASE |  | [AE2-Unofficial-Extended-Life-Modern/expandedae](https://github.com/AE2-Unofficial-Extended-Life-Modern/expandedae) | [MehanikTMYT/expandedae](https://github.com/MehanikTMYT/expandedae) | НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0. Наш порт worktrees/expandedae-26.1.2 (26.1.2-2.1.2); 2026-10-08 перенесены upstream 002/003 (mixin rework, modid advanced_ae); 001 (tape whitelist) — после компиляции |
 | ExtendedAE (extendedae) | USE | 🟢 USE_READY | curseforge: ExtendedAE-26.1-1.0.4-neoforge.jar | [GlodBlock/ExtendedAE](https://github.com/GlodBlock/ExtendedAE) · ветки: `26.1.2-neoforge`, `analyser/26.1-neoforge`, `appflux/26.1.2-neoforge` |  | НЕ путать с Expanded AE. modId extendedae (CF slug ex-pattern-provider), LGPL-3.0; официальная сборка ExtendedAE-26.1-1.0.4-neoforge на CurseForge; upstream ветка 26.1.2-neoforge |
-| MEGA Cells | USE | 🔁 REBASE |  | [62832/MEGACells](https://github.com/62832/MEGACells) · ветки: `26.1` |  | upstream ветка 26.1 |
+| MEGA Cells | USE | 🧪 QA |  | [62832/MEGACells](https://github.com/62832/MEGACells) · ветки: `26.1` |  | upstream ветка 26.1 (dc31314) собрана на нашем AE2 26.1.11-SNAPSHOT и NeoForge 26.1.2.114 без правок кода (2026-10-09), локально forks/ae-stack/addons/MEGACells; LGPL-3.0. Осталось: игровой QA |
 | AE2 Things (AE2Things-Forge) | PORT | 🛠️ PORT |  | [Technici4n/AE2Things-Forge](https://github.com/Technici4n/AE2Things-Forge) |  | заменён источник (решение 2026-10-08): вместо Fabric-only ProjectET/AE2Things — Technici4n/AE2Things-Forge, MIT; ветка master на NeoForge 1.21.1 / AE2 19.0.20, последний push 2024-08. Порт на 26.1.2 поверх нашего AE2-форка; ИИ-запретов нет |
-| Better P2P | USE | 🛠️ PORT |  | [LasmGratel/BetterP2P](https://github.com/LasmGratel/BetterP2P) | [MehanikTMYT/BetterP2P](https://github.com/MehanikTMYT/BetterP2P) |  |
+| Better P2P | USE | 🧪 QA |  | [LasmGratel/BetterP2P](https://github.com/LasmGratel/BetterP2P) | [MehanikTMYT/BetterP2P](https://github.com/MehanikTMYT/BetterP2P) | порт на 26.1.2 (2026-10-09): ModDevGradle, Kotlin 2.4 + Kotlin for Forge 6.3.0 (нужен в сборке), наш AE2; GUI/сеть/рендер переведены; build ✓, клиент грузится без ошибок; подсветка туннелей больше не видна сквозь стены. Осталось: GUI карты памяти и связывание туннелей в игре. GPL-3.0, локально forks/ae-stack/addons/BetterP2P |
+| Kotlin for Forge | USE | 🟢 USE_READY |  | [thedarkcolour/KotlinForForge](https://github.com/thedarkcolour/KotlinForForge) |  | библиотека (LGPL-2.1), нужна Better P2P; 6.3.0 есть для NeoForge 26.1.2, раздача на CurseForge разрешена |
 | Applied Botanics | OPTIONAL | ⏳ WAIT |  | [ramidzkh/Applied-Botanics](https://github.com/ramidzkh/Applied-Botanics) |  | только при Botania |
 | Polymorph | MERGE | 🧩 MERGE |  | [illusivesoulworks/polymorph](https://github.com/illusivesoulworks/polymorph) | [MehanikTMYT/polymorph](https://github.com/MehanikTMYT/polymorph) | → AE Compendium / Unification |
 | Construction Sticks | MERGE | 🟢 USE_READY | modrinth: 3.2.1 | [Mrbysco/ConstructionSticks](https://github.com/Mrbysco/ConstructionSticks) · ветки: `26.1`, `26.2`, `26.3` | [MehanikTMYT/ConstructionSticks](https://github.com/MehanikTMYT/ConstructionSticks) | наш форк: EMI-плагин; 2026-10-08 перенесены upstream-теги чёрного списка; нужен runData |
