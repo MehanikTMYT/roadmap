@@ -128,7 +128,7 @@
   modrinth: create
   curseforge: ''
   fork: MehanikTMYT/Create-26.1.2
-  notes: 'финальный client QA; 2026-10-08: выделенный сервер исправлен, все @OnlyIn удалены, FTB Chunks map удалён, бэкпорт mc1.21.1/dev (compile ✓), опубликован в mavenLocal'
+  notes: 'финальный client QA; 2026-10-08: выделенный сервер исправлен, все @OnlyIn удалены, FTB Chunks map удалён, бэкпорт mc1.21.1/dev (compile ✓), опубликован в mavenLocal; 2026-10-09: Ponder upstream mc26.1/dev (+9, новая система конфигов catnip) отложен — наш Create на старом ConfigBase (15 файлов) и своём слое catnip.net.base (77 файлов); переходить вместе с публичной Create 26.1'
   id: create
   fork_private: true
 - section: create
@@ -610,7 +610,7 @@
   modrinth: modern-industrialization
   curseforge: ''
   fork: MehanikTMYT/Modern-Industrialization
-  notes: 'rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован; решение 2026-10-09: MI временно отвечает за нефтехимию сборки (вместо TFMG до его официальной 26.1.2)'
+  notes: 'rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован; решение 2026-10-09: MI временно отвечает за нефтехимию сборки (вместо TFMG до его официальной 26.1.2); 2026-10-09: закрыты функциональные TODO 26.1 — capability машин/люков/бака (трубы снова видят машины), топливо предметов (котлы/генераторы/паровой бур), выпадение бочек/баков с содержимым, жидкостные capability дизельных инструментов/джетпака; сервер Done на NeoForge 26.1.2.114. Осталось 47 TODO (клиентская отрисовка, Jade, AE2 P2P, gametests)'
   id: modern-industrialization
 - section: mi
   name: Tesseract API
