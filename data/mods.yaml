@@ -845,12 +845,12 @@
 - section: ae2
   name: AE2 Things (AE2Things-Forge)
   plan: PORT
-  status: PORT
+  status: QA
   source: Technici4n/AE2Things-Forge
   modrinth: ae2things
   curseforge: ''
   fork: ''
-  notes: 'заменён источник (решение 2026-10-08): вместо Fabric-only ProjectET/AE2Things — Technici4n/AE2Things-Forge, MIT; ветка master на NeoForge 1.21.1 / AE2 19.0.20, последний push 2024-08. Порт на 26.1.2 поверх нашего AE2-форка; ИИ-запретов нет'
+  notes: 'порт на 26.1.2 (2026-10-10) от upstream Technici4n/AE2Things-Forge master (1.21.1, MIT): MDG 2.0.141, наш AE2; SavedDataType, ItemTintSource ae2things:disk_state вместо цветов предмета, модели ячеек регистрируются на клиенте, AEKey через CODEC, миксин на ContainerInput, датаген рецептов на Runner. build + runData ✓; локально forks/ae-stack/addons/AE2Things. Осталось: игровой QA'
   id: ae2-things
 - section: ae2
   name: Better P2P
@@ -2001,8 +2001,38 @@
   modrinth: flashback
   curseforge: ''
   fork: ''
-  notes: Fabric-only
+  notes: 'Fabric-only; 26.1.2 есть (Modrinth 0.43.3). Проверено 2026-10-10: запуск на NeoForge возможен только через Sinytra Connector + Forgified Fabric API + Connector Extras (все есть для 26.1.2), но Flashback NeoForge Compat — только 1.21.1, а LICENSE Flashback: «Do not redistribute. All rights reserved.» → ModUpdater раздавать не может; по правилу сборки остаётся SKIP'
   id: flashback
+- section: tools
+  name: Sinytra Connector
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: Sinytra/Connector
+  modrinth: ''
+  curseforge: sinytra-connector
+  fork: ''
+  notes: 'MIT; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности'
+  id: sinytra-connector
+- section: tools
+  name: Forgified Fabric API
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: Sinytra/ForgifiedFabricAPI
+  modrinth: ''
+  curseforge: forgified-fabric-api
+  fork: ''
+  notes: 'Apache-2.0; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности'
+  id: forgified-fabric-api
+- section: tools
+  name: Connector Extras
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: Sinytra/ConnectorExtras
+  modrinth: ''
+  curseforge: connector-extras
+  fork: ''
+  notes: 'MIT; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности'
+  id: connector-extras
 - section: tools
   name: AutoTrash Slot
   plan: USE

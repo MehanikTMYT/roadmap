@@ -9,13 +9,13 @@
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 74 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 26 |
+| 🧪 QA | 27 |
 | 🔁 REBASE | 9 |
-| 🛠️ PORT | 29 |
+| 🛠️ PORT | 28 |
 | 🧩 MERGE | 36 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 14 |
-| ➖ OPTIONAL | 10 |
+| ➖ OPTIONAL | 13 |
 | ⛔ SKIP | 7 |
 | 🔒 BLOCKED_LICENSE | 14 |
 
@@ -144,7 +144,7 @@
 | Expanded AE (expandedae) | REBASE | 🔁 REBASE |  | [AE2-Unofficial-Extended-Life-Modern/expandedae](https://github.com/AE2-Unofficial-Extended-Life-Modern/expandedae) | [MehanikTMYT/expandedae](https://github.com/MehanikTMYT/expandedae) | НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0. Наш порт worktrees/expandedae-26.1.2 (26.1.2-2.1.2); 2026-10-08 перенесены upstream 002/003 (mixin rework, modid advanced_ae); 001 (tape whitelist) — после компиляции |
 | ExtendedAE (extendedae) | USE | 🟢 USE_READY | curseforge: ExtendedAE-26.1-1.0.4-neoforge.jar | [GlodBlock/ExtendedAE](https://github.com/GlodBlock/ExtendedAE) · ветки: `26.1.2-neoforge`, `analyser/26.1-neoforge`, `appflux/26.1.2-neoforge` |  | НЕ путать с Expanded AE. modId extendedae (CF slug ex-pattern-provider), LGPL-3.0; официальная сборка ExtendedAE-26.1-1.0.4-neoforge на CurseForge; upstream ветка 26.1.2-neoforge |
 | MEGA Cells | USE | 🧪 QA |  | [62832/MEGACells](https://github.com/62832/MEGACells) · ветки: `26.1` |  | upstream ветка 26.1 (dc31314) собрана на нашем AE2 26.1.11-SNAPSHOT и NeoForge 26.1.2.114 без правок кода (2026-10-09), локально forks/ae-stack/addons/MEGACells; LGPL-3.0. Осталось: игровой QA |
-| AE2 Things (AE2Things-Forge) | PORT | 🛠️ PORT |  | [Technici4n/AE2Things-Forge](https://github.com/Technici4n/AE2Things-Forge) |  | заменён источник (решение 2026-10-08): вместо Fabric-only ProjectET/AE2Things — Technici4n/AE2Things-Forge, MIT; ветка master на NeoForge 1.21.1 / AE2 19.0.20, последний push 2024-08. Порт на 26.1.2 поверх нашего AE2-форка; ИИ-запретов нет |
+| AE2 Things (AE2Things-Forge) | PORT | 🧪 QA |  | [Technici4n/AE2Things-Forge](https://github.com/Technici4n/AE2Things-Forge) |  | порт на 26.1.2 (2026-10-10) от upstream Technici4n/AE2Things-Forge master (1.21.1, MIT): MDG 2.0.141, наш AE2; SavedDataType, ItemTintSource ae2things:disk_state вместо цветов предмета, модели ячеек регистрируются на клиенте, AEKey через CODEC, миксин на ContainerInput, датаген рецептов на Runner. build + runData ✓; локально forks/ae-stack/addons/AE2Things. Осталось: игровой QA |
 | Better P2P | USE | 🧪 QA |  | [LasmGratel/BetterP2P](https://github.com/LasmGratel/BetterP2P) | [MehanikTMYT/BetterP2P](https://github.com/MehanikTMYT/BetterP2P) | порт на 26.1.2 (2026-10-09): ModDevGradle, Kotlin 2.4 + Kotlin for Forge 6.3.0 (нужен в сборке), наш AE2; GUI/сеть/рендер переведены; build ✓, клиент грузится без ошибок; подсветка туннелей больше не видна сквозь стены. Осталось: GUI карты памяти и связывание туннелей в игре. GPL-3.0, локально forks/ae-stack/addons/BetterP2P |
 | Kotlin for Forge | USE | 🟢 USE_READY |  | [thedarkcolour/KotlinForForge](https://github.com/thedarkcolour/KotlinForForge) |  | библиотека (LGPL-2.1), нужна Better P2P; 6.3.0 есть для NeoForge 26.1.2, раздача на CurseForge разрешена |
 | Applied Botanics | OPTIONAL | ⏳ WAIT |  | [ramidzkh/Applied-Botanics](https://github.com/ramidzkh/Applied-Botanics) |  | только при Botania |
@@ -294,7 +294,10 @@
 | Advanced Peripherals | OPTIONAL | 🛠️ PORT |  | [IntelligenceModding/AdvancedPeripherals](https://github.com/IntelligenceModding/AdvancedPeripherals) |  | candidate |
 | Easy Mob Spawn Control | OPTIONAL | 🟢 USE_READY | modrinth: 1.6.1-3 |  |  | audit для spawn-control layer |
 | Simple Voice Chat | OPTIONAL | 🟢 USE_READY | modrinth: neoforge-2.6.24+26.1.2 | [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
-| Flashback | OPTIONAL | ⛔ SKIP |  | [Moulberry/Flashback](https://github.com/Moulberry/Flashback) · ветки: `26.1`, `26.2` |  | Fabric-only |
+| Flashback | OPTIONAL | ⛔ SKIP |  | [Moulberry/Flashback](https://github.com/Moulberry/Flashback) · ветки: `26.1`, `26.2` |  | Fabric-only; 26.1.2 есть (Modrinth 0.43.3). Проверено 2026-10-10: запуск на NeoForge возможен только через Sinytra Connector + Forgified Fabric API + Connector Extras (все есть для 26.1.2), но Flashback NeoForge Compat — только 1.21.1, а LICENSE Flashback: «Do not redistribute. All rights reserved.» → ModUpdater раздавать не может; по правилу сборки остаётся SKIP |
+| Sinytra Connector | OPTIONAL | ➖ OPTIONAL |  | [Sinytra/Connector](https://github.com/Sinytra/Connector) |  | MIT; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности |
+| Forgified Fabric API | OPTIONAL | ➖ OPTIONAL |  | [Sinytra/ForgifiedFabricAPI](https://github.com/Sinytra/ForgifiedFabricAPI) |  | Apache-2.0; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности |
+| Connector Extras | OPTIONAL | ➖ OPTIONAL |  | [Sinytra/ConnectorExtras](https://github.com/Sinytra/ConnectorExtras) |  | MIT; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности |
 | AutoTrash Slot | USE | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved — порт/форк только с разрешения автора; использовать можно только официальную сборку, если появится 26.1.2 |
 | Olafs Relatively Placed Blocks (Unofficial Neoforge Port) | SKIP | ⛔ SKIP |  |  |  | SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера (и у официального мода lukeolafp, и у неофициального NeoForge-порта EvolvedPhoenix). Также: Apache-2.0, исходников нет; официальный 26.1.2 только Fabric, порт NeoForge только 1.21.1. Свой порт по jar технически допустим лицензией, но конечный jar всё равно нельзя было бы брать с CurseForge — пересмотреть, если понадобится функционал |
 | spark | USE | 🟢 USE_READY | modrinth: 1.10.187-neoforge | [lucko/spark](https://github.com/lucko/spark) |  |  |
