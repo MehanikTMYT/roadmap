@@ -31,7 +31,7 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream |
+| EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream; 2026-10-09: найдено — EMI-плагин AE2 при загрузке выгружает глифы шрифта вне рендер-потока («Close the existing render pass…»), нужна правка в EMI или AE2 |
 | Jade | USE | 🟢 USE_READY | modrinth: 26.1.11+neoforge | [Snownee/Jade](https://github.com/Snownee/Jade) · ветки: `26w14a`, `26.1-neoforge`, `26.2-neoforge` |  |  |
 | KubeJS | USE | 🟢 USE_READY | modrinth: 26.1.2-8.0.6+neoforge | [KubeJS-Mods/KubeJS](https://github.com/KubeJS-Mods/KubeJS) |  |  |
 | FTB Quests | USE | 🟢 USE_READY | curseforge: FTB Quests Neoforge 26.1.2.9 | [FTBTeam/FTB-Quests](https://github.com/FTBTeam/FTB-Quests) |  |  |

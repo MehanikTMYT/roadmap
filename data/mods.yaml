@@ -8,7 +8,7 @@
   modrinth: emi
   curseforge: ''
   fork: MehanikTMYT/emi
-  notes: 'наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream'
+  notes: 'наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream; 2026-10-09: найдено — EMI-плагин AE2 при загрузке выгружает глифы шрифта вне рендер-потока («Close the existing render pass…»), нужна правка в EMI или AE2'
   id: emi
 - section: core
   name: Jade
