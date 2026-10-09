@@ -11,6 +11,26 @@
   notes: 'наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream; 2026-10-09: найдено — EMI-плагин AE2 при загрузке выгружает глифы шрифта вне рендер-потока («Close the existing render pass…»), нужна правка в EMI или AE2'
   id: emi
 - section: core
+  name: EMI Compendium
+  plan: MERGE
+  status: PORT
+  source: наш
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/EMI-Compendium (forks/EMI-Compendium)
+  notes: 'наш EMI-аддон-справочник, модули вместо россыпи мелких EMI-аддонов. Есть: маяки/проводник, профессии жителей (идея и алгоритм EMI Professions, MIT) — compile ✓. Дальше по SCOPE: разведение (JustEnoughBreeding, MIT), чары (UniversalEnchantmentInfo, MIT), шаблоны кузнеца (SmithingTemplateViewer — JEI-only, переписать), эффекты (emiffect, MIT). AdvancedLootInfo — отдельным модом (крупный, свой upstream с 26.1.2)'
+  id: emi-compendium
+- section: core
+  name: Общий мод сборки (Pack Compendium)
+  plan: MERGE
+  status: PORT
+  source: наш
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: 'цель владельца (2026-10-10) — меньше файлов: когда все Compendium (AE, EMI, MI, Create, Culinary, Colonial…) будут готовы, сложить их в один jar. Все Compendium строятся одинаково (список модулей + один neoforge.mods.toml), поэтому объединение — склейка списков модулей и блоков [[mods]]'
+  id: pack-compendium
+- section: core
   name: SEMI (Seasonal EMI)
   plan: PORT
   status: PORT
@@ -1052,6 +1072,16 @@
   fork: MehanikTMYT/PolymorphicEnergistics
   notes: → AE Compendium. Polymorph в AE2 Crafting/Pattern terminals; при переносе сохранить конкретную recipe identity в encoded pattern. LGPL-3.0
   id: polymorphic-energistics
+- section: ae2
+  name: AE Compendium
+  plan: MERGE
+  status: PORT
+  source: наш
+  modrinth: ''
+  curseforge: ''
+  fork: MehanikTMYT/AE-Compendium (forks/AE-Compendium)
+  notes: 'наш сборочный мод (2026-10-10): один jar, модули сохраняют свои mod id (предметы/теги/конфиги и совместимость не меняются), исходники берутся из форков. Внутри: Construction Sticks + Applied Construction Sticks (MIT) — build ✓. Дальше: Polymorph + Polymorphic Energistics (LGPL-3.0, нужен порт 26.1.2), Building Gadgets 2 (MIT) + GadgetsmeNetwork (AGPL-3.0 — вливание сделает jar AGPL, решить)'
+  id: ae-compendium
 - section: minecolonies
   name: BlockUI
   plan: REBASE

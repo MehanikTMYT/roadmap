@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-09. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-10. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -11,7 +11,7 @@
 | 🟢 USE_OURS | 2 |
 | 🧪 QA | 28 |
 | 🔁 REBASE | 9 |
-| 🛠️ PORT | 40 |
+| 🛠️ PORT | 43 |
 | 🧩 MERGE | 36 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 14 |
@@ -31,6 +31,8 @@
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
 | EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream; 2026-10-09: найдено — EMI-плагин AE2 при загрузке выгружает глифы шрифта вне рендер-потока («Close the existing render pass…»), нужна правка в EMI или AE2 |
+| EMI Compendium | MERGE | 🛠️ PORT |  | наш | [MehanikTMYT/EMI-Compendium (forks/EMI-Compendium)](https://github.com/MehanikTMYT/EMI-Compendium (forks/EMI-Compendium)) | наш EMI-аддон-справочник, модули вместо россыпи мелких EMI-аддонов. Есть: маяки/проводник, профессии жителей (идея и алгоритм EMI Professions, MIT) — compile ✓. Дальше по SCOPE: разведение (JustEnoughBreeding, MIT), чары (UniversalEnchantmentInfo, MIT), шаблоны кузнеца (SmithingTemplateViewer — JEI-only, переписать), эффекты (emiffect, MIT). AdvancedLootInfo — отдельным модом (крупный, свой upstream с 26.1.2) |
+| Общий мод сборки (Pack Compendium) | MERGE | 🛠️ PORT |  | наш |  | цель владельца (2026-10-10) — меньше файлов: когда все Compendium (AE, EMI, MI, Create, Culinary, Colonial…) будут готовы, сложить их в один jar. Все Compendium строятся одинаково (список модулей + один neoforge.mods.toml), поэтому объединение — склейка списков модулей и блоков [[mods]] |
 | SEMI (Seasonal EMI) | PORT | 🛠️ PORT |  | [Pandaismyname1/SEMI](https://github.com/Pandaismyname1/SEMI) |  | MIT; drop-in продолжение EMI (тот же mod id/API) с ветками 26.1/26.2/26.3 на базе порта link-fgfgui. Донор фиксов для нашего форка EMI и кандидат в его upstream — сравнить с work/26.1.2-native-emi. Разбор: docs/emi-addons-triage-2026-10-10.md |
 | Advanced Loot Info | PORT | 🛠️ PORT |  | [yanny7/AdvancedLootInfo](https://github.com/yanny7/AdvancedLootInfo) |  | MIT; ветка 26.1.2 есть. Лут-таблицы и торговля жителей в EMI (заменяет EMI Trades Reborn — у того нет исходников) |
 | Universal Enchantment Info | PORT | 🛠️ PORT |  | [Suel-ki/UniversalEnchantmentInfo](https://github.com/Suel-ki/UniversalEnchantmentInfo) |  | MIT; ветка 26.1.2 есть. Информация о чарах в EMI |
@@ -165,6 +167,7 @@
 | Building Gadgets 2 | MERGE | 🧩 MERGE |  | [Direwolf20-MC/BuildingGadgets2](https://github.com/Direwolf20-MC/BuildingGadgets2) | [MehanikTMYT/BuildingGadgets2](https://github.com/MehanikTMYT/BuildingGadgets2) |  |
 | Applied Generators | USE | 🟢 USE_READY | curseforge: applied-generators-0.2.6+26.1.2.jar | [sapporo1101/AppliedGenerators](https://github.com/sapporo1101/AppliedGenerators) |  | USE (решение 2026-10-03): готовая сборка 26.1.2 на CurseForge (0.2.5+26.1.2). FE-генерация внутри ME — проверить баланс по принципу «FE-in-ME — транспорт, а не бесплатная энергия» |
 | Polymorphic Energistics | MERGE | 🧩 MERGE |  | [62832/PolymorphicEnergistics](https://github.com/62832/PolymorphicEnergistics) | [MehanikTMYT/PolymorphicEnergistics](https://github.com/MehanikTMYT/PolymorphicEnergistics) | → AE Compendium. Polymorph в AE2 Crafting/Pattern terminals; при переносе сохранить конкретную recipe identity в encoded pattern. LGPL-3.0 |
+| AE Compendium | MERGE | 🛠️ PORT |  | наш | [MehanikTMYT/AE-Compendium (forks/AE-Compendium)](https://github.com/MehanikTMYT/AE-Compendium (forks/AE-Compendium)) | наш сборочный мод (2026-10-10): один jar, модули сохраняют свои mod id (предметы/теги/конфиги и совместимость не меняются), исходники берутся из форков. Внутри: Construction Sticks + Applied Construction Sticks (MIT) — build ✓. Дальше: Polymorph + Polymorphic Energistics (LGPL-3.0, нужен порт 26.1.2), Building Gadgets 2 (MIT) + GadgetsmeNetwork (AGPL-3.0 — вливание сделает jar AGPL, решить) |
 
 ## 8–11. MineColonies
 
