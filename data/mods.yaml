@@ -1136,12 +1136,12 @@
 - section: minecolonies
   name: EasyColony
   plan: OPTIONAL
-  status: BLOCKED_SOURCE
-  source: ''
+  status: PORT
+  source: Sxtkl123/EasyColony
   modrinth: ''
   curseforge: easycolony-addon-for-minecolonies
   fork: ''
-  notes: лицензия MIT (форк/порт разрешены), но публичный репозиторий не найден (только CurseForge) — запросить исходники у автора; автор на CurseForge — Sxtkl123, ссылки на исходники нет и там
+  notes: 'источник найден (2026-10-10): Sxtkl123/EasyColony, ветка master — только Minecraft 1.20.1 / Forge, MineColonies 1.1.936, v1.3.0, последний коммит 2025-08-08. Лицензия в репозитории GPL-3.0 (CurseForge указывал MIT — действует GPL репозитория для кода). 81 Java-файл, ~25 миксинов во внутренности MineColonies: порт 1.20.1 Forge → 26.1.2 NeoForge крупный. Функции (ИИ строителя, забор предметов, датчик горожан, буфер обмена, свиток ресурсов, камнерез) частично пересекаются с ColonyPathingEdition — перед портом сверить, что берём, чтобы миксины не конфликтовали. Держать отдельным GPL-модулем'
   id: easycolony
 - section: minecolonies
   name: Better With MineColonies

@@ -11,14 +11,13 @@
 | 🟢 USE_OURS | 2 |
 | 🧪 QA | 26 |
 | 🔁 REBASE | 9 |
-| 🛠️ PORT | 28 |
+| 🛠️ PORT | 29 |
 | 🧩 MERGE | 36 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 14 |
 | ➖ OPTIONAL | 10 |
 | ⛔ SKIP | 7 |
 | 🔒 BLOCKED_LICENSE | 14 |
-| ❓ BLOCKED_SOURCE | 1 |
 
 ## ⚠ Расхождения плана и фактов
 
@@ -179,7 +178,7 @@
 | War N Taxes | PORT | 🔒 BLOCKED_LICENSE |  | [mchivelli/War-N-Taxes-Mod-Minecolonies-Addon](https://github.com/mchivelli/War-N-Taxes-Mod-Minecolonies-Addon) |  | license/permission path |
 | War 'n Nobility | OPTIONAL | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved, исходников нет — только с разрешения автора |
 | Talking Colonists | OPTIONAL | ➖ OPTIONAL |  | [talking-colonists/talking-colonists](https://github.com/talking-colonists/talking-colonists) |  | experimental |
-| EasyColony | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  | лицензия MIT (форк/порт разрешены), но публичный репозиторий не найден (только CurseForge) — запросить исходники у автора; автор на CurseForge — Sxtkl123, ссылки на исходники нет и там |
+| EasyColony | OPTIONAL | 🛠️ PORT |  | [Sxtkl123/EasyColony](https://github.com/Sxtkl123/EasyColony) |  | источник найден (2026-10-10): Sxtkl123/EasyColony, ветка master — только Minecraft 1.20.1 / Forge, MineColonies 1.1.936, v1.3.0, последний коммит 2025-08-08. Лицензия в репозитории GPL-3.0 (CurseForge указывал MIT — действует GPL репозитория для кода). 81 Java-файл, ~25 миксинов во внутренности MineColonies: порт 1.20.1 Forge → 26.1.2 NeoForge крупный. Функции (ИИ строителя, забор предметов, датчик горожан, буфер обмена, свиток ресурсов, камнерез) частично пересекаются с ColonyPathingEdition — перед портом сверить, что берём, чтобы миксины не конфликтовали. Держать отдельным GPL-модулем |
 | Better With MineColonies | MERGE | 🧩 MERGE |  | [kreezxil/better-with-minecolonies](https://gitlab.com/kreezxil/better-with-minecolonies) |  | recipes |
 | Extra Additions Revamped | MERGE | 🧩 MERGE |  |  |  | только выбранные recipes |
 | Byzantine / Shogun / Nile styles | USE | 🧪 QA |  |  |  | Spumantii, ARR; jar только с данными (3635 чертежей: Byzantine_for_1.20, Nile, Shogun; кода нет) — порт не требует изменения jar, используем оригинальный 1.21.1-37 (CurseForge разрешает раздачу → ModUpdater может отдавать). 2026-10-09: для загрузки (1) MineColonies порта переведена на нумерацию upstream 1.1.1397-26.1.2 (jar требует minecolonies ≥1.1.691), (2) исправлен Structurize-порт: стили из jar-модов не находились (ModBlueprintPaths). Выделенный сервер: 3 пакета зарегистрированы; все чертежи разбираются, все модовые блоки (MineColonies 64, Domum 79, Structurize 4, MultiPiston 1) есть в портах; DataVersion 1.19.2/1.20.1/1.21.1 обновляет DataFixer. Осталось: вставка/строительство в игре |
