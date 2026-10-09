@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-09. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-10. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -11,7 +11,7 @@
 | 🟢 USE_OURS | 2 |
 | 🧪 QA | 27 |
 | 🔁 REBASE | 9 |
-| 🛠️ PORT | 29 |
+| 🛠️ PORT | 41 |
 | 🧩 MERGE | 36 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 14 |
@@ -31,6 +31,18 @@
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
 | EMI | USE | 🟢 USE_OURS |  | [emilyploszaj/emi](https://github.com/emilyploszaj/emi) | [MehanikTMYT/emi](https://github.com/MehanikTMYT/emi) | наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream; 2026-10-09: найдено — EMI-плагин AE2 при загрузке выгружает глифы шрифта вне рендер-потока («Close the existing render pass…»), нужна правка в EMI или AE2 |
+| SEMI (Seasonal EMI) | PORT | 🛠️ PORT |  | [Pandaismyname1/SEMI](https://github.com/Pandaismyname1/SEMI) |  | MIT; drop-in продолжение EMI (тот же mod id/API) с ветками 26.1/26.2/26.3 на базе порта link-fgfgui. Донор фиксов для нашего форка EMI и кандидат в его upstream — сравнить с work/26.1.2-native-emi. Разбор: docs/emi-addons-triage-2026-10-10.md |
+| Advanced Loot Info | PORT | 🛠️ PORT |  | [yanny7/AdvancedLootInfo](https://github.com/yanny7/AdvancedLootInfo) |  | MIT; ветка 26.1.2 есть. Лут-таблицы и торговля жителей в EMI (заменяет EMI Trades Reborn — у того нет исходников) |
+| Universal Enchantment Info | PORT | 🛠️ PORT |  | [Suel-ki/UniversalEnchantmentInfo](https://github.com/Suel-ki/UniversalEnchantmentInfo) |  | MIT; ветка 26.1.2 есть. Информация о чарах в EMI |
+| Just Enough Breeding | PORT | 🛠️ PORT |  | [Christofmeg/JustEnoughBreeding](https://github.com/Christofmeg/JustEnoughBreeding) |  | MIT; ветка 26.1.2 есть. Разведение мобов в EMI |
+| Smithing Template Viewer | PORT | 🛠️ PORT |  | [Buuz135/SmithingTemplateViewer](https://github.com/Buuz135/SmithingTemplateViewer) |  | MIT по mods.toml (файла LICENSE нет); ветка 26.1.2 есть |
+| Collapsible Groups | PORT | 🛠️ PORT |  | [StarskyXIII/Collapsible_Groups](https://github.com/StarskyXIII/Collapsible_Groups) |  | MIT; ветка 26.1.2 есть. Сворачиваемые группы в списке EMI |
+| Just Enough Filters | PORT | 🛠️ PORT |  | [pSUNSET/JustEnoughFilters](https://github.com/pSUNSET/JustEnoughFilters) |  | MIT; ветка 26.1.2 есть. Фильтр одним кликом |
+| AE2Colonies | PORT | 🛠️ PORT |  | [GeneraBlack/AE2Colonies](https://github.com/GeneraBlack/AE2Colonies) |  | MIT; 1.21.1 NeoForge. Склад MineColonies ↔ сеть AE2 (в сборке оба мода) |
+| EMI Professions | PORT | 🛠️ PORT |  | [Mrbysco/EMIProfessions](https://github.com/Mrbysco/EMIProfessions) |  | MIT; рабочие места профессий жителей в EMI |
+| emiffect | PORT | 🛠️ PORT |  | [~flamarine/emiffect (sr.ht)](https://github.com/~flamarine/emiffect (sr.ht)) |  | MIT; git.sr.ht/~flamarine/emiffect (клон по HTTPS). Эффекты зелий в EMI; stonecutter, NeoForge с 1.20.6 |
+| EMI Ores | PORT | 🛠️ PORT |  | [Abbie5/emi-ores](https://github.com/Abbie5/emi-ores) |  | LGPL-3.0; 1.21. Генерация руд в EMI |
+| Ae2EmiQuickFill | PORT | 🛠️ PORT |  | [zaixiayesheng/Ae2EmiQuickFill](https://github.com/zaixiayesheng/Ae2EmiQuickFill) |  | MIT; 1.21.1. Shift-клик по рецепту EMI → в терминал AE2 |
 | Jade | USE | 🟢 USE_READY | modrinth: 26.1.11+neoforge | [Snownee/Jade](https://github.com/Snownee/Jade) · ветки: `26w14a`, `26.1-neoforge`, `26.2-neoforge` |  |  |
 | KubeJS | USE | 🟢 USE_READY | modrinth: 26.1.2-8.0.6+neoforge | [KubeJS-Mods/KubeJS](https://github.com/KubeJS-Mods/KubeJS) |  |  |
 | FTB Quests | USE | 🟢 USE_READY | curseforge: FTB Quests Neoforge 26.1.2.9 | [FTBTeam/FTB-Quests](https://github.com/FTBTeam/FTB-Quests) |  |  |

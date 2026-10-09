@@ -11,6 +11,126 @@
   notes: 'наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream; 2026-10-09: найдено — EMI-плагин AE2 при загрузке выгружает глифы шрифта вне рендер-потока («Close the existing render pass…»), нужна правка в EMI или AE2'
   id: emi
 - section: core
+  name: SEMI (Seasonal EMI)
+  plan: PORT
+  status: PORT
+  source: Pandaismyname1/SEMI
+  modrinth: ''
+  curseforge: semi-seasonal-emi
+  fork: ''
+  notes: 'MIT; drop-in продолжение EMI (тот же mod id/API) с ветками 26.1/26.2/26.3 на базе порта link-fgfgui. Донор фиксов для нашего форка EMI и кандидат в его upstream — сравнить с work/26.1.2-native-emi. Разбор: docs/emi-addons-triage-2026-10-10.md'
+  id: semi
+- section: core
+  name: Advanced Loot Info
+  plan: PORT
+  status: PORT
+  source: yanny7/AdvancedLootInfo
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT; ветка 26.1.2 есть. Лут-таблицы и торговля жителей в EMI (заменяет EMI Trades Reborn — у того нет исходников)
+  id: advanced-loot-info
+- section: core
+  name: Universal Enchantment Info
+  plan: PORT
+  status: PORT
+  source: Suel-ki/UniversalEnchantmentInfo
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT; ветка 26.1.2 есть. Информация о чарах в EMI
+  id: universal-enchantment-info
+- section: core
+  name: Just Enough Breeding
+  plan: PORT
+  status: PORT
+  source: Christofmeg/JustEnoughBreeding
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT; ветка 26.1.2 есть. Разведение мобов в EMI
+  id: just-enough-breeding
+- section: core
+  name: Smithing Template Viewer
+  plan: PORT
+  status: PORT
+  source: Buuz135/SmithingTemplateViewer
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT по mods.toml (файла LICENSE нет); ветка 26.1.2 есть
+  id: smithing-template-viewer
+- section: core
+  name: Collapsible Groups
+  plan: PORT
+  status: PORT
+  source: StarskyXIII/Collapsible_Groups
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT; ветка 26.1.2 есть. Сворачиваемые группы в списке EMI
+  id: collapsible-groups
+- section: core
+  name: Just Enough Filters
+  plan: PORT
+  status: PORT
+  source: pSUNSET/JustEnoughFilters
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT; ветка 26.1.2 есть. Фильтр одним кликом
+  id: just-enough-filters
+- section: core
+  name: AE2Colonies
+  plan: PORT
+  status: PORT
+  source: GeneraBlack/AE2Colonies
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT; 1.21.1 NeoForge. Склад MineColonies ↔ сеть AE2 (в сборке оба мода)
+  id: ae2colonies
+- section: core
+  name: EMI Professions
+  plan: PORT
+  status: PORT
+  source: Mrbysco/EMIProfessions
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT; рабочие места профессий жителей в EMI
+  id: emi-professions
+- section: core
+  name: emiffect
+  plan: PORT
+  status: PORT
+  source: ~flamarine/emiffect (sr.ht)
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT; git.sr.ht/~flamarine/emiffect (клон по HTTPS). Эффекты зелий в EMI; stonecutter, NeoForge с 1.20.6
+  id: emiffect
+- section: core
+  name: EMI Ores
+  plan: PORT
+  status: PORT
+  source: Abbie5/emi-ores
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: LGPL-3.0; 1.21. Генерация руд в EMI
+  id: emi-ores
+- section: core
+  name: Ae2EmiQuickFill
+  plan: PORT
+  status: PORT
+  source: zaixiayesheng/Ae2EmiQuickFill
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT; 1.21.1. Shift-клик по рецепту EMI → в терминал AE2
+  id: ae2emiquickfill
+- section: core
   name: Jade
   plan: USE
   status: USE_READY
