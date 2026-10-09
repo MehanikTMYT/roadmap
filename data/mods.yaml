@@ -1866,12 +1866,12 @@
 - section: world
   name: Clavis
   plan: USE
-  status: BLOCKED_SOURCE
-  source: ''
+  status: BLOCKED_LICENSE
+  source: Octo-Studios/clavis
   modrinth: ''
   curseforge: clavis
   fork: ''
-  notes: зависимость (интеграция) GachaAddiction; ARR, исходников и сборки 26.1.2 нет — ждём автора; Gacha работает без неё (профиль ported)
+  notes: 'интеграция GachaAddiction (мини-игра вскрытия сундуков). Исходники найдены 2026-10-09: Octo-Studios/clavis (master, 0.2.13, только 1.21.1, Architectury + OctoLib), но mod_license = All Rights Reserved и файла LICENSE нет → свой порт раздавать нельзя. Авторы (SSKirillSS, catboybinary) активно ведут OctoLib: в Octo-Studios/octo-lib уже есть ветки 26.1.2/26.2/26.3 — вероятна официальная сборка Clavis 26.1.2. Варианты: ждать / попросить разрешение на порт. Gacha работает без Clavis'
   id: clavis
 - section: world
   name: JourneyMap

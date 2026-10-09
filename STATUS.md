@@ -17,8 +17,8 @@
 | ⏳ WAIT | 12 |
 | ➖ OPTIONAL | 10 |
 | ⛔ SKIP | 7 |
-| 🔒 BLOCKED_LICENSE | 15 |
-| ❓ BLOCKED_SOURCE | 2 |
+| 🔒 BLOCKED_LICENSE | 16 |
+| ❓ BLOCKED_SOURCE | 1 |
 
 ## ⚠ Расхождения плана и фактов
 
@@ -276,7 +276,7 @@
 | Loot Bundles | PORT | 🔒 BLOCKED_LICENSE |  | [JDKDigital/lootbundles](https://github.com/JDKDigital/lootbundles) |  | зависимость GachaAddiction. LICENSE.txt = ARR: локальный порт 26.1.2 (forks/gacha-deps/lootbundles) собран, но распространять его нельзя — нужна официальная 26.1.2 от автора, его разрешение или замена (Treasure Bags покрывает похожее) |
 | ColorTooltips | PORT | 🧪 QA |  | [Yanbwe/ColorTooltips](https://github.com/Yanbwe/ColorTooltips) |  | GPL-3.0; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/ColorTooltips: компиляция, JUnit ✓; отрисовка крупных предметов (PiP) требует визуальной проверки |
 | Confluence Magic Lib | USE | 🧪 QA |  | [Magic-team-jvav/Confluence-Magic-Lib](https://github.com/Magic-team-jvav/Confluence-Magic-Lib) |  | MIT; зависимость GachaAddiction. У автора есть ветка neoforge/26.1.2 — собрана локально (forks/gacha-deps) |
-| Clavis | USE | ❓ BLOCKED_SOURCE |  |  |  | зависимость (интеграция) GachaAddiction; ARR, исходников и сборки 26.1.2 нет — ждём автора; Gacha работает без неё (профиль ported) |
+| Clavis | USE | 🔒 BLOCKED_LICENSE |  | [Octo-Studios/clavis](https://github.com/Octo-Studios/clavis) |  | интеграция GachaAddiction (мини-игра вскрытия сундуков). Исходники найдены 2026-10-09: Octo-Studios/clavis (master, 0.2.13, только 1.21.1, Architectury + OctoLib), но mod_license = All Rights Reserved и файла LICENSE нет → свой порт раздавать нельзя. Авторы (SSKirillSS, catboybinary) активно ведут OctoLib: в Octo-Studios/octo-lib уже есть ветки 26.1.2/26.2/26.3 — вероятна официальная сборка Clavis 26.1.2. Варианты: ждать / попросить разрешение на порт. Gacha работает без Clavis |
 | JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.10+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
 | JourneyMap Teams | USE | 🟢 USE_READY | modrinth: 26.1.2-1.3.1+neoforge | [mysticdrew/journeymap-teams](https://github.com/mysticdrew/journeymap-teams) · ветки: `26.1.2`, `26.2`, `26.3` |  |  |
 | MapFrontiers | USE | 🧪 QA |  |  |  | аддон JourneyMap (границы/фронтиры); политика «карта — только JourneyMap» его сохраняет. Проверить сборку 26.1.2 (refresh) |
