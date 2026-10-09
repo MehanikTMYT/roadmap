@@ -9,16 +9,16 @@
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 73 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 19 |
+| 🧪 QA | 23 |
 | 🔁 REBASE | 11 |
-| 🛠️ PORT | 30 |
+| 🛠️ PORT | 29 |
 | 🧩 MERGE | 36 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 12 |
 | ➖ OPTIONAL | 10 |
 | ⛔ SKIP | 7 |
-| 🔒 BLOCKED_LICENSE | 14 |
-| ❓ BLOCKED_SOURCE | 1 |
+| 🔒 BLOCKED_LICENSE | 15 |
+| ❓ BLOCKED_SOURCE | 2 |
 
 ## ⚠ Расхождения плана и фактов
 
@@ -180,7 +180,7 @@
 | EasyColony | OPTIONAL | ❓ BLOCKED_SOURCE |  |  |  | лицензия MIT (форк/порт разрешены), но публичный репозиторий не найден (только CurseForge) — запросить исходники у автора; автор на CurseForge — Sxtkl123, ссылки на исходники нет и там |
 | Better With MineColonies | MERGE | 🧩 MERGE |  | [kreezxil/better-with-minecolonies](https://gitlab.com/kreezxil/better-with-minecolonies) |  | recipes |
 | Extra Additions Revamped | MERGE | 🧩 MERGE |  |  |  | только выбранные recipes |
-| Byzantine / Shogun / Nile styles | QA | 🧪 QA |  |  |  | content migration; проверить лицензии стилей |
+| Byzantine / Shogun / Nile styles | USE | 🧪 QA |  |  |  | Spumantii, ARR; jar только с данными (3635 чертежей: Byzantine_for_1.20, Nile, Shogun; кода нет) — порт не требует изменения jar, используем оригинальный 1.21.1-37 (CurseForge разрешает раздачу → ModUpdater может отдавать). 2026-10-09: для загрузки (1) MineColonies порта переведена на нумерацию upstream 1.1.1397-26.1.2 (jar требует minecolonies ≥1.1.691), (2) исправлен Structurize-порт: стили из jar-модов не находились (ModBlueprintPaths). Выделенный сервер: 3 пакета зарегистрированы; все чертежи разбираются, все модовые блоки (MineColonies 64, Domum 79, Structurize 4, MultiPiston 1) есть в портах; DataVersion 1.19.2/1.20.1/1.21.1 обновляет DataFixer. Осталось: вставка/строительство в игре |
 | ColonyLink | PORT | 🛠️ PORT |  | [am0rphe/ColonyLink](https://github.com/am0rphe/ColonyLink) | [MehanikTMYT/ColonyLink](https://github.com/MehanikTMYT/ColonyLink) | Крупный мост MineColonies ↔ AE2: Builder requests, AE2 autocrafting, Warehouse ↔ ME, Domum Ornamentum patterns. Upstream 1.21.1; GPL-3.0. Оставить отдельным модом, не растворять в AE Compendium |
 | MineColonies: Universal Resources | PORT | 🛠️ PORT |  | [AymanDev/MineColonies-Universal-Resources](https://github.com/AymanDev/MineColonies-Universal-Resources) | [MehanikTMYT/MineColonies-Universal-Resources](https://github.com/MehanikTMYT/MineColonies-Universal-Resources) | 1.21.1 NeoForge 1.3.4, MPL-2.0. Универсальные строительные ресурсы. Нужен сильный rebalance через Progression Analyzer, чтобы механика не стала progression bypass |
 | Palette Swap for MineColonies | PORT | 🛠️ PORT |  | [DarkAges773/minecolonies-tfc](https://github.com/DarkAges773/minecolonies-tfc) | [MehanikTMYT/minecolonies-tfc](https://github.com/MehanikTMYT/minecolonies-tfc) | Портировать только subproject :replacements / structurizereplacements; TFC-часть не нужна. Подмена материалов blueprint без изменения исходной схемы, GUI + datapack rules + Domum Ornamentum-aware builder integration. GPL-3.0 |
@@ -271,7 +271,12 @@
 | Lootr | USE | 🟢 USE_READY | modrinth: 1.23.38.123 | [noobanidus/lootr](https://github.com/noobanidus/lootr) · ветки: `mdg-26.1`, `mdg-26.1.2`, `mdg-26.2` |  |  |
 | Better Archeology | USE | 🟢 USE_READY |  |  |  | MIT; сборка 26.1.2 для NeoForge есть на Modrinth (better-archeology). Связан с Archaeology bridge и Stage Loot |
 | Archaeology bridge | MERGE | 🧩 MERGE |  |  |  | наш, будущий модуль: связка археологии (Better Archeology) с Lost knowledge / World archive и Stage Loot — находки как фрагменты знаний и лут по стадиям прогрессии. Проект в docs/architecture.md (проектные ветки); зависит от Progression Core и Better Archeology 26.1.2 (USE✓) |
-| GachaAddiction | USE | 🛠️ PORT |  | [Wang-Xiao-Jing/GachaAddiction](https://github.com/Wang-Xiao-Jing/GachaAddiction) | [MehanikTMYT/GachaAddiction](https://github.com/MehanikTMYT/GachaAddiction) | нет neoforge 26.1.2; ключевой для Stage Loot |
+| GachaAddiction | USE | 🧪 QA |  | [Wang-Xiao-Jing/GachaAddiction](https://github.com/Wang-Xiao-Jing/GachaAddiction) | [MehanikTMYT/GachaAddiction](https://github.com/MehanikTMYT/GachaAddiction) | ключевой для Stage Loot. Порт NeoForge 26.1.2 в forks/GachaAddiction (LGPL-3.0; PORT_STATUS.md): компиляция всех интеграций, выделенный сервер Done, клиент инициализируется; зависимости портированы в forks/gacha-deps (Treasure Bags, Loot Bundles, ColorTooltips, Confluence Magic Lib). Нет Clavis (ARR, без исходников). Осталось: игровой QA (сундуки/вагонетки, анимация наград, LDLib2, FTB-награды, Lootr при перезапуске); на CurseForge allowModDistribution=false, но раздаём свою сборку из исходников (LGPL-3.0 разрешает), не файл CurseForge |
+| Treasure Bags | PORT | 🧪 QA |  | [SilentChaos512/Treasure-Bags](https://github.com/SilentChaos512/Treasure-Bags) |  | MIT; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/Treasure-Bags (ветка port/neoforge-26.1.2, не опубликован): компиляция, датаген, 14 типов мешков на сервере |
+| Loot Bundles | PORT | 🔒 BLOCKED_LICENSE |  | [JDKDigital/lootbundles](https://github.com/JDKDigital/lootbundles) |  | зависимость GachaAddiction. LICENSE.txt = ARR: локальный порт 26.1.2 (forks/gacha-deps/lootbundles) собран, но распространять его нельзя — нужна официальная 26.1.2 от автора, его разрешение или замена (Treasure Bags покрывает похожее) |
+| ColorTooltips | PORT | 🧪 QA |  | [Yanbwe/ColorTooltips](https://github.com/Yanbwe/ColorTooltips) |  | GPL-3.0; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/ColorTooltips: компиляция, JUnit ✓; отрисовка крупных предметов (PiP) требует визуальной проверки |
+| Confluence Magic Lib | USE | 🧪 QA |  | [Magic-team-jvav/Confluence-Magic-Lib](https://github.com/Magic-team-jvav/Confluence-Magic-Lib) |  | MIT; зависимость GachaAddiction. У автора есть ветка neoforge/26.1.2 — собрана локально (forks/gacha-deps) |
+| Clavis | USE | ❓ BLOCKED_SOURCE |  |  |  | зависимость (интеграция) GachaAddiction; ARR, исходников и сборки 26.1.2 нет — ждём автора; Gacha работает без неё (профиль ported) |
 | JourneyMap | USE | 🟢 USE_READY | modrinth: 26.1.2-6.0.10+neoforge | [TeamJM/journeymap](https://github.com/TeamJM/journeymap) |  |  |
 | JourneyMap Teams | USE | 🟢 USE_READY | modrinth: 26.1.2-1.3.1+neoforge | [mysticdrew/journeymap-teams](https://github.com/mysticdrew/journeymap-teams) · ветки: `26.1.2`, `26.2`, `26.3` |  |  |
 | MapFrontiers | USE | 🧪 QA |  |  |  | аддон JourneyMap (границы/фронтиры); политика «карта — только JourneyMap» его сохраняет. Проверить сборку 26.1.2 (refresh) |

@@ -1155,13 +1155,13 @@
   id: extra-additions-revamped
 - section: minecolonies
   name: Byzantine / Shogun / Nile styles
-  plan: QA
+  plan: USE
   status: QA
   source: ''
   modrinth: byzantine-styles-pack-for-minecolonies
-  curseforge: ''
+  curseforge: byzantine-styles-pack-for-minecolonies
   fork: ''
-  notes: content migration; проверить лицензии стилей
+  notes: 'Spumantii, ARR; jar только с данными (3635 чертежей: Byzantine_for_1.20, Nile, Shogun; кода нет) — порт не требует изменения jar, используем оригинальный 1.21.1-37 (CurseForge разрешает раздачу → ModUpdater может отдавать). 2026-10-09: для загрузки (1) MineColonies порта переведена на нумерацию upstream 1.1.1397-26.1.2 (jar требует minecolonies ≥1.1.691), (2) исправлен Structurize-порт: стили из jar-модов не находились (ModBlueprintPaths). Выделенный сервер: 3 пакета зарегистрированы; все чертежи разбираются, все модовые блоки (MineColonies 64, Domum 79, Structurize 4, MultiPiston 1) есть в портах; DataVersion 1.19.2/1.20.1/1.21.1 обновляет DataFixer. Осталось: вставка/строительство в игре'
   id: byzantine-shogun-nile-styles
 - section: minecolonies
   name: ColonyLink
@@ -1816,13 +1816,63 @@
 - section: world
   name: GachaAddiction
   plan: USE
-  status: PORT
+  status: QA
   source: Wang-Xiao-Jing/GachaAddiction
   modrinth: gachaaddiction
-  curseforge: ''
+  curseforge: gachaaddiction
   fork: MehanikTMYT/GachaAddiction
-  notes: нет neoforge 26.1.2; ключевой для Stage Loot
+  notes: 'ключевой для Stage Loot. Порт NeoForge 26.1.2 в forks/GachaAddiction (LGPL-3.0; PORT_STATUS.md): компиляция всех интеграций, выделенный сервер Done, клиент инициализируется; зависимости портированы в forks/gacha-deps (Treasure Bags, Loot Bundles, ColorTooltips, Confluence Magic Lib). Нет Clavis (ARR, без исходников). Осталось: игровой QA (сундуки/вагонетки, анимация наград, LDLib2, FTB-награды, Lootr при перезапуске); на CurseForge allowModDistribution=false, но раздаём свою сборку из исходников (LGPL-3.0 разрешает), не файл CurseForge'
   id: gachaaddiction
+- section: world
+  name: Treasure Bags
+  plan: PORT
+  status: QA
+  source: SilentChaos512/Treasure-Bags
+  modrinth: ''
+  curseforge: treasure-bags
+  fork: ''
+  notes: 'MIT; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/Treasure-Bags (ветка port/neoforge-26.1.2, не опубликован): компиляция, датаген, 14 типов мешков на сервере'
+  id: treasure-bags
+- section: world
+  name: Loot Bundles
+  plan: PORT
+  status: BLOCKED_LICENSE
+  source: JDKDigital/lootbundles
+  modrinth: ''
+  curseforge: loot-bundles
+  fork: ''
+  notes: 'зависимость GachaAddiction. LICENSE.txt = ARR: локальный порт 26.1.2 (forks/gacha-deps/lootbundles) собран, но распространять его нельзя — нужна официальная 26.1.2 от автора, его разрешение или замена (Treasure Bags покрывает похожее)'
+  id: loot-bundles
+- section: world
+  name: ColorTooltips
+  plan: PORT
+  status: QA
+  source: Yanbwe/ColorTooltips
+  modrinth: ''
+  curseforge: colortooltips
+  fork: ''
+  notes: 'GPL-3.0; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/ColorTooltips: компиляция, JUnit ✓; отрисовка крупных предметов (PiP) требует визуальной проверки'
+  id: colortooltips
+- section: world
+  name: Confluence Magic Lib
+  plan: USE
+  status: QA
+  source: Magic-team-jvav/Confluence-Magic-Lib
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: MIT; зависимость GachaAddiction. У автора есть ветка neoforge/26.1.2 — собрана локально (forks/gacha-deps)
+  id: confluence-magic-lib
+- section: world
+  name: Clavis
+  plan: USE
+  status: BLOCKED_SOURCE
+  source: ''
+  modrinth: ''
+  curseforge: clavis
+  fork: ''
+  notes: зависимость (интеграция) GachaAddiction; ARR, исходников и сборки 26.1.2 нет — ждём автора; Gacha работает без неё (профиль ported)
+  id: clavis
 - section: world
   name: JourneyMap
   plan: USE
