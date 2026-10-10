@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-09. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-10. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -9,10 +9,10 @@
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 74 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 29 |
+| 🧪 QA | 33 |
 | 🔁 REBASE | 9 |
-| 🛠️ PORT | 42 |
-| 🧩 MERGE | 36 |
+| 🛠️ PORT | 41 |
+| 🧩 MERGE | 33 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 14 |
 | ➖ OPTIONAL | 13 |
@@ -162,12 +162,12 @@
 | Better P2P | USE | 🧪 QA |  | [LasmGratel/BetterP2P](https://github.com/LasmGratel/BetterP2P) | [MehanikTMYT/BetterP2P](https://github.com/MehanikTMYT/BetterP2P) | порт на 26.1.2 (2026-10-09): ModDevGradle, Kotlin 2.4 + Kotlin for Forge 6.3.0 (нужен в сборке), наш AE2; GUI/сеть/рендер переведены; build ✓, клиент грузится без ошибок; подсветка туннелей больше не видна сквозь стены. Осталось: GUI карты памяти и связывание туннелей в игре. GPL-3.0, локально forks/ae-stack/addons/BetterP2P |
 | Kotlin for Forge | USE | 🟢 USE_READY |  | [thedarkcolour/KotlinForForge](https://github.com/thedarkcolour/KotlinForForge) |  | библиотека (LGPL-2.1), нужна Better P2P; 6.3.0 есть для NeoForge 26.1.2, раздача на CurseForge разрешена |
 | Applied Botanics | OPTIONAL | ⏳ WAIT |  | [ramidzkh/Applied-Botanics](https://github.com/ramidzkh/Applied-Botanics) |  | только при Botania |
-| Polymorph | MERGE | 🧩 MERGE |  | [illusivesoulworks/polymorph](https://github.com/illusivesoulworks/polymorph) | [MehanikTMYT/polymorph](https://github.com/MehanikTMYT/polymorph) | → AE Compendium / Unification |
+| Polymorph | MERGE | 🧪 QA |  | [Aminoquiz/polymorph_plus](https://github.com/Aminoquiz/polymorph_plus) | [forks/ae-stack/core/polymorph_plus](https://github.com/forks/ae-stack/core/polymorph_plus) | 2026-10-10: вместо своего порта — Polymorph+ (Aminoquiz/polymorph_plus, неофициальный порт Polymorph на 26.1.2–26.3, LGPL-3.0, mod id polymorph_plus, API-пакет Polymorph сохранён). В AE Compendium как jar-модуль; сервер+клиент с миром ✓ |
 | Construction Sticks | MERGE | 🟢 USE_READY | modrinth: 3.2.1 | [Mrbysco/ConstructionSticks](https://github.com/Mrbysco/ConstructionSticks) · ветки: `26.1`, `26.2`, `26.3` | [MehanikTMYT/ConstructionSticks](https://github.com/MehanikTMYT/ConstructionSticks) | наш форк: EMI-плагин; 2026-10-08 перенесены upstream-теги чёрного списка; нужен runData |
-| Building Gadgets 2 | MERGE | 🧩 MERGE |  | [Direwolf20-MC/BuildingGadgets2](https://github.com/Direwolf20-MC/BuildingGadgets2) | [MehanikTMYT/BuildingGadgets2](https://github.com/MehanikTMYT/BuildingGadgets2) |  |
+| Building Gadgets 2 | MERGE | 🧪 QA |  | [Direwolf20-MC/BuildingGadgets2 (ветка 21.6 = 26.1.2)](https://github.com/Direwolf20-MC/BuildingGadgets2 (ветка 21.6 = 26.1.2)) | [forks/ae-stack/core/BuildingGadgets2-26](https://github.com/forks/ae-stack/core/BuildingGadgets2-26) | 2026-10-10: у upstream есть порт 26.1.2 (ветка 21.6, 1.4.6) — взят он; наша правка: включена связь с AE2 (была закомментирована upstream). Модуль AE Compendium; сервер+клиент ✓. «Заказать в AE» — свой код (GadgetsmeNetwork AGPL, не используется) |
 | Applied Generators | USE | 🟢 USE_READY | curseforge: applied-generators-0.2.6+26.1.2.jar | [sapporo1101/AppliedGenerators](https://github.com/sapporo1101/AppliedGenerators) |  | USE (решение 2026-10-03): готовая сборка 26.1.2 на CurseForge (0.2.5+26.1.2). FE-генерация внутри ME — проверить баланс по принципу «FE-in-ME — транспорт, а не бесплатная энергия» |
-| Polymorphic Energistics | MERGE | 🧩 MERGE |  | [62832/PolymorphicEnergistics](https://github.com/62832/PolymorphicEnergistics) | [MehanikTMYT/PolymorphicEnergistics](https://github.com/MehanikTMYT/PolymorphicEnergistics) | → AE Compendium. Polymorph в AE2 Crafting/Pattern terminals; при переносе сохранить конкретную recipe identity в encoded pattern. LGPL-3.0 |
-| AE Compendium | MERGE | 🛠️ PORT |  | наш | [MehanikTMYT/AE-Compendium (forks/AE-Compendium)](https://github.com/MehanikTMYT/AE-Compendium (forks/AE-Compendium)) | наш сборочный мод (2026-10-10): один jar, модули сохраняют свои mod id (предметы/теги/конфиги и совместимость не меняются), исходники берутся из форков. Внутри: Construction Sticks + Applied Construction Sticks (MIT) — build ✓. Дальше: Polymorph + Polymorphic Energistics (LGPL-3.0, нужен порт 26.1.2), Building Gadgets 2 (MIT) + GadgetsmeNetwork (AGPL-3.0 — вливание сделает jar AGPL, решить) |
+| Polymorphic Energistics | MERGE | 🧪 QA |  | [62832/PolymorphicEnergistics](https://github.com/62832/PolymorphicEnergistics) | [MehanikTMYT/PolymorphicEnergistics](https://github.com/MehanikTMYT/PolymorphicEnergistics) | 2026-10-10: портирован на 26.1 (против polymorph_plus и нашего AE2), модуль AE Compendium; сервер+клиент ✓, выбор рецепта в терминалах в игре ещё не проверен |
+| AE Compendium | MERGE | 🧪 QA |  | наш | [MehanikTMYT/AE-Compendium (forks/AE-Compendium)](https://github.com/MehanikTMYT/AE-Compendium (forks/AE-Compendium)) | наш сборочный мод: один jar, 6 mod id — Construction Sticks, Applied Construction Sticks, Polymorph+ (jar-модуль), Polymorphic Energistics (порт 26.1), Building Gadgets 2 (upstream 21.6 + связь с AE2), ae_compendium (свой код: «Заказать в AE» в списке материалов гаджета). Решение 2026-10-10: GadgetsmeNetwork (AGPL) не вливаем — функция переписана. Визуальный QA MI-стенда: сервер+клиент с миром без ошибок. В игре не проверены: выбор рецепта в терминалах AE2, заказ в AE |
 
 ## 8–11. MineColonies
 

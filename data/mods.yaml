@@ -1025,12 +1025,12 @@
 - section: ae2
   name: Polymorph
   plan: MERGE
-  status: MERGE
-  source: illusivesoulworks/polymorph
+  status: QA
+  source: Aminoquiz/polymorph_plus
   modrinth: polymorph
   curseforge: ''
-  fork: MehanikTMYT/polymorph
-  notes: → AE Compendium / Unification
+  fork: forks/ae-stack/core/polymorph_plus
+  notes: '2026-10-10: вместо своего порта — Polymorph+ (Aminoquiz/polymorph_plus, неофициальный порт Polymorph на 26.1.2–26.3, LGPL-3.0, mod id polymorph_plus, API-пакет Polymorph сохранён). В AE Compendium как jar-модуль; сервер+клиент с миром ✓'
   id: polymorph
 - section: ae2
   name: Construction Sticks
@@ -1045,12 +1045,12 @@
 - section: ae2
   name: Building Gadgets 2
   plan: MERGE
-  status: MERGE
-  source: Direwolf20-MC/BuildingGadgets2
+  status: QA
+  source: Direwolf20-MC/BuildingGadgets2 (ветка 21.6 = 26.1.2)
   modrinth: ''
   curseforge: ''
-  fork: MehanikTMYT/BuildingGadgets2
-  notes: ''
+  fork: forks/ae-stack/core/BuildingGadgets2-26
+  notes: '2026-10-10: у upstream есть порт 26.1.2 (ветка 21.6, 1.4.6) — взят он; наша правка: включена связь с AE2 (была закомментирована upstream). Модуль AE Compendium; сервер+клиент ✓. «Заказать в AE» — свой код (GadgetsmeNetwork AGPL, не используется)'
   id: building-gadgets-2
 - section: ae2
   name: Applied Generators
@@ -1065,22 +1065,22 @@
 - section: ae2
   name: Polymorphic Energistics
   plan: MERGE
-  status: MERGE
+  status: QA
   source: 62832/PolymorphicEnergistics
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/PolymorphicEnergistics
-  notes: → AE Compendium. Polymorph в AE2 Crafting/Pattern terminals; при переносе сохранить конкретную recipe identity в encoded pattern. LGPL-3.0
+  notes: '2026-10-10: портирован на 26.1 (против polymorph_plus и нашего AE2), модуль AE Compendium; сервер+клиент ✓, выбор рецепта в терминалах в игре ещё не проверен'
   id: polymorphic-energistics
 - section: ae2
   name: AE Compendium
   plan: MERGE
-  status: PORT
+  status: QA
   source: наш
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/AE-Compendium (forks/AE-Compendium)
-  notes: 'наш сборочный мод (2026-10-10): один jar, модули сохраняют свои mod id (предметы/теги/конфиги и совместимость не меняются), исходники берутся из форков. Внутри: Construction Sticks + Applied Construction Sticks (MIT) — build ✓. Дальше: Polymorph + Polymorphic Energistics (LGPL-3.0, нужен порт 26.1.2), Building Gadgets 2 (MIT) + GadgetsmeNetwork (AGPL-3.0 — вливание сделает jar AGPL, решить)'
+  notes: 'наш сборочный мод: один jar, 6 mod id — Construction Sticks, Applied Construction Sticks, Polymorph+ (jar-модуль), Polymorphic Energistics (порт 26.1), Building Gadgets 2 (upstream 21.6 + связь с AE2), ae_compendium (свой код: «Заказать в AE» в списке материалов гаджета). Решение 2026-10-10: GadgetsmeNetwork (AGPL) не вливаем — функция переписана. Визуальный QA MI-стенда: сервер+клиент с миром без ошибок. В игре не проверены: выбор рецепта в терминалах AE2, заказ в AE'
   id: ae-compendium
 - section: minecolonies
   name: BlockUI
