@@ -7,9 +7,9 @@
 | Статус | Кол-во |
 |---|---|
 | ✅ DONE | 1 |
-| 🟢 USE_READY | 74 |
+| 🟢 USE_READY | 75 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 33 |
+| 🧪 QA | 34 |
 | 🔁 REBASE | 9 |
 | 🛠️ PORT | 41 |
 | 🧩 MERGE | 33 |
@@ -22,6 +22,7 @@
 ## ⚠ Расхождения плана и фактов
 
 - **Kotlin for Forge** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
+- **Curios API** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
 - **Dungeons and Taverns Mineshaft Overhaul** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
 - **Dungeons and Taverns Ocean Monument Overhaul** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
 - **Better Archeology** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
@@ -168,6 +169,8 @@
 | Applied Generators | USE | 🟢 USE_READY | curseforge: applied-generators-0.2.6+26.1.2.jar | [sapporo1101/AppliedGenerators](https://github.com/sapporo1101/AppliedGenerators) |  | USE (решение 2026-10-03): готовая сборка 26.1.2 на CurseForge (0.2.5+26.1.2). FE-генерация внутри ME — проверить баланс по принципу «FE-in-ME — транспорт, а не бесплатная энергия» |
 | Polymorphic Energistics | MERGE | 🧪 QA |  | [62832/PolymorphicEnergistics](https://github.com/62832/PolymorphicEnergistics) | [MehanikTMYT/PolymorphicEnergistics](https://github.com/MehanikTMYT/PolymorphicEnergistics) | 2026-10-10: портирован на 26.1 (против polymorph_plus и нашего AE2), модуль AE Compendium; сервер+клиент ✓, выбор рецепта в терминалах в игре ещё не проверен |
 | AE Compendium | MERGE | 🧪 QA |  | наш | [MehanikTMYT/AE-Compendium (forks/AE-Compendium)](https://github.com/MehanikTMYT/AE-Compendium (forks/AE-Compendium)) | наш сборочный мод: один jar, 6 mod id — Construction Sticks, Applied Construction Sticks, Polymorph+ (jar-модуль), Polymorphic Energistics (порт 26.1), Building Gadgets 2 (upstream 21.6 + связь с AE2), ae_compendium (свой код: «Заказать в AE» в списке материалов гаджета). Решение 2026-10-10: GadgetsmeNetwork (AGPL) не вливаем — функция переписана. Визуальный QA MI-стенда: сервер+клиент с миром без ошибок. В игре не проверены: выбор рецепта в терминалах AE2, заказ в AE |
+| AE2WTLib (AE2 Wireless Terminals) | MERGE | 🧪 QA |  | [Mari023/AE2WirelessTerminalLibrary (тег 26.1.1-beta)](https://github.com/Mari023/AE2WirelessTerminalLibrary (тег 26.1.1-beta)) | [forks/ae-stack/addons/AE2WTLib](https://github.com/forks/ae-stack/addons/AE2WTLib) | запрошено владельцем 2026-10-10. MIT; официальный релиз 26.1.1-beta под 26.1.2 (main уже 26.3). Наши правки: NeoForge .114, наш AE2 26.1.11-SNAPSHOT, EMI = SEMI, JEI-плагин убран (в нашем AE2 нет JEI). Версия 26.1.1-beta.fleet, в ~/.m2. В AE Compendium jar-модулем (API вложен jarJar); Polymorphic Energistics снова учитывает беспроводной терминал крафта |
+| Curios API | USE | 🟢 USE_READY |  | [TheIllusiveC4/Curios (ветка 26.1.2)](https://github.com/TheIllusiveC4/Curios (ветка 26.1.2)) |  | запрошено владельцем 2026-10-10. LGPL-3.0-or-later; официальный релиз 15.0.0+26.1.2 (maven.theillusivec4.top) — берём как есть, файл в forks/pack-libs. Используется Building Gadgets 2 (опционально) и др.; кандидат в общий мод сборки jar-модулем |
 
 ## 8–11. MineColonies
 

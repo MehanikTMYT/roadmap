@@ -1082,6 +1082,26 @@
   fork: MehanikTMYT/AE-Compendium (forks/AE-Compendium)
   notes: 'наш сборочный мод: один jar, 6 mod id — Construction Sticks, Applied Construction Sticks, Polymorph+ (jar-модуль), Polymorphic Energistics (порт 26.1), Building Gadgets 2 (upstream 21.6 + связь с AE2), ae_compendium (свой код: «Заказать в AE» в списке материалов гаджета). Решение 2026-10-10: GadgetsmeNetwork (AGPL) не вливаем — функция переписана. Визуальный QA MI-стенда: сервер+клиент с миром без ошибок. В игре не проверены: выбор рецепта в терминалах AE2, заказ в AE'
   id: ae-compendium
+- section: ae2
+  name: AE2WTLib (AE2 Wireless Terminals)
+  plan: MERGE
+  status: QA
+  source: Mari023/AE2WirelessTerminalLibrary (тег 26.1.1-beta)
+  modrinth: applied-energistics-2-wireless-terminals
+  curseforge: ''
+  fork: forks/ae-stack/addons/AE2WTLib
+  notes: 'запрошено владельцем 2026-10-10. MIT; официальный релиз 26.1.1-beta под 26.1.2 (main уже 26.3). Наши правки: NeoForge .114, наш AE2 26.1.11-SNAPSHOT, EMI = SEMI, JEI-плагин убран (в нашем AE2 нет JEI). Версия 26.1.1-beta.fleet, в ~/.m2. В AE Compendium jar-модулем (API вложен jarJar); Polymorphic Energistics снова учитывает беспроводной терминал крафта'
+  id: ae2wtlib
+- section: ae2
+  name: Curios API
+  plan: USE
+  status: USE_READY
+  source: TheIllusiveC4/Curios (ветка 26.1.2)
+  modrinth: curios
+  curseforge: curios
+  fork: ''
+  notes: запрошено владельцем 2026-10-10. LGPL-3.0-or-later; официальный релиз 15.0.0+26.1.2 (maven.theillusivec4.top) — берём как есть, файл в forks/pack-libs. Используется Building Gadgets 2 (опционально) и др.; кандидат в общий мод сборки jar-модулем
+  id: curios
 - section: minecolonies
   name: BlockUI
   plan: REBASE
