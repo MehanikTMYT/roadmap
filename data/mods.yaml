@@ -43,32 +43,32 @@
 - section: core
   name: Advanced Loot Info
   plan: PORT
-  status: PORT
+  status: QA
   source: yanny7/AdvancedLootInfo
   modrinth: ''
   curseforge: ''
-  fork: ''
-  notes: MIT; ветка 26.1.2 есть. Лут-таблицы и торговля жителей в EMI (заменяет EMI Trades Reborn — у того нет исходников)
+  fork: forks/emi-addons/AdvancedLootInfo
+  notes: '2026-10-15: ветка 26.1.2 upstream, EMI-плагины ALI/AWI включены и перенесены на 26.1 (SEMI, blocks через BlockRenderState, mouseDragged 26.1, заголовки торговли на рендер-потоке одним пакетом). 4 мода (ACI, ALI, AWI — генерация мира, ALICompat) — jar-модули EMI Compendium. Визуальный QA ✓'
   id: advanced-loot-info
 - section: core
   name: Universal Enchantment Info
   plan: PORT
-  status: PORT
+  status: QA
   source: Suel-ki/UniversalEnchantmentInfo
   modrinth: ''
   curseforge: ''
-  fork: ''
-  notes: MIT; ветка 26.1.2 есть. Информация о чарах в EMI
+  fork: forks/emi-addons/UniversalEnchantmentInfo
+  notes: MIT, ветка 26.1.2 upstream без правок; jar-модуль EMI Compendium (без RRV-миксинов). QA ✓
   id: universal-enchantment-info
 - section: core
   name: Just Enough Breeding
   plan: PORT
-  status: PORT
+  status: QA
   source: Christofmeg/JustEnoughBreeding
   modrinth: ''
   curseforge: ''
-  fork: ''
-  notes: MIT; ветка 26.1.2 есть. Разведение мобов в EMI
+  fork: forks/emi-addons/JustEnoughBreeding
+  notes: 'MIT; у upstream 26.1.2 NeoForge только JEI/REI — написан EMI-плагин (6 категорий: разведение, приручение, доверие, укрощение, превращения, аллаи). Jar-модуль EMI Compendium; собственный BreedingModule EMI Compendium отключается при наличии JEB. QA ✓'
   id: just-enough-breeding
 - section: core
   name: Smithing Template Viewer
@@ -133,12 +133,12 @@
 - section: core
   name: EMI Ores
   plan: PORT
-  status: PORT
+  status: SKIP
   source: Abbie5/emi-ores
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: LGPL-3.0; 1.21. Генерация руд в EMI
+  notes: 'не нужен: генерацию руд и фич по биомам закрывает AWI (Advanced Worldgen Info) в EMI Compendium'
   id: emi-ores
 - section: core
   name: Ae2EmiQuickFill

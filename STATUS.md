@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-12. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-15. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -9,22 +9,19 @@
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 75 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 34 |
+| 🧪 QA | 37 |
 | 🔁 REBASE | 9 |
-| 🛠️ PORT | 41 |
+| 🛠️ PORT | 37 |
 | 🧩 MERGE | 33 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 14 |
 | ➖ OPTIONAL | 13 |
-| ⛔ SKIP | 7 |
+| ⛔ SKIP | 8 |
 | 🔒 BLOCKED_LICENSE | 14 |
 
 ## ⚠ Расхождения плана и фактов
 
 - **EMI Compendium** (PORT): наш форк не найден на GitHub
-- **Advanced Loot Info** (PORT): в upstream появились ветки 26.x: 26.1.2, 26.2, awi/26.1.2 — PORT→REBASE?
-- **Universal Enchantment Info** (PORT): в upstream появились ветки 26.x: 26.1.2, 26.2, 26.3 — PORT→REBASE?
-- **Just Enough Breeding** (PORT): в upstream появились ветки 26.x: 26.1.2, 26.2, 26.3 — PORT→REBASE?
 - **Smithing Template Viewer** (PORT): в upstream появились ветки 26.x: 26.1.2 — PORT→REBASE?
 - **Collapsible Groups** (PORT): в upstream появились ветки 26.x: 26.1.2 — PORT→REBASE?
 - **Just Enough Filters** (PORT): в upstream появились ветки 26.x: 26.1.2, 26.2 — PORT→REBASE?
@@ -42,16 +39,16 @@
 | EMI Compendium | MERGE | 🛠️ PORT |  | наш | [MehanikTMYT/EMI-Compendium (forks/EMI-Compendium)](https://github.com/MehanikTMYT/EMI-Compendium (forks/EMI-Compendium)) | наш EMI-аддон-справочник, модули вместо россыпи мелких EMI-аддонов. Есть: маяки/проводник, профессии жителей (идея и алгоритм EMI Professions, MIT) — compile ✓. Дальше по SCOPE: разведение (JustEnoughBreeding, MIT), чары (UniversalEnchantmentInfo, MIT), шаблоны кузнеца (SmithingTemplateViewer — JEI-only, переписать), эффекты (emiffect, MIT). AdvancedLootInfo — отдельным модом (крупный, свой upstream с 26.1.2) |
 | Общий мод сборки (Pack Compendium) | MERGE | 🛠️ PORT |  | наш |  | цель владельца (2026-10-10) — меньше файлов: когда все Compendium (AE, EMI, MI, Create, Culinary, Colonial…) будут готовы, сложить их в один jar. Все Compendium строятся одинаково (список модулей + один neoforge.mods.toml), поэтому объединение — склейка списков модулей и блоков [[mods]] |
 | SEMI (Seasonal EMI) | PORT | 🧪 QA | curseforge: SEMI 1.1.24+26.1.2 NeoForge | [Pandaismyname1/SEMI](https://github.com/Pandaismyname1/SEMI) · ветки: `26.1`, `26.2`, `26.3` |  | MIT; принят как база нашего EMI 2026-10-10 (см. запись EMI). В мире с MI+AE2 ✓ |
-| Advanced Loot Info | PORT | 🛠️ PORT |  | [yanny7/AdvancedLootInfo](https://github.com/yanny7/AdvancedLootInfo) · ветки: `26.1.2`, `26.2`, `awi/26.1.2` |  | MIT; ветка 26.1.2 есть. Лут-таблицы и торговля жителей в EMI (заменяет EMI Trades Reborn — у того нет исходников) |
-| Universal Enchantment Info | PORT | 🛠️ PORT |  | [Suel-ki/UniversalEnchantmentInfo](https://github.com/Suel-ki/UniversalEnchantmentInfo) · ветки: `26.1.2`, `26.2`, `26.3` |  | MIT; ветка 26.1.2 есть. Информация о чарах в EMI |
-| Just Enough Breeding | PORT | 🛠️ PORT |  | [Christofmeg/JustEnoughBreeding](https://github.com/Christofmeg/JustEnoughBreeding) · ветки: `26.1.2`, `26.2`, `26.3` |  | MIT; ветка 26.1.2 есть. Разведение мобов в EMI |
+| Advanced Loot Info | PORT | 🧪 QA |  | [yanny7/AdvancedLootInfo](https://github.com/yanny7/AdvancedLootInfo) · ветки: `26.1.2`, `26.2`, `awi/26.1.2` | [forks/emi-addons/AdvancedLootInfo](https://github.com/forks/emi-addons/AdvancedLootInfo) | 2026-10-15: ветка 26.1.2 upstream, EMI-плагины ALI/AWI включены и перенесены на 26.1 (SEMI, blocks через BlockRenderState, mouseDragged 26.1, заголовки торговли на рендер-потоке одним пакетом). 4 мода (ACI, ALI, AWI — генерация мира, ALICompat) — jar-модули EMI Compendium. Визуальный QA ✓ |
+| Universal Enchantment Info | PORT | 🧪 QA |  | [Suel-ki/UniversalEnchantmentInfo](https://github.com/Suel-ki/UniversalEnchantmentInfo) · ветки: `26.1.2`, `26.2`, `26.3` | [forks/emi-addons/UniversalEnchantmentInfo](https://github.com/forks/emi-addons/UniversalEnchantmentInfo) | MIT, ветка 26.1.2 upstream без правок; jar-модуль EMI Compendium (без RRV-миксинов). QA ✓ |
+| Just Enough Breeding | PORT | 🧪 QA |  | [Christofmeg/JustEnoughBreeding](https://github.com/Christofmeg/JustEnoughBreeding) · ветки: `26.1.2`, `26.2`, `26.3` | [forks/emi-addons/JustEnoughBreeding](https://github.com/forks/emi-addons/JustEnoughBreeding) | MIT; у upstream 26.1.2 NeoForge только JEI/REI — написан EMI-плагин (6 категорий: разведение, приручение, доверие, укрощение, превращения, аллаи). Jar-модуль EMI Compendium; собственный BreedingModule EMI Compendium отключается при наличии JEB. QA ✓ |
 | Smithing Template Viewer | PORT | 🛠️ PORT |  | [Buuz135/SmithingTemplateViewer](https://github.com/Buuz135/SmithingTemplateViewer) · ветки: `26.1.2` |  | MIT по mods.toml (файла LICENSE нет); ветка 26.1.2 есть |
 | Collapsible Groups | PORT | 🛠️ PORT |  | [StarskyXIII/Collapsible_Groups](https://github.com/StarskyXIII/Collapsible_Groups) · ветки: `26.1.2` |  | MIT; ветка 26.1.2 есть. Сворачиваемые группы в списке EMI |
 | Just Enough Filters | PORT | 🛠️ PORT |  | [pSUNSET/JustEnoughFilters](https://github.com/pSUNSET/JustEnoughFilters) · ветки: `26.1.2`, `26.2` |  | MIT; ветка 26.1.2 есть. Фильтр одним кликом |
 | AE2Colonies | PORT | 🛠️ PORT |  | [GeneraBlack/AE2Colonies](https://github.com/GeneraBlack/AE2Colonies) |  | MIT; 1.21.1 NeoForge. Склад MineColonies ↔ сеть AE2 (в сборке оба мода) |
 | EMI Professions | PORT | 🛠️ PORT |  | [Mrbysco/EMIProfessions](https://github.com/Mrbysco/EMIProfessions) |  | MIT; рабочие места профессий жителей в EMI |
 | emiffect | PORT | 🛠️ PORT |  | [~flamarine/emiffect (sr.ht)](https://github.com/~flamarine/emiffect (sr.ht)) |  | MIT; git.sr.ht/~flamarine/emiffect (клон по HTTPS). Эффекты зелий в EMI; stonecutter, NeoForge с 1.20.6 |
-| EMI Ores | PORT | 🛠️ PORT |  | [Abbie5/emi-ores](https://github.com/Abbie5/emi-ores) |  | LGPL-3.0; 1.21. Генерация руд в EMI |
+| EMI Ores | PORT | ⛔ SKIP |  | [Abbie5/emi-ores](https://github.com/Abbie5/emi-ores) |  | не нужен: генерацию руд и фич по биомам закрывает AWI (Advanced Worldgen Info) в EMI Compendium |
 | Ae2EmiQuickFill | PORT | 🛠️ PORT |  | [zaixiayesheng/Ae2EmiQuickFill](https://github.com/zaixiayesheng/Ae2EmiQuickFill) |  | MIT; 1.21.1. Shift-клик по рецепту EMI → в терминал AE2 |
 | Jade | USE | 🟢 USE_READY | modrinth: 26.1.11+neoforge | [Snownee/Jade](https://github.com/Snownee/Jade) · ветки: `26w14a`, `26.1-neoforge`, `26.2-neoforge` |  |  |
 | KubeJS | USE | 🟢 USE_READY | modrinth: 26.1.2-8.0.6+neoforge | [KubeJS-Mods/KubeJS](https://github.com/KubeJS-Mods/KubeJS) |  |  |
