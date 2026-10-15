@@ -6,10 +6,9 @@
 
 | Статус | Кол-во |
 |---|---|
-| ✅ DONE | 1 |
-| 🟢 USE_READY | 75 |
+| 🟢 USE_READY | 68 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 37 |
+| 🧪 QA | 45 |
 | 🔁 REBASE | 9 |
 | 🛠️ PORT | 37 |
 | 🧩 MERGE | 33 |
@@ -275,7 +274,7 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| Regrowth | PORT | ✅ DONE |  | [mactso/Regrowth](https://github.com/mactso/Regrowth) | [MehanikTMYT/Regrowth](https://github.com/MehanikTMYT/Regrowth) | port/26.1.2 собран и runtime-проверен |
+| Regrowth | PORT | 🧪 QA |  | [mactso/Regrowth](https://github.com/mactso/Regrowth) | [MehanikTMYT/Regrowth](https://github.com/MehanikTMYT/Regrowth) | порт 26.1.2 (forks/Regrowth, docs/PORT-REPORT-RU.md); build ✓ 2026-10-15 (neo26.1.2_regrowth_CC-25.34.8+26.1.2.jar); адаптер пилы Create ждёт Create 26.1 |
 | Dynamic Trees | USE | 🟢 USE_READY | modrinth: 1.8.0-BETA04 | [DynamicTreesTeam/DynamicTrees](https://github.com/DynamicTreesTeam/DynamicTrees) · ветки: `develop/26.1.2`, `feature/26.1.2/winter_leaves` |  | финальное сравнение с OTYG |
 | Oh The Trees You'll Grow | USE | 🟢 USE_READY | modrinth: 10.1.4-neoforge | [CorgiTaco/Oh-The-Trees-Youll-Grow](https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow) · ветки: `26.1.2`, `26.2`, `26.3` |  |  |
 | Regions Unexplored | USE | 🟢 USE_READY | modrinth: 0.7.0+beta2-neoforge-26.1 | [Apollounknowndev/RegionsUnexplored](https://github.com/Apollounknowndev/RegionsUnexplored) · ветки: `26.1-indev` | [MehanikTMYT/RegionsUnexplored](https://github.com/MehanikTMYT/RegionsUnexplored) | upstream уже 26.1.2; наш форк — только для дельты |
@@ -326,8 +325,8 @@
 | spark | USE | 🟢 USE_READY | modrinth: 1.10.187-neoforge | [lucko/spark](https://github.com/lucko/spark) |  |  |
 | Lithium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.24.7-neoforge | [caffeinemc/lithium-fabric](https://github.com/caffeinemc/lithium-fabric) · ветки: `26.1.x`, `26.2` |  |  · профиль: `stable` |
 | Sodium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.9.2-neoforge | [CaffeineMC/sodium](https://github.com/CaffeineMC/sodium) · ветки: `26.1.2/stable`, `26.2/stable` |  | upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream · профиль: `stable` |
-| FerriteCore | USE | 🟢 USE_READY | modrinth: 9.0.0-neoforge | [malte0811/FerriteCore](https://github.com/malte0811/FerriteCore) · ветки: `26.1` |  |  · профиль: `stable` |
-| ModernFix | USE | 🟢 USE_READY | modrinth: 5.27.24+mc26.1.2 | [embeddedt/ModernFix](https://github.com/embeddedt/ModernFix) · ветки: `26.1` |  |  · профиль: `stable` |
+| FerriteCore | USE | 🧪 QA | modrinth: 9.0.0-neoforge | [malte0811/FerriteCore](https://github.com/malte0811/FerriteCore) · ветки: `26.1` |  | Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
+| ModernFix | USE | 🧪 QA | modrinth: 5.27.24+mc26.1.2 | [embeddedt/ModernFix](https://github.com/embeddedt/ModernFix) · ветки: `26.1` |  | Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
 | ImmediatelyFast | USE | 🟢 USE_READY | modrinth: 1.15.3+26.1-neoforge | [RaphiMC/ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast) · ветки: `26.1`, `26.2`, `26.3` |  |  · профиль: `stable` |
 | Entity Culling | USE | 🟢 USE_READY | modrinth: 1.11.3 | [tr7zw/EntityCulling](https://github.com/tr7zw/EntityCulling) |  | PR также подпадают под правило Modrinth о раскрытии ИИ-контента; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream · профиль: `stable` |
 | More Culling | USE | 🟢 USE_READY | modrinth: 1.7.3 | [fxmorin/moreculling](https://github.com/fxmorin/moreculling) · ветки: `26.1` |  |  · профиль: `stable` |
@@ -336,13 +335,13 @@
 | Distant Horizons | USE | 🟢 USE_READY | modrinth: 3.3.3-26.1.2 | [distant-horizons-team/distant-horizons](https://gitlab.com/distant-horizons-team/distant-horizons) |  |  |
 | C2ME | USE | 🧪 QA | modrinth: 0.4.0-alpha.0.100+26.1.2 | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | NeoForge-артефакт 26.1.2 есть (c2me-neoforge 0.4.0-alpha). Блокер — совместимость с Regions Unexplored, BWG, YUNG, Lithostitched, MineColonies, Structurize, Create, Chunky, ScalableLux · профиль: `experimental` |
 | FTB Backups 3 | USE | 🧪 QA |  | [FTBTeam/FTB-Backups-3](https://github.com/FTBTeam/FTB-Backups-3) |  | проверить сборку 26.1.2 |
-| ServerCore | USE | 🟢 USE_READY | modrinth: 1.5.19+26.1.2 | [Wesley1808/ServerCore](https://github.com/Wesley1808/ServerCore) · ветки: `ver/26.1`, `ver/26.2`, `ver/26.3` |  | Server TPS; особенно важен для MineColonies + Hordes + фабрик · профиль: `stable` |
+| ServerCore | USE | 🧪 QA | modrinth: 1.5.19+26.1.2 | [Wesley1808/ServerCore](https://github.com/Wesley1808/ServerCore) · ветки: `ver/26.1`, `ver/26.2`, `ver/26.3` |  | Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
 | BadOptimizations | USE | 🟢 USE_READY | modrinth: 2.4.1 | [ItsThosea/BadOpitmizations](https://github.com/ItsThosea/BadOpitmizations) · ветки: `26.1`, `26.2`, `26.3` |  | Client micro-optimizations / lightmap cache · профиль: `stable` |
-| FastSuite | USE | 🟢 USE_READY | modrinth: 26.1.2-7.0.0 | [Shadows-of-Fire/FastSuite](https://github.com/Shadows-of-Fire/FastSuite) · ветки: `26.1` |  | Индексирование JSON recipe system; важен для большого числа cross-mod recipes · профиль: `stable` |
-| FastWorkbench | USE | 🟢 USE_READY | modrinth: 26.1.2-10.0.0 | [Shadows-of-Fire/FastWorkbench](https://github.com/Shadows-of-Fire/FastWorkbench) · ветки: `26.1` |  | Кэш поиска рецептов верстака · профиль: `stable` |
-| FastFurnace | USE | 🟢 USE_READY | modrinth: 26.1.2-10.0.0 | [Shadows-of-Fire/FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) · ветки: `26.1` |  | Кэш поиска рецептов печи · профиль: `stable` |
-| Clumps | USE | 🟢 USE_READY | modrinth: 26.1.2.1 | [jaredlll08/Clumps](https://github.com/jaredlll08/Clumps) · ветки: `26.1`, `26.1.1`, `26.1.2` |  | Объединение XP orb; полезно для ферм/Hordes · профиль: `stable` |
-| Alternate Current | USE | 🧪 QA | modrinth: neoforge-mc26.1-1.9.0 | [SpaceWalkerRS/alternate-current](https://github.com/SpaceWalkerRS/alternate-current) · ветки: `26.1`, `26.2`, `neoforge-26.1` |  | Сильная оптимизация редстоуна, но меняет update-order; обязательны regression tests с Create/TFMG · профиль: `experimental` |
+| FastSuite | USE | 🧪 QA | modrinth: 26.1.2-7.0.0 | [Shadows-of-Fire/FastSuite](https://github.com/Shadows-of-Fire/FastSuite) · ветки: `26.1` |  | поиск рецептов ×12–19, результаты = ваниль; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
+| FastWorkbench | USE | 🧪 QA | modrinth: 26.1.2-10.0.0 | [Shadows-of-Fire/FastWorkbench](https://github.com/Shadows-of-Fire/FastWorkbench) · ветки: `26.1` |  | shift-craft ×25, компоненты/без дюпа ✓; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
+| FastFurnace | USE | 🧪 QA | modrinth: 26.1.2-10.0.0 | [Shadows-of-Fire/FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) · ветки: `26.1` |  | официальный держит устаревший рецепт после /reload — fleet-фикс 10.0.0-fleet.1 (инвалидация по загрузке данных); выигрыша MSPT не измерено; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
+| Clumps | USE | 🧪 QA | modrinth: 26.1.2.1 | [jaredlll08/Clumps](https://github.com/jaredlll08/Clumps) · ветки: `26.1`, `26.1.1`, `26.1.2` |  | совместим с ServerCore (тот лишь настраивает ванильный merge); Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
+| Alternate Current | USE | 🧪 QA | modrinth: neoforge-mc26.1-1.9.0 | [SpaceWalkerRS/alternate-current](https://github.com/SpaceWalkerRS/alternate-current) · ветки: `26.1`, `26.2`, `neoforge-26.1` |  | в Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md; регрессии с Create/TFMG ещё не проверены · профиль: `experimental` |
 | ScalableLux | USE | 🧪 QA | modrinth: 0.3.0-alpha.0.18+26.1.2 | [RelativityMC/ScalableLux](https://github.com/RelativityMC/ScalableLux) · ветки: `backports/26.1.2`, `port/neoforge/26.1.0`, `port/neoforge/26.1.2` |  | Освещение/генерация чанков; проверять вместе с C2ME/worldgen · профиль: `experimental` |
 | C2ME OpenCL | OPTIONAL | 🧪 QA | modrinth: 0.4.0-alpha.0.100+26.1.2 |  |  | Experimental GPU worldgen; требует C2ME, Java 25; ScalableLux рекомендуется. Не baseline · профиль: `experimental-gpu` |
 | Dynamic FPS | OPTIONAL | 🟢 USE_READY | modrinth: 3.11.7 | [juliand665/Dynamic-FPS](https://github.com/juliand665/Dynamic-FPS) · ветки: `26.1`, `26.2` |  | Client-only; снижает нагрузку в фоне/свёрнутом окне |
@@ -359,6 +358,6 @@
 | Carbonfast | USE | 🧪 QA | modrinth: 0.1.0-26.1.2 | [0x1bd/Carbon](https://github.com/0x1bd/Carbon) · ветки: `0.1.0-26.1.2` |  | Client-only; откладывает часть resource-loading за main menu. Проверить Create/EMI/model reload · профиль: `experimental` |
 | Ksyxis | OPTIONAL | 🧪 QA | modrinth: 1.4.6 | [VidTu/Ksyxis](https://github.com/VidTu/Ksyxis) |  | Ускоряет вход в мир, убирая часть spawn-chunk загрузки; проверить FTB Chunks/Create/MineColonies chunkloading · профиль: `experimental` |
 | HyperLaunch | REF | 📚 REF |  |  |  | Молодой ARR-мод; только audit/reference, не baseline. 0.1.0, 26.1.2 NeoForge |
-| FastCraft (1.7.10) | REF | 📚 REF |  |  |  | Исторический архитектурный reference: широкий client/server optimization layer для тяжёлых сборок. Код не портировать |
+| FastCraft (1.7.10) | REF | 📚 REF |  |  |  | ARR, закрытый: код не берём; разбор покрытия современными модами — forks/Optimization-Compendium/README.md (пробелов, требующих своего кода, нет) |
 | Modpack Performance Core | MERGE | 🧩 MERGE |  |  |  | наш, будущий модуль: pack-specific caches, dirty recomputation, network batching, compat profiles, benchmarks; не заменяет Sodium/Lithium |
 | Modpack Performance Bootstrap | MERGE | 🧩 MERGE |  |  |  | наш, будущий модуль: early boot profiler, persistent mod/resource indexes, cache fingerprinting, deferred initialization, optional CDS |

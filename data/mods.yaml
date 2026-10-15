@@ -1806,12 +1806,12 @@
 - section: world
   name: Regrowth
   plan: PORT
-  status: DONE
+  status: QA
   source: mactso/Regrowth
   modrinth: regrowth
   curseforge: ''
   fork: MehanikTMYT/Regrowth
-  notes: port/26.1.2 собран и runtime-проверен
+  notes: порт 26.1.2 (forks/Regrowth, docs/PORT-REPORT-RU.md); build ✓ 2026-10-15 (neo26.1.2_regrowth_CC-25.34.8+26.1.2.jar); адаптер пилы Create ждёт Create 26.1
   id: regrowth
 - section: world
   name: Dynamic Trees
@@ -2268,23 +2268,23 @@
 - section: tools
   name: FerriteCore
   plan: USE
-  status: USE_READY
+  status: QA
   source: malte0811/FerriteCore
   modrinth: ferrite-core
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md
   id: ferritecore
   profile: stable
 - section: tools
   name: ModernFix
   plan: USE
-  status: USE_READY
+  status: QA
   source: embeddedt/ModernFix
   modrinth: modernfix
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md
   id: modernfix
   profile: stable
 - section: tools
@@ -2374,12 +2374,12 @@
 - section: tools
   name: ServerCore
   plan: USE
-  status: USE_READY
+  status: QA
   source: Wesley1808/ServerCore
   modrinth: servercore
   curseforge: ''
   fork: ''
-  notes: Server TPS; особенно важен для MineColonies + Hordes + фабрик
+  notes: Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md
   id: servercore
   profile: stable
 - section: tools
@@ -2396,45 +2396,45 @@
 - section: tools
   name: FastSuite
   plan: USE
-  status: USE_READY
+  status: QA
   source: Shadows-of-Fire/FastSuite
   modrinth: fastsuite
   curseforge: ''
   fork: ''
-  notes: Индексирование JSON recipe system; важен для большого числа cross-mod recipes
+  notes: поиск рецептов ×12–19, результаты = ваниль; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md
   id: fastsuite
   profile: stable
 - section: tools
   name: FastWorkbench
   plan: USE
-  status: USE_READY
+  status: QA
   source: Shadows-of-Fire/FastWorkbench
   modrinth: fastworkbench
   curseforge: ''
   fork: ''
-  notes: Кэш поиска рецептов верстака
+  notes: shift-craft ×25, компоненты/без дюпа ✓; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md
   id: fastworkbench
   profile: stable
 - section: tools
   name: FastFurnace
   plan: USE
-  status: USE_READY
+  status: QA
   source: Shadows-of-Fire/FastFurnace
   modrinth: fastfurnace
   curseforge: ''
   fork: ''
-  notes: Кэш поиска рецептов печи
+  notes: официальный держит устаревший рецепт после /reload — fleet-фикс 10.0.0-fleet.1 (инвалидация по загрузке данных); выигрыша MSPT не измерено; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md
   id: fastfurnace
   profile: stable
 - section: tools
   name: Clumps
   plan: USE
-  status: USE_READY
+  status: QA
   source: jaredlll08/Clumps
   modrinth: clumps
   curseforge: ''
   fork: ''
-  notes: Объединение XP orb; полезно для ферм/Hordes
+  notes: совместим с ServerCore (тот лишь настраивает ванильный merge); Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md
   id: clumps
   profile: stable
 - section: tools
@@ -2445,7 +2445,7 @@
   modrinth: alternate-current
   curseforge: ''
   fork: ''
-  notes: Сильная оптимизация редстоуна, но меняет update-order; обязательны regression tests с Create/TFMG
+  notes: в Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md; регрессии с Create/TFMG ещё не проверены
   id: alternate-current
   profile: experimental
 - section: tools
@@ -2573,7 +2573,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: 'Исторический архитектурный reference: широкий client/server optimization layer для тяжёлых сборок. Код не портировать'
+  notes: 'ARR, закрытый: код не берём; разбор покрытия современными модами — forks/Optimization-Compendium/README.md (пробелов, требующих своего кода, нет)'
   id: fastcraft-1-7-10
 - section: bootstrap
   name: Modpack Performance Core
