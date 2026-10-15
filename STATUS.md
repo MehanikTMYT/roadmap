@@ -8,7 +8,7 @@
 |---|---|
 | 🟢 USE_READY | 68 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 45 |
+| 🧪 QA | 46 |
 | 🔁 REBASE | 9 |
 | 🛠️ PORT | 37 |
 | 🧩 MERGE | 33 |
@@ -335,7 +335,8 @@
 | Distant Horizons | USE | 🟢 USE_READY | modrinth: 3.3.3-26.1.2 | [distant-horizons-team/distant-horizons](https://gitlab.com/distant-horizons-team/distant-horizons) |  |  |
 | C2ME | USE | 🧪 QA | modrinth: 0.4.0-alpha.0.100+26.1.2 | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | NeoForge-артефакт 26.1.2 есть (c2me-neoforge 0.4.0-alpha). Блокер — совместимость с Regions Unexplored, BWG, YUNG, Lithostitched, MineColonies, Structurize, Create, Chunky, ScalableLux · профиль: `experimental` |
 | FTB Backups 3 | USE | 🧪 QA |  | [FTBTeam/FTB-Backups-3](https://github.com/FTBTeam/FTB-Backups-3) |  | проверить сборку 26.1.2 |
-| ServerCore | USE | 🧪 QA | modrinth: 1.5.19+26.1.2 | [Wesley1808/ServerCore](https://github.com/Wesley1808/ServerCore) · ветки: `ver/26.1`, `ver/26.2`, `ver/26.3` |  | Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
+| ServerCore | USE | 🧪 QA | modrinth: 1.5.19+26.1.2 | [Wesley1808/ServerCore](https://github.com/Wesley1808/ServerCore) · ветки: `ver/26.1`, `ver/26.2`, `ver/26.3` |  | Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md |
+| In Control! | PORT | 🧪 QA |  | [McJtyMods/InControl](https://github.com/McJtyMods/InControl) | [forks/InControl](https://github.com/forks/InControl) | MIT; бэкпорт 26.2_neo → 26.1.2 другим агентом (ветка port/26.1.2, PORTING.md, 2026-10-12): jar incontrol-26.1.2-11.0.0-backport.1.jar; Serene Seasons/Lost Cities — опционально. Игровой QA впереди · профиль: `stable` |
 | BadOptimizations | USE | 🟢 USE_READY | modrinth: 2.4.1 | [ItsThosea/BadOpitmizations](https://github.com/ItsThosea/BadOpitmizations) · ветки: `26.1`, `26.2`, `26.3` |  | Client micro-optimizations / lightmap cache · профиль: `stable` |
 | FastSuite | USE | 🧪 QA | modrinth: 26.1.2-7.0.0 | [Shadows-of-Fire/FastSuite](https://github.com/Shadows-of-Fire/FastSuite) · ветки: `26.1` |  | поиск рецептов ×12–19, результаты = ваниль; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
 | FastWorkbench | USE | 🧪 QA | modrinth: 26.1.2-10.0.0 | [Shadows-of-Fire/FastWorkbench](https://github.com/Shadows-of-Fire/FastWorkbench) · ветки: `26.1` |  | shift-craft ×25, компоненты/без дюпа ✓; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |

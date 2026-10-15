@@ -2381,6 +2381,16 @@
   fork: ''
   notes: Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md
   id: servercore
+- section: tools
+  name: In Control!
+  plan: PORT
+  status: QA
+  source: McJtyMods/InControl
+  modrinth: ''
+  curseforge: in-control
+  fork: forks/InControl
+  notes: 'MIT; бэкпорт 26.2_neo → 26.1.2 другим агентом (ветка port/26.1.2, PORTING.md, 2026-10-12): jar incontrol-26.1.2-11.0.0-backport.1.jar; Serene Seasons/Lost Cities — опционально. Игровой QA впереди'
+  id: in-control
   profile: stable
 - section: tools
   name: BadOptimizations
