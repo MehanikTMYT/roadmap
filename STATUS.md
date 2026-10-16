@@ -6,11 +6,11 @@
 
 | Статус | Кол-во |
 |---|---|
-| 🟢 USE_READY | 65 |
+| 🟢 USE_READY | 66 |
 | 🟢 USE_OURS | 2 |
 | 🧪 QA | 58 |
 | 🔁 REBASE | 8 |
-| 🛠️ PORT | 37 |
+| 🛠️ PORT | 38 |
 | 🧩 MERGE | 31 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 18 |
@@ -28,6 +28,7 @@
 - **Building Gadgets 2** (QA): наш форк не найден на GitHub
 - **AE Compendium** (QA): наш форк не найден на GitHub
 - **AE2WTLib (AE2 Wireless Terminals)** (QA): наш форк не найден на GitHub
+- **Silent Lib** (USE_READY): сборка neoforge 26.1.2 не найдена — проверить
 - **Replay Mod (NeoForge-порт, вместо Flashback)** (QA): наш форк не найден на GitHub
 
 ## 1. Базовое ядро
@@ -192,7 +193,7 @@
 | JadeColonies | MERGE | 🧩 MERGE |  | [uecasm/jadecolonies](https://github.com/uecasm/jadecolonies) | [MehanikTMYT/jadecolonies](https://github.com/MehanikTMYT/jadecolonies) | → Colonial Integrations |
 | MineColonies Jade Crops | MERGE | 🧩 MERGE |  | [alexkond12/MineColonies-Jade-crops](https://github.com/alexkond12/MineColonies-Jade-crops) | [MehanikTMYT/MineColonies-Jade-crops](https://github.com/MehanikTMYT/MineColonies-Jade-crops) |  |
 | colony4cc | MERGE | 🧩 MERGE |  | [uecasm/colony4cc](https://github.com/uecasm/colony4cc) | [MehanikTMYT/colony4cc](https://github.com/MehanikTMYT/colony4cc) |  |
-| MineColonies Compatibility | MERGE | 🛠️ PORT |  | [gisellevonbingen-Minecraft/MineColonies_Compatibility](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility) | [MehanikTMYT/MineColonies_Compatibility](https://github.com/MehanikTMYT/MineColonies_Compatibility) | GPL-3.0, upstream 1.21.1 3.58 (546 java, ~30 модулей интеграций). Порт 26.1.2 запрошен 2026-10-16: ядро + модули для модов сборки; CPE ждёт его (заглушка NetworkStorage) |
+| MineColonies Compatibility | MERGE | 🛠️ PORT |  | [gisellevonbingen-Minecraft/MineColonies_Compatibility](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility) | [MehanikTMYT/MineColonies_Compatibility](https://github.com/MehanikTMYT/MineColonies_Compatibility) | GPL-3.0, upstream 1.21.1 3.58 (546 java, ~30 модулей). Порт 26.1.2 (ветка port/26.1.2, 2026-10-16): ядро + модули модов, у которых есть 26.1.2 NeoForge — AE2, Create, Jade, Regions Unexplored, Polymorph (Polymorph+), Dynamic Trees, Silent Gear, Refined Storage, Reliquary, Undergarden, Oreberries; Farmer's Delight (+ Fruits/Cultural Delights) — после нашего порта FD (в плане, REBASE); остальные (Let's Do, Aether, Ars, Abnormals, Butchercraft, Cobblemon, Croptopia, Pam's, IE, Musket, Scorched Guns, TaCZ) в src/disabled до релизов 26.1.2. JEI → EMI. CPE ждёт его (NetworkStorage) |
 | MineColonies Tweaks | MERGE | 🧪 QA |  | [gisellevonbingen-Minecraft/MineColonies_Tweaks](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks) | [forks/colonial-addons/MineColonies_Tweaks](https://github.com/forks/colonial-addons/MineColonies_Tweaks) | GPL-3.0, отдельный мод. Порт 26.1.2 (2026-10-16, ветка port/26.1.2 от upstream 1.21.1 22dab47): компиляция ✓, mixin-check ✓ (72 миксина), dedicated server ✓. JEI-миксин ToolRecipeCategory отключён (src/disabled) — перенести на EMI; клиентский QA впереди |
 | MineColonies Gun Tweaks | SKIP | ⛔ SKIP |  |  |  | SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера. Также: MIT, исходников нет, автор TiyunSol сам планирует порт на 26.1.2 (после стабилизации, лучшего порта TaCZ и MineColonies 26.1.2); несовместим с MineColonies Tweaks. Пересмотреть, если автор разрешит раздачу |
 | Civillis | USE | 🟢 USE_READY | modrinth: 1.4.0-release | [MaoxnZ/Civillis](https://github.com/MaoxnZ/Civillis) |  |  |
@@ -252,6 +253,8 @@
 | Better Combat | USE | 🟢 USE_READY | modrinth: 3.2.2+26.1.2-neoforge | [ZsoltMolnarrr/BetterCombat](https://github.com/ZsoltMolnarrr/BetterCombat) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | The Hordes | USE | 🛠️ PORT |  | [SmileycorpMC/The-Hordes](https://github.com/SmileycorpMC/The-Hordes) |  | 26.1.2 нет → PORT после spawn-control решения |
 | Not Enough Creepers | SKIP | ⛔ SKIP |  |  |  | SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера. Также: All Rights Reserved, исходников нет, сборки 26.1.2 нет |
+| Silent Gear | USE | 🛠️ PORT |  | [SilentChaos512/Silent-Gear (ветка 26.1.x)](https://github.com/SilentChaos512/Silent-Gear (ветка 26.1.x)) | [forks/silent-stack/Silent-Gear (fleet/26.1.x)](https://github.com/forks/silent-stack/Silent-Gear (fleet/26.1.x)) | MIT. Официальный релиз 4.2.3 под 26.1.2 NeoForge (2026-08-26) + Silent Lib 11.2.0. Добавлен 2026-10-16 по запросу владельца. Fleet 4.2.3-fleet.1: JEI-плагин заменён на EMI (8 категорий: крафт снаряжения с подсказками, 4 сплавщика с примерами, грейдер, разборщик, каменная наковальня; подсказки ремкомплектов, инфо-страницы, подтипы кастомных слитков/камней, алиасы материалов); JEI-код в src/disabled. Модуль Silent Gear в MineColonies Compatibility включается вместе с ним |
+| Silent Lib | USE | 🟢 USE_READY |  | [SilentChaos512/SilentLib](https://github.com/SilentChaos512/SilentLib) |  | MIT, библиотека Silent Gear; релиз 11.2.0 (26.1–26.1.2) берём как есть |
 
 ## 17. Magic
 
