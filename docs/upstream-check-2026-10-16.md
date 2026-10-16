@@ -20,6 +20,10 @@ Ponder `48800ff` (только сборка), CustomPlayerModels/Curios (дон�
 Polymorph+/SEMI/Particle Core 26.2–26.3, Superb Warfare, NeoVitae, Mekanism, Ender IO и прочие вне сборки.
 
 ## Прочее
-- `mod-upstream-watch.service` завершается с кодом 2 (`GLOBAL PARTIAL`): `progressivestages` FETCH_FAILED каждый час.
+- `mod-upstream-watch` починен и дополнен (2026-10-16): ProgressiveStages выключен (EnVisione/ProgressiveStages — 404, лицензия ARR,
+  зеркало сохранено); 10 записей `UNKNOWN` получили источник из Modrinth (Entity Culling, Artifacts, Slice & Dice, Power Loader,
+  Integrated Farming, GachaAddiction, Seamless Ores, Recreative, JEI WorldGen …); добавлено 52 репозитория (все деревья
+  форков без наблюдения + источники Optimization 2.1: ModernFix, FerriteCore, ServerCore, Clumps, Alternate Current,
+  ImmediatelyFast, OBE, Sodium, Iris, DH, Async, Voxy, VulkanMod), новая группа CLIENT; 160 записей, прогон GLOBAL SUCCESS.
 - Все деревья форков запушены в GitHub MehanikTMYT (ARR/без лицензии — private: CharacterAndWardrobe, JourneyMap-API,
   ColorTooltips, lootbundles; новые ModUpdater, Optimization-Compendium, recipebench — private).
