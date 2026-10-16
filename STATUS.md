@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-16. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-17. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -8,9 +8,9 @@
 |---|---|
 | 🟢 USE_READY | 66 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 58 |
+| 🧪 QA | 59 |
 | 🔁 REBASE | 8 |
-| 🛠️ PORT | 38 |
+| 🛠️ PORT | 37 |
 | 🧩 MERGE | 31 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 18 |
@@ -193,7 +193,7 @@
 | JadeColonies | MERGE | 🧩 MERGE |  | [uecasm/jadecolonies](https://github.com/uecasm/jadecolonies) | [MehanikTMYT/jadecolonies](https://github.com/MehanikTMYT/jadecolonies) | → Colonial Integrations |
 | MineColonies Jade Crops | MERGE | 🧩 MERGE |  | [alexkond12/MineColonies-Jade-crops](https://github.com/alexkond12/MineColonies-Jade-crops) | [MehanikTMYT/MineColonies-Jade-crops](https://github.com/MehanikTMYT/MineColonies-Jade-crops) |  |
 | colony4cc | MERGE | 🧩 MERGE |  | [uecasm/colony4cc](https://github.com/uecasm/colony4cc) | [MehanikTMYT/colony4cc](https://github.com/MehanikTMYT/colony4cc) |  |
-| MineColonies Compatibility | MERGE | 🛠️ PORT |  | [gisellevonbingen-Minecraft/MineColonies_Compatibility](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility) | [MehanikTMYT/MineColonies_Compatibility](https://github.com/MehanikTMYT/MineColonies_Compatibility) | GPL-3.0, upstream 1.21.1 3.58 (546 java, ~30 модулей). Порт 26.1.2 (ветка port/26.1.2, 2026-10-16): ядро + модули модов, у которых есть 26.1.2 NeoForge — AE2, Create, Jade, Regions Unexplored, Polymorph (Polymorph+), Dynamic Trees, Silent Gear, Refined Storage, Reliquary, Undergarden, Oreberries; Farmer's Delight (+ Fruits/Cultural Delights) — после нашего порта FD (в плане, REBASE); остальные (Let's Do, Aether, Ars, Abnormals, Butchercraft, Cobblemon, Croptopia, Pam's, IE, Musket, Scorched Guns, TaCZ) в src/disabled до релизов 26.1.2. JEI → EMI. CPE ждёт его (NetworkStorage) |
+| MineColonies Compatibility | MERGE | 🧪 QA |  | [gisellevonbingen-Minecraft/MineColonies_Compatibility](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility) | [MehanikTMYT/MineColonies_Compatibility](https://github.com/MehanikTMYT/MineColonies_Compatibility) | GPL-3.0, upstream 1.21.1 3.58. Порт 26.1.2 3.58-fleet.1 (ветка port/26.1.2, 2026-10-17): компиляция ✓, mixin-check 38/0, выделенный сервер ✓ (Done). Модули: AE2 (модели частей — data ae2/parts), Create, Refined Storage 3, Polymorph+ (mod id polymorph_plus), Silent Gear, Jade, Regions Unexplored, Dynamic Trees, Reliquary, Undergarden, Oreberries. Farmer's Delight (+Fruits/Cultural Delights) — после нашего порта FD; Let's Do, Aether, Ars, Abnormals, Butchercraft, Cobblemon, Croptopia, Pam's, IE, Musket, Scorched Guns, TaCZ — в src/disabled до релизов 26.1.2. JEI → EMI: категории исследований/садовника/мясника, перенос рецептов кузнечного стола и камнереза в меню обучения, drag&drop в ghost-слоты. Рецепты читаются через RecipeLookup (сервер — RecipeManager, клиент — ClientRecipeCache MineColonies + досылка SMITHING/STONECUTTING). Клиентский QA впереди. CPE: хук NetworkStorage доставщика восстановлен |
 | MineColonies Tweaks | MERGE | 🧪 QA |  | [gisellevonbingen-Minecraft/MineColonies_Tweaks](https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks) | [forks/colonial-addons/MineColonies_Tweaks](https://github.com/forks/colonial-addons/MineColonies_Tweaks) | GPL-3.0, отдельный мод. Порт 26.1.2 (2026-10-16, ветка port/26.1.2 от upstream 1.21.1 22dab47): компиляция ✓, mixin-check ✓ (72 миксина), dedicated server ✓. JEI-миксин ToolRecipeCategory отключён (src/disabled) — перенести на EMI; клиентский QA впереди |
 | MineColonies Gun Tweaks | SKIP | ⛔ SKIP |  |  |  | SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера. Также: MIT, исходников нет, автор TiyunSol сам планирует порт на 26.1.2 (после стабилизации, лучшего порта TaCZ и MineColonies 26.1.2); несовместим с MineColonies Tweaks. Пересмотреть, если автор разрешит раздачу |
 | Civillis | USE | 🟢 USE_READY | modrinth: 1.4.0-release | [MaoxnZ/Civillis](https://github.com/MaoxnZ/Civillis) |  |  |

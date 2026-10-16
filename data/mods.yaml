@@ -1235,12 +1235,12 @@
 - section: minecolonies
   name: MineColonies Compatibility
   plan: MERGE
-  status: PORT
+  status: QA
   source: gisellevonbingen-Minecraft/MineColonies_Compatibility
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/MineColonies_Compatibility
-  notes: 'GPL-3.0, upstream 1.21.1 3.58 (546 java, ~30 модулей). Порт 26.1.2 (ветка port/26.1.2, 2026-10-16): ядро + модули модов, у которых есть 26.1.2 NeoForge — AE2, Create, Jade, Regions Unexplored, Polymorph (Polymorph+), Dynamic Trees, Silent Gear, Refined Storage, Reliquary, Undergarden, Oreberries; Farmer''s Delight (+ Fruits/Cultural Delights) — после нашего порта FD (в плане, REBASE); остальные (Let''s Do, Aether, Ars, Abnormals, Butchercraft, Cobblemon, Croptopia, Pam''s, IE, Musket, Scorched Guns, TaCZ) в src/disabled до релизов 26.1.2. JEI → EMI. CPE ждёт его (NetworkStorage)'
+  notes: 'GPL-3.0, upstream 1.21.1 3.58. Порт 26.1.2 3.58-fleet.1 (ветка port/26.1.2, 2026-10-17): компиляция ✓, mixin-check 38/0, выделенный сервер ✓ (Done). Модули: AE2 (модели частей — data ae2/parts), Create, Refined Storage 3, Polymorph+ (mod id polymorph_plus), Silent Gear, Jade, Regions Unexplored, Dynamic Trees, Reliquary, Undergarden, Oreberries. Farmer''s Delight (+Fruits/Cultural Delights) — после нашего порта FD; Let''s Do, Aether, Ars, Abnormals, Butchercraft, Cobblemon, Croptopia, Pam''s, IE, Musket, Scorched Guns, TaCZ — в src/disabled до релизов 26.1.2. JEI → EMI: категории исследований/садовника/мясника, перенос рецептов кузнечного стола и камнереза в меню обучения, drag&drop в ghost-слоты. Рецепты читаются через RecipeLookup (сервер — RecipeManager, клиент — ClientRecipeCache MineColonies + досылка SMITHING/STONECUTTING). Клиентский QA впереди. CPE: хук NetworkStorage доставщика восстановлен'
   id: minecolonies-compatibility
 - section: minecolonies
   name: MineColonies Tweaks
