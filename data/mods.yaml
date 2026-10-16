@@ -2090,7 +2090,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: 'собственный мод (forks/ModUpdater): один jar — выделенный сервер раздаёт набор модов по HTTP, клиент при запуске до загрузки модов приводит mods/ в полное соответствие (mirror); канал распространения сборки. Проверен dev-сервер+клиент 2026-10-08'
+  notes: 'QA; 2026-10-16: собственная реализация идеи Mods Optimizer — SideSorter: на сервере jar с одними @Mod(dist=CLIENT) без общих миксинов/data переносится в modupdater/client-mods (раздаётся игрокам), на клиенте чисто серверные — в modupdater/disabled, дубликаты modId — старые версии в disabled; многомодовые jar (Compendium) не трогаются'
   id: modupdater
 - section: world
   name: Nature's Compass
@@ -2245,13 +2245,123 @@
 - section: tools
   name: Lithium
   plan: USE
-  status: USE_READY
+  status: QA
   source: caffeinemc/lithium-fabric
   modrinth: lithium
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: '0.24.7 NeoForge (LGPL-3.0). Mixin-аудит vs Compendium/ServerCore/ModernFix/Stxck (2026-10-16): @Redirect getEntityCollisions совместим с @WrapOperation Stxck (байткод проверен), FerriteCore и Lithium оба @Overwrite PalettedContainer.acquire/release — сервер стартует, QA мира впереди. Входит в Optimization Compendium 0.2.0 (кандидат); набор Stxck 9/9 PASS с Lithium'
   id: lithium
+- section: tools
+  name: Optimization Compendium
+  plan: MERGE
+  status: QA
+  source: own (forks/Optimization-Compendium, merge-modjars.py)
+  modrinth: ''
+  curseforge: ''
+  fork: forks/Optimization-Compendium
+  notes: 0.1.0 = 9 модов (FastSuite/Workbench/Furnace-fleet, Placebo, Clumps, Alternate Current, ServerCore, FerriteCore, ModernFix); 0.1.1 = +Stxck; 0.2.0 (кандидат) = 0.1.0 + Lithium + ImmediatelyFast + OBE + More Culling(fleet) + Particle Core(fleet). Детерминированная сборка build.sh, SHA256SUMS; отчёты AUDIT-2.1.md, STXCK-INTEGRATION.md
+  id: optimization-compendium
+- section: tools
+  name: Staaaaaaaaaaaack (Stxck)
+  plan: MERGE
+  status: QA
+  source: frank89722/Staaaaaaaaaaaack
+  modrinth: staaaaaaaaaaaack
+  curseforge: ''
+  fork: forks/Staaaaaaaaaaaack (port/26.1.2, Codex) + worktrees/stxck-integration
+  notes: 'MIT. Порт + Mixed Item Aggregation (Codex, mixed.2 8d2fb232). Независимый аудит 2026-10-16: функциональный набор 9/9 PASS в S/SC/SCL (NL) и U/UL (FI), миграция standalone↔Unified PASS; входит в Optimization Compendium 0.1.1. Открыто: полный прогон 5000-unique с JFR (U vs UL), клиентский QA'
+  id: staaaaaaaaaaaack
+- section: tools
+  name: Optimized Block Entities (OBE)
+  plan: MERGE
+  status: QA
+  source: maDU59/OptimisedBlockEntities
+  modrinth: obe
+  curseforge: ''
+  fork: ''
+  notes: 1.1.52 NeoForge, LGPL-3.0+. В Optimization Compendium 0.2.0 (кандидат); модуль табличек — выбрать один кэш текста по клиентскому тесту
+  id: obe
+- section: tools
+  name: Particle Core
+  plan: MERGE
+  status: QA
+  source: fzzyhmstrs/pc
+  modrinth: particle-core
+  curseforge: ''
+  fork: forks/optimization/ParticleCore (fleet/26.1-java)
+  notes: 'MIT. Fleet 0.3.2-fleet.1: конфиг переписан на Java + ModConfigSpec, Kotlin for Forge и Fzzy Config больше не нужны; mixin-check 17/0. В Optimization Compendium 0.2.0'
+  id: particle-core
+- section: tools
+  name: Signs Faster
+  plan: STANDALONE
+  status: QA
+  source: ''
+  modrinth: sf-plus
+  curseforge: ''
+  fork: ''
+  notes: 1.0.3 NeoForge; в jar лицензия All Rights Reserved (Modrinth пишет CC-BY-4.0) → только отдельным модом; кандидат кэша текста табличек
+  id: signs-faster
+- section: tools
+  name: Fast Paintings
+  plan: STANDALONE
+  status: QA
+  source: ''
+  modrinth: fast-paintings
+  curseforge: ''
+  fork: ''
+  notes: 26.1.2-1.4.0, Supplementaries Team License, нужен Moonlight → отдельно, клиентский тест
+  id: fast-paintings
+- section: tools
+  name: Async
+  plan: EXPERIMENTAL
+  status: WAIT
+  source: AxalotLDev/Async
+  modrinth: async
+  curseforge: ''
+  fork: ''
+  notes: 0.2.5+alpha (GPL-3.0). По умолчанию тикает параллельно все сущности кроме опыта/предметов/TNT (жители MineColonies, Create, моды) — только на тестовом сервере с synchronizedEntities для всех модовых namespace; в основной профиль не входит
+  id: async
+- section: tools
+  name: Voxy
+  plan: WAIT
+  status: WAIT
+  source: MCRcortex/voxy
+  modrinth: voxy
+  curseforge: ''
+  fork: ''
+  notes: Только Fabric (0.2.19-beta, 26.2), ARR → без разрешения не портируем; DH — основной LOD
+  id: voxy
+- section: tools
+  name: GGTU
+  plan: WAIT
+  status: WAIT
+  source: ''
+  modrinth: ggtu
+  curseforge: ''
+  fork: ''
+  notes: 26.1.2 только Fabric (5.1.3), NeoForge-сборки только 1.21.1; ARR
+  id: ggtu
+- section: tools
+  name: VulkanMod
+  plan: WAIT
+  status: WAIT
+  source: xCollateral/VulkanMod
+  modrinth: vulkanmod
+  curseforge: ''
+  fork: ''
+  notes: Только Fabric/Quilt; NeoForge-реализации под 26.1.2 нет, Sodium Vulkan backend не выпущен. «Vulcan» как рендерера не существует
+  id: vulkanmod
+- section: tools
+  name: Mods Optimizer
+  plan: SKIP
+  status: SKIP
+  source: MarkusBordihn/BOs-Mods-Optimizer
+  modrinth: mods-optimizer
+  curseforge: ''
+  fork: ''
+  notes: MIT, последняя 4.3.0 для 1.21.11; переименовывает файлы mods/ — конфликтует с синхронизацией ModUpdater и не работает с многомодовыми jar. Функция реализована в ModUpdater (SideSorter)
+  id: mods-optimizer
   profile: stable
 - section: tools
   name: Sodium
@@ -2289,12 +2399,12 @@
 - section: tools
   name: ImmediatelyFast
   plan: USE
-  status: USE_READY
+  status: QA
   source: RaphiMC/ImmediatelyFast
   modrinth: immediatelyfast
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: 1.15.3+26.1 (LGPL-3.0+, client). В Optimization Compendium 0.2.0 (кандидат). Буферизация текста табличек пересекается с OBE/Signs Faster/More Culling — включён должен быть один кэш (решает клиентский тест на Windows)
   id: immediatelyfast
   profile: stable
 - section: tools
@@ -2311,12 +2421,12 @@
 - section: tools
   name: More Culling
   plan: USE
-  status: USE_READY
+  status: QA
   source: fxmorin/moreculling
   modrinth: moreculling
   curseforge: ''
-  fork: ''
-  notes: ''
+  fork: forks/optimization/MoreCulling (fleet/26.1.2)
+  notes: '1.7.3 GPL-3.0. Fleet 1.7.3-fleet.1: Cloth Config удалён (свой читатель того же moreculling.toml, настройки — на странице Sodium). В Optimization Compendium 0.2.0; GPL → перед раздачей игрокам опубликовать исходники форка'
   id: more-culling
   profile: stable
 - section: tools
@@ -2347,7 +2457,7 @@
   modrinth: distanthorizons
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: 3.3.3-26.1.2 NeoForge (LGPL-3.0), внешний клиентский модуль PROFILE_B; LOD строится на клиенте, серверная генерация не включается автоматически. Клиентский тест — Windows-пакет
   id: distant-horizons
 - section: tools
   name: C2ME
@@ -2432,7 +2542,7 @@
   modrinth: fastfurnace
   curseforge: ''
   fork: ''
-  notes: официальный держит устаревший рецепт после /reload — fleet-фикс 10.0.0-fleet.1 (инвалидация по загрузке данных); выигрыша MSPT не измерено; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md
+  notes: fleet 10.0.0-fleet.1 (инвалидация кэша после /reload); в Optimization Compendium 0.1.0/0.1.1/0.2.0
   id: fastfurnace
   profile: stable
 - section: tools

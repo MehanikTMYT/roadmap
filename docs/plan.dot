@@ -1,0 +1,154 @@
+// Roadmap plan graph for the Minecraft 26.1.2 pack, state 2026-10-16.
+// Source of the Graphify plan graph: scripts/plan-graph.py renders graphify-out/ + plan.svg/plan.png from this file.
+// Colours: green = done, yellow = in progress, white = next, grey = later, red = blocked/waiting.
+digraph roadmap {
+    graph [rankdir=LR, fontname="DejaVu Sans", fontsize=12, nodesep=0.25, ranksep=0.6, splines=true,
+           label="Minecraft 26.1.2 pack — план работ (2026-10-16)", labelloc=t, fontsize=18];
+    node  [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=10, fillcolor="#ffffff"];
+    edge  [color="#555555", arrowsize=0.7];
+
+    // ---------- status classes ----------
+    // done
+    node [fillcolor="#c8e6c9"];
+    fork_wave   [label="Форки 1–2 волны\n(MehanikTMYT, 10-03)"];
+    upstream_rm [label="upstream-remote +\nwatchlist (10-08)"];
+    emi_only    [label="JEI/REI → EMI\nво всех портах"];
+    map_jm      [label="Карты: только JourneyMap\n(FTB Chunks map удалён)"];
+    create_srv  [label="Create: выделенный\nсервер, mavenLocal"];
+    csb_port    [label="Create Stock Bridge\nпорт 26.1.2"];
+    ae2_bp      [label="AE2: бэкпорт ветки 26.1"];
+    mi_bp       [label="MI: бэкпорт 1.21.x\n(compile ✓)"];
+    create_bp   [label="Create: бэкпорт\nmc1.21.1/dev (compile ✓)"];
+    mc_bp       [label="MineColonies:\nбэкпорт (jar ✓)"];
+    updater     [label="ModUpdater\n(сервер раздаёт, клиент\nсинхронизирует при старте)"];
+    baseline    [label="NeoForge 26.1.2.114:\n35 портов собраны (vdsfi)"];
+    visual_qa   [label="Визуальный QA под Xvfb\n(vdsfi, снимки сцены)"];
+    addons_bp   [label="Колониальные аддоны:\nmctradepost / greenhouse /\nwarehouse / CPE (jar ✓, 10-09)"];
+    emi_rel     [label="EMI без @OnlyIn\n(4524a4bf, 10-09)"];
+    expanded_qa [label="ExpandedAE: upstream\n4 коммита (compile ✓)"];
+    byz         [label="Byzanti стили\n(сервер ✓, Structurize fix)"];
+
+    // in progress
+    emi_ae2     [label="EMI → SEMI; EMI↔AE2\nисправлено, QA в мире ✓"];
+
+    node [fillcolor="#fff59d"];
+    create_qa   [label="Create: финальный\nклиентский QA"];
+    replay      [label="Replay Mod (NeoForge):\nсобран, клиент ✓, FFmpeg\nвстроен; QA записи/рендера"];
+    ae_addons   [label="AE-аддоны: MEGA Cells,\nBetter P2P, AE2 Things —\nсобраны, ждут игрового QA"];
+    mi_todo     [label="MI: TODO закрыты, AE2 ✓,\nвизуальный QA ✓; большой\nбак — проверить в игре"];
+    domum_rb    [label="Domum → upstream port/26.1\n(compile/datagen/junit ✓;\nрендер — QA)"];
+    graphs      [label="Graphify: update-mod +\nrebuild-global"];
+    gacha       [label="GachaAddiction\n(Stage Loot) — порт, QA;\nClavis / Loot Bundles ARR"];
+    opt_comp    [label="Optimization Compendium:\n0.1.0 (9) / 0.1.1 (+Stxck) ✓,\n0.2.0 (+Lithium, IF, OBE,\nMore Culling, Particle Core) — QA"];
+    stxck       [label="Stxck Mixed (Codex):\nаудит 9/9 PASS, Unified ✓;\nJFR 5000-unique — открыт"];
+    client_prof [label="Клиентские профили A/B\n(Sodium, DH) — Windows-тест\n(Voxy/GGTU/Vulkan — WAIT)"];
+
+    // next
+    node [fillcolor="#ffffff"];
+    csb_qa      [label="CSB: клиентский QA\n(AE ↔ Create поток)"];
+    struct_cs   [label="Structurize / ConstructionSticks:\nruntime ✓ compile, runData"];
+    mc_runtime  [label="MineColonies + аддоны:\nсерверный и клиентский QA"];
+    ponder_bp   [label="Ponder upstream (+9, новый\ncatnip config) — ждёт\nCreate 26.1"];
+
+    // later
+    node [fillcolor="#e0e0e0"];
+    create_addons [label="Порты аддонов Create:\nSteam'n'Rails, Hypertubes,\nCBC, Enchantment Industry,\nConnected, Integrated Farming,\nTrain Navigator, Jetpack (код MIT,\nсвои ассеты)"];
+    compendium  [label="Create Compendium:\nPower Loader, Train Perspective\n(MERGE)"];
+    hybrid      [label="Hybrid Kinetics"];
+    mi_addons   [label="MI-аддоны: Extended Ind.,\nOverdrive, YAI;\nMI Sound Addon (MERGE)"];
+    mek_audit   [label="Mekanism: provenance\naudit «Version Locked»"];
+    app_mek     [label="Applied Mekanistics"];
+    colonial    [label="Colonial Integrations\n(MERGE jade/colony4cc)"];
+    ccl         [label="CodeChickenLib"];
+    bcore       [label="Brandon's Core"];
+    de          [label="Draconic Evolution\n+ Chaotic Crystal"];
+    tacz        [label="TaCZ Addon\n(на TaCZ Renovated)"];
+    supply_fed  [label="AE ↔ Create\nSupply Federation"];
+    lost_kn     [label="Lost knowledge\n(Progression Core)"];
+    archive     [label="World archive +\nArchaeology bridge"];
+    hidden      [label="Hidden investigations"];
+    fluid_un    [label="Унификация жидкостей /\nматериалов; нефтехимия — MI\n(до офиц. TFMG)"];
+    pack_list   [label="Финальный modlist +\nконфиги/рецепты"];
+    pack_qa     [label="Сборка: общий QA\n(сервер + клиент)"];
+    release     [label="Релиз сборки:\nсервер раздаёт моды\nчерез ModUpdater"];
+
+    node [fillcolor="#ffffff"];
+    emi_addons  [label="EMI Compendium: профессии,\nэффекты ✓; дальше разведение,\nчары, шаблоны; ALI отдельно"];
+    ae_comp     [label="AE Compendium: 6 модов\nв одном jar ✓ (Sticks, ACS,\nPolymorph+, PE, BG2, заказ в AE)"];
+    pack_comp   [label="Общий мод сборки:\nсклейка всех Compendium"];
+
+    // waiting / blocked
+    node [fillcolor="#ffcdd2"];
+    magic       [label="Magic stack\n(ждёт Ars Nouveau 26.1)"];
+    tfmg        [label="TFMG — запрет ИИ:\nждём официальную 26.1.2"];
+    tfmg_mek    [label="TFMG ↔ Mekanism\n(запрет ИИ)"];
+    lic         [label="BLOCKED-LIC:\nCopycats+, Factory Logistics,\nCreate Mob Farming, Loot Bundles,\nClavis (спросили автора) ..."];
+    ftbq        [label="FTB Quests для 26.1\n(MI quest task запаркован)"];
+
+    // ---------- dependencies ----------
+    fork_wave -> upstream_rm;
+    upstream_rm -> {ae2_bp mi_bp create_bp mc_bp addons_bp ponder_bp};
+    emi_only -> emi_rel;
+    map_jm -> create_qa;
+    create_srv -> create_bp -> create_qa;
+    create_qa -> csb_qa;
+    csb_port -> csb_qa;
+    emi_rel -> csb_qa;
+    ae2_bp -> expanded_qa;
+    ae2_bp -> csb_qa;
+    mc_bp -> addons_bp -> mc_runtime;
+    struct_cs -> mc_runtime;
+    domum_rb -> mc_runtime;
+    byz -> mc_runtime;
+    mi_bp -> mi_todo;
+    ftbq -> mi_todo [style=dashed, label="опц.", fontsize=8];
+    baseline -> {create_qa mc_runtime mi_todo expanded_qa};
+    ponder_bp -> create_qa;
+
+    create_qa -> create_addons -> compendium -> hybrid;
+    mi_todo -> mi_addons;
+    visual_qa -> mi_todo;
+    emi_rel -> emi_ae2;
+    emi_ae2 -> pack_qa [style=dashed];
+    emi_rel -> emi_addons;
+    emi_addons -> pack_comp;
+    ae_comp -> pack_comp;
+    pack_comp -> pack_list;
+    stxck -> opt_comp -> pack_comp;
+    opt_comp -> client_prof -> pack_qa;
+    replay -> pack_list;
+    mek_audit -> app_mek;
+    ae2_bp -> app_mek;
+    mek_audit -> tfmg_mek;
+    tfmg -> tfmg_mek;
+    tfmg -> fluid_un [style=dashed];
+    expanded_qa -> ae_addons;
+    mc_runtime -> colonial;
+    ccl -> bcore -> de;
+
+    {addons_bp mi_bp create_bp ae2_bp} -> graphs [style=dotted];
+
+    // design branches from the September plan (see roadmap docs/architecture.md)
+    {create_qa csb_qa} -> supply_fed;
+    lost_kn -> archive -> hidden;
+    {mi_todo create_addons} -> fluid_un;
+    {supply_fed hidden fluid_un magic} -> pack_list;
+
+    {csb_qa mc_runtime mi_todo hybrid app_mek ae_addons colonial de gacha tacz} -> pack_list;
+    lic -> pack_list [style=dashed];
+    pack_list -> pack_qa;
+    updater -> release;
+    pack_qa -> release;
+
+    // ---------- legend ----------
+    subgraph cluster_legend {
+        label="Легенда"; fontsize=10; style="rounded"; color="#999999";
+        node [fontsize=9, width=1.2];
+        l_done [label="сделано", fillcolor="#c8e6c9"];
+        l_wip  [label="в работе", fillcolor="#fff59d"];
+        l_next [label="следующее", fillcolor="#ffffff"];
+        l_late [label="позже", fillcolor="#e0e0e0"];
+        l_blk  [label="ждёт / блок", fillcolor="#ffcdd2"];
+        l_done -> l_wip -> l_next -> l_late -> l_blk [style=invis];
+    }
+}

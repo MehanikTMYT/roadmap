@@ -1,21 +1,21 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-15. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-16. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
 | Статус | Кол-во |
 |---|---|
-| 🟢 USE_READY | 68 |
+| 🟢 USE_READY | 65 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 49 |
+| 🧪 QA | 58 |
 | 🔁 REBASE | 8 |
 | 🛠️ PORT | 37 |
 | 🧩 MERGE | 31 |
 | 📚 REF | 14 |
-| ⏳ WAIT | 14 |
+| ⏳ WAIT | 18 |
 | ➖ OPTIONAL | 13 |
-| ⛔ SKIP | 8 |
+| ⛔ SKIP | 9 |
 | 🔒 BLOCKED_LICENSE | 14 |
 
 ## ⚠ Расхождения плана и фактов
@@ -310,7 +310,7 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| ModUpdater | USE | 🧪 QA |  |  |  | собственный мод (forks/ModUpdater): один jar — выделенный сервер раздаёт набор модов по HTTP, клиент при запуске до загрузки модов приводит mods/ в полное соответствие (mirror); канал распространения сборки. Проверен dev-сервер+клиент 2026-10-08 |
+| ModUpdater | USE | 🧪 QA |  |  |  | QA; 2026-10-16: собственная реализация идеи Mods Optimizer — SideSorter: на сервере jar с одними @Mod(dist=CLIENT) без общих миксинов/data переносится в modupdater/client-mods (раздаётся игрокам), на клиенте чисто серверные — в modupdater/disabled, дубликаты modId — старые версии в disabled; многомодовые jar (Compendium) не трогаются |
 | CC: Tweaked | USE | 🟢 USE_READY | modrinth: 1.120.0 | [cc-tweaked/CC-Tweaked](https://github.com/cc-tweaked/CC-Tweaked) · ветки: `mc-26.1`, `mc-26.2`, `mc-26.3` |  | upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream |
 | Advanced Peripherals | OPTIONAL | 🛠️ PORT |  | [IntelligenceModding/AdvancedPeripherals](https://github.com/IntelligenceModding/AdvancedPeripherals) |  | candidate |
 | Easy Mob Spawn Control | OPTIONAL | 🟢 USE_READY | modrinth: 1.6.2 |  |  | audit для spawn-control layer |
@@ -323,16 +323,27 @@
 | AutoTrash Slot | USE | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved — порт/форк только с разрешения автора; использовать можно только официальную сборку, если появится 26.1.2 |
 | Olafs Relatively Placed Blocks (Unofficial Neoforge Port) | SKIP | ⛔ SKIP |  |  |  | SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера (и у официального мода lukeolafp, и у неофициального NeoForge-порта EvolvedPhoenix). Также: Apache-2.0, исходников нет; официальный 26.1.2 только Fabric, порт NeoForge только 1.21.1. Свой порт по jar технически допустим лицензией, но конечный jar всё равно нельзя было бы брать с CurseForge — пересмотреть, если понадобится функционал |
 | spark | USE | 🟢 USE_READY | modrinth: 1.10.187-neoforge | [lucko/spark](https://github.com/lucko/spark) |  |  |
-| Lithium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.24.7-neoforge | [caffeinemc/lithium-fabric](https://github.com/caffeinemc/lithium-fabric) · ветки: `26.1.x`, `26.2` |  |  · профиль: `stable` |
+| Lithium | USE | 🧪 QA | modrinth: mc26.1.2-0.24.7-neoforge | [caffeinemc/lithium-fabric](https://github.com/caffeinemc/lithium-fabric) · ветки: `26.1.x`, `26.2` |  | 0.24.7 NeoForge (LGPL-3.0). Mixin-аудит vs Compendium/ServerCore/ModernFix/Stxck (2026-10-16): @Redirect getEntityCollisions совместим с @WrapOperation Stxck (байткод проверен), FerriteCore и Lithium оба @Overwrite PalettedContainer.acquire/release — сервер стартует, QA мира впереди. Входит в Optimization Compendium 0.2.0 (кандидат); набор Stxck 9/9 PASS с Lithium |
+| Optimization Compendium | MERGE | 🧪 QA |  | [own (forks/Optimization-Compendium, merge-modjars.py)](https://github.com/own (forks/Optimization-Compendium, merge-modjars.py)) | [forks/Optimization-Compendium](https://github.com/forks/Optimization-Compendium) | 0.1.0 = 9 модов (FastSuite/Workbench/Furnace-fleet, Placebo, Clumps, Alternate Current, ServerCore, FerriteCore, ModernFix); 0.1.1 = +Stxck; 0.2.0 (кандидат) = 0.1.0 + Lithium + ImmediatelyFast + OBE + More Culling(fleet) + Particle Core(fleet). Детерминированная сборка build.sh, SHA256SUMS; отчёты AUDIT-2.1.md, STXCK-INTEGRATION.md |
+| Staaaaaaaaaaaack (Stxck) | MERGE | 🧪 QA |  | [frank89722/Staaaaaaaaaaaack](https://github.com/frank89722/Staaaaaaaaaaaack) | [forks/Staaaaaaaaaaaack (port/26.1.2, Codex) + worktrees/stxck-integration](https://github.com/forks/Staaaaaaaaaaaack (port/26.1.2, Codex) + worktrees/stxck-integration) | MIT. Порт + Mixed Item Aggregation (Codex, mixed.2 8d2fb232). Независимый аудит 2026-10-16: функциональный набор 9/9 PASS в S/SC/SCL (NL) и U/UL (FI), миграция standalone↔Unified PASS; входит в Optimization Compendium 0.1.1. Открыто: полный прогон 5000-unique с JFR (U vs UL), клиентский QA |
+| Optimized Block Entities (OBE) | MERGE | 🧪 QA |  | [maDU59/OptimisedBlockEntities](https://github.com/maDU59/OptimisedBlockEntities) |  | 1.1.52 NeoForge, LGPL-3.0+. В Optimization Compendium 0.2.0 (кандидат); модуль табличек — выбрать один кэш текста по клиентскому тесту |
+| Particle Core | MERGE | 🧪 QA |  | [fzzyhmstrs/pc](https://github.com/fzzyhmstrs/pc) | [forks/optimization/ParticleCore (fleet/26.1-java)](https://github.com/forks/optimization/ParticleCore (fleet/26.1-java)) | MIT. Fleet 0.3.2-fleet.1: конфиг переписан на Java + ModConfigSpec, Kotlin for Forge и Fzzy Config больше не нужны; mixin-check 17/0. В Optimization Compendium 0.2.0 |
+| Signs Faster | STANDALONE | 🧪 QA |  |  |  | 1.0.3 NeoForge; в jar лицензия All Rights Reserved (Modrinth пишет CC-BY-4.0) → только отдельным модом; кандидат кэша текста табличек |
+| Fast Paintings | STANDALONE | 🧪 QA |  |  |  | 26.1.2-1.4.0, Supplementaries Team License, нужен Moonlight → отдельно, клиентский тест |
+| Async | EXPERIMENTAL | ⏳ WAIT |  | [AxalotLDev/Async](https://github.com/AxalotLDev/Async) |  | 0.2.5+alpha (GPL-3.0). По умолчанию тикает параллельно все сущности кроме опыта/предметов/TNT (жители MineColonies, Create, моды) — только на тестовом сервере с synchronizedEntities для всех модовых namespace; в основной профиль не входит |
+| Voxy | WAIT | ⏳ WAIT |  | [MCRcortex/voxy](https://github.com/MCRcortex/voxy) |  | Только Fabric (0.2.19-beta, 26.2), ARR → без разрешения не портируем; DH — основной LOD |
+| GGTU | WAIT | ⏳ WAIT |  |  |  | 26.1.2 только Fabric (5.1.3), NeoForge-сборки только 1.21.1; ARR |
+| VulkanMod | WAIT | ⏳ WAIT |  | [xCollateral/VulkanMod](https://github.com/xCollateral/VulkanMod) |  | Только Fabric/Quilt; NeoForge-реализации под 26.1.2 нет, Sodium Vulkan backend не выпущен. «Vulcan» как рендерера не существует |
+| Mods Optimizer | SKIP | ⛔ SKIP |  | [MarkusBordihn/BOs-Mods-Optimizer](https://github.com/MarkusBordihn/BOs-Mods-Optimizer) |  | MIT, последняя 4.3.0 для 1.21.11; переименовывает файлы mods/ — конфликтует с синхронизацией ModUpdater и не работает с многомодовыми jar. Функция реализована в ModUpdater (SideSorter) · профиль: `stable` |
 | Sodium | USE | 🟢 USE_READY | modrinth: mc26.1.2-0.9.2-neoforge | [CaffeineMC/sodium](https://github.com/CaffeineMC/sodium) · ветки: `26.1.2/stable`, `26.2/stable` |  | upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream · профиль: `stable` |
 | FerriteCore | USE | 🧪 QA | modrinth: 9.0.0-neoforge | [malte0811/FerriteCore](https://github.com/malte0811/FerriteCore) · ветки: `26.1` |  | Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
 | ModernFix | USE | 🧪 QA | modrinth: 5.27.24+mc26.1.2 | [embeddedt/ModernFix](https://github.com/embeddedt/ModernFix) · ветки: `26.1` |  | Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
-| ImmediatelyFast | USE | 🟢 USE_READY | modrinth: 1.15.3+26.1-neoforge | [RaphiMC/ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast) · ветки: `26.1`, `26.2`, `26.3` |  |  · профиль: `stable` |
+| ImmediatelyFast | USE | 🧪 QA | modrinth: 1.15.3+26.1-neoforge | [RaphiMC/ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast) · ветки: `26.1`, `26.2`, `26.3` |  | 1.15.3+26.1 (LGPL-3.0+, client). В Optimization Compendium 0.2.0 (кандидат). Буферизация текста табличек пересекается с OBE/Signs Faster/More Culling — включён должен быть один кэш (решает клиентский тест на Windows) · профиль: `stable` |
 | Entity Culling | USE | 🟢 USE_READY | modrinth: 1.11.3 | [tr7zw/EntityCulling](https://github.com/tr7zw/EntityCulling) |  | PR также подпадают под правило Modrinth о раскрытии ИИ-контента; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream · профиль: `stable` |
-| More Culling | USE | 🟢 USE_READY | modrinth: 1.7.3 | [fxmorin/moreculling](https://github.com/fxmorin/moreculling) · ветки: `26.1` |  |  · профиль: `stable` |
+| More Culling | USE | 🧪 QA | modrinth: 1.7.3 | [fxmorin/moreculling](https://github.com/fxmorin/moreculling) · ветки: `26.1` | [forks/optimization/MoreCulling (fleet/26.1.2)](https://github.com/forks/optimization/MoreCulling (fleet/26.1.2)) | 1.7.3 GPL-3.0. Fleet 1.7.3-fleet.1: Cloth Config удалён (свой читатель того же moreculling.toml, настройки — на странице Sodium). В Optimization Compendium 0.2.0; GPL → перед раздачей игрокам опубликовать исходники форка · профиль: `stable` |
 | I'm Fast | USE | 🟢 USE_READY | modrinth: 1.0.3 | [Gabriel-Hiss/Im-Fast](https://github.com/Gabriel-Hiss/Im-Fast) · ветки: `26.1/Neoforge`, `26.1.1/Neoforge`, `26.1.2/Neoforge` |  |  |
 | Iris | USE | 🟢 USE_READY | modrinth: 1.11.4+26.1-neoforge | [IrisShaders/Iris](https://github.com/IrisShaders/Iris) · ветки: `26.1`, `26.2`, `26.3` |  |  |
-| Distant Horizons | USE | 🟢 USE_READY | modrinth: 3.3.3-26.1.2 | [distant-horizons-team/distant-horizons](https://gitlab.com/distant-horizons-team/distant-horizons) |  |  |
+| Distant Horizons | USE | 🟢 USE_READY | modrinth: 3.3.3-26.1.2 | [distant-horizons-team/distant-horizons](https://gitlab.com/distant-horizons-team/distant-horizons) |  | 3.3.3-26.1.2 NeoForge (LGPL-3.0), внешний клиентский модуль PROFILE_B; LOD строится на клиенте, серверная генерация не включается автоматически. Клиентский тест — Windows-пакет |
 | C2ME | USE | 🧪 QA | modrinth: 0.4.0-alpha.0.100+26.1.2 | [RelativityMC/C2ME-fabric](https://github.com/RelativityMC/C2ME-fabric) · ветки: `dev/aprilfools/26w14a`, `dev/26.1.0`, `dev/26.1.1` |  | NeoForge-артефакт 26.1.2 есть (c2me-neoforge 0.4.0-alpha). Блокер — совместимость с Regions Unexplored, BWG, YUNG, Lithostitched, MineColonies, Structurize, Create, Chunky, ScalableLux · профиль: `experimental` |
 | FTB Backups 3 | USE | 🧪 QA |  | [FTBTeam/FTB-Backups-3](https://github.com/FTBTeam/FTB-Backups-3) |  | проверить сборку 26.1.2 |
 | ServerCore | USE | 🧪 QA | modrinth: 1.5.19+26.1.2 | [Wesley1808/ServerCore](https://github.com/Wesley1808/ServerCore) · ветки: `ver/26.1`, `ver/26.2`, `ver/26.3` |  | Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md |
@@ -340,7 +351,7 @@
 | BadOptimizations | USE | 🟢 USE_READY | modrinth: 2.4.1 | [ItsThosea/BadOpitmizations](https://github.com/ItsThosea/BadOpitmizations) · ветки: `26.1`, `26.2`, `26.3` |  | Client micro-optimizations / lightmap cache · профиль: `stable` |
 | FastSuite | USE | 🧪 QA | modrinth: 26.1.2-7.0.0 | [Shadows-of-Fire/FastSuite](https://github.com/Shadows-of-Fire/FastSuite) · ветки: `26.1` |  | поиск рецептов ×12–19, результаты = ваниль; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
 | FastWorkbench | USE | 🧪 QA | modrinth: 26.1.2-10.0.0 | [Shadows-of-Fire/FastWorkbench](https://github.com/Shadows-of-Fire/FastWorkbench) · ветки: `26.1` |  | shift-craft ×25, компоненты/без дюпа ✓; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
-| FastFurnace | USE | 🧪 QA | modrinth: 26.1.2-10.0.0 | [Shadows-of-Fire/FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) · ветки: `26.1` |  | официальный держит устаревший рецепт после /reload — fleet-фикс 10.0.0-fleet.1 (инвалидация по загрузке данных); выигрыша MSPT не измерено; Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
+| FastFurnace | USE | 🧪 QA | modrinth: 26.1.2-10.0.0 | [Shadows-of-Fire/FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) · ветки: `26.1` |  | fleet 10.0.0-fleet.1 (инвалидация кэша после /reload); в Optimization Compendium 0.1.0/0.1.1/0.2.0 · профиль: `stable` |
 | Clumps | USE | 🧪 QA | modrinth: 26.1.2.1 | [jaredlll08/Clumps](https://github.com/jaredlll08/Clumps) · ветки: `26.1`, `26.1.1`, `26.1.2` |  | совместим с ServerCore (тот лишь настраивает ванильный merge); Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md · профиль: `stable` |
 | Alternate Current | USE | 🧪 QA | modrinth: neoforge-mc26.1-1.9.0 | [SpaceWalkerRS/alternate-current](https://github.com/SpaceWalkerRS/alternate-current) · ветки: `26.1`, `26.2`, `neoforge-26.1` |  | в Optimization Compendium (forks/Optimization-Compendium, merge-modjars.py), визуальный QA сервер+клиент ✓; бенчмарк docs/optimization-recipes-2026-10-15.md; регрессии с Create/TFMG ещё не проверены · профиль: `experimental` |
 | ScalableLux | USE | 🧪 QA | modrinth: 0.3.0-alpha.0.18+26.1.2 | [RelativityMC/ScalableLux](https://github.com/RelativityMC/ScalableLux) · ветки: `backports/26.1.2`, `port/neoforge/26.1.0`, `port/neoforge/26.1.2` |  | Освещение/генерация чанков; проверять вместе с C2ME/worldgen · профиль: `experimental` |
