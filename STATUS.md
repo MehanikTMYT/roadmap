@@ -8,10 +8,10 @@
 |---|---|
 | 🟢 USE_READY | 68 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 61 |
+| 🧪 QA | 62 |
 | 🔁 REBASE | 8 |
 | 🛠️ PORT | 36 |
-| 🧩 MERGE | 30 |
+| 🧩 MERGE | 29 |
 | 📚 REF | 14 |
 | ⏳ WAIT | 18 |
 | ➖ OPTIONAL | 13 |
@@ -125,7 +125,7 @@
 | Occult Delight | MERGE | 🧩 MERGE |  | [Sebastrn/OccultDelight](https://github.com/Sebastrn/OccultDelight) |  | → Culinary Compendium. MIT; последняя 1.21.1 |
 | MekanismDelight | MERGE | 🧩 MERGE |  | [mochi-753/MekanismDelight](https://github.com/mochi-753/MekanismDelight) |  | → Culinary Compendium. MIT; только 1.20.1 Forge — переписать, а не портировать |
 | Farmer's Delight × MineColonies Compatibility Patch | MERGE | 🧩 MERGE |  | [anclyakeks/minecolonies-farmers-delight-compat](https://github.com/anclyakeks/minecolonies-farmers-delight-compat) |  | → Culinary Compendium. GPL-3.0: прямой перенос кода сделает весь Compendium GPL — брать идеи/данные или переписать |
-| KubeJS Delight | MERGE | 🧩 MERGE |  | [QinomeD/kubejsdelight](https://github.com/QinomeD/kubejsdelight) |  | → Culinary Compendium (KubeJS-биндинги для рецептов FD). LGPL-3.0-or-later |
+| KubeJS Delight | MERGE | 🧪 QA |  | [QinomeD/kubejsdelight](https://github.com/QinomeD/kubejsdelight) | [MehanikTMYT/KubeJSDelight](https://github.com/MehanikTMYT/KubeJSDelight) | LGPL-3.0. Порт 26.1.2 (2026-10-24, port/26.1.2): KubeJS 8 + FD 1.3.3-fix7; QA сервер ✓ (нож/пирог/feast из скриптов, рецепты cutting/cooking). Пока отдельный jar (жёстко требует KubeJS); в Food Compendium по решению владельца |
 | Jade / Farmer's Delight Compatibility | MERGE | 🔒 BLOCKED_LICENSE |  |  |  | лицензия All Rights Reserved, исходников нет — код и ассеты брать нельзя. → Culinary Compendium: свои Jade-провайдеры для Farmer's Delight, написанные с нуля без использования оригинала |
 | Delightful Creators | REF | 📚 REF |  | [Flomik10002/DelightfulCreatorsForge](https://github.com/Flomik10002/DelightfulCreatorsForge) |  | Create + FD — пересекается с Central Kitchen; лицензия не указана → только идеи |
 | Create: Ratatouille Fried Delights | REF | 🔒 BLOCKED_LICENSE |  | [TeamStarfruit/RatatouilleFriedDelights](https://github.com/TeamStarfruit/RatatouilleFriedDelights) |  | Modrinth: ARR, GitHub: MIT — уточнить; пересекается с Central Kitchen; CurseForge указывает GitHub TeamStarfruit/RatatouilleFriedDelights — в репозитории LICENSE MIT, ветка 1.21.1 |

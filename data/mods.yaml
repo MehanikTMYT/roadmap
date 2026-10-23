@@ -675,12 +675,12 @@
 - section: food
   name: KubeJS Delight
   plan: MERGE
-  status: MERGE
+  status: QA
   source: QinomeD/kubejsdelight
   modrinth: kubejs-delight
   curseforge: kubejs-delight
-  fork: ''
-  notes: → Culinary Compendium (KubeJS-биндинги для рецептов FD). LGPL-3.0-or-later
+  fork: MehanikTMYT/KubeJSDelight
+  notes: 'LGPL-3.0. Порт 26.1.2 (2026-10-24, port/26.1.2): KubeJS 8 + FD 1.3.3-fix7; QA сервер ✓ (нож/пирог/feast из скриптов, рецепты cutting/cooking). Пока отдельный jar (жёстко требует KubeJS); в Food Compendium по решению владельца'
   id: kubejs-delight
 - section: food
   name: Jade / Farmer's Delight Compatibility
