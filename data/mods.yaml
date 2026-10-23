@@ -103,12 +103,12 @@
 - section: core
   name: AE2Colonies
   plan: PORT
-  status: PORT
+  status: QA
   source: GeneraBlack/AE2Colonies
   modrinth: ''
   curseforge: ''
-  fork: ''
-  notes: MIT; 1.21.1 NeoForge. Склад MineColonies ↔ сеть AE2 (в сборке оба мода)
+  fork: MehanikTMYT/AE2Colonies
+  notes: 'порт 26.1.2 (2026-10-23, MehanikTMYT/AE2Colonies port/26.1.2, MIT): транзакционный item capability, ValueIO, EMI-free; mixin-check 10/10 против MineColonies 26.1.2 и CPE; входит в Colonial Compendium; QA сервер ✓ (блоки, сохранение)'
   id: ae2colonies
 - section: core
   name: EMI Professions
@@ -168,8 +168,28 @@
   modrinth: kubejs
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: '26.1.2-8.0.7 (maven.latvian.dev). Требует Rhino и фактически Better Advanced Tooltips (без него KubeJS падает при регистрации вкладки, хотя в mods.toml он optional). Наши интеграции: MI compat/kubejs восстановлен на KubeJS 8 (2026-10-24, QA скриптов на сервере ✓); правило — все KubeJS-интеграции портировать, не глушить'
   id: kubejs
+- section: core
+  name: Rhino
+  plan: USE
+  status: USE_READY
+  source: KubeJS-Mods/Rhino
+  modrinth: rhino
+  curseforge: ''
+  fork: ''
+  notes: 'обязательная зависимость KubeJS; 2101.2.8-build.91 работает с KubeJS 26.1.2-8.0.7'
+  id: rhino
+- section: core
+  name: Better Advanced Tooltips
+  plan: USE
+  status: USE_READY
+  source: KubeJS-Mods/BetterAdvancedTooltips
+  modrinth: better-advanced-tooltips
+  curseforge: ''
+  fork: ''
+  notes: 'нужен KubeJS 8 (TextIcons → BATIcons). Для 26.1.2 брать 2601.1.0-build.11: 2601.1.1-build.12+ требует NeoForge 26.3'
+  id: better-advanced-tooltips
 - section: core
   name: FTB Quests
   plan: USE
@@ -1160,7 +1180,7 @@
   modrinth: ''
   curseforge: mc-trade-post
   fork: MehanikTMYT/mctradepost-retro
-  notes: 'синхронизирован с upstream main 74f7f32 (2026-10-16): Air trade (дирижабли, газификатор, причал, лифт-газ) портирован на 26.1 — transfer API, ValueInput/Output, render-state, EMI-категория газификации вместо JEI; ru_ru +201 строка; dedicated server ✓ (с CPE и Tweaks). Клиентский QA впереди'
+  notes: 'синхронизирован с upstream main до 1.07.004 (2026-10-23): forensic accounting, Rare Finds, Subscription clarity, Companion Staff (портирован на 26.1); в Colonial Compendium; QA сервер ✓'
   id: trade-post
 - section: minecolonies
   name: Warehouse Workshop
@@ -1225,12 +1245,12 @@
 - section: minecolonies
   name: colony4cc
   plan: MERGE
-  status: MERGE
+  status: QA
   source: uecasm/colony4cc
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/colony4cc
-  notes: ''
+  notes: 'порт 26.1.2 (2026-10-23, ветка port/26.1.2): NeoForge 26.1.2.122, CC:Tweaked 1.120.0, MineColonies 1.1.1397; Lua API 14 методов, подсветка зданий на рендере 26.1, апгрейд кармана data-driven (комбо «колония+модем» убраны — у CC 1.120 два слота); QA сервер ✓ (компьютер CC видит периферию, методы работают). Отдельный jar: жёстко требует CC (позже в Colonial Computers)'
   id: colony4cc
 - section: minecolonies
   name: MineColonies Compatibility
@@ -1350,7 +1370,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/ColonyLink
-  notes: 'Крупный мост MineColonies ↔ AE2: Builder requests, AE2 autocrafting, Warehouse ↔ ME, Domum Ornamentum patterns. Upstream 1.21.1; GPL-3.0. Оставить отдельным модом, не растворять в AE Compendium'
+  notes: 'upstream 1.7.0 влит (2026-10-23, стабильные UUID редиректоров, card links); EMI only; AE2 26.1.12-SNAPSHOT; в Colonial Compendium; QA сервер ✓'
   id: colonylink
 - section: minecolonies
   name: 'MineColonies: Universal Resources'
@@ -1860,7 +1880,7 @@
   modrinth: regions-unexplored
   curseforge: ''
   fork: MehanikTMYT/RegionsUnexplored
-  notes: upstream уже 26.1.2; наш форк — только для дельты
+  notes: 'официальный 0.7.0+beta4-neoforge-26.1 на Modrinth (2026-10-19; нужен Lithostitched 1.8.0, Apollib внутри). Наш порт (work/26.1.2-neoforge-only) устарел — решение владельца: сборка из офф. кода с Lithostitched внутри или офф. jar + библиотека'
   id: regions-unexplored
 - section: world
   name: Lithostitched
@@ -2518,7 +2538,7 @@
   modrinth: ''
   curseforge: in-control
   fork: forks/InControl
-  notes: 'MIT; бэкпорт 26.2_neo → 26.1.2 другим агентом (ветка port/26.1.2, PORTING.md, 2026-10-12): jar incontrol-26.1.2-11.0.0-backport.1.jar; Serene Seasons/Lost Cities — опционально. Игровой QA впереди'
+  notes: 'MIT; бэкпорт 26.2_neo → 26.1.2 (ветка port/26.1.2); NeoForge 26.1.2.122 (2026-10-23), сборка ✓. Upstream ушёл в 26.3_neo. Игровой QA впереди'
   id: in-control
   profile: stable
 - section: tools
