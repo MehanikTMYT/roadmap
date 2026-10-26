@@ -810,7 +810,7 @@
   modrinth: yet-another-industrialization
   curseforge: ''
   fork: MehanikTMYT/YetAnotherIndustrialization
-  notes: ''
+  notes: '2026-10-26: OpenCode начал порт в NL forks/yai-stack/YetAnotherIndustrialization, ветка port/26.1-pl. HEAD 8d7669a: Kotlin-дерево удалено перед переносом на Java, исходный ориентир 3641da7; инфраструктура уже поднята до Java 25 / NeoForge 26.1.2.122. Java-конверсия остаётся незавершённой; готового JAR и runtime QA нет. Состояние удалённой ветки этим не подтверждается.'
   id: yet-another-industrialization
 - section: mi
   name: MI Tweaks
@@ -1335,23 +1335,43 @@
 - section: minecolonies
   name: Better With MineColonies
   plan: MERGE
-  status: MERGE
+  status: QA
   source: gitlab:kreezxil/better-with-minecolonies
   modrinth: better-with-minecolonies
   curseforge: ''
   fork: ''
-  notes: recipes
+  notes: '2026-10-26: локальный порт NL forks/Better-With-Minecolonies, 1.12.13-port1 для 26.1.2; сборка проходит. Коммит 15c3ceb добавляет Implementation-Version в JAR, версия мода корректна. Runtime-проверка всех рецептов не завершена. План MERGE сохранён; слияние рецептов в Compendium не заявляется. origin ведёт на upstream GitLab, наш GitHub-форк не опубликован.'
   id: better-with-minecolonies
 - section: minecolonies
   name: Extra Additions Revamped
   plan: MERGE
-  status: MERGE
+  status: QA
   source: ''
   modrinth: extra-additions-revamped
   curseforge: ''
   fork: ''
-  notes: только выбранные recipes
+  notes: '2026-10-26: локальный порт NL forks/Extra-Additions-Revamped, 0.6.0-port1 для 26.1.2; сборка проходит. Коммит 4bda351 сохраняет все компоненты молота в остатке крафта; 16 runtime-проверок медного/аметистового молота прошли. Общий клиентский/рецептный QA ещё нужен. Исходный план MERGE (только выбранные recipes) сохранён; отдельный локальный порт не означает завершённое включение в Compendium. GitHub remote не настроен.'
   id: extra-additions-revamped
+- section: minecolonies
+  name: Colony Build Mode
+  plan: PORT
+  status: QA
+  source: ''
+  modrinth: minecolonies-build-mode
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-26: локальный порт NL forks/Colony-Build-Mode, версия 1.4.0-26.1.2.1; сборка проходит. Коммит cbe635d сохраняет право полёта, предоставленное другими модами, при отзыве полёта колонии. Нужен игровой QA взаимодействия полёта и функций колонии. MIT по upstream-артефакту; происхождение описано в SOURCE_PROVENANCE.md. GitHub remote не настроен.'
+  id: colony-build-mode
+- section: minecolonies
+  name: Minecolonies Curios Compat
+  plan: PORT
+  status: QA
+  source: pcbzzz/colony-curios
+  modrinth: colony-curios
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-26: локальный порт NL forks/colony-curios, HEAD 7be631a, версия 1.0.0-26.1.2.1; JAR собран под NeoForge 26.1.2.122 / Curios 15.0.0+26.1.2. Unlicense. Проверены metadata и клиентский mixin для очков строителя; подтверждённых простых дефектов не найдено. Нужен игровой клиентский QA: очки в Curios/обычном слоте, снятие, смерть, повторный вход. GitHub remote не настроен.'
+  id: minecolonies-curios-compat
 - section: minecolonies
   name: Byzantine / Shogun / Nile styles
   plan: USE
@@ -1880,8 +1900,18 @@
   modrinth: regions-unexplored
   curseforge: ''
   fork: MehanikTMYT/RegionsUnexplored
-  notes: 'официальный 0.7.0+beta4-neoforge-26.1 на Modrinth (2026-10-19; нужен Lithostitched 1.8.0, Apollib внутри). Наш порт (work/26.1.2-neoforge-only) устарел — решение владельца: сборка из офф. кода с Lithostitched внутри или офф. jar + библиотека'
+  notes: 'официальный 0.7.0+beta4-neoforge-26.1 на Modrinth (2026-10-19; нужен Lithostitched 1.8.0, Apollib внутри). Наш порт (work/26.1.2-neoforge-only) устарел — решение владельца: сборка из офф. кода с Lithostitched внутри или офф. jar + библиотека; 2026-10-26: NL forks/RU-official содержит готовую перепаковку 0.7.0+beta4-neoforge-26.1+fleet.1 с Lithostitched 1.8.1 и Apollib внутри; классы/ресурсы RU не изменены. Dedicated QA и поиск биомов прошли 2026-10-24; совместный серверный/клиентский QA с Expansion прошёл 2026-10-26. Старый собственный порт не возобновлялся.'
   id: regions-unexplored
+- section: world
+  name: 'Regions Unexplored: Expansion'
+  plan: PORT
+  status: DONE
+  source: ''
+  modrinth: regions-unexplored-expansion
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-26: локальный порт NL forks/RegionsUnexplored-Expansion, port/26.1, коммит f32e7e1; 1.0.1-26.1.2-port.1. Восстановлены 50 биомов, 227 feature-ресурсов, 5 удалённых растений и legacy-генераторы RU; исправлены порядок генерации, текстуры, добыча, костная мука, компостирование и горючесть. Свежий dedicated-мир: 884 проверки; клиент: 17 проверок моделей/ресурсов; сборка проходит. JAR и логи: NL /root/home/scratch/ru-expansion/port-validation/. GitHub remote не настроен. Expansion заявляет MIT, но исторический RU-код 1252f374 имеет ARR: происхождение записано в SOURCE_PROVENANCE.md; общий артефакт не объявлен MIT и не опубликован. DONE относится к локальному порту и указанным проверкам, не к полной проверке модпака.'
+  id: regions-unexplored-expansion
 - section: world
   name: Lithostitched
   plan: USE
@@ -1890,7 +1920,7 @@
   modrinth: lithostitched
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: '2026-10-26: официальный 1.8.1-neoforge-26.1 встроен в NL forks/RU-official/regions-unexplored-0.7.0+beta4-neoforge-26.1+fleet.1.jar; отдельно ставить второй экземпляр для этой сборки не нужно. Загрузка библиотеки и генерация проверены на сервере и клиенте с RU/Expansion.'
   id: lithostitched
 - section: world
   name: Oh The Biomes We've Gone

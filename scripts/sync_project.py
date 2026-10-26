@@ -161,9 +161,16 @@ def main():
     ap.add_argument("--repo", default="roadmap")
     ap.add_argument("--title", default=f"Minecraft {TARGET_MC} roadmap")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--only", nargs="+", metavar="ID", help="sync only these mod IDs; leave other cards untouched")
     args = ap.parse_args()
 
     mods = yaml.safe_load(open(os.path.join(ROOT, "data", "mods.yaml")))
+    if args.only:
+        selected = set(args.only)
+        unknown = selected - {m["id"] for m in mods}
+        if unknown:
+            ap.error("unknown mod IDs: " + ", ".join(sorted(unknown)))
+        mods = [m for m in mods if m["id"] in selected]
     apath = os.path.join(ROOT, "data", "availability.json")
     avail = json.load(open(apath)) if os.path.exists(apath) else {}
     if args.dry_run:

@@ -49,6 +49,7 @@ GH_TOKEN=$(gh auth token) CF_API_KEY=... python3 scripts/refresh.py          # �
 python3 scripts/refresh.py --only create-big-cannons tfmg                     # отдельные моды
 python3 scripts/refresh.py --offline                                          # только перерисовать STATUS.md
 python3 scripts/sync_project.py                                               # обновить доску (токен с scope project)
+python3 scripts/sync_project.py --only regions-unexplored-expansion             # только выбранные карточки
 ```
 
 ## Статусы
