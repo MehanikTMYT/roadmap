@@ -136,6 +136,11 @@ def existing_items(project, id_field):
         cursor = page["pageInfo"]["endCursor"]
 
 
+def project_text(value):
+    """Keep UTF-8 text fields within the Projects limit; full notes stay in the body."""
+    return value.encode("utf-8")[:1000].decode("utf-8", errors="ignore")
+
+
 def card(m, av):
     gh = av.get("github") or {}
     body = [f"**План:** {m['plan']} · **Статус:** {m['status']}", ""]
@@ -213,6 +218,8 @@ def main():
         for n, (name, value) in enumerate(values.items()):
             if value.get("singleSelectOptionId", "") is None:
                 continue
+            if "text" in value:
+                value = {"text": project_text(value["text"])}
             variables[f"v{n}"] = value
             parts.append(f'f{n}: updateProjectV2ItemFieldValue(input:{{projectId:$p,itemId:$i,fieldId:"{fields[name]["id"]}",value:$v{n}}}){{ clientMutationId }}')
         decl = "".join(f",$v{n}:ProjectV2FieldValue!" for n in range(len(values)) if f"v{n}" in variables)
