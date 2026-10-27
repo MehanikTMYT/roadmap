@@ -392,3 +392,9 @@ Modern Industrialization (цепочки нефти/пластика/топли�
 
 **Платформа (2026-10-09):** все порты собираются на NeoForge **26.1.2.114** (последняя для 26.1.2); тяжёлые сборки и
 смоук-тесты — на vdsfi (`forks/.port-tools/remote-build.sh`, с очисткой).
+
+## Новые интеграционные системы (2026-10-27)
+
+- [Modpack Guide Integration](modpack-guide-integration.md): GuideME как общий вход, optional-адаптеры Ponder/EMI/квестов и нативных руководств. Этап аудита.
+- [Beheading](beheading.md): отдельная система единого расчёта шанса, enchantment и Silent Gear, без повторных head-roll. Этап аудита.
+- [Активная очередь портов и upstream](active-work-2026-10-27.md): только начатые порты и их зависимости.

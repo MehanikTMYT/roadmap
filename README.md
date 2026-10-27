@@ -4,6 +4,10 @@
 
 > `Character & Wardrobe` сюда не входит — это отдельный проект.
 
+## Активные задачи
+
+[Порты, upstream и общий порядок работ](docs/active-work-2026-10-27.md) · [Modpack Guide Integration](docs/modpack-guide-integration.md) · [Beheading](docs/beheading.md). Статусы этапов и критерии проверки обновлены 2026-10-27.
+
 ## Где что лежит
 
 | Файл | Что это | Кто меняет |

@@ -151,4 +151,24 @@ digraph roadmap {
         l_blk  [label="ждёт / блок", fillcolor="#ffcdd2"];
         l_done -> l_wip -> l_next -> l_late -> l_blk [style=invis];
     }
+
+    // Active user requests, 2026-10-27; white nodes are planned, not implemented.
+    node [fillcolor="#fff59d"];
+    ports_oct27 [label="Начатые порты NL / FI / PL\nсверка и QA; работа только NL"];
+    upstream_oct27 [label="Upstream: проверка 22 деревьев\nоценка новых коммитов"];
+    guide_audit [label="Guide Integration: аудит API\nи лицензий (в работе)"];
+    behead_audit [label="Beheading: аудит SG/loot\n(в работе)"];
+    node [fillcolor="#ffffff"];
+    guide_core [label="Guide: реестр/контекст/валидация"];
+    guide_native [label="GuideME → Ponder → EMI → квесты"];
+    guide_mods [label="MineColonies → MI → Neo Vitae\n→ Mekanism / межмодовые маршруты"];
+    guide_test [label="Guide: client/server/optional/reload QA"];
+    behead_design [label="Beheading: единый бросок\nJava/datapack контракт"];
+    behead_core [label="Калькулятор + enchantment I–III"];
+    behead_sg [label="SG trait + upgrade I–IV"];
+    behead_compat [label="Head adapters → рецепты/баланс"];
+    behead_test [label="Beheading: границы/дубли/server QA"];
+    upstream_oct27 -> ports_oct27;
+    guide_audit -> guide_core -> guide_native -> guide_mods -> guide_test;
+    behead_audit -> behead_design -> behead_core -> behead_sg -> behead_compat -> behead_test;
 }

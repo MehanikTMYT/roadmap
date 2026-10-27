@@ -13,12 +13,12 @@
 - section: core
   name: EMI Compendium
   plan: MERGE
-  status: PORT
+  status: QA
   source: наш
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/EMI-Compendium (forks/EMI-Compendium)
-  notes: 'наш EMI-аддон-справочник, модули вместо россыпи мелких EMI-аддонов. Есть: маяки/проводник, профессии жителей (идея и алгоритм EMI Professions, MIT) — compile ✓. Дальше по SCOPE: разведение (JustEnoughBreeding, MIT), чары (UniversalEnchantmentInfo, MIT), шаблоны кузнеца (SmithingTemplateViewer — JEI-only, переписать), эффекты (emiffect, MIT). AdvancedLootInfo — отдельным модом (крупный, свой upstream с 26.1.2)'
+  notes: 'наш EMI-аддон-справочник, модули вместо россыпи мелких EMI-аддонов. Есть: маяки/проводник, профессии жителей (идея и алгоритм EMI Professions, MIT) — compile ✓. Дальше по SCOPE: разведение (JustEnoughBreeding, MIT), чары (UniversalEnchantmentInfo, MIT), шаблоны кузнеца (SmithingTemplateViewer — JEI-only, переписать), эффекты (emiffect, MIT). AdvancedLootInfo — отдельным модом (крупный, свой upstream с 26.1.2) | 2026-10-27: перенесён отсутствовавший на NL коммит FI e1fcc2b (NL 4627b1f), версия 0.2.0. Clean build и JAR-аудиты PASS; SHA256 361c07cedf2174edc93ae256699dca0a2a11fccc8e3f400870ffe10f373c9e3e совпадает с FI. Повторный isolated packaged server на NL: Done, exit 0. Клиентский QA не выполнен. Отчёт: /root/home/agent-work/ports-audit-20261027/AUDIT.md.'
   id: emi-compendium
 - section: core
   name: Общий мод сборки (Pack Compendium)
@@ -113,22 +113,22 @@
 - section: core
   name: EMI Professions
   plan: PORT
-  status: PORT
+  status: QA
   source: Mrbysco/EMIProfessions
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: MIT; рабочие места профессий жителей в EMI
+  notes: 'MIT; рабочие места профессий жителей в EMI | 2026-10-27: реализован внутри EMI Compendium 0.2.0 (module/professions), отдельный порт не нужен. Build и packaged server PASS; клиентский QA профессий/POI остаётся.'
   id: emi-professions
 - section: core
   name: emiffect
   plan: PORT
-  status: PORT
+  status: QA
   source: ~flamarine/emiffect (sr.ht)
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: MIT; git.sr.ht/~flamarine/emiffect (клон по HTTPS). Эффекты зелий в EMI; stonecutter, NeoForge с 1.20.6
+  notes: 'MIT; git.sr.ht/~flamarine/emiffect (клон по HTTPS). Эффекты зелий в EMI; stonecutter, NeoForge с 1.20.6 | 2026-10-27: интегрирован в EMI Compendium 0.2.0; extra_stacks и MIT notice включены. Build, artifact audit и packaged server PASS; клиентский QA эффектов, reload и favorites остаётся.'
   id: emiffect
 - section: core
   name: EMI Ores
@@ -810,7 +810,7 @@
   modrinth: yet-another-industrialization
   curseforge: ''
   fork: MehanikTMYT/YetAnotherIndustrialization
-  notes: '2026-10-26: OpenCode начал порт в NL forks/yai-stack/YetAnotherIndustrialization, ветка port/26.1-pl. HEAD 8d7669a: Kotlin-дерево удалено перед переносом на Java, исходный ориентир 3641da7; инфраструктура уже поднята до Java 25 / NeoForge 26.1.2.122. Java-конверсия остаётся незавершённой; готового JAR и runtime QA нет. Состояние удалённой ветки этим не подтверждается.'
+  notes: '2026-10-26: OpenCode начал порт в NL forks/yai-stack/YetAnotherIndustrialization, ветка port/26.1-pl. HEAD 8d7669a: Kotlin-дерево удалено перед переносом на Java, исходный ориентир 3641da7; инфраструктура уже поднята до Java 25 / NeoForge 26.1.2.122. Java-конверсия остаётся незавершённой; готового JAR и runtime QA нет. Состояние удалённой ветки этим не подтверждается. | Уточнение 2026-10-27: фактический HEAD уже 9aaa462 (foundation/items/slot locker), а не 8d7669a. Незакоммичены клиент SlotLocker, renderer, EMI и QA. PORT_NOTES описывает 107 dedicated assertions; production entrypoints и остальные механики ещё не готовы. Эти правки сохранены.'
   id: yet-another-industrialization
 - section: mi
   name: MI Tweaks
@@ -855,12 +855,12 @@
 - section: mekanism
   name: Applied Mekanistics
   plan: PORT
-  status: PORT
+  status: QA
   source: AppliedEnergistics/Applied-Mekanistics
   modrinth: applied-mekanistics
   curseforge: ''
   fork: MehanikTMYT/Applied-Mekanistics
-  notes: высокий приоритет
+  notes: 'высокий приоритет | 2026-10-27: NL port/26.1-nl, 68e6dc6; build, 1051 functional assertions и отдельный packaged server PASS по QA_REPORT_applied-mekanistics.md. Клиентский и полный сетевой QA остаются. /root/home/agent-work/mekanism-port-queue.'
   id: applied-mekanistics
 - section: mekanism
   name: Mekanism Extras
@@ -895,12 +895,12 @@
 - section: mekanism
   name: 'Mekanism: More Machine'
   plan: OPTIONAL
-  status: REBASE
+  status: QA
   source: lostmyself8/Mekanism-MoreMachine
   modrinth: mekanismmoremachine
   curseforge: ''
   fork: ''
-  notes: upstream ветка 26.1
+  notes: 'upstream ветка 26.1 | 2026-10-27: NL rebase/26.1-nl, 48e51b90; build и server/restart/persistence PASS по QA_REPORT_more-machine.md. Клиентский/полный функциональный QA остаются; EMI-интеграция исключена из сборки, требует доработки.'
   id: mekanism-more-machine
 - section: mekanism
   name: TFMG ↔ Mekanism
@@ -1205,12 +1205,12 @@
 - section: minecolonies
   name: Volcanic Mason
   plan: PORT
-  status: PORT
+  status: QA
   source: ferriarnus/VolcanicMason
   modrinth: ''
   curseforge: volcanic-mason
   fork: MehanikTMYT/VolcanicMason
-  notes: ''
+  notes: '2026-10-27: основная port/26.1.2 fast-forward до проверенной 1fb51af из worktrees/volcanicmason-26.1.2.81; локальное обновление NeoForge .122 сохранено. build + qaJar на .122 PASS. Предыдущие серверные 47+26+18 проверок на .81 не заменяют повторный QA .122. Блокер входа в колонию описан в docs/CLIENT_BLOCKER_RU.md; исправление MineColonies и повторные тесты выполняются.'
   id: volcanic-mason
 - section: minecolonies
   name: Pathfinding Edition
@@ -1395,12 +1395,12 @@
 - section: minecolonies
   name: 'MineColonies: Universal Resources'
   plan: PORT
-  status: PORT
+  status: QA
   source: AymanDev/MineColonies-Universal-Resources
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/MineColonies-Universal-Resources
-  notes: 1.21.1 NeoForge 1.3.4, MPL-2.0. Универсальные строительные ресурсы. Нужен сильный rebalance через Progression Analyzer, чтобы механика не стала progression bypass
+  notes: '1.21.1 NeoForge 1.3.4, MPL-2.0. Универсальные строительные ресурсы. Нужен сильный rebalance через Progression Analyzer, чтобы механика не стала progression bypass | 2026-10-27: NL build PASS (NeoForge .122, Java 25), packaged dedicated server с MineColonies PASS: Done, exit 0. Клиентский/строительный QA и rebalance ещё не выполнены. Логи /root/home/agent-work/ports-audit-20261027/universal*.log и universal/qa-artifacts/server-smoke.log.'
   id: minecolonies-universal-resources
 - section: minecolonies
   name: Palette Swap for MineColonies
@@ -2784,3 +2784,25 @@
   fork: ''
   notes: 'наш, будущий модуль: early boot profiler, persistent mod/resource indexes, cache fingerprinting, deferred initialization, optional CDS'
   id: modpack-performance-bootstrap
+
+- section: core
+  name: Modpack Guide Integration
+  plan: PORT
+  status: PORT
+  source: наш
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-27: Этап 1: аудит выполняется, код ещё не создан. GuideME/Ponder/EMI/FTB Quests и нативные системы MineColonies, MI, Neo Vitae, Mekanism; optional-адаптеры без замены рендеринга. 11 этапов и матрица QA: docs/modpack-guide-integration.md.'
+  id: modpack-guide-integration
+
+- section: combat
+  name: Beheading — Обезглавливание
+  plan: PORT
+  status: PORT
+  source: наш
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-27: Этап 1: аудит Silent Gear и loot API выполняется, код ещё не создан. Независимая система: enchantment I–III, material trait, upgrade I–IV, единый max-расчёт, без второго броска головы. 7 этапов, конфигурация и QA: docs/beheading.md.'
+  id: beheading-system
