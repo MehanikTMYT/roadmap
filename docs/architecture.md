@@ -395,6 +395,6 @@ Modern Industrialization (цепочки нефти/пластика/топли�
 
 ## Новые интеграционные системы (2026-10-27)
 
-- [Modpack Guide Integration](modpack-guide-integration.md): GuideME как общий вход, optional-адаптеры Ponder/EMI/квестов и нативных руководств. Этап аудита.
-- [Beheading](beheading.md): отдельная система единого расчёта шанса, enchantment и Silent Gear, без повторных head-roll. Этап аудита.
+- [Modpack Guide Integration](modpack-guide-integration.md): GuideME как общий вход, optional-адаптеры Ponder/EMI/квестов и нативных руководств. Аудит адаптеров продолжается; готов первый ресурсный пакет ru/en.
+- [Beheading](beheading.md): отдельная система единого расчёта шанса, enchantment и Silent Gear, без повторных head-roll. Аудит адаптеров продолжается; математическое ядро прошло 10277 проверок.
 - [Активная очередь портов и upstream](active-work-2026-10-27.md): только начатые порты и их зависимости.

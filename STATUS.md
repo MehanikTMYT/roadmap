@@ -9,8 +9,8 @@
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 68 |
 | 🟢 USE_OURS | 2 |
-| 🧪 QA | 73 |
-| 🔁 REBASE | 7 |
+| 🧪 QA | 75 |
+| 🔁 REBASE | 5 |
 | 🛠️ PORT | 32 |
 | 🧩 MERGE | 27 |
 | 📚 REF | 14 |
@@ -78,7 +78,7 @@
 | Modonomicon | OPTIONAL | 🟢 USE_READY | modrinth: 26.1.2-2.17.1 | [klikli-dev/modonomicon](https://github.com/klikli-dev/modonomicon) · ветки: `version/26.1`, `version/26.1.1`, `version/26.1.2` |  |  |
 | Storage Drawers | USE | 🟢 USE_READY | modrinth: 26.1.0.2+neoforge | [jaquadro/StorageDrawers](https://github.com/jaquadro/StorageDrawers) · ветки: `26.1`, `26.2`, `26.3` |  |  |
 | Modpack RU Localization | MERGE | 🧪 QA |  |  |  | наш: этап 1 выполнен 2026-10-03 — все наши форки ~100% ru_ru (docs/localization.md, scripts/lang_*.py). Этап 2: ресурспак «Modpack RU» для чужих модов; этап 3: квесты FTB/KubeJS/книги |
-| Modpack Guide Integration | PORT | 🛠️ PORT |  | наш |  | 2026-10-27: Этап 1: аудит выполняется, код ещё не создан. GuideME/Ponder/EMI/FTB Quests и нативные системы MineColonies, MI, Neo Vitae, Mekanism; optional-адаптеры без замены рендеринга. 11 этапов и матрица QA: docs/modpack-guide-integration.md. |
+| Modpack Guide Integration | PORT | 🛠️ PORT |  | наш |  | 2026-10-27: аудит адаптеров продолжается. В forks/modpack-guide создан первый GuideME resource pack: 5 тем × ru/en, нативная книга/навигация, ZIP и статическая валидация PASS. Клиент не проверен; Java core/context и Ponder/EMI/quest adapters ещё не реализованы. План: docs/modpack-guide-integration.md. |
 
 ## 2. Create ecosystem
 
@@ -204,8 +204,8 @@
 | Multi-Piston | REBASE | 🔁 REBASE |  | [ldtteam/Piston-Unlimited](https://github.com/ldtteam/Piston-Unlimited) | [MehanikTMYT/Piston-Unlimited](https://github.com/MehanikTMYT/Piston-Unlimited) | наш порт ветка port/26.1; sync→rebase→semantic compare→runtime |
 | MineColonies | REBASE | 🧪 QA |  | [ldtteam/minecolonies](https://github.com/ldtteam/minecolonies) | [MehanikTMYT/minecolonies](https://github.com/MehanikTMYT/minecolonies) | наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream |
 | Trade Post | REBASE | 🧪 QA |  | [armele/mctradepost-retro](https://github.com/armele/mctradepost-retro) | [MehanikTMYT/mctradepost-retro](https://github.com/MehanikTMYT/mctradepost-retro) | синхронизирован с upstream main до 1.07.004 (2026-10-23): forensic accounting, Rare Finds, Subscription clarity, Companion Staff (портирован на 26.1); в Colonial Compendium; QA сервер ✓ |
-| Warehouse Workshop | REBASE | 🔁 REBASE |  | [armele/warehouseWorkshop](https://github.com/armele/warehouseWorkshop) | [MehanikTMYT/warehouseWorkshop](https://github.com/MehanikTMYT/warehouseWorkshop) | 2026-10-08 влита недостающая функция Research Supplies + breadcrumbs + research delivery tuning; компиляция впереди; завести ветку port/26.1.2 |
-| Greenhouse Gardener | REBASE | 🔁 REBASE |  | [armele/greenhousegardener](https://github.com/armele/greenhousegardener) |  | порт в colonial-addons/greenhousegardener; 2026-10-08 бэкпорт (горчица, блюда, maintenance window, c:foods/bread); компиляция впереди |
+| Warehouse Workshop | REBASE | 🧪 QA |  | [armele/warehouseWorkshop](https://github.com/armele/warehouseWorkshop) | [MehanikTMYT/warehouseWorkshop](https://github.com/MehanikTMYT/warehouseWorkshop) | 2026-10-08 влита недостающая функция Research Supplies + breadcrumbs + research delivery tuning; компиляция впереди; завести ветку port/26.1.2 \| 2026-10-27: NL NeoForge .122 build PASS, 4 JUnit tests PASS (0 skipped/failures/errors), isolated packaged dedicated server Done/exit 0 с исправленным MineColonies 93f90d58ad. Gameplay/client QA остаётся; Netty kqueue Linux warning присутствует. Доказательства: ports-audit-20261027/warehouse-build.log и warehouse/qa-artifacts/server-smoke.log. |
+| Greenhouse Gardener | REBASE | 🧪 QA |  | [armele/greenhousegardener](https://github.com/armele/greenhousegardener) |  | порт в colonial-addons/greenhousegardener; 2026-10-08 бэкпорт (горчица, блюда, maintenance window, c:foods/bread); компиляция впереди \| 2026-10-27: исправлены остаточные ResourceLocation в тестах и test classpath LDT (496d82d). Build NeoForge .122 PASS; 32 JUnit, 0 failures/errors/skipped; dedicated server Done/exit 0. Gameplay/client QA остаётся. Отчёт: colonial-addons/greenhousegardener/PORT_TESTS_2026-10-27.md. |
 | Volcanic Mason | PORT | 🧪 QA |  | [ferriarnus/VolcanicMason](https://github.com/ferriarnus/VolcanicMason) | [MehanikTMYT/VolcanicMason](https://github.com/MehanikTMYT/VolcanicMason) | 2026-10-27: основная port/26.1.2 fast-forward до проверенной 1fb51af из worktrees/volcanicmason-26.1.2.81; локальное обновление NeoForge .122 сохранено. build + qaJar на .122 PASS. Предыдущие серверные 47+26+18 проверок на .81 не заменяют повторный QA .122. Блокер входа в колонию описан в docs/CLIENT_BLOCKER_RU.md; исправление MineColonies и повторные тесты выполняются. |
 | Pathfinding Edition | PORT | 🧪 QA |  | [ARxyt/ColonyPathingEdition](https://github.com/ARxyt/ColonyPathingEdition) | [MehanikTMYT/ColonyPathingEdition](https://github.com/MehanikTMYT/ColonyPathingEdition) | синхронизирован с upstream 1.21.1 (1.0.5-fix-5, 2026-10-16): переезды пакетов api/extras, job_specializer; mixin-check 124/0 — заодно исправлены 3 linkage-миксина (лямбды javac 25 нумеруются иначе, клиент падал бы при открытии окон); dedicated server ✓. Интеграция NetworkStorage ждёт порта MineColonies Compatibility |
 | JadeColonies | MERGE | 🧩 MERGE |  | [uecasm/jadecolonies](https://github.com/uecasm/jadecolonies) | [MehanikTMYT/jadecolonies](https://github.com/MehanikTMYT/jadecolonies) | → Colonial Integrations |
@@ -275,7 +275,7 @@
 | Not Enough Creepers | SKIP | ⛔ SKIP |  |  |  | SKIP (решение 2026-10-09): на CurseForge автор запретил стороннее распространение jar (allowModDistribution=false) — ModUpdater не может раздавать мод игрокам, а сборка рассчитана на полную синхронизацию с сервера. Также: All Rights Reserved, исходников нет, сборки 26.1.2 нет |
 | Silent Gear | USE | 🛠️ PORT | modrinth: 4.2.3 | [SilentChaos512/Silent-Gear (ветка 26.1.x)](https://github.com/SilentChaos512/Silent-Gear (ветка 26.1.x)) | [forks/silent-stack/Silent-Gear (fleet/26.1.x)](https://github.com/forks/silent-stack/Silent-Gear (fleet/26.1.x)) | MIT. Официальный релиз 4.2.3 под 26.1.2 NeoForge (2026-08-26) + Silent Lib 11.2.0. Добавлен 2026-10-16 по запросу владельца. Fleet 4.2.3-fleet.1: JEI-плагин заменён на EMI (8 категорий: крафт снаряжения с подсказками, 4 сплавщика с примерами, грейдер, разборщик, каменная наковальня; подсказки ремкомплектов, инфо-страницы, подтипы кастомных слитков/камней, алиасы материалов); JEI-код в src/disabled. Модуль Silent Gear в MineColonies Compatibility включается вместе с ним |
 | Silent Lib | USE | 🟢 USE_READY | modrinth: 11.2.0 | [SilentChaos512/SilentLib](https://github.com/SilentChaos512/SilentLib) · ветки: `26.1.x`, `26.2` |  | MIT, библиотека Silent Gear; релиз 11.2.0 (26.1–26.1.2) берём как есть |
-| Beheading — Обезглавливание | PORT | 🛠️ PORT |  | наш |  | 2026-10-27: Этап 1: аудит Silent Gear и loot API выполняется, код ещё не создан. Независимая система: enchantment I–III, material trait, upgrade I–IV, единый max-расчёт, без второго броска головы. 7 этапов, конфигурация и QA: docs/beheading.md. |
+| Beheading — Обезглавливание | PORT | 🛠️ PORT |  | наш |  | 2026-10-27: в forks/beheading реализован Java 25 calculator/config/stacking core; 10277 математических assertions PASS. Это библиотека, не готовый NeoForge-мод. Enchantment, loot adapters, SG modules, рецепты и runtime QA остаются; аудит API продолжается. План: docs/beheading.md. |
 
 ## 17. Magic
 

@@ -1185,22 +1185,22 @@
 - section: minecolonies
   name: Warehouse Workshop
   plan: REBASE
-  status: REBASE
+  status: QA
   source: armele/warehouseWorkshop
   modrinth: ''
   curseforge: warehouse-workshop-a-minecolonies-add-on
   fork: MehanikTMYT/warehouseWorkshop
-  notes: 2026-10-08 влита недостающая функция Research Supplies + breadcrumbs + research delivery tuning; компиляция впереди; завести ветку port/26.1.2
+  notes: '2026-10-08 влита недостающая функция Research Supplies + breadcrumbs + research delivery tuning; компиляция впереди; завести ветку port/26.1.2 | 2026-10-27: NL NeoForge .122 build PASS, 4 JUnit tests PASS (0 skipped/failures/errors), isolated packaged dedicated server Done/exit 0 с исправленным MineColonies 93f90d58ad. Gameplay/client QA остаётся; Netty kqueue Linux warning присутствует. Доказательства: ports-audit-20261027/warehouse-build.log и warehouse/qa-artifacts/server-smoke.log.'
   id: warehouse-workshop
 - section: minecolonies
   name: Greenhouse Gardener
   plan: REBASE
-  status: REBASE
+  status: QA
   source: armele/greenhousegardener
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: порт в colonial-addons/greenhousegardener; 2026-10-08 бэкпорт (горчица, блюда, maintenance window, c:foods/bread); компиляция впереди
+  notes: 'порт в colonial-addons/greenhousegardener; 2026-10-08 бэкпорт (горчица, блюда, maintenance window, c:foods/bread); компиляция впереди | 2026-10-27: исправлены остаточные ResourceLocation в тестах и test classpath LDT (496d82d). Build NeoForge .122 PASS; 32 JUnit, 0 failures/errors/skipped; dedicated server Done/exit 0. Gameplay/client QA остаётся. Отчёт: colonial-addons/greenhousegardener/PORT_TESTS_2026-10-27.md.'
   id: greenhouse-gardener
 - section: minecolonies
   name: Volcanic Mason
@@ -2793,7 +2793,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: '2026-10-27: Этап 1: аудит выполняется, код ещё не создан. GuideME/Ponder/EMI/FTB Quests и нативные системы MineColonies, MI, Neo Vitae, Mekanism; optional-адаптеры без замены рендеринга. 11 этапов и матрица QA: docs/modpack-guide-integration.md.'
+  notes: '2026-10-27: аудит адаптеров продолжается. В forks/modpack-guide создан первый GuideME resource pack: 5 тем × ru/en, нативная книга/навигация, ZIP и статическая валидация PASS. Клиент не проверен; Java core/context и Ponder/EMI/quest adapters ещё не реализованы. План: docs/modpack-guide-integration.md.'
   id: modpack-guide-integration
 
 - section: combat
@@ -2804,5 +2804,5 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: '2026-10-27: Этап 1: аудит Silent Gear и loot API выполняется, код ещё не создан. Независимая система: enchantment I–III, material trait, upgrade I–IV, единый max-расчёт, без второго броска головы. 7 этапов, конфигурация и QA: docs/beheading.md.'
+  notes: '2026-10-27: в forks/beheading реализован Java 25 calculator/config/stacking core; 10277 математических assertions PASS. Это библиотека, не готовый NeoForge-мод. Enchantment, loot adapters, SG modules, рецепты и runtime QA остаются; аудит API продолжается. План: docs/beheading.md.'
   id: beheading-system
