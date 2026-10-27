@@ -22,7 +22,7 @@ Minecraft-разработка и Graphify выполняются только �
 | 3 | Volcanic Mason + необходимое исправление MineColonies | Сведена ветка 1fb51af; build и qaJar; воспроизведён ClientLevel crash на старом MC; новый ColonyNetworkData проходит серверный регрессионный сценарий; MC build прошёл | Сохранить артефакты/регрессию, проверить подключённого клиента и сохранение мира |
 | 4 | warehouseWorkshop → greenhousegardener | Warehouse: свежий build, 4 JUnit и dedicated server PASS. Greenhouse: исправление 496d82d, build/32 JUnit/dedicated server PASS | Для обоих: gameplay, клиент и длительное сохранение мира |
 | 5 | Applied Mekanistics → MoreMachine | Имеются build/server доказательства; Applied Mekanistics — 1051 функциональная проверка | Клиент/полные цепочки; восстановление отключённой EMI-интеграции MoreMachine |
-| 6 | ExpandedAE → Palette Swap | Исходники начатых портов найдены | Свежие build/runtime проверки; для Palette Swap только `:replacements`, не весь TFC |
+| 6 | ExpandedAE → Palette Swap | ExpandedAE: f088488, build и серверы с/без полного AE2WTLib PASS. Palette Swap :replacements build PASS | ExpandedAE client/gameplay и остальные optional-моды; Palette standalone/колония. Не весь TFC |
 | 7 | Mekanism Extras | Существуют незакоммиченные изменения порта | Сначала сверить их и базу community-форка, затем завершать совместимость |
 | 8 | Yet Another Industrialization | Foundation имеет серверные проверки; HEAD 9aaa462, клиентские изменения сохранены | Завершить Kotlin→Java и production-механики; foundation не означает готовый мод |
 
