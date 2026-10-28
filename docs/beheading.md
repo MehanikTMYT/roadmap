@@ -1,6 +1,6 @@
 # Beheading — «Обезглавливание»
 
-Статус на 2026-10-27: **аудит адаптеров продолжается; математическое ядро реализовано и проверено, игровые интеграции ещё не созданы**. Независимая расширяемая система для Minecraft 26.1.2 / NeoForge 26.1.2.122 / Java 25.
+Статус на 2026-10-28: **математическое ядро реализовано и проверено; мод-оболочка 0.2.0 собрана (коммит d98b6c7, ветка main); runServer smoke и runtime-подтверждение Silent Gear trait ещё не выполнены**. Независимая расширяемая система для Minecraft 26.1.2 / NeoForge 26.1.2.122 / Java 25.
 
 ## Найденные основания и открытые вопросы
 
@@ -57,3 +57,16 @@ Silent Gear: локальный 4.2.3-fleet.1 (012ffa34), Silent Lib 11.2.0. Н�
 NL `/root/home/forks/beheading`: BeheadingCalculator, immutable BeheadingConfig, StackingMode, тесты и scripts/build-core.sh. Java 25 build PASS; **10277 assertions** проверили уровни/сочетания, выключение источников, invalid inputs, cap и сохранение base chance. По умолчанию MAX; дополнительные режимы ADD_CAPPED, ENCHANTMENT_ONLY, GEAR_ONLY. Калькулятор не вызывает RNG и не выдаёт предметы. Base chance уже включает оригинальный Looting; cap не уменьшает исходный шанс.
 
 Этап 3 выполнен только для расчёта. Enchantment и runtime adapters не реализованы. JAR — библиотека, не устанавливаемый мод; число assertions не является результатом игровых тестов. Документы: forks/beheading/docs/AUDIT.md и VALIDATION.md.
+
+### Инкремент 0.2.0 (2026-10-28, PC OpenCode сессия 1)
+
+Игровая оболочка мода реализована и закоммичена (`d98b6c7`, ветка `main` на NL):
+- зачарование `beheading:beheading` — data-driven (`data/beheading/enchantment/beheading.json`);
+- `MobHeadLootModifier` — NeoForge global loot modifier, единственная точка броска; пропускает бросок, если лут уже содержит любой head item из карты (без двойных дропов поверх других head-систем);
+- карта `mob → head item` из `data/<ns>/heads/*.json` (в jar — `default.json`, datapack переопределяет); несоответствие = «нет головы», предметы не придумываются;
+- серверная конфигурация: бонусы зачарования (3 уровня), Silent Gear upgrade (4 уровня), максимальный шанс, режимы наложения (MAX / ADD_CAPPED / ENCHANTMENT_ONLY / GEAR_ONLY), ванильные/моддовые мобы, blacklist/whitelist;
+- optional Silent Gear интеграция: `ModList.get().isLoaded("silentgear")` guard + ленивый nested `Impl`, trait `beheading:beheading` через `TraitHelper.getTraitLevel`, бонус уровня × `MATERIAL_TRAIT_BONUS_PER_LEVEL`;
+- адаптация под API NeoForge 26.1.2.122: `SimpleJsonResourceReloadListener.apply(T, ResourceManager, ProfilerFiller)`, `ModList.get()`, `NeoForge.EVENT_BUS`, `ModConfigEvent.Loading/Reloading`, `ModContainer.registerConfig(...)`;
+- `./gradlew compileJava` + `./gradlew test` PASS (JUnit 7/7: границы, режимы, invalid input, immutable snapshot, сетка 101×101 base×cap).
+
+Ещё не подтверждено runtime-запуском: загрузка мода на dedicated server, actual Silent Gear trait-уровень на собранном инструменте, производственный smoke (один убийство = максимум один дополнительный head). Задачи N2 (см. docs/agent-handoff/TASKS.md).
