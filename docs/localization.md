@@ -56,6 +56,39 @@ Expanded AE, ConstructionSticks, colony4cc, Palette Swap, EMI, Create, AE2, Regi
 
 Чужие моды без нашего форка — следующий этап: ресурспак сборки «Modpack RU» по тому же аудиту.
 
+## Свежий аудит активных портов (2026-10-28, NL)
+
+`python3 scripts/lang_audit.py <деревья> --missing-dir DIR` по 42 namespaces активных портов
+(выгрузка: `lang-audit-full-20261028.txt`, missing-JSON в `/root/home/agent-work/lang-ru-20261028/missing/`).
+
+Импорт официальных релизов (`lang_import.py --modrinth`): modern-industrialization 2.5.11
+(1.21.1) — **взято 78/431**; Silent Gear 4.2.3 (26.1.2) — 0 (ключи нашего форка не пересекаются
+с релизными); Hordes/UEI/GachaAddiction/Treasure-Bags/Mekanism 10.7.19 — в релизах ru нет либо
+ключи новее официальной RU. Вывод: основная часть — ручной перевод (~4.6k строк).
+
+Backlog активных портов (ключей en, нет в ru):
+
+| Дерево | Namespace | Нет в ru | = англ. | Примечание |
+|---|---|---|---|---|
+| mekanism-stack/Mekanism | mekanism | 1289 | 16 | config GUI 1062 + теги 156; RU 10.8 не существует |
+| mekanism-stack/Mekanism | mekanismtools / additions / generators | 477/145/149 | 1–3 | datagen-языки только en |
+| silent-stack/Silent-Gear | silentgear | 582 | 6 (+3 слом.) | ключи разошлись с релизом |
+| mi-stack/Modern-Industrialization | modern_industrialization | 353 | 3 | после импорта 78 |
+| colonial-addons/minecolonies-tfc | firmavanilla / mctfc | 410 / 97 | 0 | раньше SKIP, теперь перевести (термины — по официальному TFC RU) |
+| colonial-addons/mctradepost-retro | mctradepost | 52 | 1 | CF-only |
+| ae-stack/addons/MEGACells | megacells | 56 | 1 | CF-only |
+| ae-stack/addons/AE2WTLib | ae2wtlib / _api | 15 / 5 | 0 | |
+| colonial-addons/AE2Colonies | ae2colonies | 24 | 0 | |
+| GachaAddiction (+gacha-deps) | gachaaddiction, ColorTooltips, Confluence-Magic-Lib, Treasure-Bags | 62/28/29/21 | 2–4 | lootbundles (2) — SKIP, ARR |
+| emi-addons/UniversalEnchantmentInfo | uei | 46 | 0 | |
+| colonial-addons/greenhousegardener | greenhousegardener | 22 | 0 | |
+| optimization/* | fastbench, moreculling, particle_core, placebo | 7/4/29/1 | 0–1 | |
+| мелкие | ae2 1, create 9(+1), minecolonies 2, ponder 2, buildinggadgets2 2, warehouseworkshop 1, hordes 5(+1), colonylink 38, colonypathingedition 15, ae2things 1, flywheel 12, yai 1, polymorph_plus 6 | | | |
+
+«= английскому» в Mek-Extras (444) и MoreMachine (201) — не трогать до сверки чужих
+незакоммиченных правок (BLOCKERS); ALI/AdvancedLootInfo (1485, datagen-структура) — отдельным
+этапом. Правила прежние: имена собственные не переводим, плейсхолдеры через lang_apply.py.
+
 ## Названия стилей, папок и схем (2026-10-04)
 
 Структурные паки задают имена в `pack.json` и в именах файлов, поэтому раньше они всегда были английскими. Structurize

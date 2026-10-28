@@ -1,5 +1,65 @@
 # STATE — фактическое состояние (2026-10-28, PC OpenCode сессия 1)
 
+## Выполнено 2026-10-28 (NL-сессия 2: Ender IO + апстрим-сверка + локализация)
+
+9. **Ender IO — порт запущен и базово валидирован** (`upstream-refs/enderio`, ветка `port/26.1-nl`):
+    - базовая сборка неизменённой upstream-ветки 26.1 (e0a4647f, NeoForge 26.1.2.40-beta): BUILD
+      SUCCESSFUL 10m38s (baseline-build.log);
+    - NeoForge поднят на наш стек 26.1.2.122 — коммит `b2ff370b`; сборка PASS без единой правки
+      кода (API-дрейф .40-beta→.122 компиляцию не ломает);
+    - dev dedicated server смоук: STARTED + saved=yes; загрузились enderio + modded-conduits +
+      upstream AE2 26.1.6-alpha + RS 3.0.5 + Jade/JEI/Curios/Athena/GuideME (только dev-зависимости);
+      3731 рецепт; ошибка Jade (shearable collector) — Jade-сайд, косметика;
+    - gametests upstream (`runGameTestServer`): **114 Passed / 0 failed** — item/fluid/energy
+      кондуиты (round-robin, приоритеты, фильтры, break), Alloy Smelter, SAG Mill, Soul Binder,
+      Capacitor Bank (merge/remove/split), регрессии 1211/1309/1436, fire crafting;
+    - пробы регистрации (RCON setblock/data get): alloy_smelter, sag_mill, vat, conduit ставятся,
+      BE-данные машин (RedstoneControl/Energy/Items/IOConfig/CraftingTaskHost) пишутся; перезапуск
+      того же мира — машины и их данные сохраняются; datapack-реестр `enderio:conduit` резолвится
+      (give с цитированным значением парсится);
+    - **сравнение с официальной Modrinth v9.0.6-alpha (26.1.2)**: jar стартует на .122 в
+      srv26-окружении (Done 15.4s, рядом наш AE2 26.1.12-SNAPSHOT и пр.), НО в официальной сборке
+      addon-модуль содержит ТОЛЬКО RS-кондуиты — AE2 ME-кондуитов (классы+JSON) нет вообще;
+      наш порт (свежая 26.1-ветка) содержит и ME, и RS. Вывод: REBASE с нашим портом обоснован;
+    - модуль Mekanism-кондуитов в upstream 26.1 полностью закомментирован и написан под старые API
+      (IChemicalHandler, legacy ConduitDataType) — нужен переписанный модуль против нашего
+      homebaked Mek 10.8.0 (Capabilities.CHEMICAL = ResourceHandler<ChemicalResource>,
+      transfer API 26.x). Объём ~1.9k строк; план переписи готов (шаблон — AE2-модуль);
+    - AE2-совместимость ME-кондуитов: все используемые appeng-символы есть в API-jar нашего форка
+      (26.1.11-SNAPSHOT): AECapabilities.IN_WORLD_GRID_NODE_HOST, GridHelper, AEItemIds/Components
+      FACADE, AEColor, AECableType, GridFlags, IManagedGridNode, IGridNode(Listener).
+
+10. **Апстрим-сверка «самые свежие против наших»** (по таблице 2026-10-27):
+    - MineColonies version/1.21: дельта от нашей базы — 38 коммитов; отобрано и перенесено 11
+      (список в COMMITS.md), arrow-crash пропущен (наш hurtServer-фикс полнее); крупные фичи
+      (armour render, ladder tracking, JM overlay, tavern music, graveyard qol, build order,
+      request fixes, pickup-security) — оценены, перенесём по мере надобности;
+    - Structurize version/1.21: 7 коммитов; 6 cherry-pick, fault-tolerant BE render уже был в
+      порту (пропущен);
+    - Ender IO: 26.3-ветка существует (MC 26.3), feat-ветки machine-crafting-rewrite —
+      референс для следующих шагов; базой остаётся 26.1 (ровно наш MC);
+    - Silent Gear master (порт 26.2) — не переносить (целевая 26.1.x); офиц. 4.2.3 (26.1.2)
+      и 4.3.0 (26.2) есть на Modrinth;
+    - ExpandedAE forge/1.20.1 (EMI recipe tree) — только оценка, целевая neo/1.21.1.
+
+11. **Локализация ru_ru (задача пользователя «все порты до 100%»)**: свежий аудит 42 namespaces
+    (`lang-audit-full-20261028.txt`); официальный импорт дал: MI 78/431 (2.5.11), остальное —
+    релизы без ru (SG 4.2.3: 0 совпадений ключей — у нашей ветки другой набор ключей, разбирать
+    отдельно; Mek офиц. 10.7.19 — 1287 ключей новее любой официальной RU). Ручной backlog
+    ~4.6k строк, приоритеты: Mekanism core/tools/additions/generators → MI остаток → TFC
+    (firmavanilla+mctfc) → Silent Gear → остальные мелкие. Список — в TASKS.md (N8).
+
+12. **Инфраструктура NL**: диск был 99% (2 GB) — почищены regenerable-кэши (ng_execute,
+    neoformruntime/intermediate_results, старые build/ ворквудов) → 11 GB свободно;
+    **удалённый opcScript ng7 сломал конфигурацию LDT-деревьев** (Groovy macro cache crash) —
+    gradle-bg.sh теперь автоматически подставляет локальный
+    `-PopcScript=/root/home/forks/OperaPublicaCreator/gradle/mod.gradle` (как и qa_server.sh);
+    Graphify: enderio зарегистрирован (projects.yaml), self-граф 9865/38676, with-deps (ae2+emi)
+    34516/129923; plan-граф +3 шага (eio_base/eio_conduits/eio_qa); graphs опубликованы
+    (/var/www/graph + PL-зеркало).
+
+## Выполнено в этой сессии (PC OpenCode сессия 1)
+
 ## Выполнено в этой сессии
 
 1. **Silent Gear**: дефект `UpgradeSmithingRecipe`/`CoatingSmithingRecipe` — оба наследника

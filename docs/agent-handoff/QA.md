@@ -28,6 +28,17 @@
 | 2026-10-28 | SG Pack Materials: run6 — мод sgpackmaterials 1.0.0 (data-only, entrypoints []), SG Materials loaded 131→190, все 59 декодированы без ошибок | PASS | beheading-runserver-run6.log (Decoding sgpackmaterials ×59, line 21651+ отсутствует) |
 | 2026-10-28 | SG Pack Materials run5: wood-материалы с item-id ingredient — FAIL старта сервера: DataResourceManager декодирует в VanillaRegistries (без модовых предметов) | FAIL → коммит 3bec2da (per-wood теги sgpackmaterials:wood/<name>) | beheading-runserver-run5.log 21651 |
 | 2026-10-28 | Silent-Gear артефакт-аудит | fleet.1 jar противоречив: Silent Lib классы вшиты, но mods.toml требует silentlib → jar не работает как мод. Для runServer нужен non-shadowed артефакт (пересборка — задача fleet-сборщика) | build/libs/silent-gear-...-fleet.1.jar vs pack-libs/compat/silent-gear-...-4.2.3.jar |
+| 2026-10-28 | Ender IO: базовая сборка ветки 26.1 (без изменений, NeoForge 40-beta) | PASS | baseline-build.log: BUILD SUCCESSFUL in 10m38s, GRADLE-EXIT=0 |
+| 2026-10-28 | Ender IO: сборка на нашем NeoForge 26.1.2.122 (коммит b2ff370b, ветка port/26.1-nl) | PASS | neo122-build.log: BUILD SUCCESSFUL in 5m17s, GRADLE-EXIT=0; правок кода не потребовалось |
+| 2026-10-28 | Ender IO: dedicated server смоук (dev, :enderio:runServer) | PASS | smoke-core: STARTED, saved=yes; моды incl. AE2 26.1.6-alpha/RS/Jade/JEI; 3731 рецепт; Jade loot_table-ERROR — Jade-сайд |
+| 2026-10-28 | Ender IO: gametests upstream (:enderio:runGameTestServer) | **PASS 114/0** | gametest-summary-20261028.md: item/fluid/energy кондуиты, Alloy Smelter, SAG Mill, Soul Binder, CapBank merge/remove/split, регрессии 1211/1309/1436 |
+| 2026-10-28 | Ender IO: пробы регистрации (setblock/data get: alloy_smelter, sag_mill, vat, conduit) | PASS | smoke-persist-place/verify: BE-данные (Energy/Items/IOConfig/RedstoneControl) пишутся и переживают рестарт мира |
+| 2026-10-28 | Ender IO: datapack-реестр enderio:conduit (give с цитированным значением) | PASS (parse) | smoke-format-probe-rcon.txt: `enderio:conduit="enderio:me"` парсится → запись реестра существует |
+| 2026-10-28 | Ender IO: официальная Modrinth v9.0.6-alpha (26.1.2) на нашем .122 (srv26-окружение) | PASS старт / **нет ME-кондуитов** | eio-official: Done 15.4s рядом с нашим AE2 fork; в jar отсутствуют классы+JSON AE2-модуля (только RS) — наш порт перекрывает |
+| 2026-10-28 | MineColonies: 10 cherry-pick upstream version/1.21 + 1 skip | compile после пикапов — валидация отдельной сборкой (см. mc-upstream-picks-build3.log) | хэши в COMMITS.md |
+| 2026-10-28 | Structurize: 6 cherry-pick upstream version/1.21 + 1 skip (#855 уже в порту) | compile после пикапов — валидация отдельной сборкой | хэши в COMMITS.md |
+| 2026-10-28 | LDT-деревья (MineColonies/Structurize): eval crash «getDisablePropertyName/MacroCallTransformingVisitor» | НЕ код — удалённый opcScript ng7 не компилируется gradle 9.2.1; фикс: локальный -PopcScript (patched gradle-bg.sh) | mc-upstream-picks-build2 vs build3/help с OPC: BUILD SUCCESSFUL |
+| 2026-10-28 | Диск NL 99% (2 GB) → регрессивные падения конфигурации | cleaned: ng_execute, nfrt intermediate_results, старые build/ → 11 GB | df, список в STATE.md |
 
 ## Замечания по beheading (актуальные, не блокеры)
 

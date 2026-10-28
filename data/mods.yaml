@@ -915,12 +915,12 @@
 - section: enderio
   name: Ender IO
   plan: USE
-  status: USE_READY
+  status: REBASE
   source: Team-EnderIO/EnderIO
   modrinth: enderio
   curseforge: ''
   fork: ''
-  notes: alpha — нужен QA
+  notes: 'Порт NL 2026-10-28: ветка upstream 26.1 → port/26.1-nl в upstream-refs/enderio; NeoForge 26.1.2.122 (b2ff370b), сборка PASS, gametests 114/0, смоуки+пробы PASS. Официальная Modrinth v9.0.6-alpha (26.1.2) тоже грузится на .122, НО не содержит AE2-модуль кондуитов (только RS) — наш порт её перекрывает. Модуль Mek-кондуитов upstream закомментирован — переписать против нашего Mek 10.8.0 (ResourceHandler<ChemicalResource>). Endergy/Evolution не начинать. SG-материалы EO ждут порта (теги c:ingots/c:gems уже генерятся).'
   id: ender-io
 - section: enderio
   name: Endergy
@@ -1150,7 +1150,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/Structurize
-  notes: 'наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; нужна компиляция'
+  notes: 'наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; 2026-10-28 NL: upstream version/1.21 досинхронизирована (6 cherry-pick: container placement 911c9dae3, PlacementHandlers 9dc3a3aad, cleanuppath 608028623, solid-substitution handle 0bc681a3d, stateless iteration 318836e30; #855 fault-tolerant BE render — уже был в порту, пропущен); build валидация — см. QA'
   id: structurize
 - section: minecolonies
   name: Multi-Piston
@@ -1170,7 +1170,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/minecolonies
-  notes: наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream
+  notes: 'наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream. 2026-10-28 NL: upstream version/1.21 досинхронизирована выборочно (10 cherry-pick: infinite-loop, hotfix 11834, slabs, RECIPE_MODE nullness, eat task, Desert Oasis bps, Caledonia, Moobien, visitors lang, rack persist, bury spam); arrow-crash пропущен — наш фикс полный; build валидация после пикапов — отдельным коммитом (см. QA).'
   id: minecolonies
 - section: minecolonies
   name: Trade Post

@@ -1,16 +1,16 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-10-27. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-10-28. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
 | Статус | Кол-во |
 |---|---|
 | ✅ DONE | 1 |
-| 🟢 USE_READY | 68 |
+| 🟢 USE_READY | 67 |
 | 🟢 USE_OURS | 2 |
 | 🧪 QA | 76 |
-| 🔁 REBASE | 4 |
+| 🔁 REBASE | 5 |
 | 🛠️ PORT | 32 |
 | 🧩 MERGE | 27 |
 | 📚 REF | 14 |
@@ -30,6 +30,7 @@
 - **Just Enough Filters** (PORT): в upstream появились ветки 26.x: 26.1.2, 26.2 — PORT→REBASE?
 - **AE2Colonies** (QA): наш форк не найден на GitHub
 - **KubeJS Delight** (QA): наш форк не найден на GitHub
+- **Ender IO** (REBASE): вышла сборка neoforge 26.1.2 (modrinth: v9.0.6-alpha) — возможно, хватит USE
 - **Polymorph** (QA): наш форк не найден на GitHub
 - **Building Gadgets 2** (QA): наш форк не найден на GitHub
 - **AE Compendium** (QA): наш форк не найден на GitHub
@@ -167,7 +168,7 @@
 
 | Мод | План | Статус | 26.1.2 neoforge | Upstream | Наш форк | Заметки |
 |---|---|---|---|---|---|---|
-| Ender IO | USE | 🟢 USE_READY | modrinth: v9.0.6-alpha | [Team-EnderIO/EnderIO](https://github.com/Team-EnderIO/EnderIO) · ветки: `26.1`, `26.3`, `feat/26.3/machine-crafting-rewrite` |  | alpha — нужен QA |
+| Ender IO | USE | 🔁 REBASE | modrinth: v9.0.6-alpha | [Team-EnderIO/EnderIO](https://github.com/Team-EnderIO/EnderIO) · ветки: `26.1`, `26.3`, `feat/26.3/machine-crafting-rewrite` |  | Порт NL 2026-10-28: ветка upstream 26.1 → port/26.1-nl в upstream-refs/enderio; NeoForge 26.1.2.122 (b2ff370b), сборка PASS, gametests 114/0, смоуки+пробы PASS. Официальная Modrinth v9.0.6-alpha (26.1.2) тоже грузится на .122, НО не содержит AE2-модуль кондуитов (только RS) — наш порт её перекрывает. Модуль Mek-кондуитов upstream закомментирован — переписать против нашего Mek 10.8.0 (ResourceHandler<ChemicalResource>). Endergy/Evolution не начинать. SG-материалы EO ждут порта (теги c:ingots/c:gems уже генерятся). |
 | Endergy | USE | 🧪 QA |  | [Team-EnderIO/Endergy](https://github.com/Team-EnderIO/Endergy) · ветки: `26.1` |  | upstream ветка 26.1; проверить релиз |
 | Ender IO: Evolution | OPTIONAL | 🟢 USE_READY | modrinth: 4.0.3-NeoForge-26.1.2 |  |  | ARR; сравнить tiers |
 
@@ -200,9 +201,9 @@
 |---|---|---|---|---|---|---|
 | BlockUI | REBASE | 🔁 REBASE |  | [ldtteam/BlockUI](https://github.com/ldtteam/BlockUI) · ветки: `port/26`, `version/26` | [MehanikTMYT/BlockUI](https://github.com/MehanikTMYT/BlockUI) | наш порт ветка work/26.1.2; sync→rebase→semantic compare→runtime |
 | Domum Ornamentum | REBASE | 🧪 QA |  | [ldtteam/Domum-Ornamentum](https://github.com/ldtteam/Domum-Ornamentum) · ветки: `port/26.1` | [MehanikTMYT/Domum-Ornamentum](https://github.com/MehanikTMYT/Domum-Ornamentum) | 2026-10-09: переведён на upstream-ветку ldtteam port/26.1 (71d91c6: их новый рендер/датаген) — 3-way merge, конфликты в пользу upstream; сохранены наш EMI-плагин, ru_ru, 2 исправления. Сборка на MC 26.1.2 / NeoForge 26.1.2.114, опубликованный Tableau 0.0.107 (+явные аргументы датагена). compile, datagen (идентичен upstream), junit, publishToMavenLocal ✓. Осталось: рендер блоков и резчик в клиенте. Подробно: forks/Domum-Ornamentum/PORT-FORK-NOTES.md |
-| Structurize | REBASE | 🔁 REBASE |  | [ldtteam/Structurize](https://github.com/ldtteam/Structurize) | [MehanikTMYT/Structurize](https://github.com/MehanikTMYT/Structurize) | наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; нужна компиляция |
+| Structurize | REBASE | 🔁 REBASE |  | [ldtteam/Structurize](https://github.com/ldtteam/Structurize) | [MehanikTMYT/Structurize](https://github.com/MehanikTMYT/Structurize) | наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; 2026-10-28 NL: upstream version/1.21 досинхронизирована (6 cherry-pick: container placement 911c9dae3, PlacementHandlers 9dc3a3aad, cleanuppath 608028623, solid-substitution handle 0bc681a3d, stateless iteration 318836e30; #855 fault-tolerant BE render — уже был в порту, пропущен); build валидация — см. QA |
 | Multi-Piston | REBASE | 🔁 REBASE |  | [ldtteam/Piston-Unlimited](https://github.com/ldtteam/Piston-Unlimited) | [MehanikTMYT/Piston-Unlimited](https://github.com/MehanikTMYT/Piston-Unlimited) | наш порт ветка port/26.1; sync→rebase→semantic compare→runtime |
-| MineColonies | REBASE | 🧪 QA |  | [ldtteam/minecolonies](https://github.com/ldtteam/minecolonies) | [MehanikTMYT/minecolonies](https://github.com/MehanikTMYT/minecolonies) | наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream |
+| MineColonies | REBASE | 🧪 QA |  | [ldtteam/minecolonies](https://github.com/ldtteam/minecolonies) | [MehanikTMYT/minecolonies](https://github.com/MehanikTMYT/minecolonies) | наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream. 2026-10-28 NL: upstream version/1.21 досинхронизирована выборочно (10 cherry-pick: infinite-loop, hotfix 11834, slabs, RECIPE_MODE nullness, eat task, Desert Oasis bps, Caledonia, Moobien, visitors lang, rack persist, bury spam); arrow-crash пропущен — наш фикс полный; build валидация после пикапов — отдельным коммитом (см. QA). |
 | Trade Post | REBASE | 🧪 QA |  | [armele/mctradepost-retro](https://github.com/armele/mctradepost-retro) | [MehanikTMYT/mctradepost-retro](https://github.com/MehanikTMYT/mctradepost-retro) | синхронизирован с upstream main до 1.07.004 (2026-10-23): forensic accounting, Rare Finds, Subscription clarity, Companion Staff (портирован на 26.1); в Colonial Compendium; QA сервер ✓ |
 | Warehouse Workshop | REBASE | 🧪 QA |  | [armele/warehouseWorkshop](https://github.com/armele/warehouseWorkshop) | [MehanikTMYT/warehouseWorkshop](https://github.com/MehanikTMYT/warehouseWorkshop) | 2026-10-08 влита недостающая функция Research Supplies + breadcrumbs + research delivery tuning; компиляция впереди; завести ветку port/26.1.2 \| 2026-10-27: NL NeoForge .122 build PASS, 4 JUnit tests PASS (0 skipped/failures/errors), isolated packaged dedicated server Done/exit 0 с исправленным MineColonies 93f90d58ad. Gameplay/client QA остаётся; Netty kqueue Linux warning присутствует. Доказательства: ports-audit-20261027/warehouse-build.log и warehouse/qa-artifacts/server-smoke.log. |
 | Greenhouse Gardener | REBASE | 🧪 QA |  | [armele/greenhousegardener](https://github.com/armele/greenhousegardener) |  | порт в colonial-addons/greenhousegardener; 2026-10-08 бэкпорт (горчица, блюда, maintenance window, c:foods/bread); компиляция впереди \| 2026-10-27: исправлены остаточные ResourceLocation в тестах и test classpath LDT (496d82d). Build NeoForge .122 PASS; 32 JUnit, 0 failures/errors/skipped; dedicated server Done/exit 0. Gameplay/client QA остаётся. Отчёт: colonial-addons/greenhousegardener/PORT_TESTS_2026-10-27.md. |
