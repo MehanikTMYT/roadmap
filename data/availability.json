@@ -1,4 +1,19 @@
 {
+ "ac-drones": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "LGPL-2.1",
+   "port_branches": [],
+   "pushed": "2026-03-02"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
  "advanced-loot-info": {
   "checked": "2026-10-26",
   "fork": {
@@ -166,6 +181,26 @@
    "latest": "neoforge-mc26.1-1.9.0",
    "neoforge": true
   }
+ },
+ "another-dynamics": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "MIT",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-09-10"
+  },
+  "modrinth": {
+   "date": "2026-08-11",
+   "latest": "1.0.0.0.0",
+   "neoforge": true
+  }
+ },
+ "applied-automata": {
+  "checked": "2026-10-29"
  },
  "applied-botanics": {
   "checked": "2026-10-26",
@@ -344,6 +379,25 @@
   "modrinth": {
    "date": "2026-10-04",
    "latest": "0.2.5+alpha-26.1.2",
+   "neoforge": true
+  }
+ },
+ "athena": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "26.x",
+   "license": "MIT",
+   "port_branches": [
+    "26.x",
+    "26.1",
+    "26.2"
+   ],
+   "pushed": "2026-10-20"
+  },
+  "modrinth": {
+   "date": "2026-04-23",
+   "latest": "4.7.3",
    "neoforge": true
   }
  },
@@ -792,6 +846,36 @@
    "neoforge": true
   }
  },
+ "cobblegen": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "root",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "dev/26.1",
+    "feat/26.1"
+   ],
+   "pushed": "2026-08-29"
+  },
+  "modrinth": {
+   "date": "2026-08-29",
+   "latest": "5.4.11+26.1b5C1XBN",
+   "neoforge": true
+  }
+ },
+ "cobblegen-galore": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "dev-26.1"
+   ],
+   "pushed": "2026-07-27"
+  }
+ },
  "codechickenlib": {
   "checked": "2026-10-26",
   "fork": {
@@ -807,6 +891,21 @@
    "license": "LGPL-2.1",
    "port_branches": [],
    "pushed": "2026-10-06"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "cofh-core": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.x",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2026-10-27"
   },
   "modrinth": {
    "date": null,
@@ -948,6 +1047,9 @@
    "pushed": "2026-10-01"
   }
  },
+ "compact-industry": {
+  "checked": "2026-10-29"
+ },
  "confluence-magic-lib": {
   "checked": "2026-10-26",
   "github": {
@@ -1056,6 +1158,14 @@
    "neoforge": false
   }
  },
+ "create-beyond-the-belt": {
+  "checked": "2026-10-29",
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
  "create-big-cannons": {
   "checked": "2026-10-26",
   "fork": {
@@ -1146,6 +1256,9 @@
    "neoforge": false
   }
  },
+ "create-expanded-logistics": {
+  "checked": "2026-10-29"
+ },
  "create-heat": {
   "checked": "2026-10-26",
   "github": {
@@ -1178,6 +1291,21 @@
    "latest": null,
    "neoforge": false,
    "url": "https://www.curseforge.com/minecraft/mc-mods/create-mob-farming"
+  }
+ },
+ "create-mobile-packages": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "mc1.21.1/main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-10-27"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
   }
  },
  "create-new-age": {
@@ -1437,6 +1565,16 @@
    "date": "2026-07-11",
    "latest": "1.8.0-BETA04",
    "neoforge": true
+  }
+ },
+ "dynamiducts": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-10-28"
   }
  },
  "easy-mob-spawn-control": {
@@ -2175,6 +2313,24 @@
    "neoforge": false
   }
  },
+ "geckolib": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [
+    "26.1",
+    "26.2"
+   ],
+   "pushed": "2026-09-27"
+  },
+  "modrinth": {
+   "date": "2026-06-27",
+   "latest": "5.5.2",
+   "neoforge": true
+  }
+ },
  "ggtu": {
   "checked": "2026-10-26",
   "modrinth": {
@@ -2192,6 +2348,9 @@
    "port_branches": [],
    "pushed": "2026-09-15"
   }
+ },
+ "haven-cobble-generators": {
+  "checked": "2026-10-29"
  },
  "hyperlaunch": {
   "checked": "2026-10-26"
@@ -2280,6 +2439,21 @@
     "26.3_neo"
    ],
    "pushed": "2026-10-25"
+  }
+ },
+ "industrial-foregoing": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-09-05"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
   }
  },
  "industrialization-overdrive": {
@@ -2424,6 +2598,23 @@
    "pushed": "2024-09-14"
   }
  },
+ "jdt-time-accelerators": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "MIT",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-07-27"
+  },
+  "modrinth": {
+   "date": "2026-07-21",
+   "latest": "1.2.0",
+   "neoforge": true
+  }
+ },
  "journeymap": {
   "checked": "2026-10-26",
   "github": {
@@ -2466,6 +2657,28 @@
    "neoforge": true
   }
  },
+ "just-dire-things": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-08-08"
+  }
+ },
+ "just-dyna-things": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-10-28"
+  }
+ },
  "just-enough-breeding": {
   "checked": "2026-10-26",
   "fork": {
@@ -2494,6 +2707,23 @@
     "26.2"
    ],
    "pushed": "2026-10-21"
+  }
+ },
+ "kjs-oritech": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1",
+   "license": null,
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-09-09"
+  },
+  "modrinth": {
+   "date": "2026-09-09",
+   "latest": "26.1.2-0.4.5+neoforge",
+   "neoforge": true
   }
  },
  "kotlin-for-forge": {
@@ -2927,6 +3157,23 @@
    "neoforge": false
   }
  },
+ "modern-dynamics": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2025-12-28"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
  "modern-industrialization": {
   "checked": "2026-10-26",
   "fork": {
@@ -3014,6 +3261,24 @@
    "date": null,
    "latest": null,
    "neoforge": false
+  }
+ },
+ "modular-drones": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": null,
+   "port_branches": [
+    "26.1.2",
+    "26.2"
+   ],
+   "pushed": "2026-06-25"
+  },
+  "modrinth": {
+   "date": "2026-06-25",
+   "latest": "26.1.2-neoforge-1.3.2",
+   "neoforge": true
   }
  },
  "modupdater": {
@@ -3290,6 +3555,16 @@
    "url": "https://www.curseforge.com/minecraft/mc-mods/olafs-relatively-placed-blocks-unofficial-neoforge"
   }
  },
+ "opencomputers-modernized": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-09-20"
+  }
+ },
  "optimization-compendium": {
   "checked": "2026-10-26",
   "fork": {
@@ -3297,6 +3572,58 @@
   },
   "github": {
    "error": "https://api.github.com/repos/own (forks/Optimization-Compendium, merge-modjars.py): URL can't contain control characters. '/repos/own (forks/Optimization-Compendium, merge-modjars.py)' (found at least"
+  }
+ },
+ "oracle-index": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1.2",
+   "license": "CC0-1.0",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-09-14"
+  },
+  "modrinth": {
+   "date": "2026-09-14",
+   "latest": "2.0.0",
+   "neoforge": true
+  }
+ },
+ "oritech": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1",
+   "license": "CC0-1.0",
+   "port_branches": [
+    "26.1",
+    "l10n_26.12"
+   ],
+   "pushed": "2026-10-28"
+  },
+  "modrinth": {
+   "date": "2026-10-18",
+   "latest": "2.0.0-exp12",
+   "neoforge": true
+  }
+ },
+ "oritech-things": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-10-22"
+  },
+  "modrinth": {
+   "date": "2026-10-21",
+   "latest": "0.1.8",
+   "neoforge": true
   }
  },
  "pack-compendium": {
@@ -3382,6 +3709,24 @@
    "date": null,
    "latest": null,
    "neoforge": false
+  }
+ },
+ "pipez": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "master",
+   "license": null,
+   "port_branches": [
+    "26.1",
+    "26.2"
+   ],
+   "pushed": "2026-10-01"
+  },
+  "modrinth": {
+   "date": "2026-07-01",
+   "latest": "neoforge-1.2.31+26.1.2",
+   "neoforge": true
   }
  },
  "polymorph": {
@@ -3488,6 +3833,21 @@
    "license": "MIT",
    "port_branches": [],
    "pushed": "2025-11-23"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "redstone-arsenal": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.x",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2025-07-17"
   },
   "modrinth": {
    "date": null,
@@ -4140,6 +4500,128 @@
    "license": "LGPL-2.1",
    "port_branches": [],
    "pushed": "2026-10-16"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "thermaducts": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "26.1.2",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-10-10"
+  },
+  "modrinth": {
+   "date": "2026-10-10",
+   "latest": "1.0.2",
+   "neoforge": true
+  }
+ },
+ "thermal-cultivation": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.x",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2025-04-28"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "thermal-dynamics": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.x",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2025-07-17"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "thermal-expansion": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.x",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2025-07-17"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "thermal-foundation": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.x",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2025-07-17"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "thermal-innovation": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.x",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2025-10-26"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "thermal-integration": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.x",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2025-07-17"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "thermal-locomotion": {
+  "checked": "2026-10-29",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.x",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2025-07-17"
   },
   "modrinth": {
    "date": null,

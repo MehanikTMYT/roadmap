@@ -398,3 +398,28 @@ Modern Industrialization (цепочки нефти/пластика/топли�
 - [Modpack Guide Integration](modpack-guide-integration.md): GuideME как общий вход, optional-адаптеры Ponder/EMI/квестов и нативных руководств. Аудит адаптеров продолжается; готов первый ресурсный пакет ru/en.
 - [Beheading](beheading.md): отдельная система единого расчёта шанса, enchantment и Silent Gear, без повторных head-roll. Аудит адаптеров продолжается; математическое ядро прошло 10277 проверок.
 - [Активная очередь портов и upstream](active-work-2026-10-27.md): только начатые порты и их зависимости.
+
+## Промышленно-логистическое направление (2026-10-29)
+
+Фактический аудит ThermaDucts/CoFH-серии/Oritech/Just Dire Things/дрон-систем (Modrinth API, CurseForge,
+GitHub; даты в документах). Записи добавлены в `data/mods.yaml` (секции `compact`, `oritech`, `thermal`,
+`dire`, `drones`), факты — в `data/availability.json`.
+
+- [Industrial logistics plan](industrial-logistics-plan.md): ThermaDucts — основная универсальная
+  трубо-система 26.1.2 (NeoForge-only, 1.0.2; код MIT, ассеты Thermal 1.12 под CC BY-NC-SA 4.0),
+  6 тиров флюсдуков до Cryo-Stabilized; роль энергетических сетей и servo-контрактов; альтернативы
+  (DynamiDucts, Another/Modern Dynamics, Pipez) — сравнение, не совместная установка.
+- [Compact Industry design](compact-industry-design.md): спецификация собственного мода компактных
+  машин (P0: генератор камня, водный аккумулятор) в стиле Thermal без CoFH-кода; реализация — после
+  утверждения спецификации, вне активной очереди портов.
+- [Drones and robotics](drones-and-robotics.md): классы механик (курьерские/программируемые/строительные/
+  личные дроны), сравнение кандидатов, безопасность мультиплеера, минимальный набор без дублирования.
+- [CoFH assets license audit](cofh-assets-license-audit.md): DBaJ v2 (README-только), 1.12-легаси
+  (код ARR, ресурсы CC BY-NC-SA 4.0), ThermaDucts-происхождение, план по-файлового аудита и атрибуции.
+- [Industrial balance matrix](industrial-balance-matrix.md): ролевая матрица, пересечения, матрица
+  передачи энергии, стадии для Progression Core, ограничения сильных механик (JDT time/paradox, Dyna
+  buddings), обязательный тест-план §7.
+
+Решения: официальная Thermal Series — стоп на 1.20.1 → REF; самостоятельный порт CoFH не приоритет;
+Applied Oritech и Create: Bumblebot не подтверждены как существующие проекты (в план не входят);
+BuildCraft и BuildCraft Community Edition — вне рассматриваемого набора (исключены пользователем).

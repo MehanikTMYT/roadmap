@@ -2806,3 +2806,357 @@
   fork: ''
   notes: '2026-10-27: в forks/beheading реализован Java 25 calculator/config/stacking core; 10277 математических assertions PASS. Это библиотека, не готовый NeoForge-мод. Enchantment, loot adapters, SG modules, рецепты и runtime QA остаются; аудит API продолжается. План: docs/beheading.md.'
   id: beheading-system
+# === Промышленно-логистическое направление (2026-10-29): ThermaDucts, Oritech, Compact Industry,
+# === Just Dire Things, дроны и роботы. Обоснование и факты — docs/industrial-logistics-plan.md,
+# === docs/drones-and-robotics.md, docs/cofh-assets-license-audit.md, docs/industrial-balance-matrix.md.
+- section: core
+  name: GeckoLib
+  plan: USE
+  status: USE_READY
+  source: bernie-g/geckolib
+  modrinth: geckolib
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: библиотека 3D-анимаций, MIT. Обязательная зависимость Oritech 2.0.0-exp; сборка NeoForge 26.1.2-5.5.2 (release, 2026-06-27). server_optional — проверить загрузку выделенного сервера в QA Oritech'
+  id: geckolib
+- section: core
+  name: Athena
+  plan: USE
+  status: USE_READY
+  source: terrarium-earth/Athena
+  modrinth: athena-ctm
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: загрузчик connected textures, MIT. Обязательная зависимость Oritech 2.0.0-exp; NeoForge 4.7.3 для 26.1/26.1.1/26.1.2 (2026-04-23). Environment client_only: на выделенном сервере проверить, что dependency резолвится как client-only (QA Oritech)'
+  id: athena
+- section: compact
+  name: Compact Industry (наш мод)
+  plan: PORT
+  status: PORT
+  source: наш
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: собственный мод компактных машин уровня Thermal Expansion без CoFH-кода. Спецификация, приоритеты P0/P1/P2 и архитектура — docs/compact-industry-design.md; лицензирование кода/ассетов — docs/cofh-assets-license-audit.md. P0: компактный генератор камня (аналог Igneous Extruder), водный аккумулятор. В активную очередь портов не включать: сначала утверждение спецификации'
+  id: compact-industry
+- section: compact
+  name: Cobblegen Galore
+  plan: REF
+  status: REF
+  source: JDKDigital/cobblegengalore
+  modrinth: ''
+  curseforge: cobblegen-galore
+  fork: ''
+  notes: '2026-10-29: сравнительный референс генератора камня. CF: cobblegengalore-26.1.2-0.2.9 (NeoForge, 2026-06-09); лицензия ARR. Модель: жидкости на двух противоположных сторонах, тип выхода по блоку под машиной, вывод в контейнер сверху. В сборку не ставим; скорости/буферы не подтверждены — сверить при сравнении с Compact Industry'
+  id: cobblegen-galore
+- section: compact
+  name: Haven Cobble Generators
+  plan: REF
+  status: REF
+  source: ''
+  modrinth: ''
+  curseforge: haven-cobble-generators
+  fork: ''
+  notes: '2026-10-29: CF: HavenCobbleGenerators-26.1.2-1.1.1 (NeoForge, 2026-06-19); ARR. Тир-блоки генерации с выводом в инвентарь сверху/хоппер снизу. Референс тиров и скоростей для дизайн-сравнения; в сборку не ставим'
+  id: haven-cobble-generators
+- section: compact
+  name: CobbleGen
+  plan: REF
+  status: REF
+  source: null2264/CobbleGen
+  modrinth: cobblegen
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: LGPL-3.0; конфигурация ванильной генерации (JSON5: вес, измерения, Y-уровень, кастомные взаимодействия) без машины; сборки NeoForge 26.1–26.2 (5.4.11, 2026-08-29). Донор data-driven подхода для рецептов генерации Compact Industry; в сборку не ставим'
+  id: cobblegen
+- section: compact
+  name: Industrial Foregoing
+  plan: OPTIONAL
+  status: WAIT
+  source: InnovativeOnlineIndustries/Industrial-Foregoing
+  modrinth: industrial-foregoing
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: MIT, зависимость Titanium; максимум 1.21.x NeoForge (3.6.39), сборки 26.1.2 нет. Сравнение для P1 Compact Industry (автосев/сбор урожая, Tree Fluid Extractor, Dissolution Chamber) и аграрных решений; включать не планируется, пока ниши закрыты нашими модами'
+  id: industrial-foregoing
+- section: oritech
+  name: Oritech
+  plan: USE
+  status: USE_READY
+  source: Rearth/Oritech
+  modrinth: oritech
+  curseforge: oritech
+  fork: ''
+  notes: '2026-10-29: сборки NeoForge 26.1/26.1.2 есть — ветка 2.0.0-exp1…exp12 (exp12 beta 2026-10-18; exp1 = NeoForge-only, transaction API). Зависимости: GeckoLib+Athena обязательны, Oracle Index опционален. Лицензия противоречива: Modrinth CC-BY-4.0 vs GitHub CC0-1.0 — прочитать LICENSE.md при QA. Уникальные механики (сохранить, не заменяя MI): ускоритель частиц, аугменты/квант, drone ports (межизмерения с exp8), нефть/refinery, реактор. Встроенные интеграции: AE2/Create/EnderIO/Mekanism и др.; интеграции с MI нет — унификация через теги/KubeJS. Риски: exp-ветка (recipe JSON ломали в exp4, восстанавливали в exp8); производительность синхронизации машин (на 1.21.1 чинили сторонним OritechDefender) — стресс-тесты см. docs/industrial-balance-matrix.md. QA: старт dedicated server (Athena client_only), сохранение мультиблоков, отключение дублирующих MI руд/нефти в конфиге'
+  id: oritech
+- section: oritech
+  name: Oracle Index
+  plan: USE
+  status: USE_READY
+  source: Rearth/Oracle-Index
+  modrinth: oracle-index
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: внутриигровой просмотрщик markdown-вики (совместим с moddedmc.wiki), авторы Oritech; клиентский мод; версии 1.21/1.21.1/26.1.2; Modrinth CC-BY-4.0 vs GitHub-бейдж CC0-1.0 — выверить при QA. Опциональная зависимость Oritech (кнопка справки) и Modular Drones. Ниша не совпадает с GuideME (wiki-viewer vs guidebook) — решить при QA Modpack Guide Integration'
+  id: oracle-index
+- section: oritech
+  name: KubeJS Oritech
+  plan: USE
+  status: USE_READY
+  source: AlmostReliable/kubejs-oritech
+  modrinth: kjs-oritech
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: аддон KubeJS для всех типов рецептов Oritech (assembler, atomic forge, pulverizer, foundry, refinery, particle accelerator, bedrock extractor и др.) + события; NeoForge 26.1.2-0.4.5 beta (2026-09-09, требует Oritech 2.0.0-exp5+ и KubeJS). Лицензия ARR — раздачу через ModUpdater только после проверки разрешений. Нужен для балансировки Oritech и Resource Unification'
+  id: kjs-oritech
+- section: oritech
+  name: Oritech Things
+  plan: OPTIONAL
+  status: WAIT
+  source: Lumengrid/OritechThings
+  modrinth: oritech-things
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: контентный аддон, CC-BY-4.0: аддоны машин 2–9 тиров, Exo Jetpack, управление Particle Accelerator, Cross-Dimensional Drone addon; 0.1.8 (2026-10-21), требует Oritech 2.0.0-exp10+. Включать после стабилизации exp-ветки и QA базового Oritech'
+  id: oritech-things
+- section: thermal
+  name: ThermaDucts
+  plan: USE
+  status: USE_READY
+  source: ImEden6/ThermaDucts
+  modrinth: thermaducts
+  curseforge: thermaducts
+  fork: ''
+  notes: '2026-10-29: приоритетный кандидат логистики. NeoForge-only 26.1.2: 1.0.2 release (2026-10-10, требует NeoForge 26.1.2.76+); Modrinth iPz0KUii + CF (id 1590868). Форк DynamiDucts: код MIT (clean-room, публичный репо по правилу DBaJ), ассеты из Thermal 1.12 legacy под CC BY-NC-SA 4.0 — см. docs/cofh-assets-license-audit.md. Функции: fluxducts 6 тиров Leadstone→Cryo-Stabilized (внутр. SUPERCONDUCTOR; по чтению кода FE/t 1000/4k/9k/16k/25k, Cryo = Integer.MAX_VALUE — ПРОВЕРИТЬ НА МЕСТЕ и ограничить конфигом/мостом до разумного потолка, не бесконечность), fluidducts Basic/Hardened/Super-Laminar/Signalum-Plated, itemducts Basic/Dense/Impulse/Vacuum/Flux-Plated, servos/retrievers/filters 5 тиров, redstone relay 16 каналов, transport ducts (viaducts), lux ducts, 9 отдельно-крафтимых сплавов. Зависимостей не объявлено. В 1.0.2 закрыт сетевой exploit телепорта/переименования чужих сетей. QA: сети item/fluid/FE подключать к MI/Mek/Create/EIO, MSPT при 1000+ машин, числовая точность при огромных
+    потоках FE, выравнивание сплавов в Resource Unification'
+  id: thermaducts
+- section: thermal
+  name: DynamiDucts
+  plan: OPTIONAL
+  status: WAIT
+  source: Leclowndu93150/DynamiDucts
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: оригинал, форком которого является ThermaDucts (MIT код + CC BY-NC-SA 4.0 ассеты из Thermal 1.12 legacy). CF-файл NeoForge 26.1.2 1.2.0 от 2026-10-28 виден в файлах CF — подтвердить прямым скачиванием. Альтернатива ThermaDucts; устанавливать один мод из пары. Решение после QA обеих сборок 26.1.2 (multiversion-обслуживание vs одиночный 26.1.2-таргет)'
+  id: dynamiducts
+- section: thermal
+  name: Another Dynamics
+  plan: OPTIONAL
+  status: WAIT
+  source: unfamily/Another-Dynaimics
+  modrinth: another-dynamics
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: MIT; собственная система ducts + per-face логика (None/Extract/Filter/Retrieve), объявление каналов датапаком, копирование настроек с Pipez. CF 1.3.0.0.0 NeoForge 26.1.2 (2026-09-10); Modrinth 1.0.0.0.0 (26.1.2). Функции Mekanism (газ/heat) на 26.1.2 временно выгружены до появления Mekanism. Альтернатива ThermaDucts — вместе не ставить'
+  id: another-dynamics
+- section: thermal
+  name: Modern Dynamics
+  plan: OPTIONAL
+  status: WAIT
+  source: Technici4n/Modern-Dynamics
+  modrinth: modern-dynamics
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: LGPL-3.0 код + CC BY-NC-SA 4.0 (модифицированные текстуры Thermal Dynamics 1.12). Item/fluid pipes с attachments (extractor/attractor/filter/inhibitor), Machine Extender, кабели MI при наличии MI. Стабильно только 1.21.1 (0.9.6, 2025-07-19); на 26.1 — alpha под 26.1-snapshot, сборки 26.1.2 нет → WAIT. Альтернативный транспорт; с ThermaDucts/EnderIO conduits не смешивать'
+  id: modern-dynamics
+- section: thermal
+  name: Pipez
+  plan: OPTIONAL
+  status: OPTIONAL
+  source: henkelmax/pipez
+  modrinth: pipez
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: универсальные pipes (item/fluid/FE/Mekanism-gas), 5 тиров; официальные сборки 26.1/26.1.1/26.1.2/26.2/26.3 (обновление 2026-10-01); лицензия ARR — раздачу проверить. Резерв транспорта, если у ThermaDucts найдутся пробелы (передача химии Mekanism на 26.1.2 не покрыта ThermaDucts/Another Dynamics). Решение после QA ThermaDucts'
+  id: pipez
+- section: thermal
+  name: CoFH Core
+  plan: REF
+  status: REF
+  source: CoFH/CoFHCore
+  modrinth: cofh-core
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: серия стоп на 1.20.1/11.x (последние релизы июнь 2024), веток 26.x нет. Лицензия кода DBaJ v2 — только README-декларATION (отдельного LICENSE-файла нет); активность в ветке 1.20.1 была 2026-10-27. Донор архитектуры Redstone Flux/config для наших модов; самостоятельный порт не приоритет'
+  id: cofh-core
+- section: thermal
+  name: Thermal Foundation
+  plan: REF
+  status: REF
+  source: CoFH/ThermalFoundation
+  modrinth: thermal-foundation
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: материалы серии; стоп 1.20.1. Материалы канонизирует Modpack Unification (MI/Mekanism/EnderIO); ассеты 1.12 legacy под CC BY-NC-SA 4.0 — см. docs/cofh-assets-license-audit.md'
+  id: thermal-foundation
+- section: thermal
+  name: Thermal Expansion
+  plan: REF
+  status: REF
+  source: CoFH/ThermalExpansion
+  modrinth: thermal-expansion
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: машины серии (Igneous Extruder, Aqueous Accumulator, Phytogenic Insolator и др.); стоп 1.20.1. Удобные компактные ниши забирает наш Compact Industry (docs/compact-industry-design.md): реализация с нуля, без копирования кода CoFH'
+  id: thermal-expansion
+- section: thermal
+  name: Thermal Dynamics
+  plan: REF
+  status: REF
+  source: CoFH/ThermalDynamics
+  modrinth: thermal-dynamics
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: трубы серии; стоп 1.20.1. Роль под 26.1.2 закрыта ThermaDucts/DynamiDucts; референс механик servos/retrievers/filters/fluxduct-тиров — отсюда'
+  id: thermal-dynamics
+- section: thermal
+  name: Thermal Cultivation
+  plan: REF
+  status: REF
+  source: CoFH/ThermalCultivation
+  modrinth: thermal-cultivation
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: агро-часть серии; стоп 1.20.1. Идеи для P1 Compact Industry (фитогенная установка) — сравнить с Create/MI/Mekanism/аграрными модами перед реализацией'
+  id: thermal-cultivation
+- section: thermal
+  name: Thermal Innovation
+  plan: REF
+  status: REF
+  source: CoFH/ThermalInnovation
+  modrinth: thermal-innovation
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: инструменты/оружие серии; стоп 1.20.1. Вне приоритета: ниша пересекается с Just Dire Things и Combat-направлением — только идеи'
+  id: thermal-innovation
+- section: thermal
+  name: Thermal Locomotion
+  plan: REF
+  status: REF
+  source: CoFH/ThermalLocomotion
+  modrinth: thermal-locomotion
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: транспортная часть серии; стоп 1.20.1. Транспортное направление в сборке держит Create — не дублировать, только идеи'
+  id: thermal-locomotion
+- section: thermal
+  name: Thermal Integration
+  plan: REF
+  status: REF
+  source: CoFH/ThermalIntegration
+  modrinth: thermal-integration
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: аддон-сшивка серии Thermal; стоп 1.20.1. Самостоятельной роли в сборке нет'
+  id: thermal-integration
+- section: thermal
+  name: Redstone Arsenal
+  plan: REF
+  status: REF
+  source: CoFH/RedstoneArsenal
+  modrinth: redstone-arsenal
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: RF-оружие/инструменты серии; стоп 1.20.1. Вне приоритета: Combat-направление занято другими модами — только идеи'
+  id: redstone-arsenal
+- section: dire
+  name: Just Dire Things
+  plan: USE
+  status: USE_READY
+  source: Direwolf20-MC/JustDireThings
+  modrinth: ''
+  curseforge: just-dire-things
+  fork: ''
+  notes: '2026-10-29: MIT, Direwolf20; CF-only — на Modrinth его нет (там «just-dire-things-forge» — чужой бэкпорт 1.20.x, не использовать). CF: JustDireThings-1.6.11, 26.1.2 NeoForge (2026-06-15); после — ~4.5 мес без обновлений 26.x. Машины: Block Breaker/Placer, Clicker (правый/левый/удержание), Swapper (сущности/игроки/BE), Sensors, Fluid Collector/Placer, Player Accessor (трубам виден инвентарь игрока), телепорт-инструменты; 4 тира материалов с ability-upgrades. Time-пакет: Time Wand (ускорение ticking-блоков до конфиг-множителя, FE+Time Fluid; deny-тег #justdirethings:tick_speed_deny) и Paradox Machine (снимок области → восстановление сырой руды/сущностей; штраф растущей Paradox-аномалией). Soft-зависимости: JEI (у нас EMI-only — проверить работу без JEI), Patchouli (книга), Curios (есть). Баланс перед включением в пачку: tick_speed_deny на машины других модов, ограничения Paradox Machine / Player Accessor по docs/industrial-balance-matrix.md'
+  id: just-dire-things
+- section: dire
+  name: JDT Time Accelerators
+  plan: OPTIONAL
+  status: WAIT
+  source: Uncraftbar/jdttimeaccelerators
+  modrinth: jdt-time-accelerators
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: MIT (Uncraftbar). Автоматизация Time Wand: Simple/Advanced Time Accelerator + AE2 Time Acceleration Card. Базовая 26.1.2 NeoForge 1.2.0 есть (2026-07-21); AE2-карта пока только 1.21.1 (порт обещан). Включать после решения о Time-механиках JDT (риски разгона машин других модов; мод сам добавил себя в tick_speed_deny)'
+  id: jdt-time-accelerators
+- section: dire
+  name: Just Dyna Things
+  plan: OPTIONAL
+  status: WAIT
+  source: DevDyna/JustDynaThings
+  modrinth: ''
+  curseforge: just-dyna-things
+  fork: ''
+  notes: '2026-10-29: аддон JDT от DevDyna (контрибьютор JDT). 2.0-alpha-build-13 NeoForge 26.1.2 (2026-10-11), требует JDT >= 1.6.8 + cakesticklib. Лицензия: была MIT, теперь «Ora Et Labora License» (кастомная, текст не проверен) — БЛОКЕР распространения до проверки. Содержимое: Advanced Time/Light/Destruction/Picker/Swapper wands, Paradox Mixer, Stabilizer, Reforger, Blackhole, Solar Panels, Ticker, Echoing Buddings (буддинг-фарм руд разных модов, вкл. certus/uranium/osmium), charged goo. Риски баланса: Echoing Buddings / Reforger / paradox_infusion / Blackhole / Time-ускорение. Решение: после (1) проверки текста лицензии, (2) балансной матрицы; иначе SKIP'
+  id: just-dyna-things
+- section: drones
+  name: 'Create: Mobile Packages'
+  plan: WAIT
+  status: WAIT
+  source: timplay33/Create-Mobile-Packages
+  modrinth: create-mobile-packages
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: MIT, timplay33. Robo Bee + Bee Port (посылки), Logistics Network, Portable Stock Ticker; 1.21.1 (0.7.8, 2026-10-05), сборки 26.1.2 нет → WAIT. Требует Create 6.0.9+ (1.21.1) — при появлении 26.1.2 сверить API с нашим портом Create. Кандидат №1 доставки посылками; вторую систему доставки без обоснования не ставить'
+  id: create-mobile-packages
+- section: drones
+  name: 'Create: Expanded Logistics'
+  plan: WAIT
+  status: WAIT
+  source: ''
+  modrinth: ''
+  curseforge: create-expanded-logistics
+  fork: ''
+  notes: '2026-10-29: MIT, CF-only (Project 1527977, OGTEnzoHD); 1.21.1 NeoForge 1.2.1; сборки 26.1.2 нет → WAIT. Delivery Drones + Drone Port/Remote, Freight Scanner, Train Sensors (TTS), CC:T-периферия (funnel/scanner/sensor/speaker). Исходники публично не найдены — перед включением запросить репозиторий; конкурирует с Mobile Packages — выбрать одну систему доставки'
+  id: create-expanded-logistics
+- section: drones
+  name: 'Create: Beyond the Belt'
+  plan: OPTIONAL
+  status: BLOCKED_LICENSE
+  source: ''
+  modrinth: create-beyond-the-belt
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: Modrinth YqvybHxK, 1.21.1; LicenseRef-All-Rights-Reserved, disclosure ai_content (код/текст), исходников нет. Beeports/Pufferports-дроны, Quantum Portals. Не включать: юридическая непрозрачность; функциональность дублируется Mobile Packages/Expanded Logistics'
+  id: create-beyond-the-belt
+- section: drones
+  name: Modular Drones
+  plan: OPTIONAL
+  status: USE_READY
+  source: KesslerCascade/modular-drones
+  modrinth: modular-drones
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: CC-BY-4.0, KesslerCascade/modular-drones (форк Buddy Drones от rearth). NeoForge 26.1.2: 1.3.2 (2026-06-25). Личные дроны, собираемые игроком из блоков (стрельба/шахтёрство/сбор дропа/луч маяка); алт. способностей через пересборку — это конфигурация, не Lua-программирование. Зависимости: Architectury (required — на 26.1.2 проверить при QA), Curios/Oracle Index (optional); несовместим с Buddy Drones. Кандидат личных/вспомогательных дронов; решать после QA'
+  id: modular-drones
+- section: drones
+  name: Applied Automata
+  plan: OPTIONAL
+  status: WAIT
+  source: ''
+  modrinth: ''
+  curseforge: applied-automata
+  fork: ''
+  notes: '2026-10-29: CF-only (Project 1725336, Travelboy22): appliedautomata-1.0.0-neoforge-26.1.2 (2026-10-10) + 1.0.1-neoforge-1.21.1. AE2-аддон: рои строительных дронов по Litematica-схемам, Drone Station тянет ресурсы из ME-сети и триггерит авто-craft, Destruction Drones, совместимость с FTB Chunks (установка блока = действие владельца). Требует AE2 + GuideME. Лицензия/исходники НЕ найдены — WAIT до проверки лицензии'
+  id: applied-automata
+- section: drones
+  name: 'OpenComputers: Modernized'
+  plan: WAIT
+  status: WAIT
+  source: habzg/OpenComputers-Modernized
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: форк OpenComputers для современных версий (GitHub-only, MIT, последний push 2026-09-20); релизы 1.10.0–1.10.7 для 1.21.1 (NeoForge+Fabric); 26.x нет → WAIT; на Modrinth не опубликован. Программируемые роботы OC-стиля; интеграция CC:T внутри уже есть. Наблюдаем; портирование не начинаем. Сравнить с OpenComputers II (Sangar, 1.21.1) при выборе платформы.'
+  id: opencomputers-modernized
+- section: drones
+  name: AC-Drones
+  plan: REF
+  status: REF
+  source: ApioCraft/ac-drones
+  modrinth: ac-drones
+  curseforge: ''
+  fork: ''
+  notes: '2026-10-29: LGPL-2.1+ (qrmcat/ApioCraft): программируемые Lua-дроны поверх CC:Tweaked (полёт, Claw, инвентарь). Fabric 1.20.1/1.21; NeoForge/26.x нет. Автор прямо предупреждает: не готов для публичных серверов, права проверяются частично. Только донор идей для нашей роботики на CC:T'
+  id: ac-drones

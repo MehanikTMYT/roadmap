@@ -5,6 +5,15 @@
 в upstream). Проверка: текст LICENSE, `CONTRIBUTING.md`, `.github/CONTRIBUTING.md` и README у всех GitHub-источников
 из `data/mods.yaml` (поиск AI/LLM/machine learning/generative). Перепроверять при добавлении новых модов.
 
+## Добавленные 2026-10-29 — ИИ-политика upstream ещё не проверена
+
+Для позиций этой даты (Oritech и аддоны, ThermaDucts/DynamiDucts, Another/Modern Dynamics, Pipez,
+Just Dire Things / JDT Time Accelerators / Just Dyna Things, Create Mobile Packages / Expanded
+Logistics / Beyond the Belt, Modular Drones, Applied Automata, OpenComputers: Modernized, AC-Drones,
+GeckoLib, Athena): лицензии в `data/mods.yaml` заполнены по данным Modrinth/CF/GitHub, но
+**CONTRIBUTING/ИИ-условия не проверены** — перед любым форком/PR в эти проекты выполнить стандартную
+проверку (LICENSE, CONTRIBUTING, README).
+
 ## Запрет ИИ-работы с кодом — агенты не трогают
 
 | Мод | Где запрет | Что это значит для нас |

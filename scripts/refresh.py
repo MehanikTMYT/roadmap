@@ -32,7 +32,11 @@ SECTIONS = {
     "core": "1. Базовое ядро",
     "create": "2. Create ecosystem",
     "food": "2a. Еда / Culinary Compendium",
+    "compact": "3b. Compact Industry (наш мод)",
     "mi": "4. Modern Industrialization",
+    "oritech": "4b. Oritech",
+    "thermal": "4c. Thermal направление (ThermaDucts / CoFH)",
+    "dire": "5b. Just Dire Things",
     "mekanism": "5. Mekanism",
     "enderio": "6. Ender IO",
     "ae2": "7. AE2",
@@ -43,6 +47,7 @@ SECTIONS = {
     "magic": "17. Magic",
     "world": "18–22. Ecology / worldgen / loot / navigation",
     "tools": "31–33. CC / QoL / performance",
+    "drones": "33b. Дроны, роботы и автоматизация",
     "bootstrap": "33a. Startup / bootstrap и собственные performance-модули",
 }
 
