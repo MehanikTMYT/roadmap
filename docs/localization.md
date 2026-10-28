@@ -62,32 +62,44 @@ Expanded AE, ConstructionSticks, colony4cc, Palette Swap, EMI, Create, AE2, Regi
 (выгрузка: `lang-audit-full-20261028.txt`, missing-JSON в `/root/home/agent-work/lang-ru-20261028/missing/`).
 
 Импорт официальных релизов (`lang_import.py --modrinth`): modern-industrialization 2.5.11
-(1.21.1) — **взято 78/431**; Silent Gear 4.2.3 (26.1.2) — 0 (ключи нашего форка не пересекаются
+(1.21.1) — **взято 78**; Silent Gear 4.2.3 (26.1.2) — 0 (ключи нашего форка не пересекаются
 с релизными); Hordes/UEI/GachaAddiction/Treasure-Bags/Mekanism 10.7.19 — в релизах ru нет либо
-ключи новее официальной RU. Вывод: основная часть — ручной перевод (~4.6k строк).
+ключи новее официальной RU. Основная часть переведена вручную.
 
-Backlog активных портов (ключей en, нет в ru):
+## Итог ручного перевода (2026-10-28, NL): 21 089 ключей, 0 пропущенных
 
-| Дерево | Namespace | Нет в ru | = англ. | Примечание |
-|---|---|---|---|---|
-| mekanism-stack/Mekanism | mekanism | 1289 | 16 | config GUI 1062 + теги 156; RU 10.8 не существует |
-| mekanism-stack/Mekanism | mekanismtools / additions / generators | 477/145/149 | 1–3 | datagen-языки только en |
-| silent-stack/Silent-Gear | silentgear | 582 | 6 (+3 слом.) | ключи разошлись с релизом |
-| mi-stack/Modern-Industrialization | modern_industrialization | 353 | 3 | после импорта 78 |
-| colonial-addons/minecolonies-tfc | firmavanilla / mctfc | 410 / 97 | 0 | раньше SKIP, теперь перевести (термины — по официальному TFC RU) |
-| colonial-addons/mctradepost-retro | mctradepost | 52 | 1 | CF-only |
-| ae-stack/addons/MEGACells | megacells | 56 | 1 | CF-only |
-| ae-stack/addons/AE2WTLib | ae2wtlib / _api | 15 / 5 | 0 | |
-| colonial-addons/AE2Colonies | ae2colonies | 24 | 0 | |
-| GachaAddiction (+gacha-deps) | gachaaddiction, ColorTooltips, Confluence-Magic-Lib, Treasure-Bags | 62/28/29/21 | 2–4 | lootbundles (2) — SKIP, ARR |
-| emi-addons/UniversalEnchantmentInfo | uei | 46 | 0 | |
-| colonial-addons/greenhousegardener | greenhousegardener | 22 | 0 | |
-| optimization/* | fastbench, moreculling, particle_core, placebo | 7/4/29/1 | 0–1 | |
-| мелкие | ae2 1, create 9(+1), minecolonies 2, ponder 2, buildinggadgets2 2, warehouseworkshop 1, hordes 5(+1), colonylink 38, colonypathingedition 15, ae2things 1, flywheel 12, yai 1, polymorph_plus 6 | | | |
+Полностью закрыты (namespace: было → стало):
 
-«= английскому» в Mek-Extras (444) и MoreMachine (201) — не трогать до сверки чужих
-незакоммиченных правок (BLOCKERS); ALI/AdvancedLootInfo (1485, datagen-структура) — отдельным
-этапом. Правила прежние: имена собственные не переводим, плейсхолдеры через lang_apply.py.
+| Дерево | Namespace | Было | Ключей |
+|---|---|---|---|
+| mekanism-stack/Mekanism | mekanism | 1289 пропусков (59%) | 3161 — 100% |
+| mekanism-stack/Mekanism | mekanismtools / additions / generators | 477/145/149 | 800/472/370 — 100% |
+| mi-stack/Modern-Industrialization | modern_industrialization | 353 (77%) | 1861 — 100% (315 мигрировано tag.c→tag.item.c) |
+| silent-stack/Silent-Gear | silentgear | 582 (51%) | 1200 — 100% (+3 сломанных формата исправлены) |
+| silent-stack/SilentLib | silentlib | 5 (0%) | 5 — 100% |
+| colonial-addons/minecolonies-tfc | firmavanilla / mctfc | 410+97 (0%) | 410/97 — 100% (TFC-глоссарий) |
+| colonial-addons/MineColonies_Tweaks | minecolonies_tweaks | 117 (0%) | 117 — 100% |
+| colonial-addons/MineColonies_Compatibility | minecolonies_compatibility | 168 (0%) | 168 — 100% |
+| ae-stack/addons/* | megacells, ae2wtlib, ae2wtlib_api, ae2things | 56/20/5/1 | 100% |
+| ae-stack/core/* | ae2 (5), buildinggadgets2 (миграция 114) | | 100% |
+| colonial-addons/* | mctradepost 53, ae2colonies 24, colonylink 45, colonypathing 15, greenhouse 22, warehouse 1 | | 100% |
+| GachaAddiction + gacha-deps | gachaaddiction 64, colortooltips 28, confluence 29, treasurebags 21 | | 100% |
+| optimization/* | fastbench 7, moreculling 4, particle_core 29 | | 100% |
+| emi-addons/UEI | uei | 46 | 100% |
+| The-Hordes | hordes | 5 (+1 сломанный) | 100% |
+| worktrees/create-26.1.2 | create | 8 (+1 сломанный) | 100% |
+| ponder / flywheel / yai / MineColonies / EMI-Compendium | 2/12/0/6(ранее)/0 | | 100% |
+
+Оставшееся (намеренно):
+
+| Что | Почему |
+|---|---|
+| emi-addons/AdvancedLootInfo (ali 831, awi 483, alicompat 101, aci 70) | datagen-структура (генерируется кодом из данных) — нужен отдельный заход с разбором источника |
+| mekanism-stack/Mekanism-Extras (444 «= англ.») | дерево в работе другого агента — только точечные lang-правки после сверки (N3) |
+| mekanism-stack/Mekanism-MoreMachine (201 «= англ.») | то же |
+| «= английскому» строки | имена собственные (Mekanism, Create, AE2…), формат-шаблоны (%1$s %2$s) — корректно |
+
+Правила прежние: имена собственные не переводим, плейсхолдеры через lang_apply.py (валидация форматов).
 
 ## Названия стилей, папок и схем (2026-10-04)
 

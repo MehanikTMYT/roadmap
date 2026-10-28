@@ -2,8 +2,7 @@
 
 ## Выполнено 2026-10-28 (NL-сессия 2: Ender IO + апстрим-сверка + локализация)
 
-9. **Ender IO — порт запущен и базово валидирован** (`upstream-refs/enderio`, ветка `port/26.1-nl`):
-    - базовая сборка неизменённой upstream-ветки 26.1 (e0a4647f, NeoForge 26.1.2.40-beta): BUILD
+9. **Ender IO — порт запущен и базово валидирован** (`upstream-refs/enderio`, ветка `port/26.1-nl`):    - базовая сборка неизменённой upstream-ветки 26.1 (e0a4647f, NeoForge 26.1.2.40-beta): BUILD
       SUCCESSFUL 10m38s (baseline-build.log);
     - NeoForge поднят на наш стек 26.1.2.122 — коммит `b2ff370b`; сборка PASS без единой правки
       кода (API-дрейф .40-beta→.122 компиляцию не ломает);
@@ -57,6 +56,19 @@
     Graphify: enderio зарегистрирован (projects.yaml), self-граф 9865/38676, with-deps (ae2+emi)
     34516/129923; plan-граф +3 шага (eio_base/eio_conduits/eio_qa); graphs опубликованы
     (/var/www/graph + PL-зеркало).
+
+## Выполнено 2026-10-28 (NL-сессия 3: русская локализация портов)
+
+13. **Локализация: 21 089 ключей en, 0 пропущенных** по 43 namespaces активных портов
+    (аудит `final-audit2.txt`). Детали и список коммитов — в docs/localization.md и QA.md.
+    Закрыты: Mekanism-стек полностью (3161+472+370+800), MI (1861), Silent Gear (1200),
+    TFC-группа firmavanilla+mctfc (507), MineColonies Tweaks/Compatibility (285), mctradepost,
+    MEGA Cells, AE2WTLib, ae2colonies, colonylink, colonypathing, gacha-группа, optimization,
+    UEI, Hordes, Create/Ponder/Flywheel мелочь. Исправлены 5 сломанных плейсхолдеров
+    (SG ×3, Hordes, Create time_of_day).
+    Отложено намеренно: ALI (1485, datagen-структура), Mek-Extras/MoreMachine («= англ.»,
+    чужие деревья в работе).
+    Коммиты в 25+ репозиториях, все локально (push не выполнялся — см. TASKS.md N11).
 
 ## Выполнено в этой сессии (PC OpenCode сессия 1)
 

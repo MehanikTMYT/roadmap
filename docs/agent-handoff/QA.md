@@ -39,6 +39,12 @@
 | 2026-10-28 | Structurize: 6 cherry-pick upstream version/1.21 + 1 skip (#855 уже в порту) | compile после пикапов — валидация отдельной сборкой | хэши в COMMITS.md |
 | 2026-10-28 | LDT-деревья (MineColonies/Structurize): eval crash «getDisablePropertyName/MacroCallTransformingVisitor» | НЕ код — удалённый opcScript ng7 не компилируется gradle 9.2.1; фикс: локальный -PopcScript (patched gradle-bg.sh) | mc-upstream-picks-build2 vs build3/help с OPC: BUILD SUCCESSFUL |
 | 2026-10-28 | Диск NL 99% (2 GB) → регрессивные падения конфигурации | cleaned: ng_execute, nfrt intermediate_results, старые build/ → 11 GB | df, список в STATE.md |
+| 2026-10-28 | Локализация: финальный аудит 43 namespaces активных портов | **PASS: 21 089 ключей en, 0 пропущенных** | final-audit2.txt; по-репо детали в localization.md |
+| 2026-10-28 | Локализация: Mekanism 4 ns | PASS 100% (было 59/69/59/40%) | mekanism/tools/additions/generators ru_ru.json, коммит ad131a5b7 (только lang-файлы; чужой staged JEI-стейт восстановлен) |
+| 2026-10-28 | Локализация: MI 100% | PASS | миграция 315 tag-ключей + 41 ручной, сломанных 0 |
+| 2026-10-28 | Локализация: Silent Gear 100% + SilentLib 100% | PASS | +586 ключей, 3 сломанных формата исправлены (part.type.main, blueprint_book.selected, repair_kit.material) |
+| 2026-10-28 | Локализация: TFC firmavanilla 100% + mctfc 100% | PASS | генератор по словарям TFC-глоссария (20 камней ×5 форм, 32 дерева, 16 цветов, медь, лампы) |
+| 2026-10-28 | Локализация: остальные 30+ ns | PASS 100% | mctradepost/MEGA/AE2WTLib/ae2colonies/colonylink/cpe/gacha×2/colortooltips/confluence/treasurebags/greenhouse/fastbench/moreculling/particle_core/UEI/hordes/create/ponder/flywheel/ae2/MC/BG2-26 (миграция)/tweaks/compat/warehouse/ae2things |
 
 ## Замечания по beheading (актуальные, не блокеры)
 

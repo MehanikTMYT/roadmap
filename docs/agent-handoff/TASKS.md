@@ -31,6 +31,8 @@
 | N8 | Локализация: ручной backlog ru_ru (~4.6k строк) | деревья портов (см. lang-audit-full-20261028.txt) | — | порядок: Mekanism core 1289 → tools 477 → MI 353 → TFC firmavanilla 410 + mctfc 97 → Silent Gear 582 + SilentLib 5 → additions 145/generators 149 → mctradepost 52/MEGA 56/AE2WTLib 20/ae2colonies 24 → gacha-группа → мелкие (greenhouse 22, UEI 46, FastWorkbench 7, ParticleCore 29, colonylink 38 и т.д.); применять через lang_apply.py (валидация плейсхолдеров); на Mek-Extras/MoreMachine не трогать чужие незакоммиченные правки (только lang-файлы точечно, либо ждать) | каждый namespace: audit 100% (нет missing, нет сломанных форматов), отдельные коммиты |
 | N9 | MineColonies/Structurize: валидация cherry-pick сборкой + push | MineColonies (port/26.1), Structurize (version/26.1.2---port) | — | compileJava уже запущен; затем jar + серверный смоук (одна тяжёлая задача за раз) | BUILD PASS обоих; коммиты остаются локально до push по команде владельца |
 | N10 | Форк/push Ender IO | upstream-refs/enderio port/26.1-nl | — | gh repo fork Team-EnderIO/EnderIO → push port/26.1-nl (после N7 или по готовности базового слоя) | ветка на GitHub MehanikTMYT/EnderIO, mods.yaml fork: заполнен |
+| N11 | Локализация: push lang-коммитов | 25+ репозиториев (см. STATE.md §13) | — | коммиты сделаны локально; пушить в origin по готовности владельца (или по одному репо за раз) | все ветки запушены |
+| N12 | Локализация: ALI (1485 ключей) | emi-addons/AdvancedLootInfo | — | разобрать datagen-генерацию lang (код из данных), добавить ru-источник | audit ali/awi/alicompat/aci = 100% |
 
 ## PL-агент
 

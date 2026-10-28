@@ -12,6 +12,26 @@
 | Ender IO | upstream-refs/enderio | **port/26.1-nl** | e0a4647f (26.1 ветка) + b2ff370b (NeoForge .122) | Порт базово готов: build PASS, gametests 114/0, смоуки+пробы PASS; Mek-кондуиты — переписать (N7) |
 | MineColonies | MineColonies | port/26.1 | 93f90d58ad + 11 upstream-пикапов 2026-10-28 | пикапы: 009db20ca9, a617e69c70, 39c4ec3697, 199ae0983b, a1da6a4bf9, a216171eff, a0a686a76e, cff9f2c906, 4f2155dbc9, 3cdf6c15f2, 80773c7bd0; skip: c83894095b (наш фикс полнее); gradle.properties dirty (.122) не трогать |
 | Structurize | Structurize | version/26.1.2---port | 77b005d4d + 6 upstream-пикапов 2026-10-28 | пикапы: 911c9dae3, 9dc3a3aad, 608028623, 0bc681a3d, 318836e30 (+пустой resolve #855); gradle.properties dirty (.122) не трогать |
+
+## Локализация ru_ru (2026-10-28, NL-сессия 3)
+
+| Репозиторий | Коммит | Что |
+|---|---|---|
+| mi-stack/Modern-Industrialization | lang: complete ru_ru | 433 ключа (миграция тегов + ручные) |
+| mekanism-stack/Mekanism | ad131a5b7 | 4 ns ru_ru: 2063 строки (Mekanism 1297, tools 481, generators 155, additions 149) |
+| silent-stack/Silent-Gear | lang: complete ru_ru | +586 ключей + фикс 3 форматов |
+| silent-stack/SilentLib | 7f7a27c | ru_ru добавлен (5) |
+| colonial-addons/minecolonies-tfc | lang: complete ru_ru | firmavanilla 410 + mctfc 97 |
+| colonial-addons/MineColonies_Tweaks | lang: add ru_ru | 117 |
+| colonial-addons/MineColonies_Compatibility | lang: add ru_ru | 168 |
+| ae-stack/core/BuildingGadgets2-26 | lang: add ru_ru | 114 (миграция value-match из 1.21-форка) |
+| ae-stack/core/Applied-Energistics-2, MineColonies, ponder, warehouseWorkshop, The-Hordes, AE2Things | lang: fill missing | мелкие добивки |
+| flywheel-26, UEI, MEGACells, mctradepost-retro, AE2WTLib, AE2Colonies, GachaAddiction, ColorTooltips, Confluence-Magic-Lib, Treasure-Bags, greenhousegardener, FastWorkbench, MoreCulling, ParticleCore | lang: add/complete ru_ru | средние пачки |
+| colonial-addons/ColonyLink, ColonyPathingEdition, worktrees/create-26.1.2 | lang: fill/complete | 45/15/13 (+ фикс формата Create) |
+
+Итог: 21 089 en-ключей, 0 пропущенных по всем активным портам (final-audit2.txt).
+Не закрыто намеренно: ALI (datagen-структура), Mek-Extras/MoreMachine («= англ.», чужие деревья).
+Все коммиты ЛОКАЛЬНЫЕ (push — задача N11).
 | Ender IO (upstream reference) | upstream-refs/enderio | depth-1 клон (default=1.21.1 HEAD 52dfc93) + ветки 26.1/26.3/1.20.1 | — | Ветка 26.1 таргетирует ровно MC 26.1.2 + NeoForge 26.1.2.40-beta — база будущего порта EO; наборы тегов 8 сплавов + 6 кристаллов одинаковы в 1.21.1/26.1/26.3; copper_alloy и легаси-сплавы (crystalline/melodic/stellar) удалены upstream |
 | MineColonies | MineColonies | port/26.1 | 93f90d58ad (ahead 1) | colony packet serialization fix; gradle.properties dirty (neo .122) |
 | EMI Compendium | EMI-Compendium | feature/beacons-conduits (ahead 1: 4627b1f) | 0.2.0 | build/SHA PASS; клиентский QA остаётся |
