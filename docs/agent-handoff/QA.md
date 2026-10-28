@@ -14,8 +14,10 @@
 | 2026-10-28 | Beheading JUnit BeheadingCalculator | PASS | `./gradlew test` — tests=7, failures=0, errors=0 |
 | 2026-10-28 | Beheading мод 0.2.0 (Java) | коммит d98b6c7 (main) | см. COMMITS.md |
 | 2026-10-28 | Silent Gear build.gradle конфигурация после переноса qa sourceSet | PASS | `./gradlew help` без ошибок (раньше: unknown property 'qa') |
-| 2026-10-28 | Silent Gear runServer probe (SGQA, probe3) | запущен; результат не заявлен | /root/home/agent-work/ports-audit-20261027/silentgear-runserver-probe3.log |
-| 2026-10-28 | Silent Gear runServer probe (probe2) | FAIL (конфигурация: sourceSet qa объявлен после runs DSL) | silentgear-runserver-probe2.log; исправлено переносом sourceSet до runs |
+| 2026-10-28 | Silent Gear runServer probe3 с `modSource qa` | FAIL: silentgear не загрузился — NG 7.1 объединяет main+qa в один композит, дублирующийся `META-INF/neoforge.mods.toml` вытесняет основной; FML: "Mod sgqa requires silentgear... not installed" | silentgear-runserver-probe3.log |
+| 2026-10-28 | Silent Gear runServer probe4 (qaJar через mods/-папку) | PASS (7/8): обнаружен дефект no-op smithing — matches() пропускал дубликат upgrade, рецепт съедал ингредиенты без результата | silentgear-runserver-probe4.log; фик отдельным коммитом 2f47afd7 |
+| 2026-10-28 | Silent Gear runServer probe5 после fix 2f47afd7 | **PASS 13/13 + SGQA COMPLETE** | silentgear-runserver-probe5.log; smithing-контракт runtime-подтверждён |
+| 2026-10-28 | Silent Gear smithing no-op fix | коммит 2f47afd7 (fleet/26.1.x) | matches+assemble защищены: дубликат/невалидный input не потребляет ингредиенты |
 
 ## Не выполненные проверки (все остаются открытыми)
 

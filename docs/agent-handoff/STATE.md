@@ -8,13 +8,13 @@
    "применялся", но результирующий предмет не менялся. Исправлено: оба метода теперь мутируют
    переданный `stackToModify` (в `assemble()` это уже копия).
    Коммит: `5cd2bdd4` на `fleet/26.1.x` в `/root/home/forks/silent-stack/Silent-Gear`.
-   Сборка `compileJava compileQaJava qaJar` — PASS (EXIT=0); qaJar содержит runtime-мод `sgqa`
-   (`UpgradeProbe`), который проверяет, что result содержит установленную part.
-   Дополнительно: в `build.gradle` добавлены `modSource project.sourceSets.qa` в `runs.configureEach`
-   и перенос объявления sourceSet `qa` до runs-блока (runs DSL резолвит modSource энергично).
-   Эти правки build.gradle — часть незакоммиченной QA-работы (см. COMMITS.md): без них sgqa
-   не загружается при runServer, что и показал первый probe (мод не был в modSource).
-   SGQA runServer probe запущен (`silentgear-runserver-probe3.log`), результат см. QA.md.
+   Второй дефект, найденный SGQA probe: `matches()` пропускал no-op апгрейды (дубликат части
+   или невалидный input) — стол съедал добавку при неизменном результате. Исправлено: `matches()`
+   требует реальной применимости (`canApplyTo`), `assemble()` возвращает EMPTY при no-op,
+   перекрытие (re-coat) легально. Коммит: `2f47afd7` на `fleet/26.1.x`.
+   **SGQA runServer: 13/13 PASS + SGQA COMPLETE (probe5)** — контракт подтверждён на живом
+   сервере (NeoForge 26.1.2.122, Java 25). Способ запуска probe: qaJar копируется в
+   `runs/server/mods/`; `modSource qa` в NG 7.1 не работает (композит-коллизия toml).
 
 2. **Beheading мод 0.2.0** (`/root/home/forks/beheading`, ветка `main`, коммит `d98b6c7`):
    - зачарование `beheading:beheading` — data-driven (`data/beheading/enchantment/beheading.json`);
@@ -40,7 +40,6 @@
 ## Открытые задачи
 
 Полный список — в TASKS.md. Ключевые:
-- SGQA runServer probe — результат SGQA (Silent Gear);
 - Beheading: `./gradlew build` + runServer smoke нового мода; upgrade-адаптер (4 уровня) как
   следующий инкремент;
 - клиентский QA подтверждённых портов (Windows ПК);

@@ -5,21 +5,21 @@ CLI `/root/.local/bin/graphify`).
 
 ## Состояние на 2026-10-28 (PC OpenCode сессия 1)
 
-1. **Silent Gear — сделано:** `UpgradeSmithingRecipe`/`CoatingSmithingRecipe` применяли изменение к
-   локальной копии, игнорируя переданный `stackToModify` — результат smithing-рецепта не менялся.
-   Исправлено (коммит `5cd2bdd4` на `fleet/26.1.x`). `compileJava compileQaJava qaJar` — PASS.
-   Дополнительно в `build.gradle` (незакоммиченное, вместе с qa-работой предыдущего агента):
-   - `modSource project.sourceSets.qa` в `runs.configureEach` (без этого sgqa-мод не грузится при runServer);
-   - объявление sourceSet `qa` перенесено ВЫШЕ runs-блока (runs DSL резолвит modSource энергично —
-     при обратном порядке конфигурация падает с `Could not get unknown property 'qa'`).
-   SGQA runServer probe запущен PC-агентом; лог и результат см. QA.md. Если probe не дошёл до
-   SGQA-фазы — повторить:
+1. **Silent Gear — сделано (PC-агент, подтверждено runtime):**
+   - дефект применения к локальной копии — `5cd2bdd4` на `fleet/26.1.x`;
+   - no-op апгрейды (дубликат части, невалидный input) проходили `matches()` и молча съедали
+     ингредиенты — исправлено `2f47afd7` (`matches()` требует применимости через `canApplyTo`,
+     `assemble()` возвращает EMPTY при no-op, re-coat легален);
+   - **SGQA runServer: 13/13 PASS + SGQA COMPLETE** — probe5 (`silentgear-runserver-probe5.log`).
+   Как запускать probe (qa-мод подключается jar-ом, НЕ modSource — см. BLOCKERS.md):
    ```
-   cd /root/home/forks/silent-stack/Silent-Gear && timeout 900 ./gradlew runServer --console=plain \
+   cd /root/home/forks/silent-stack/Silent-Gear
+   cp build/libs/*-qa.jar runs/server/mods/
+   timeout 900 ./gradlew runServer --console=plain \
      > /root/home/agent-work/ports-audit-20261027/silentgear-runserver-probe.nl.log 2>&1
    grep -E "SGQA (PASS|COMPLETE|FAIL)" /root/home/agent-work/ports-audit-20261027/silentgear-runserver-probe.nl.log
    ```
-   Все 15+ `SGQA PASS` + `SGQA COMPLETE` = контракт smithing-рецептов подтверждён. `SGQA FAIL`
+   Все 13 `SGQA PASS` + `SGQA COMPLETE` = контракт smithing-рецептов подтверждён. `SGQA FAIL`
    печатает расшифровку прямо в лог.
 
 2. **Beheading — сделано (PC-агент):** коммит `d98b6c7` на `main` в `/root/home/forks/beheading`.

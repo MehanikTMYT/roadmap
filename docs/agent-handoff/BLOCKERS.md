@@ -15,6 +15,10 @@
 - Silent Gear build.gradle: sourceSet `qa` объявлен ДО runs-блока потому, что runs DSL
   (`modSource project.sourceSets.qa`) резолвится на этапе конфигурации. Перенос в обратную
   сторону ломает конфигурацию (probe2 FAIL).
+- NG userdev 7.1 `modSource` НЕ годится для второго мода в том же run: main+qa получают один
+  mod identifier → один композит → дублирующийся `META-INF/neoforge.mods.toml` вытесняет
+  основной toml, и silentgear не загружается (probe3 FAIL). Второй мод подключать копированием
+  jar в `runs/server/mods/` (FML ModsFolderLocator) — так сделан probe4.
 - NeoForge .122 обновление не закоммичено в большинстве паспортных репо (dirty workspace — интегральная часть другого агента). Не переустанавливать.
 - Mekanism-Extras: возможно, часть изменений build.gradle/dependencies.gradle исчезла после refactor,
   см. их audit. Мног статьи. Для фоновых сборок Extra мержить не требуется.

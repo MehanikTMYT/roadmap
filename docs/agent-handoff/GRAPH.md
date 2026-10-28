@@ -9,11 +9,9 @@
 ## Сводный граф задач (развернуто в TASKS.md)
 
 ```
-SilentGear fix Wed 5cd2bdd4
+SilentGear fixes 5cd2bdd4 + 2f47afd7 — SGQA runServer 13/13 PASS + COMPLETE ✅
       │
-      ├─► SGQA runServer probe ────► Beheading runtime enchatment/loot increment
-      │                                   │
-      │                                   └─► SilentGear adapter (trait) — требует SGQA подтверждения контракта upgrade
+      ├─► Beheading runtime enchantment/loot increment ──► SilentGear adapter (trait) проверяем на сервере
       │
 - Beheading ↔ Silent Gear: инкремент мода читает trait через Silent Gear API
   (`net.silentchaos512.gear.util.TraitHelper.getTraitLevel`) — тот же кластер кода, чей smithing
@@ -30,7 +28,7 @@ EMI Compendium 0.2.0 ──► клиентский QA EMI (на Windows ПК)
 MineColonies ColonyNetworkData commit 93f90d58ad (неуловленный clientest) ──► клиентская регрессия
 ```
 
-Ключевая зависимость Beheading ↔ Silent Gear: инкремент мода читает trait через SilentGear API
-(`net.silentchaos512.gear.util.TraitHelper.getTraitLevel`) — тот же код, чей smithing fix сделан Wed.
-Если SGQA runServer подтвердит контракт upgrade (УГОД upgrade через applyUpgrade в прямой результат),
-Beheading upgrade-частица (4 уровня) — следующий инкремент.
+Ключевая зависимость Beheading ↔ Silent Gear: инкремент мода читает trait через Silent Gear API
+(`net.silentchaos512.gear.util.TraitHelper.getTraitLevel`) — тот же кластер кода, чей smithing
+контракт подтверждён SGQA (13/13 PASS + COMPLETE, probe5; коммиты 5cd2bdd4 + 2f47afd7).
+Beheading upgrade-ветка (4 уровня, до 25%) может проверяться на сервере как следующий инкремент.

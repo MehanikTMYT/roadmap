@@ -6,7 +6,7 @@
 
 | Проект | Путь | Ветка | Коммит | Состояние |
 |---|---|---|---|---|
-| Silent Gear | silent-stack/Silent-Gear | fleet/26.1.x | 5cd2bdd4 (fix smithing) | fix закоммичен. Незакоммиченное: src/qa/ (SGQA probe), build.gradle (qa sourceSet перенесён до runs + `modSource project.sourceSets.qa` + qaJar) — QA-работа предыдущего агента, не смешивать с fix |
+| Silent Gear | silent-stack/Silent-Gear | fleet/26.1.x | 5cd2bdd4 + 2f47afd7 (fix smithing ×2) | SGQA 13/13 + COMPLETE. Незакоммиченное: src/qa/ (SGQA probe) + build.gradle (qa sourceSet до runs, qaJar) — QA-работа предыдущего агента |
 | Beheading | beheading | main | d98b6c7 (mod 0.2.0: enchantment + GLM + heads + config + SG-bridge; JUnit 7/7) | мод собран (compile+test), runServer smoke остаётся |
 | MineColonies | MineColonies | port/26.1 | 93f90d58ad (ahead 1) | colony packet serialization fix; gradle.properties dirty (neo .122) |
 | EMI Compendium | EMI-Compendium | feature/beacons-conduits (ahead 1: 4627b1f) | 0.2.0 | build/SHA PASS; клиентский QA остаётся |
