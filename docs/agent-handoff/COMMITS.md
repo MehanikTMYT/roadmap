@@ -1,0 +1,35 @@
+# Коммиты, ветки и расположение исходников
+
+Обновление: 2026-10-28 (OpenCode PC сессия 1).
+
+## NL (ssh nl, /root/home/forks)
+
+| Проект | Путь | Ветка | Коммит | Состояние |
+|---|---|---|---|---|
+| Silent Gear | silent-stack/Silent-Gear | fleet/26.1.x | 5cd2bdd4 (fix smithing) | fix закоммичен. Незакоммиченное: src/qa/ (SGQA probe), build.gradle (qa sourceSet перенесён до runs + `modSource project.sourceSets.qa` + qaJar) — QA-работа предыдущего агента, не смешивать с fix |
+| Beheading | beheading | main | d98b6c7 (mod 0.2.0: enchantment + GLM + heads + config + SG-bridge; JUnit 7/7) | мод собран (compile+test), runServer smoke остаётся |
+| MineColonies | MineColonies | port/26.1 | 93f90d58ad (ahead 1) | colony packet serialization fix; gradle.properties dirty (neo .122) |
+| EMI Compendium | EMI-Compendium | feature/beacons-conduits (ahead 1: 4627b1f) | 0.2.0 | build/SHA PASS; клиентский QA остаётся |
+| Universal Resources | colonial-addons/MineColonies-Universal-Resources | port/26.1.2 | 35b34a8 (+dirty gradle.properties) | build/server PASS ранее; тестовые сценарии ждут |
+| Volcanic Mason | colonial-addons/VolcanicMason (worktree volcanicmason-26.1.2.81) | 1fb51af | build + qaJar PASS ранее; сохранения колонии — задача N5 |
+| warehouseWorkshop | colonial-addons/warehouseWorkshop | main | 64a436b | build+4 JUnit+server smoke PASS |
+| greenhousegardener | colonial-addons/greenhousegardener | main (ahead 1) | 496d82d | build+32 tests+dedicated server PASS |
+| ExpandedAE | ae-stack/platform/expandedae | neo/1.21.1 | e97c684 | f088488 fix присутствует в истории |
+| Palette Swap | colonial-addons/minecolonies-tfc | port/26.1.2 | 552d2ac | только :replacements портированы; standalone-проверка не выполнена |
+| Mekanism-Extras | mekanism-stack/Mekanism-Extras | port/26.1-nl | 7e07b3d + много dirty | IN PROGRESS другого агента: SOURCE_PROVENANCE_NL.md |
+| YAI | yai-stack/YetAnotherIndustrialization | port/26.1-pl | 9aaa462 | Kotlin→Java незавершён |
+| Modern Industrialization | mi-stack/Modern-Industrialization | port/26.1.2 | b19e7ba9d | KubeJS-интеграция восстановлена |
+
+## Roadmap (GitHub MehanikTMYT/roadmap)
+
+- `docs/agent-handoff/` — STATE/TASKS/GRAPH/NL/PL/FI/QA/COMMITS/BLOCKERS — коммит этой сессии
+  (см. git log docs/agent-handoff). Push: origin/main, без force.
+
+## FI (ssh fi, /root/home/forks)
+
+Только сверка: путь /root/home/forks, EMI/SEMI/GuideME и др.
+- EMI Compendium e1fcc2b перенесён на NL 4627b1f — done 2026-10-27.
+
+## PL (ssh pl)
+
+Репозиториев не найдено (AUDIT 2026-10-27). Задачи только аудиторские (см. PL.md).
