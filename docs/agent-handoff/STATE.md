@@ -37,15 +37,61 @@
 3. **agent-handoff**: каталог `docs/agent-handoff/` в roadmap repo (GitHub MehanikTMYT/roadmap):
    STATE/TASKS/GRAPH/PL/NL/FI/QA/COMMITS/BLOCKERS — опубликован (см. COMMITS.md).
 
+## Выполнено во второй сессии (2026-10-28)
+
+4. **Beheading — GLM-фикс** (`060fef2`, main): GLM-JSON `mob_heads.json` писал условие
+   ключом `type` — в NeoForge 26.1.2 `LootItemCondition.TYPED_CODEC` диспатчит по ключу
+   `condition`, поэтому GLM не парсился (run4: `No key condition in MapLike`) и мод
+   работал без бонус-броска. Условие удалено полностью (`conditions: []`): поведение
+   (`requirePlayerKill`/`allowAutomationKills`) определяется конфигом в
+   `MobHeadLootModifier` — datapack-условие было бы статическим и конфликтовало бы
+   с динамическим конфигом.
+
+5. **Beheading — config timing-фикс** (`c218ce7`, main): `HeadChanceRoller.refreshBalance()`
+   в конструкторе мода читал конфиг до его загрузки (SERVER-конфиг грузится с сервером) —
+   `IllegalStateException: Cannot get config value before config is loaded`, warning
+   `Invalid Beheading config` с run3, мод работал на DEFAULT. Начальное значение —
+   статический DEFAULT; реальные значения берутся в `ModConfigEvent.Loading/Reloading`.
+
+6. **SG Pack Materials 1.0.0** (`/root/home/forks/sg-pack-materials`, ветка `main`,
+   коммиты `32e4e83` + `3bec2da`): data-only NeoForge мод (без Java) — 59 Silent Gear
+   материалов для модов, уже портированных в модпаке; инструменты/оружие/броня из них
+   собираются в SG станциях. Состав: AE2 (certus_quartz, fluix), Refined Storage
+   (silicon), The Undergarden (cloggrum, froststeel, forgotten_metal, utherium + 4 дерева),
+   Regions Unexplored (23 дерева), Modern Industrialization (stainless_steel, chromium,
+   tungsten, iridium), Mekanism Extras (naquadah, cosmic_alloy), Ender IO (8 сплавов +
+   6 кристаллов по ветке `26.1` + 5 легаси-сплавов на optional_tag «про запас»: copper_alloy,
+   crystalline, crystalline_pink_slime, melodic, stellar — скрыты до возврата тегов).
+   Mekanism-металлы (osmium, refined_obsidian, refined_glowstone, steel, bronze, lead, tin,
+   uranium) уже покрыты материалами самого Silent Gear. Техника: файлы в
+   `data/sgpackmaterials/silentgear_materials/` (SG сканирует все namespace — конфликтов
+   с `silentgear:*` нет); ingredients — `silentgear:optional_tag` (мод отсутствует →
+   материал скрыт); harvest tiers — ванильные `minecraft:incorrect_for_*_tool` теги;
+   деревья — `parent: silentgear:wood` + собственные теги `sgpackmaterials:wood/<name>`
+   (SG декодирует материалы против VanillaRegistries, где модовые item-id не резолвятся —
+   run5 FAIL → 3bec2da); переводы en_us/ru_ru (59 ключей).
+   **run6: Materials loaded 131→190, все 59 декодированы, сервер поднялся.**
+
+7. **Ender IO upstream-клон** (`/root/home/forks/upstream-refs/enderio`, depth-1):
+   default (1.21.1, `52dfc93`) + ветки `26.1` (таргет ровно MC 26.1.2 + NeoForge
+   26.1.2.40-beta — база будущего порта), `26.3`, `1.20.1`. Сверка материалов по веткам:
+   наборы тегов (8 ingots + 6 gems) одинаковы в 1.21.1/26.1/26.3; `copper_alloy` и
+   легаси-сплавы удалены upstream — включены в SG-пак «про запас» на optional_tag.
+
+8. **Русский перевод**: beheading ru_ru полон для текущего контента (4/4 ключа);
+   sg-pack-materials — 59/59 материалов на en+ru.
+
 ## Открытые задачи
 
 Полный список — в TASKS.md. Ключевые:
-- Beheading: `./gradlew build` + runServer smoke нового мода; upgrade-адаптер (4 уровня) как
-  следующий инкремент;
+- Beheading: SG upgrade-адаптер (SilentGearHeadBonus.upgradeLevel() всегда 0 — не реализовано);
+  клиентский QA мода (Windows ПК);
+- SG Pack Materials: клиентская проверка SG-верстака (видимость материалов в GUI);
 - клиентский QA подтверждённых портов (Windows ПК);
-- Mekanism Extras: сверка незакоммиченныой работы другого агента;
+- Mekanism Extras: сверка незакоммиченной работы другого агента;
 - Modpack Guide Integration: Ponder/EMI adapters (FI);
-- Palette Swap standalone; YAI конверсия.
+- Palette Swap standalone; YAI конверсия;
+- Ender IO порт (ветка 26.1) — не начат, референс и материалы готовы.
 
 ## Замечания
 

@@ -7,7 +7,9 @@
 | Проект | Путь | Ветка | Коммит | Состояние |
 |---|---|---|---|---|
 | Silent Gear | silent-stack/Silent-Gear | fleet/26.1.x | 5cd2bdd4 + 2f47afd7 (fix smithing ×2) | SGQA 13/13 + COMPLETE. Незакоммиченное: src/qa/ (SGQA probe) + build.gradle (qa sourceSet до runs, qaJar) — QA-работа предыдущего агента |
-| Beheading | beheading | main | d98b6c7 (mod 0.2.0: enchantment + GLM + heads + config + SG-bridge; JUnit 7/7) | мод собран (compile+test), runServer smoke остаётся |
+| Beheading | beheading | main | d98b6c7 (mod 0.2.0) + df6e039 + 9885220 (runtime deps) + 060fef2 (GLM JSON fix) + c218ce7 (config timing fix) | build PASS; run6 smoke — GLM загружен без parse-ошибок, config-warn отсутствует |
+| SG Pack Materials | sg-pack-materials | main | 32e4e83 (1.0.0, 59 материалов) + 3bec2da (fix wood tags) | data-only мод; run6: Materials loaded 131→190, все 59 декодированы; Ender IO материалы скрыты до порта EO |
+| Ender IO (upstream reference) | upstream-refs/enderio | depth-1 клон (default=1.21.1 HEAD 52dfc93) + ветки 26.1/26.3/1.20.1 | — | Ветка 26.1 таргетирует ровно MC 26.1.2 + NeoForge 26.1.2.40-beta — база будущего порта EO; наборы тегов 8 сплавов + 6 кристаллов одинаковы в 1.21.1/26.1/26.3; copper_alloy и легаси-сплавы (crystalline/melodic/stellar) удалены upstream |
 | MineColonies | MineColonies | port/26.1 | 93f90d58ad (ahead 1) | colony packet serialization fix; gradle.properties dirty (neo .122) |
 | EMI Compendium | EMI-Compendium | feature/beacons-conduits (ahead 1: 4627b1f) | 0.2.0 | build/SHA PASS; клиентский QA остаётся |
 | Universal Resources | colonial-addons/MineColonies-Universal-Resources | port/26.1.2 | 35b34a8 (+dirty gradle.properties) | build/server PASS ранее; тестовые сценарии ждут |
