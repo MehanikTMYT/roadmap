@@ -1,0 +1,4728 @@
+{
+ "generated": "2026-10-28",
+ "type": "mod-coverage-graph-A",
+ "node_count": 278,
+ "edge_count": 316,
+ "nodes": [
+  {
+   "id": "emi",
+   "name": "EMI",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_OURS",
+   "source": "emilyploszaj/emi",
+   "modrinth": "emi",
+   "curseforge": null,
+   "fork": "MehanikTMYT/emi"
+  },
+  {
+   "id": "emi-compendium",
+   "name": "EMI Compendium",
+   "section": "core",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "наш",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/EMI-Compendium (forks/EMI-Compendium)"
+  },
+  {
+   "id": "pack-compendium",
+   "name": "Общий мод сборки (Pack Compendium)",
+   "section": "core",
+   "plan": "MERGE",
+   "status": "PORT",
+   "source": "наш",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "semi",
+   "name": "SEMI (Seasonal EMI)",
+   "section": "core",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "Pandaismyname1/SEMI",
+   "modrinth": null,
+   "curseforge": "semi-seasonal-emi",
+   "fork": null
+  },
+  {
+   "id": "advanced-loot-info",
+   "name": "Advanced Loot Info",
+   "section": "core",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "yanny7/AdvancedLootInfo",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "forks/emi-addons/AdvancedLootInfo"
+  },
+  {
+   "id": "universal-enchantment-info",
+   "name": "Universal Enchantment Info",
+   "section": "core",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "Suel-ki/UniversalEnchantmentInfo",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "forks/emi-addons/UniversalEnchantmentInfo"
+  },
+  {
+   "id": "just-enough-breeding",
+   "name": "Just Enough Breeding",
+   "section": "core",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "Christofmeg/JustEnoughBreeding",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "forks/emi-addons/JustEnoughBreeding"
+  },
+  {
+   "id": "smithing-template-viewer",
+   "name": "Smithing Template Viewer",
+   "section": "core",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "Buuz135/SmithingTemplateViewer",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "collapsible-groups",
+   "name": "Collapsible Groups",
+   "section": "core",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "StarskyXIII/Collapsible_Groups",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "just-enough-filters",
+   "name": "Just Enough Filters",
+   "section": "core",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "pSUNSET/JustEnoughFilters",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ae2colonies",
+   "name": "AE2Colonies",
+   "section": "core",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "GeneraBlack/AE2Colonies",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/AE2Colonies"
+  },
+  {
+   "id": "emi-professions",
+   "name": "EMI Professions",
+   "section": "core",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "Mrbysco/EMIProfessions",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "emiffect",
+   "name": "emiffect",
+   "section": "core",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "~flamarine/emiffect (sr.ht)",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "emi-ores",
+   "name": "EMI Ores",
+   "section": "core",
+   "plan": "PORT",
+   "status": "SKIP",
+   "source": "Abbie5/emi-ores",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ae2emiquickfill",
+   "name": "Ae2EmiQuickFill",
+   "section": "core",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "zaixiayesheng/Ae2EmiQuickFill",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "jade",
+   "name": "Jade",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "Snownee/Jade",
+   "modrinth": "jade",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "kubejs",
+   "name": "KubeJS",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "KubeJS-Mods/KubeJS",
+   "modrinth": "kubejs",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "rhino",
+   "name": "Rhino",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "KubeJS-Mods/Rhino",
+   "modrinth": "rhino",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "better-advanced-tooltips",
+   "name": "Better Advanced Tooltips",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "KubeJS-Mods/BetterAdvancedTooltips",
+   "modrinth": "better-advanced-tooltips",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ftb-quests",
+   "name": "FTB Quests",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "FTBTeam/FTB-Quests",
+   "modrinth": null,
+   "curseforge": "ftb-quests-forge",
+   "fork": null
+  },
+  {
+   "id": "ftb-teams",
+   "name": "FTB Teams",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "FTBTeam/FTB-Teams",
+   "modrinth": null,
+   "curseforge": "ftb-teams-forge",
+   "fork": null
+  },
+  {
+   "id": "ftb-chunks",
+   "name": "FTB Chunks",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "FTBTeam/FTB-Chunks",
+   "modrinth": null,
+   "curseforge": "ftb-chunks-forge",
+   "fork": null
+  },
+  {
+   "id": "ftb-ranks",
+   "name": "FTB Ranks",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "FTBTeam/FTB-Ranks",
+   "modrinth": null,
+   "curseforge": "ftb-ranks-forge",
+   "fork": null
+  },
+  {
+   "id": "ftb-xmod-compat",
+   "name": "FTB XMod Compat",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "FTBTeam/FTB-XMod-Compat",
+   "modrinth": null,
+   "curseforge": "ftb-xmod-compat",
+   "fork": null
+  },
+  {
+   "id": "ftb-library",
+   "name": "FTB Library",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "FTBTeam/FTB-GUI-Library",
+   "modrinth": null,
+   "curseforge": "ftb-library-forge",
+   "fork": null
+  },
+  {
+   "id": "modonomicon",
+   "name": "Modonomicon",
+   "section": "core",
+   "plan": "OPTIONAL",
+   "status": "USE_READY",
+   "source": "klikli-dev/modonomicon",
+   "modrinth": "modonomicon",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "storage-drawers",
+   "name": "Storage Drawers",
+   "section": "core",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "jaquadro/StorageDrawers",
+   "modrinth": "storagedrawers",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "modpack-ru-localization",
+   "name": "Modpack RU Localization",
+   "section": "core",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "create",
+   "name": "Create",
+   "section": "create",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "Creators-of-Create/Create",
+   "modrinth": "create",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Create-26.1.2"
+  },
+  {
+   "id": "the-factory-must-grow-tfmg",
+   "name": "The Factory Must Grow (TFMG)",
+   "section": "create",
+   "plan": "USE",
+   "status": "WAIT",
+   "source": "DrMango14/Create-The_Factory_Must_Grow",
+   "modrinth": "create-tfmg",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Create-The_Factory_Must_Grow"
+  },
+  {
+   "id": "the-factory-must-work",
+   "name": "The Factory Must Work!",
+   "section": "create",
+   "plan": "REF",
+   "status": "REF",
+   "source": "FluffyCommando/The-Factory-Must-Work",
+   "modrinth": null,
+   "curseforge": "tfmw",
+   "fork": null
+  },
+  {
+   "id": "steam-n-rails",
+   "name": "Steam 'n' Rails",
+   "section": "create",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "Layers-of-Railways/Railway",
+   "modrinth": "create-steam-n-rails",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Railway"
+  },
+  {
+   "id": "hypertubes",
+   "name": "Hypertubes",
+   "section": "create",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "PedroRok/CreateHypertubes",
+   "modrinth": "hypertube",
+   "curseforge": null,
+   "fork": "MehanikTMYT/CreateHypertubes"
+  },
+  {
+   "id": "create-big-cannons",
+   "name": "Create Big Cannons",
+   "section": "create",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "Cannoneers-of-Create/CreateBigCannons",
+   "modrinth": "create-big-cannons",
+   "curseforge": null,
+   "fork": "MehanikTMYT/CreateBigCannons"
+  },
+  {
+   "id": "enchantment-industry",
+   "name": "Enchantment Industry",
+   "section": "create",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "DragonsPlusMinecraft/CreateEnchantmentIndustry",
+   "modrinth": "create-enchantment-industry",
+   "curseforge": null,
+   "fork": "MehanikTMYT/CreateEnchantmentIndustry"
+  },
+  {
+   "id": "create-connected",
+   "name": "Create: Connected",
+   "section": "create",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "hlysine/create_connected",
+   "modrinth": "create-connected",
+   "curseforge": null,
+   "fork": "MehanikTMYT/create_connected"
+  },
+  {
+   "id": "copycats",
+   "name": "Copycats+",
+   "section": "create",
+   "plan": "PORT",
+   "status": "BLOCKED_LICENSE",
+   "source": "copycats-plus/copycats",
+   "modrinth": "copycats",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "integrated-farming",
+   "name": "Integrated Farming",
+   "section": "create",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "DragonsPlusMinecraft/CreateIntegratedFarming",
+   "modrinth": "create-integrated-farming",
+   "curseforge": null,
+   "fork": "MehanikTMYT/CreateIntegratedFarming"
+  },
+  {
+   "id": "factory-logistics",
+   "name": "Factory Logistics",
+   "section": "create",
+   "plan": "PORT",
+   "status": "BLOCKED_LICENSE",
+   "source": "zznty/CreateFactoryLogistics",
+   "modrinth": "create_factory_logistics",
+   "curseforge": null,
+   "fork": "MehanikTMYT/CreateFactoryLogistics"
+  },
+  {
+   "id": "railways-navigator",
+   "name": "Railways Navigator",
+   "section": "create",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "MisterJulsen/Create-Train-Navigator",
+   "modrinth": "create-railways-navigator",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Create-Train-Navigator"
+  },
+  {
+   "id": "automotives",
+   "name": "Automotives",
+   "section": "create",
+   "plan": "USE",
+   "status": "QA",
+   "source": null,
+   "modrinth": "create-automotives",
+   "curseforge": "create-automotives",
+   "fork": null
+  },
+  {
+   "id": "slice-dice",
+   "name": "Slice & Dice",
+   "section": "create",
+   "plan": "OPTIONAL",
+   "status": "BLOCKED_LICENSE",
+   "source": "PssbleTrngle/SliceAndDice",
+   "modrinth": "slice-and-dice",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "create-atomic",
+   "name": "Create: Atomic",
+   "section": "create",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "mrh0/createatomic",
+   "modrinth": "createatomic",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "create-heat",
+   "name": "Create: Heat",
+   "section": "create",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "ffSupver/CreateHeat",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "diesel-generators",
+   "name": "Diesel Generators",
+   "section": "create",
+   "plan": "OPTIONAL",
+   "status": "REF",
+   "source": "george8188625/Create-Diesel-Generators",
+   "modrinth": "create-diesel-generators",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "interiors",
+   "name": "Interiors",
+   "section": "create",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "aesefficio/CreateInteriorsMod",
+   "modrinth": "interiors",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "bells-whistles",
+   "name": "Bells & Whistles",
+   "section": "create",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "aesefficio/BellsAndWhistlesMod",
+   "modrinth": "bellsandwhistles",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "create-deco",
+   "name": "Create Deco",
+   "section": "create",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "talrey/CreateDeco",
+   "modrinth": "create-deco",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "create-mob-farming",
+   "name": "Create Mob Farming",
+   "section": "create",
+   "plan": "USE",
+   "status": "BLOCKED_LICENSE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": "create-mob-farming",
+   "fork": null
+  },
+  {
+   "id": "create-jetpack",
+   "name": "Create Jetpack",
+   "section": "create",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "PssbleTrngle/CreateJetpack",
+   "modrinth": "create-jetpack",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "create-power-loader",
+   "name": "Create: Power Loader",
+   "section": "create",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "hlysine/create_power_loader",
+   "modrinth": "create-power-loader",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "train-perspective",
+   "name": "Train Perspective",
+   "section": "create",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "der-fruhling/create-train-perspective",
+   "modrinth": "create-train-perspective",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "trading-floor",
+   "name": "Trading Floor",
+   "section": "create",
+   "plan": "OPTIONAL",
+   "status": "MERGE",
+   "source": "cakeGit/Create-Trading-Floor",
+   "modrinth": "create-trading-floor",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "create-crafts-additions",
+   "name": "Create Crafts & Additions",
+   "section": "create",
+   "plan": "REF",
+   "status": "REF",
+   "source": "mrh0/createaddition",
+   "modrinth": "createaddition",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "create-new-age",
+   "name": "Create: New Age",
+   "section": "create",
+   "plan": "REF",
+   "status": "REF",
+   "source": "gitlab:antarcticgardens/create-new-age",
+   "modrinth": "create-new-age",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "create-constellation",
+   "name": "Create: Constellation",
+   "section": "create",
+   "plan": "REF",
+   "status": "REF",
+   "source": "L1kerr/create-constellation",
+   "modrinth": null,
+   "curseforge": "create-constellation",
+   "fork": null
+  },
+  {
+   "id": "farmers-delight",
+   "name": "Farmer's Delight",
+   "section": "food",
+   "plan": "USE",
+   "status": "REBASE",
+   "source": "vectorwing/FarmersDelight",
+   "modrinth": "farmers-delight",
+   "curseforge": "farmers-delight",
+   "fork": "MehanikTMYT/FarmersDelight"
+  },
+  {
+   "id": "central-kitchen",
+   "name": "Central Kitchen",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "DragonsPlusMinecraft/CreateCentralKitchen",
+   "modrinth": "create-central-kitchen",
+   "curseforge": "create-central-kitchen",
+   "fork": "MehanikTMYT/CreateCentralKitchen"
+  },
+  {
+   "id": "end-s-delight",
+   "name": "End's Delight",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "FoggyHillside/End-s-Delight",
+   "modrinth": "ends-delight",
+   "curseforge": "ends-delight",
+   "fork": null
+  },
+  {
+   "id": "farmer-s-cutting-regions-unexplored",
+   "name": "Farmer's Cutting: Regions Unexplored",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "Joshcraft2002/farmers-cutting",
+   "modrinth": "farmers-cutting-regions-unexplored",
+   "curseforge": "farmers-cutting-regions-unexplored",
+   "fork": null
+  },
+  {
+   "id": "farmer-s-cutting-oh-the-biomes-we-ve-gone",
+   "name": "Farmer's Cutting: Oh The Biomes We've Gone",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "Joshcraft2002/farmers-cutting",
+   "modrinth": "farmers-cutting-oh-the-biomes-weve-gone",
+   "curseforge": "farmers-cutting-oh-the-biomes-weve-gone",
+   "fork": null
+  },
+  {
+   "id": "farmer-s-cutting-biomes-o-plenty",
+   "name": "Farmer's Cutting: Biomes O' Plenty",
+   "section": "food",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "Joshcraft2002/farmers-cutting",
+   "modrinth": "farmers-cutting-biomes-o-plenty",
+   "curseforge": "farmers-cutting-biomes-o-plenty",
+   "fork": null
+  },
+  {
+   "id": "ars-nouveau-s-flavors-delight",
+   "name": "Ars Nouveau's Flavors & Delight",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "WAIT",
+   "source": "Minecraft-LightLand/Ars-Nouveau-Flavors-Delight",
+   "modrinth": "arsdelight",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "avaritia-s-delight",
+   "name": "Avaritia's Delight",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "Nova-Committee/Avaritia-Delight",
+   "modrinth": "avaritias-delight",
+   "curseforge": "avaritias-delight",
+   "fork": null
+  },
+  {
+   "id": "occult-delight",
+   "name": "Occult Delight",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "Sebastrn/OccultDelight",
+   "modrinth": "occult-delight",
+   "curseforge": "occult-delight",
+   "fork": null
+  },
+  {
+   "id": "mekanismdelight",
+   "name": "MekanismDelight",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "mochi-753/MekanismDelight",
+   "modrinth": null,
+   "curseforge": "mekanismdelight",
+   "fork": null
+  },
+  {
+   "id": "farmer-s-delight-minecolonies-compatibility-patch",
+   "name": "Farmer's Delight × MineColonies Compatibility Patch",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "anclyakeks/minecolonies-farmers-delight-compat",
+   "modrinth": null,
+   "curseforge": "farmers-delight-minecolonies-compatibility-patch",
+   "fork": null
+  },
+  {
+   "id": "kubejs-delight",
+   "name": "KubeJS Delight",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "QinomeD/kubejsdelight",
+   "modrinth": "kubejs-delight",
+   "curseforge": "kubejs-delight",
+   "fork": "MehanikTMYT/KubeJSDelight"
+  },
+  {
+   "id": "jade-farmer-s-delight-compatibility",
+   "name": "Jade / Farmer's Delight Compatibility",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "BLOCKED_LICENSE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": "jade-farmers-delight-compatibility",
+   "fork": null
+  },
+  {
+   "id": "delightful-creators",
+   "name": "Delightful Creators",
+   "section": "food",
+   "plan": "REF",
+   "status": "REF",
+   "source": "Flomik10002/DelightfulCreatorsForge",
+   "modrinth": null,
+   "curseforge": "delightful-creators-forge",
+   "fork": null
+  },
+  {
+   "id": "create-ratatouille-fried-delights",
+   "name": "Create: Ratatouille Fried Delights",
+   "section": "food",
+   "plan": "REF",
+   "status": "BLOCKED_LICENSE",
+   "source": "TeamStarfruit/RatatouilleFriedDelights",
+   "modrinth": "create-ratatouille-fried-delights",
+   "curseforge": "create-ratatouille-fried-delights",
+   "fork": null
+  },
+  {
+   "id": "ocean-s-delight",
+   "name": "Ocean's Delight",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "Scouter456/Oceans_Delight",
+   "modrinth": "oceans-delight",
+   "curseforge": "oceans-delight",
+   "fork": null
+  },
+  {
+   "id": "expanded-delight",
+   "name": "Expanded Delight",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "ianm1647/expandeddelight",
+   "modrinth": "expanded-delight",
+   "curseforge": "expanded-delight",
+   "fork": null
+  },
+  {
+   "id": "my-nether-s-delight",
+   "name": "My Nether's Delight",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "BLOCKED_LICENSE",
+   "source": "SoyTutta/MyNethersDelight",
+   "modrinth": "my-nethers-delight",
+   "curseforge": "my-nethers-delight",
+   "fork": null
+  },
+  {
+   "id": "miner-s-delight",
+   "name": "Miner's Delight",
+   "section": "food",
+   "plan": "MERGE",
+   "status": "BLOCKED_LICENSE",
+   "source": "SammySemicolon/MinersDelight",
+   "modrinth": "miners-delight",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "storage-delight-crate-delight",
+   "name": "Storage Delight / Crate Delight",
+   "section": "food",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "axperty/storagedelight",
+   "modrinth": "storage-delight",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "modern-industrialization",
+   "name": "Modern Industrialization",
+   "section": "mi",
+   "plan": "REBASE",
+   "status": "QA",
+   "source": "AztechMC/Modern-Industrialization",
+   "modrinth": "modern-industrialization",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Modern-Industrialization"
+  },
+  {
+   "id": "tesseract-api",
+   "name": "Tesseract API",
+   "section": "mi",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "Swedz/tesseract-neoforge",
+   "modrinth": "tesseract-api",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "extended-industrialization",
+   "name": "Extended Industrialization",
+   "section": "mi",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "Swedz/Extended-Industrialization",
+   "modrinth": "extended-industrialization",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Extended-Industrialization"
+  },
+  {
+   "id": "industrialization-overdrive",
+   "name": "Industrialization Overdrive",
+   "section": "mi",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "Phantom-n-Co/Industrialization-Overdrive",
+   "modrinth": "industrialization-overdrive",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Industrialization-Overdrive"
+  },
+  {
+   "id": "yet-another-industrialization",
+   "name": "Yet Another Industrialization",
+   "section": "mi",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "Luligabi1/YetAnotherIndustrialization",
+   "modrinth": "yet-another-industrialization",
+   "curseforge": null,
+   "fork": "MehanikTMYT/YetAnotherIndustrialization"
+  },
+  {
+   "id": "mi-tweaks",
+   "name": "MI Tweaks",
+   "section": "mi",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "Swedz/MI-Tweaks",
+   "modrinth": "mi-tweaks",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "mi-sound-addon",
+   "name": "MI Sound Addon",
+   "section": "mi",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "TheStaticVoid/MI-Sound-Addon",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "mi-hand-crank-power",
+   "name": "MI Hand Crank Power",
+   "section": "mi",
+   "plan": "REF",
+   "status": "REF",
+   "source": null,
+   "modrinth": "mi-hand-crank-power!",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "mekanism-generators-tools-additions-version-locked",
+   "name": "Mekanism (+Generators/Tools/Additions) Version Locked",
+   "section": "mekanism",
+   "plan": "USE",
+   "status": "QA",
+   "source": "mekanism/Mekanism",
+   "modrinth": null,
+   "curseforge": "mekanism-tools-version-locked",
+   "fork": null
+  },
+  {
+   "id": "applied-mekanistics",
+   "name": "Applied Mekanistics",
+   "section": "mekanism",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "AppliedEnergistics/Applied-Mekanistics",
+   "modrinth": "applied-mekanistics",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Applied-Mekanistics"
+  },
+  {
+   "id": "mekanism-extras",
+   "name": "Mekanism Extras",
+   "section": "mekanism",
+   "plan": "USE",
+   "status": "PORT",
+   "source": "lostmyself8/Mekanism-Extras",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "evolved-mekanism",
+   "name": "Evolved Mekanism",
+   "section": "mekanism",
+   "plan": "USE",
+   "status": "PORT",
+   "source": "git-em.iglee.fr",
+   "modrinth": "evolved-mekanism",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "evolved-mekanism-extras",
+   "name": "Evolved Mekanism Extras",
+   "section": "mekanism",
+   "plan": "USE",
+   "status": "PORT",
+   "source": "masyumero/EvolvedMekanismExtras",
+   "modrinth": null,
+   "curseforge": "evolved-mekanism-extras",
+   "fork": null
+  },
+  {
+   "id": "mekanism-more-machine",
+   "name": "Mekanism: More Machine",
+   "section": "mekanism",
+   "plan": "OPTIONAL",
+   "status": "QA",
+   "source": "lostmyself8/Mekanism-MoreMachine",
+   "modrinth": "mekanismmoremachine",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "tfmg-mekanism",
+   "name": "TFMG ↔ Mekanism",
+   "section": "mekanism",
+   "plan": "MERGE",
+   "status": "WAIT",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ender-io",
+   "name": "Ender IO",
+   "section": "enderio",
+   "plan": "USE",
+   "status": "REBASE",
+   "source": "Team-EnderIO/EnderIO",
+   "modrinth": "enderio",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "endergy",
+   "name": "Endergy",
+   "section": "enderio",
+   "plan": "USE",
+   "status": "QA",
+   "source": "Team-EnderIO/Endergy",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ender-io-evolution",
+   "name": "Ender IO: Evolution",
+   "section": "enderio",
+   "plan": "OPTIONAL",
+   "status": "USE_READY",
+   "source": null,
+   "modrinth": "enderio_evolution",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "applied-energistics-2",
+   "name": "Applied Energistics 2",
+   "section": "ae2",
+   "plan": "USE",
+   "status": "USE_OURS",
+   "source": "AppliedEnergistics/Applied-Energistics-2",
+   "modrinth": "ae2",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Applied-Energistics-2"
+  },
+  {
+   "id": "create-stock-bridge",
+   "name": "Create Stock Bridge",
+   "section": "ae2",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "tom5454/Create-Stock-Bridge",
+   "modrinth": null,
+   "curseforge": "create-stock-bridge",
+   "fork": "MehanikTMYT/Create-Stock-Bridge"
+  },
+  {
+   "id": "advancedae",
+   "name": "AdvancedAE",
+   "section": "ae2",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "pedroksl/AdvancedAE",
+   "modrinth": "advancedae",
+   "curseforge": null,
+   "fork": "MehanikTMYT/AdvancedAE"
+  },
+  {
+   "id": "expandedae",
+   "name": "Expanded AE (expandedae)",
+   "section": "ae2",
+   "plan": "REBASE",
+   "status": "QA",
+   "source": "AE2-Unofficial-Extended-Life-Modern/expandedae",
+   "modrinth": "expanded-ae",
+   "curseforge": "expanded-ae",
+   "fork": "MehanikTMYT/expandedae"
+  },
+  {
+   "id": "extendedae",
+   "name": "ExtendedAE (extendedae)",
+   "section": "ae2",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "GlodBlock/ExtendedAE",
+   "modrinth": null,
+   "curseforge": "ex-pattern-provider",
+   "fork": null
+  },
+  {
+   "id": "mega-cells",
+   "name": "MEGA Cells",
+   "section": "ae2",
+   "plan": "USE",
+   "status": "QA",
+   "source": "62832/MEGACells",
+   "modrinth": "mega",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ae2-things",
+   "name": "AE2 Things (AE2Things-Forge)",
+   "section": "ae2",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "Technici4n/AE2Things-Forge",
+   "modrinth": "ae2things",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "better-p2p",
+   "name": "Better P2P",
+   "section": "ae2",
+   "plan": "USE",
+   "status": "QA",
+   "source": "LasmGratel/BetterP2P",
+   "modrinth": "betterp2p",
+   "curseforge": null,
+   "fork": "MehanikTMYT/BetterP2P"
+  },
+  {
+   "id": "kotlin-for-forge",
+   "name": "Kotlin for Forge",
+   "section": "ae2",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "thedarkcolour/KotlinForForge",
+   "modrinth": "kotlin-for-forge",
+   "curseforge": "kotlin-for-forge",
+   "fork": null
+  },
+  {
+   "id": "applied-botanics",
+   "name": "Applied Botanics",
+   "section": "ae2",
+   "plan": "OPTIONAL",
+   "status": "WAIT",
+   "source": "ramidzkh/Applied-Botanics",
+   "modrinth": "applied-botanics",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "polymorph",
+   "name": "Polymorph",
+   "section": "ae2",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "Aminoquiz/polymorph_plus",
+   "modrinth": "polymorph",
+   "curseforge": null,
+   "fork": "forks/ae-stack/core/polymorph_plus"
+  },
+  {
+   "id": "construction-sticks",
+   "name": "Construction Sticks",
+   "section": "ae2",
+   "plan": "MERGE",
+   "status": "USE_READY",
+   "source": "Mrbysco/ConstructionSticks",
+   "modrinth": "construction-sticks",
+   "curseforge": null,
+   "fork": "MehanikTMYT/ConstructionSticks"
+  },
+  {
+   "id": "building-gadgets-2",
+   "name": "Building Gadgets 2",
+   "section": "ae2",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "Direwolf20-MC/BuildingGadgets2 (ветка 21.6 = 26.1.2)",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "forks/ae-stack/core/BuildingGadgets2-26"
+  },
+  {
+   "id": "applied-generators",
+   "name": "Applied Generators",
+   "section": "ae2",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "sapporo1101/AppliedGenerators",
+   "modrinth": null,
+   "curseforge": "applied-generators",
+   "fork": null
+  },
+  {
+   "id": "polymorphic-energistics",
+   "name": "Polymorphic Energistics",
+   "section": "ae2",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "62832/PolymorphicEnergistics",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/PolymorphicEnergistics"
+  },
+  {
+   "id": "ae-compendium",
+   "name": "AE Compendium",
+   "section": "ae2",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "наш",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/AE-Compendium (forks/AE-Compendium)"
+  },
+  {
+   "id": "ae2wtlib",
+   "name": "AE2WTLib (AE2 Wireless Terminals)",
+   "section": "ae2",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "Mari023/AE2WirelessTerminalLibrary (тег 26.1.1-beta)",
+   "modrinth": "applied-energistics-2-wireless-terminals",
+   "curseforge": null,
+   "fork": "forks/ae-stack/addons/AE2WTLib"
+  },
+  {
+   "id": "curios",
+   "name": "Curios API",
+   "section": "ae2",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "TheIllusiveC4/Curios (ветка 26.1.2)",
+   "modrinth": "curios",
+   "curseforge": "curios",
+   "fork": null
+  },
+  {
+   "id": "blockui",
+   "name": "BlockUI",
+   "section": "minecolonies",
+   "plan": "REBASE",
+   "status": "REBASE",
+   "source": "ldtteam/BlockUI",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/BlockUI"
+  },
+  {
+   "id": "domum-ornamentum",
+   "name": "Domum Ornamentum",
+   "section": "minecolonies",
+   "plan": "REBASE",
+   "status": "QA",
+   "source": "ldtteam/Domum-Ornamentum",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/Domum-Ornamentum"
+  },
+  {
+   "id": "structurize",
+   "name": "Structurize",
+   "section": "minecolonies",
+   "plan": "REBASE",
+   "status": "REBASE",
+   "source": "ldtteam/Structurize",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/Structurize"
+  },
+  {
+   "id": "multi-piston",
+   "name": "Multi-Piston",
+   "section": "minecolonies",
+   "plan": "REBASE",
+   "status": "REBASE",
+   "source": "ldtteam/Piston-Unlimited",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/Piston-Unlimited"
+  },
+  {
+   "id": "minecolonies",
+   "name": "MineColonies",
+   "section": "minecolonies",
+   "plan": "REBASE",
+   "status": "QA",
+   "source": "ldtteam/minecolonies",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/minecolonies"
+  },
+  {
+   "id": "trade-post",
+   "name": "Trade Post",
+   "section": "minecolonies",
+   "plan": "REBASE",
+   "status": "QA",
+   "source": "armele/mctradepost-retro",
+   "modrinth": null,
+   "curseforge": "mc-trade-post",
+   "fork": "MehanikTMYT/mctradepost-retro"
+  },
+  {
+   "id": "warehouse-workshop",
+   "name": "Warehouse Workshop",
+   "section": "minecolonies",
+   "plan": "REBASE",
+   "status": "QA",
+   "source": "armele/warehouseWorkshop",
+   "modrinth": null,
+   "curseforge": "warehouse-workshop-a-minecolonies-add-on",
+   "fork": "MehanikTMYT/warehouseWorkshop"
+  },
+  {
+   "id": "greenhouse-gardener",
+   "name": "Greenhouse Gardener",
+   "section": "minecolonies",
+   "plan": "REBASE",
+   "status": "QA",
+   "source": "armele/greenhousegardener",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "volcanic-mason",
+   "name": "Volcanic Mason",
+   "section": "minecolonies",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "ferriarnus/VolcanicMason",
+   "modrinth": null,
+   "curseforge": "volcanic-mason",
+   "fork": "MehanikTMYT/VolcanicMason"
+  },
+  {
+   "id": "pathfinding-edition",
+   "name": "Pathfinding Edition",
+   "section": "minecolonies",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "ARxyt/ColonyPathingEdition",
+   "modrinth": "pathfinding-edition-for-minecolonies",
+   "curseforge": null,
+   "fork": "MehanikTMYT/ColonyPathingEdition"
+  },
+  {
+   "id": "jadecolonies",
+   "name": "JadeColonies",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "uecasm/jadecolonies",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/jadecolonies"
+  },
+  {
+   "id": "minecolonies-jade-crops",
+   "name": "MineColonies Jade Crops",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "alexkond12/MineColonies-Jade-crops",
+   "modrinth": "minecolonies-jade-crops-addon",
+   "curseforge": null,
+   "fork": "MehanikTMYT/MineColonies-Jade-crops"
+  },
+  {
+   "id": "colony4cc",
+   "name": "colony4cc",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "uecasm/colony4cc",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/colony4cc"
+  },
+  {
+   "id": "minecolonies-compatibility",
+   "name": "MineColonies Compatibility",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "gisellevonbingen-Minecraft/MineColonies_Compatibility",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/MineColonies_Compatibility"
+  },
+  {
+   "id": "minecolonies-tweaks",
+   "name": "MineColonies Tweaks",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "gisellevonbingen-Minecraft/MineColonies_Tweaks",
+   "modrinth": null,
+   "curseforge": "minecolonies-tweaks",
+   "fork": "forks/colonial-addons/MineColonies_Tweaks"
+  },
+  {
+   "id": "minecolonies-gun-tweaks",
+   "name": "MineColonies Gun Tweaks",
+   "section": "minecolonies",
+   "plan": "SKIP",
+   "status": "SKIP",
+   "source": null,
+   "modrinth": null,
+   "curseforge": "minecolonies-gun-tweaks",
+   "fork": null
+  },
+  {
+   "id": "civillis",
+   "name": "Civillis",
+   "section": "minecolonies",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "MaoxnZ/Civillis",
+   "modrinth": "civillis",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "war-n-taxes",
+   "name": "War N Taxes",
+   "section": "minecolonies",
+   "plan": "PORT",
+   "status": "BLOCKED_LICENSE",
+   "source": "mchivelli/War-N-Taxes-Mod-Minecolonies-Addon",
+   "modrinth": "minecolony-tax-addon",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "war-n-nobility",
+   "name": "War 'n Nobility",
+   "section": "minecolonies",
+   "plan": "OPTIONAL",
+   "status": "BLOCKED_LICENSE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": "war-n-nobility",
+   "fork": null
+  },
+  {
+   "id": "talking-colonists",
+   "name": "Talking Colonists",
+   "section": "minecolonies",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "talking-colonists/talking-colonists",
+   "modrinth": "talking-colonists-(minecolonies-addon)",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "easycolony",
+   "name": "EasyColony",
+   "section": "minecolonies",
+   "plan": "OPTIONAL",
+   "status": "PORT",
+   "source": "Sxtkl123/EasyColony",
+   "modrinth": null,
+   "curseforge": "easycolony-addon-for-minecolonies",
+   "fork": null
+  },
+  {
+   "id": "better-with-minecolonies",
+   "name": "Better With MineColonies",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "gitlab:kreezxil/better-with-minecolonies",
+   "modrinth": "better-with-minecolonies",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "extra-additions-revamped",
+   "name": "Extra Additions Revamped",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": null,
+   "modrinth": "extra-additions-revamped",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "colony-build-mode",
+   "name": "Colony Build Mode",
+   "section": "minecolonies",
+   "plan": "PORT",
+   "status": "QA",
+   "source": null,
+   "modrinth": "minecolonies-build-mode",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "minecolonies-curios-compat",
+   "name": "Minecolonies Curios Compat",
+   "section": "minecolonies",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "pcbzzz/colony-curios",
+   "modrinth": "colony-curios",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "byzantine-shogun-nile-styles",
+   "name": "Byzantine / Shogun / Nile styles",
+   "section": "minecolonies",
+   "plan": "USE",
+   "status": "QA",
+   "source": null,
+   "modrinth": "byzantine-styles-pack-for-minecolonies",
+   "curseforge": "byzantine-styles-pack-for-minecolonies",
+   "fork": null
+  },
+  {
+   "id": "colonylink",
+   "name": "ColonyLink",
+   "section": "minecolonies",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "am0rphe/ColonyLink",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/ColonyLink"
+  },
+  {
+   "id": "minecolonies-universal-resources",
+   "name": "MineColonies: Universal Resources",
+   "section": "minecolonies",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "AymanDev/MineColonies-Universal-Resources",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/MineColonies-Universal-Resources"
+  },
+  {
+   "id": "palette-swap-for-minecolonies",
+   "name": "Palette Swap for MineColonies",
+   "section": "minecolonies",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "DarkAges773/minecolonies-tfc",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/minecolonies-tfc"
+  },
+  {
+   "id": "minecolonies-terrafirmacraft",
+   "name": "MineColonies × TerraFirmaCraft",
+   "section": "minecolonies",
+   "plan": "SKIP",
+   "status": "SKIP",
+   "source": "DarkAges773/minecolonies-tfc",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/minecolonies-tfc"
+  },
+  {
+   "id": "ae2-minecolonies-colony-exporter",
+   "name": "AE2 MineColonies Colony Exporter",
+   "section": "minecolonies",
+   "plan": "REF",
+   "status": "REF",
+   "source": "Lysdex/AE2-Minecolonies-Integrator-MC-1.21.1-v2",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/AE2-Minecolonies-Integrator-MC-1.21.1-v2"
+  },
+  {
+   "id": "colonialsuite",
+   "name": "ColonialSuite",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/ColonialSuite"
+  },
+  {
+   "id": "colonial-computers",
+   "name": "Colonial Computers",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/ColonialSuite"
+  },
+  {
+   "id": "colonial-logistics",
+   "name": "Colonial Logistics",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/ColonialSuite"
+  },
+  {
+   "id": "colonial-construction",
+   "name": "Colonial Construction",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/ColonialSuite"
+  },
+  {
+   "id": "colonial-ai-performance",
+   "name": "Colonial AI & Performance",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/ColonialSuite"
+  },
+  {
+   "id": "colonial-borders",
+   "name": "Colonial Borders",
+   "section": "minecolonies",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "MehanikTMYT/ColonialSuite"
+  },
+  {
+   "id": "codechickenlib",
+   "name": "CodeChickenLib",
+   "section": "draconic",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "TheCBProject/CodeChickenLib",
+   "modrinth": "codechicken-lib",
+   "curseforge": null,
+   "fork": "MehanikTMYT/CodeChickenLib"
+  },
+  {
+   "id": "brandon-s-core",
+   "name": "Brandon's Core",
+   "section": "draconic",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "Draconic-Inc/BrandonsCore",
+   "modrinth": "brandons-core",
+   "curseforge": null,
+   "fork": "MehanikTMYT/BrandonsCore"
+  },
+  {
+   "id": "draconic-evolution",
+   "name": "Draconic Evolution",
+   "section": "draconic",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "Draconic-Inc/Draconic-Evolution",
+   "modrinth": "draconic-evolution",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Draconic-Evolution"
+  },
+  {
+   "id": "chaotic-energy-crystal",
+   "name": "Chaotic Energy Crystal",
+   "section": "draconic",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "lostmyself8/Chaotic-Energy-Crystal",
+   "modrinth": "chaotic-energy-crystal",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Chaotic-Energy-Crystal"
+  },
+  {
+   "id": "retro-draconic",
+   "name": "Retro Draconic",
+   "section": "draconic",
+   "plan": "REF",
+   "status": "REF",
+   "source": "Ocle42/Retro-Draconic",
+   "modrinth": null,
+   "curseforge": "retro-draconic",
+   "fork": null
+  },
+  {
+   "id": "draconic-additions",
+   "name": "Draconic Additions",
+   "section": "draconic",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "FoxMcloud5655/Draconic-Additions",
+   "modrinth": null,
+   "curseforge": "draconicadditions",
+   "fork": null
+  },
+  {
+   "id": "draconic-insight",
+   "name": "Draconic Insight",
+   "section": "draconic",
+   "plan": "REF",
+   "status": "REF",
+   "source": "tassis/draconic-insight",
+   "modrinth": null,
+   "curseforge": "draconic-insight",
+   "fork": null
+  },
+  {
+   "id": "re-avaritia",
+   "name": "Re:Avaritia",
+   "section": "avaritia",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "Nova-Committee/Re-Avaritia",
+   "modrinth": "re-avaritia",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "extended-crafting",
+   "name": "Extended Crafting",
+   "section": "avaritia",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "BlakeBr0/ExtendedCrafting",
+   "modrinth": "extended-crafting",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ultimate-avaritia-additions",
+   "name": "Ultimate Avaritia Additions",
+   "section": "avaritia",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": null,
+   "modrinth": null,
+   "curseforge": "ultimate-avaritia-additions",
+   "fork": null
+  },
+  {
+   "id": "re-avaritia-io",
+   "name": "Re:Avaritia IO",
+   "section": "avaritia",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": "A8T1N/Re-Avaritia-IO",
+   "modrinth": "re-avaritia-io",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "avaritia-easy",
+   "name": "Avaritia Easy",
+   "section": "avaritia",
+   "plan": "SKIP",
+   "status": "SKIP",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "avaritia-universal",
+   "name": "Avaritia Universal",
+   "section": "avaritia",
+   "plan": "SKIP",
+   "status": "SKIP",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "tacz-renovated",
+   "name": "TaCZ Renovated",
+   "section": "combat",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "q14433686-arch/TaCZ_Renovated",
+   "modrinth": null,
+   "curseforge": "unofficial-tacz-renovated",
+   "fork": null
+  },
+  {
+   "id": "tacz-addon",
+   "name": "TaCZ Addon",
+   "section": "combat",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "Mafuyu404/TACZ-addon",
+   "modrinth": "taczaddon",
+   "curseforge": null,
+   "fork": "MehanikTMYT/TACZ-addon"
+  },
+  {
+   "id": "tacz-npcs",
+   "name": "TACZ NPCs",
+   "section": "combat",
+   "plan": "PORT",
+   "status": "BLOCKED_LICENSE",
+   "source": "Corrinedev/tacznpcs_refactor",
+   "modrinth": "tacz-npcs",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "tacz-raycast",
+   "name": "TaCZ Raycast",
+   "section": "combat",
+   "plan": "REF",
+   "status": "REF",
+   "source": null,
+   "modrinth": "tacz-raycast",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "superb-warfare",
+   "name": "Superb Warfare",
+   "section": "combat",
+   "plan": "PORT",
+   "status": "WAIT",
+   "source": "Mercurows/SuperbWarfare",
+   "modrinth": "superb-warfare",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "superb-extras",
+   "name": "Superb Extras",
+   "section": "combat",
+   "plan": "REF",
+   "status": "REF",
+   "source": "thefakedevs/superb_extras",
+   "modrinth": "superb-extras",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "superb-warfare-block-expansion",
+   "name": "Superb Warfare Block Expansion",
+   "section": "combat",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": null,
+   "modrinth": "superb-warfare-block-expansion",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "better-combat",
+   "name": "Better Combat",
+   "section": "combat",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "ZsoltMolnarrr/BetterCombat",
+   "modrinth": "better-combat",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "the-hordes",
+   "name": "The Hordes",
+   "section": "combat",
+   "plan": "USE",
+   "status": "PORT",
+   "source": "SmileycorpMC/The-Hordes",
+   "modrinth": "the-hordes",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "not-enough-creepers",
+   "name": "Not Enough Creepers",
+   "section": "combat",
+   "plan": "SKIP",
+   "status": "SKIP",
+   "source": null,
+   "modrinth": null,
+   "curseforge": "not-enough-creepers-mod",
+   "fork": null
+  },
+  {
+   "id": "silent-gear",
+   "name": "Silent Gear",
+   "section": "combat",
+   "plan": "USE",
+   "status": "PORT",
+   "source": "SilentChaos512/Silent-Gear (ветка 26.1.x)",
+   "modrinth": "silent-gear",
+   "curseforge": "silent-gear",
+   "fork": "forks/silent-stack/Silent-Gear (fleet/26.1.x)"
+  },
+  {
+   "id": "silent-lib",
+   "name": "Silent Lib",
+   "section": "combat",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "SilentChaos512/SilentLib",
+   "modrinth": "silent-lib",
+   "curseforge": "silent-lib",
+   "fork": null
+  },
+  {
+   "id": "occultism",
+   "name": "Occultism",
+   "section": "magic",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "klikli-dev/occultism",
+   "modrinth": "occultism",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "theurgy",
+   "name": "Theurgy",
+   "section": "magic",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "klikli-dev/theurgy",
+   "modrinth": "theurgy",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "neo-vitae",
+   "name": "Neo Vitae",
+   "section": "magic",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "breakinblocks/NeoVitae",
+   "modrinth": "neovitae",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "just-another-witchery-remake",
+   "name": "Just Another Witchery Remake",
+   "section": "magic",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": null,
+   "modrinth": "just-another-witchery-remake",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ars-nouveau",
+   "name": "Ars Nouveau",
+   "section": "magic",
+   "plan": "PORT",
+   "status": "WAIT",
+   "source": "baileyholl/Ars-Nouveau",
+   "modrinth": "ars-nouveau",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ars-elemental",
+   "name": "Ars Elemental",
+   "section": "magic",
+   "plan": "PORT",
+   "status": "WAIT",
+   "source": "Lyrellion/Ars-Elemancy",
+   "modrinth": "ars-elemancy",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ars-additions",
+   "name": "Ars Additions",
+   "section": "magic",
+   "plan": "PORT",
+   "status": "WAIT",
+   "source": "Jarva/Ars-Additions",
+   "modrinth": "ars-additions",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "starbuncle-mania",
+   "name": "Starbuncle Mania",
+   "section": "magic",
+   "plan": "PORT",
+   "status": "WAIT",
+   "source": "Alexthw46/StarbuncleMania",
+   "modrinth": null,
+   "curseforge": "starbunclemania",
+   "fork": null
+  },
+  {
+   "id": "not-enough-glyphs",
+   "name": "Not Enough Glyphs",
+   "section": "magic",
+   "plan": "PORT",
+   "status": "WAIT",
+   "source": "Alexthw46/NotEnoughGlyphs",
+   "modrinth": "not-enough-glyphs",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ars-technica",
+   "name": "Ars Technica",
+   "section": "magic",
+   "plan": "PORT",
+   "status": "WAIT",
+   "source": "zeroregard/Ars-Technica",
+   "modrinth": null,
+   "curseforge": "ars-technica",
+   "fork": null
+  },
+  {
+   "id": "botania",
+   "name": "Botania",
+   "section": "magic",
+   "plan": "WAIT",
+   "status": "WAIT",
+   "source": "VazkiiMods/Botania",
+   "modrinth": "botania",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "iron-s-spells-n-spellbooks",
+   "name": "Iron's Spells 'n Spellbooks",
+   "section": "magic",
+   "plan": "WAIT",
+   "status": "WAIT",
+   "source": "iron431/irons-spells-n-spellbooks",
+   "modrinth": "irons-spells-n-spellbooks",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "regrowth",
+   "name": "Regrowth",
+   "section": "world",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "mactso/Regrowth",
+   "modrinth": "regrowth",
+   "curseforge": null,
+   "fork": "MehanikTMYT/Regrowth"
+  },
+  {
+   "id": "dynamic-trees",
+   "name": "Dynamic Trees",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "DynamicTreesTeam/DynamicTrees",
+   "modrinth": "dynamictrees",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "oh-the-trees-you-ll-grow",
+   "name": "Oh The Trees You'll Grow",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "CorgiTaco/Oh-The-Trees-Youll-Grow",
+   "modrinth": "oh-the-trees-youll-grow",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "regions-unexplored",
+   "name": "Regions Unexplored",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "Apollounknowndev/RegionsUnexplored",
+   "modrinth": "regions-unexplored",
+   "curseforge": null,
+   "fork": "MehanikTMYT/RegionsUnexplored"
+  },
+  {
+   "id": "regions-unexplored-expansion",
+   "name": "Regions Unexplored: Expansion",
+   "section": "world",
+   "plan": "PORT",
+   "status": "DONE",
+   "source": null,
+   "modrinth": "regions-unexplored-expansion",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "lithostitched",
+   "name": "Lithostitched",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "Apollounknowndev/lithostitched",
+   "modrinth": "lithostitched",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "oh-the-biomes-we-ve-gone",
+   "name": "Oh The Biomes We've Gone",
+   "section": "world",
+   "plan": "USE",
+   "status": "WAIT",
+   "source": "Potion-Studios/Oh-The-Biomes-Weve-Gone",
+   "modrinth": "oh-the-biomes-weve-gone",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "biomes-o-plenty",
+   "name": "Biomes O' Plenty",
+   "section": "world",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "Glitchfiend/BiomesOPlenty",
+   "modrinth": "biomes-o-plenty",
+   "curseforge": "biomes-o-plenty",
+   "fork": null
+  },
+  {
+   "id": "chunky",
+   "name": "Chunky",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "pop4959/Chunky",
+   "modrinth": "chunky",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "yung-s-better-mineshafts",
+   "name": "YUNG's Better Mineshafts",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "YUNG-GANG/YUNGs-Better-Mineshafts",
+   "modrinth": "yungs-better-mineshafts",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "yung-s-better-dungeons",
+   "name": "YUNG's Better Dungeons",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "YUNG-GANG/YUNGs-Better-Dungeons",
+   "modrinth": "yungs-better-dungeons",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "yung-s-better-strongholds",
+   "name": "YUNG's Better Strongholds",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "YUNG-GANG/YUNGs-Better-Strongholds",
+   "modrinth": "yungs-better-strongholds",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "yung-s-better-ocean-monuments",
+   "name": "YUNG's Better Ocean Monuments",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "YUNG-GANG/YUNGs-Better-Ocean-Monuments",
+   "modrinth": "yungs-better-ocean-monuments",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "dungeons-and-taverns-mineshaft-overhaul",
+   "name": "Dungeons and Taverns Mineshaft Overhaul",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": null,
+   "modrinth": "dungeons-and-taverns-mineshaft-overhaul",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "dungeons-and-taverns-ocean-monument-overhaul",
+   "name": "Dungeons and Taverns Ocean Monument Overhaul",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": null,
+   "modrinth": "dungeons-and-taverns-ocean-monument-overhaul",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "dungeons-and-taverns",
+   "name": "Dungeons and Taverns",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": null,
+   "modrinth": "dungeons-and-taverns",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "sparse-structures",
+   "name": "Sparse Structures",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "MaxenceDC/sparsestructures",
+   "modrinth": "sparsestructures",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "lootr",
+   "name": "Lootr",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "noobanidus/lootr",
+   "modrinth": "lootr",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "better-archaeology",
+   "name": "Better Archeology",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": null,
+   "modrinth": "better-archeology",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "archaeology-bridge",
+   "name": "Archaeology bridge",
+   "section": "world",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "gachaaddiction",
+   "name": "GachaAddiction",
+   "section": "world",
+   "plan": "USE",
+   "status": "QA",
+   "source": "Wang-Xiao-Jing/GachaAddiction",
+   "modrinth": "gachaaddiction",
+   "curseforge": "gachaaddiction",
+   "fork": "MehanikTMYT/GachaAddiction"
+  },
+  {
+   "id": "treasure-bags",
+   "name": "Treasure Bags",
+   "section": "world",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "SilentChaos512/Treasure-Bags",
+   "modrinth": null,
+   "curseforge": "treasure-bags",
+   "fork": null
+  },
+  {
+   "id": "loot-bundles",
+   "name": "Loot Bundles",
+   "section": "world",
+   "plan": "PORT",
+   "status": "BLOCKED_LICENSE",
+   "source": "JDKDigital/lootbundles",
+   "modrinth": null,
+   "curseforge": "loot-bundles",
+   "fork": null
+  },
+  {
+   "id": "colortooltips",
+   "name": "ColorTooltips",
+   "section": "world",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "Yanbwe/ColorTooltips",
+   "modrinth": null,
+   "curseforge": "colortooltips",
+   "fork": null
+  },
+  {
+   "id": "confluence-magic-lib",
+   "name": "Confluence Magic Lib",
+   "section": "world",
+   "plan": "USE",
+   "status": "QA",
+   "source": "Magic-team-jvav/Confluence-Magic-Lib",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "clavis",
+   "name": "Clavis",
+   "section": "world",
+   "plan": "USE",
+   "status": "BLOCKED_LICENSE",
+   "source": "Octo-Studios/clavis",
+   "modrinth": null,
+   "curseforge": "clavis",
+   "fork": null
+  },
+  {
+   "id": "journeymap",
+   "name": "JourneyMap",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "TeamJM/journeymap",
+   "modrinth": "journeymap",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "journeymap-teams",
+   "name": "JourneyMap Teams",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "mysticdrew/journeymap-teams",
+   "modrinth": "journeymap-teams",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "mapfrontiers",
+   "name": "MapFrontiers",
+   "section": "world",
+   "plan": "USE",
+   "status": "QA",
+   "source": null,
+   "modrinth": "mapfrontiers",
+   "curseforge": "mapfrontiers",
+   "fork": null
+  },
+  {
+   "id": "modupdater",
+   "name": "ModUpdater",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "nature-s-compass",
+   "name": "Nature's Compass",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "MattCzyr/NaturesCompass",
+   "modrinth": "natures-compass",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "explorer-s-compass",
+   "name": "Explorer's Compass",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "MattCzyr/ExplorersCompass",
+   "modrinth": "explorers-compass",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "waystones",
+   "name": "Waystones",
+   "section": "world",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "TwelveIterations/Waystones",
+   "modrinth": "waystones",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "cc-tweaked",
+   "name": "CC: Tweaked",
+   "section": "tools",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "cc-tweaked/CC-Tweaked",
+   "modrinth": "cc-tweaked",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "advanced-peripherals",
+   "name": "Advanced Peripherals",
+   "section": "tools",
+   "plan": "OPTIONAL",
+   "status": "PORT",
+   "source": "IntelligenceModding/AdvancedPeripherals",
+   "modrinth": "advancedperipherals",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "easy-mob-spawn-control",
+   "name": "Easy Mob Spawn Control",
+   "section": "tools",
+   "plan": "OPTIONAL",
+   "status": "USE_READY",
+   "source": null,
+   "modrinth": "easy-mob-spawn-control",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "simple-voice-chat",
+   "name": "Simple Voice Chat",
+   "section": "tools",
+   "plan": "OPTIONAL",
+   "status": "USE_READY",
+   "source": "henkelmax/simple-voice-chat",
+   "modrinth": "simple-voice-chat",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "flashback",
+   "name": "Flashback",
+   "section": "tools",
+   "plan": "OPTIONAL",
+   "status": "SKIP",
+   "source": "Moulberry/Flashback",
+   "modrinth": "flashback",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "replay-module",
+   "name": "Replay Mod (NeoForge-порт, вместо Flashback)",
+   "section": "tools",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "ReplayMod/ReplayMod",
+   "modrinth": "replaymod",
+   "curseforge": null,
+   "fork": "forks/client-mods/ReplayMod/neoforge"
+  },
+  {
+   "id": "sinytra-connector",
+   "name": "Sinytra Connector",
+   "section": "tools",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "Sinytra/Connector",
+   "modrinth": null,
+   "curseforge": "sinytra-connector",
+   "fork": null
+  },
+  {
+   "id": "forgified-fabric-api",
+   "name": "Forgified Fabric API",
+   "section": "tools",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "Sinytra/ForgifiedFabricAPI",
+   "modrinth": null,
+   "curseforge": "forgified-fabric-api",
+   "fork": null
+  },
+  {
+   "id": "connector-extras",
+   "name": "Connector Extras",
+   "section": "tools",
+   "plan": "OPTIONAL",
+   "status": "OPTIONAL",
+   "source": "Sinytra/ConnectorExtras",
+   "modrinth": null,
+   "curseforge": "connector-extras",
+   "fork": null
+  },
+  {
+   "id": "autotrash-slot",
+   "name": "AutoTrash Slot",
+   "section": "tools",
+   "plan": "USE",
+   "status": "BLOCKED_LICENSE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "olaf-s-relatively-placed-blocks",
+   "name": "Olafs Relatively Placed Blocks (Unofficial Neoforge Port)",
+   "section": "tools",
+   "plan": "SKIP",
+   "status": "SKIP",
+   "source": null,
+   "modrinth": null,
+   "curseforge": "olafs-relatively-placed-blocks-unofficial-neoforge",
+   "fork": null
+  },
+  {
+   "id": "spark",
+   "name": "spark",
+   "section": "tools",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "lucko/spark",
+   "modrinth": "spark",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "lithium",
+   "name": "Lithium",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "caffeinemc/lithium-fabric",
+   "modrinth": "lithium",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "optimization-compendium",
+   "name": "Optimization Compendium",
+   "section": "tools",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "own (forks/Optimization-Compendium, merge-modjars.py)",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": "forks/Optimization-Compendium"
+  },
+  {
+   "id": "staaaaaaaaaaaack",
+   "name": "Staaaaaaaaaaaack (Stxck)",
+   "section": "tools",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "frank89722/Staaaaaaaaaaaack",
+   "modrinth": "staaaaaaaaaaaack",
+   "curseforge": null,
+   "fork": "forks/Staaaaaaaaaaaack (port/26.1.2, Codex) + worktrees/stxck-integration"
+  },
+  {
+   "id": "obe",
+   "name": "Optimized Block Entities (OBE)",
+   "section": "tools",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "maDU59/OptimisedBlockEntities",
+   "modrinth": "obe",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "particle-core",
+   "name": "Particle Core",
+   "section": "tools",
+   "plan": "MERGE",
+   "status": "QA",
+   "source": "fzzyhmstrs/pc",
+   "modrinth": "particle-core",
+   "curseforge": null,
+   "fork": "forks/optimization/ParticleCore (fleet/26.1-java)"
+  },
+  {
+   "id": "signs-faster",
+   "name": "Signs Faster",
+   "section": "tools",
+   "plan": "STANDALONE",
+   "status": "QA",
+   "source": null,
+   "modrinth": "sf-plus",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "fast-paintings",
+   "name": "Fast Paintings",
+   "section": "tools",
+   "plan": "STANDALONE",
+   "status": "QA",
+   "source": null,
+   "modrinth": "fast-paintings",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "async",
+   "name": "Async",
+   "section": "tools",
+   "plan": "EXPERIMENTAL",
+   "status": "WAIT",
+   "source": "AxalotLDev/Async",
+   "modrinth": "async",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "voxy",
+   "name": "Voxy",
+   "section": "tools",
+   "plan": "WAIT",
+   "status": "WAIT",
+   "source": "MCRcortex/voxy",
+   "modrinth": "voxy",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ggtu",
+   "name": "GGTU",
+   "section": "tools",
+   "plan": "WAIT",
+   "status": "WAIT",
+   "source": null,
+   "modrinth": "ggtu",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "vulkanmod",
+   "name": "VulkanMod",
+   "section": "tools",
+   "plan": "WAIT",
+   "status": "WAIT",
+   "source": "xCollateral/VulkanMod",
+   "modrinth": "vulkanmod",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "mods-optimizer",
+   "name": "Mods Optimizer",
+   "section": "tools",
+   "plan": "SKIP",
+   "status": "SKIP",
+   "source": "MarkusBordihn/BOs-Mods-Optimizer",
+   "modrinth": "mods-optimizer",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "sodium",
+   "name": "Sodium",
+   "section": "tools",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "CaffeineMC/sodium",
+   "modrinth": "sodium",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ferritecore",
+   "name": "FerriteCore",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "malte0811/FerriteCore",
+   "modrinth": "ferrite-core",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "modernfix",
+   "name": "ModernFix",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "embeddedt/ModernFix",
+   "modrinth": "modernfix",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "immediatelyfast",
+   "name": "ImmediatelyFast",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "RaphiMC/ImmediatelyFast",
+   "modrinth": "immediatelyfast",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "entity-culling",
+   "name": "Entity Culling",
+   "section": "tools",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "tr7zw/EntityCulling",
+   "modrinth": "entityculling",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "more-culling",
+   "name": "More Culling",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "fxmorin/moreculling",
+   "modrinth": "moreculling",
+   "curseforge": null,
+   "fork": "forks/optimization/MoreCulling (fleet/26.1.2)"
+  },
+  {
+   "id": "i-m-fast",
+   "name": "I'm Fast",
+   "section": "tools",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "Gabriel-Hiss/Im-Fast",
+   "modrinth": "im-fast",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "iris",
+   "name": "Iris",
+   "section": "tools",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "IrisShaders/Iris",
+   "modrinth": "iris",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "distant-horizons",
+   "name": "Distant Horizons",
+   "section": "tools",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "gitlab:distant-horizons-team/distant-horizons",
+   "modrinth": "distanthorizons",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "c2me",
+   "name": "C2ME",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "RelativityMC/C2ME-fabric",
+   "modrinth": "c2me-neoforge",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ftb-backups-3",
+   "name": "FTB Backups 3",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "FTBTeam/FTB-Backups-3",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "servercore",
+   "name": "ServerCore",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "Wesley1808/ServerCore",
+   "modrinth": "servercore",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "in-control",
+   "name": "In Control!",
+   "section": "tools",
+   "plan": "PORT",
+   "status": "QA",
+   "source": "McJtyMods/InControl",
+   "modrinth": null,
+   "curseforge": "in-control",
+   "fork": "forks/InControl"
+  },
+  {
+   "id": "badoptimizations",
+   "name": "BadOptimizations",
+   "section": "tools",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "ItsThosea/BadOpitmizations",
+   "modrinth": "badoptimizations",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "fastsuite",
+   "name": "FastSuite",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "Shadows-of-Fire/FastSuite",
+   "modrinth": "fastsuite",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "fastworkbench",
+   "name": "FastWorkbench",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "Shadows-of-Fire/FastWorkbench",
+   "modrinth": "fastworkbench",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "fastfurnace",
+   "name": "FastFurnace",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "Shadows-of-Fire/FastFurnace",
+   "modrinth": "fastfurnace",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "clumps",
+   "name": "Clumps",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "jaredlll08/Clumps",
+   "modrinth": "clumps",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "alternate-current",
+   "name": "Alternate Current",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "SpaceWalkerRS/alternate-current",
+   "modrinth": "alternate-current",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "scalablelux",
+   "name": "ScalableLux",
+   "section": "tools",
+   "plan": "USE",
+   "status": "QA",
+   "source": "RelativityMC/ScalableLux",
+   "modrinth": "scalablelux",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "c2me-opencl",
+   "name": "C2ME OpenCL",
+   "section": "tools",
+   "plan": "OPTIONAL",
+   "status": "QA",
+   "source": null,
+   "modrinth": "c2me-ocl",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "dynamic-fps",
+   "name": "Dynamic FPS",
+   "section": "tools",
+   "plan": "OPTIONAL",
+   "status": "USE_READY",
+   "source": "juliand665/Dynamic-FPS",
+   "modrinth": "dynamic-fps",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ai-improvements",
+   "name": "AI Improvements",
+   "section": "tools",
+   "plan": "OPTIONAL",
+   "status": "QA",
+   "source": "BuiltBrokenModding/AI-Improvements",
+   "modrinth": "ai-improvements",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "neruina",
+   "name": "Neruina",
+   "section": "tools",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "Benjamin-Norton/Neruina",
+   "modrinth": "neruina",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "observable-remake",
+   "name": "Observable Remake",
+   "section": "tools",
+   "plan": "REF",
+   "status": "USE_READY",
+   "source": null,
+   "modrinth": null,
+   "curseforge": "observable-remake",
+   "fork": null
+  },
+  {
+   "id": "packet-fixer",
+   "name": "Packet Fixer",
+   "section": "tools",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "TonimatasDEV/PacketFixer",
+   "modrinth": "packet-fixer",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "quick-pack",
+   "name": "quick pack",
+   "section": "bootstrap",
+   "plan": "USE",
+   "status": "USE_READY",
+   "source": "DrexHD/quick-pack",
+   "modrinth": "quick-pack",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "carbonfast",
+   "name": "Carbonfast",
+   "section": "bootstrap",
+   "plan": "USE",
+   "status": "QA",
+   "source": "0x1bd/Carbon",
+   "modrinth": "carbonfast",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "ksyxis",
+   "name": "Ksyxis",
+   "section": "bootstrap",
+   "plan": "OPTIONAL",
+   "status": "QA",
+   "source": "VidTu/Ksyxis",
+   "modrinth": "ksyxis",
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "hyperlaunch",
+   "name": "HyperLaunch",
+   "section": "bootstrap",
+   "plan": "REF",
+   "status": "REF",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "fastcraft-1-7-10",
+   "name": "FastCraft (1.7.10)",
+   "section": "bootstrap",
+   "plan": "REF",
+   "status": "REF",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "modpack-performance-core",
+   "name": "Modpack Performance Core",
+   "section": "bootstrap",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "modpack-performance-bootstrap",
+   "name": "Modpack Performance Bootstrap",
+   "section": "bootstrap",
+   "plan": "MERGE",
+   "status": "MERGE",
+   "source": null,
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "modpack-guide-integration",
+   "name": "Modpack Guide Integration",
+   "section": "core",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "наш",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  },
+  {
+   "id": "beheading-system",
+   "name": "Beheading — Обезглавливание",
+   "section": "combat",
+   "plan": "PORT",
+   "status": "PORT",
+   "source": "наш",
+   "modrinth": null,
+   "curseforge": null,
+   "fork": null
+  }
+ ],
+ "edges": [
+  {
+   "type": "derivation",
+   "from": "emi",
+   "to": "emilyploszaj/emi",
+   "via": "MehanikTMYT/emi"
+  },
+  {
+   "type": "implementation",
+   "from": "emi",
+   "to": "repo:MehanikTMYT/emi"
+  },
+  {
+   "type": "implementation",
+   "from": "emi-compendium",
+   "to": "repo:MehanikTMYT/EMI-Compendium"
+  },
+  {
+   "type": "reference",
+   "from": "semi",
+   "to": "Pandaismyname1/SEMI"
+  },
+  {
+   "type": "derivation",
+   "from": "advanced-loot-info",
+   "to": "yanny7/AdvancedLootInfo",
+   "via": "forks/emi-addons/AdvancedLootInfo"
+  },
+  {
+   "type": "implementation",
+   "from": "advanced-loot-info",
+   "to": "repo:forks/emi-addons/AdvancedLootInfo"
+  },
+  {
+   "type": "derivation",
+   "from": "universal-enchantment-info",
+   "to": "Suel-ki/UniversalEnchantmentInfo",
+   "via": "forks/emi-addons/UniversalEnchantmentInfo"
+  },
+  {
+   "type": "implementation",
+   "from": "universal-enchantment-info",
+   "to": "repo:forks/emi-addons/UniversalEnchantmentInfo"
+  },
+  {
+   "type": "derivation",
+   "from": "just-enough-breeding",
+   "to": "Christofmeg/JustEnoughBreeding",
+   "via": "forks/emi-addons/JustEnoughBreeding"
+  },
+  {
+   "type": "implementation",
+   "from": "just-enough-breeding",
+   "to": "repo:forks/emi-addons/JustEnoughBreeding"
+  },
+  {
+   "type": "reference",
+   "from": "smithing-template-viewer",
+   "to": "Buuz135/SmithingTemplateViewer"
+  },
+  {
+   "type": "reference",
+   "from": "collapsible-groups",
+   "to": "StarskyXIII/Collapsible_Groups"
+  },
+  {
+   "type": "reference",
+   "from": "just-enough-filters",
+   "to": "pSUNSET/JustEnoughFilters"
+  },
+  {
+   "type": "derivation",
+   "from": "ae2colonies",
+   "to": "GeneraBlack/AE2Colonies",
+   "via": "MehanikTMYT/AE2Colonies"
+  },
+  {
+   "type": "implementation",
+   "from": "ae2colonies",
+   "to": "repo:MehanikTMYT/AE2Colonies"
+  },
+  {
+   "type": "reference",
+   "from": "emi-professions",
+   "to": "Mrbysco/EMIProfessions"
+  },
+  {
+   "type": "reference",
+   "from": "emiffect",
+   "to": "~flamarine/emiffect (sr.ht)"
+  },
+  {
+   "type": "reference",
+   "from": "emi-ores",
+   "to": "Abbie5/emi-ores"
+  },
+  {
+   "type": "reference",
+   "from": "ae2emiquickfill",
+   "to": "zaixiayesheng/Ae2EmiQuickFill"
+  },
+  {
+   "type": "reference",
+   "from": "jade",
+   "to": "Snownee/Jade"
+  },
+  {
+   "type": "reference",
+   "from": "kubejs",
+   "to": "KubeJS-Mods/KubeJS"
+  },
+  {
+   "type": "reference",
+   "from": "rhino",
+   "to": "KubeJS-Mods/Rhino"
+  },
+  {
+   "type": "reference",
+   "from": "better-advanced-tooltips",
+   "to": "KubeJS-Mods/BetterAdvancedTooltips"
+  },
+  {
+   "type": "reference",
+   "from": "ftb-quests",
+   "to": "FTBTeam/FTB-Quests"
+  },
+  {
+   "type": "reference",
+   "from": "ftb-teams",
+   "to": "FTBTeam/FTB-Teams"
+  },
+  {
+   "type": "reference",
+   "from": "ftb-chunks",
+   "to": "FTBTeam/FTB-Chunks"
+  },
+  {
+   "type": "reference",
+   "from": "ftb-ranks",
+   "to": "FTBTeam/FTB-Ranks"
+  },
+  {
+   "type": "reference",
+   "from": "ftb-xmod-compat",
+   "to": "FTBTeam/FTB-XMod-Compat"
+  },
+  {
+   "type": "reference",
+   "from": "ftb-library",
+   "to": "FTBTeam/FTB-GUI-Library"
+  },
+  {
+   "type": "reference",
+   "from": "modonomicon",
+   "to": "klikli-dev/modonomicon"
+  },
+  {
+   "type": "reference",
+   "from": "storage-drawers",
+   "to": "jaquadro/StorageDrawers"
+  },
+  {
+   "type": "derivation",
+   "from": "create",
+   "to": "Creators-of-Create/Create",
+   "via": "MehanikTMYT/Create-26.1.2"
+  },
+  {
+   "type": "implementation",
+   "from": "create",
+   "to": "repo:MehanikTMYT/Create-26.1.2"
+  },
+  {
+   "type": "derivation",
+   "from": "the-factory-must-grow-tfmg",
+   "to": "DrMango14/Create-The_Factory_Must_Grow",
+   "via": "MehanikTMYT/Create-The_Factory_Must_Grow"
+  },
+  {
+   "type": "implementation",
+   "from": "the-factory-must-grow-tfmg",
+   "to": "repo:MehanikTMYT/Create-The_Factory_Must_Grow"
+  },
+  {
+   "type": "reference",
+   "from": "the-factory-must-work",
+   "to": "FluffyCommando/The-Factory-Must-Work"
+  },
+  {
+   "type": "derivation",
+   "from": "steam-n-rails",
+   "to": "Layers-of-Railways/Railway",
+   "via": "MehanikTMYT/Railway"
+  },
+  {
+   "type": "implementation",
+   "from": "steam-n-rails",
+   "to": "repo:MehanikTMYT/Railway"
+  },
+  {
+   "type": "derivation",
+   "from": "hypertubes",
+   "to": "PedroRok/CreateHypertubes",
+   "via": "MehanikTMYT/CreateHypertubes"
+  },
+  {
+   "type": "implementation",
+   "from": "hypertubes",
+   "to": "repo:MehanikTMYT/CreateHypertubes"
+  },
+  {
+   "type": "derivation",
+   "from": "create-big-cannons",
+   "to": "Cannoneers-of-Create/CreateBigCannons",
+   "via": "MehanikTMYT/CreateBigCannons"
+  },
+  {
+   "type": "implementation",
+   "from": "create-big-cannons",
+   "to": "repo:MehanikTMYT/CreateBigCannons"
+  },
+  {
+   "type": "derivation",
+   "from": "enchantment-industry",
+   "to": "DragonsPlusMinecraft/CreateEnchantmentIndustry",
+   "via": "MehanikTMYT/CreateEnchantmentIndustry"
+  },
+  {
+   "type": "implementation",
+   "from": "enchantment-industry",
+   "to": "repo:MehanikTMYT/CreateEnchantmentIndustry"
+  },
+  {
+   "type": "derivation",
+   "from": "create-connected",
+   "to": "hlysine/create_connected",
+   "via": "MehanikTMYT/create_connected"
+  },
+  {
+   "type": "implementation",
+   "from": "create-connected",
+   "to": "repo:MehanikTMYT/create_connected"
+  },
+  {
+   "type": "reference",
+   "from": "copycats",
+   "to": "copycats-plus/copycats"
+  },
+  {
+   "type": "derivation",
+   "from": "integrated-farming",
+   "to": "DragonsPlusMinecraft/CreateIntegratedFarming",
+   "via": "MehanikTMYT/CreateIntegratedFarming"
+  },
+  {
+   "type": "implementation",
+   "from": "integrated-farming",
+   "to": "repo:MehanikTMYT/CreateIntegratedFarming"
+  },
+  {
+   "type": "derivation",
+   "from": "factory-logistics",
+   "to": "zznty/CreateFactoryLogistics",
+   "via": "MehanikTMYT/CreateFactoryLogistics"
+  },
+  {
+   "type": "implementation",
+   "from": "factory-logistics",
+   "to": "repo:MehanikTMYT/CreateFactoryLogistics"
+  },
+  {
+   "type": "derivation",
+   "from": "railways-navigator",
+   "to": "MisterJulsen/Create-Train-Navigator",
+   "via": "MehanikTMYT/Create-Train-Navigator"
+  },
+  {
+   "type": "implementation",
+   "from": "railways-navigator",
+   "to": "repo:MehanikTMYT/Create-Train-Navigator"
+  },
+  {
+   "type": "reference",
+   "from": "slice-dice",
+   "to": "PssbleTrngle/SliceAndDice"
+  },
+  {
+   "type": "reference",
+   "from": "create-atomic",
+   "to": "mrh0/createatomic"
+  },
+  {
+   "type": "reference",
+   "from": "create-heat",
+   "to": "ffSupver/CreateHeat"
+  },
+  {
+   "type": "reference",
+   "from": "diesel-generators",
+   "to": "george8188625/Create-Diesel-Generators"
+  },
+  {
+   "type": "reference",
+   "from": "interiors",
+   "to": "aesefficio/CreateInteriorsMod"
+  },
+  {
+   "type": "reference",
+   "from": "bells-whistles",
+   "to": "aesefficio/BellsAndWhistlesMod"
+  },
+  {
+   "type": "reference",
+   "from": "create-deco",
+   "to": "talrey/CreateDeco"
+  },
+  {
+   "type": "reference",
+   "from": "create-jetpack",
+   "to": "PssbleTrngle/CreateJetpack"
+  },
+  {
+   "type": "reference",
+   "from": "create-power-loader",
+   "to": "hlysine/create_power_loader"
+  },
+  {
+   "type": "reference",
+   "from": "train-perspective",
+   "to": "der-fruhling/create-train-perspective"
+  },
+  {
+   "type": "reference",
+   "from": "trading-floor",
+   "to": "cakeGit/Create-Trading-Floor"
+  },
+  {
+   "type": "reference",
+   "from": "create-crafts-additions",
+   "to": "mrh0/createaddition"
+  },
+  {
+   "type": "reference",
+   "from": "create-new-age",
+   "to": "gitlab:antarcticgardens/create-new-age"
+  },
+  {
+   "type": "reference",
+   "from": "create-constellation",
+   "to": "L1kerr/create-constellation"
+  },
+  {
+   "type": "derivation",
+   "from": "farmers-delight",
+   "to": "vectorwing/FarmersDelight",
+   "via": "MehanikTMYT/FarmersDelight"
+  },
+  {
+   "type": "implementation",
+   "from": "farmers-delight",
+   "to": "repo:MehanikTMYT/FarmersDelight"
+  },
+  {
+   "type": "derivation",
+   "from": "central-kitchen",
+   "to": "DragonsPlusMinecraft/CreateCentralKitchen",
+   "via": "MehanikTMYT/CreateCentralKitchen"
+  },
+  {
+   "type": "implementation",
+   "from": "central-kitchen",
+   "to": "repo:MehanikTMYT/CreateCentralKitchen"
+  },
+  {
+   "type": "reference",
+   "from": "end-s-delight",
+   "to": "FoggyHillside/End-s-Delight"
+  },
+  {
+   "type": "reference",
+   "from": "farmer-s-cutting-regions-unexplored",
+   "to": "Joshcraft2002/farmers-cutting"
+  },
+  {
+   "type": "reference",
+   "from": "farmer-s-cutting-oh-the-biomes-we-ve-gone",
+   "to": "Joshcraft2002/farmers-cutting"
+  },
+  {
+   "type": "reference",
+   "from": "farmer-s-cutting-biomes-o-plenty",
+   "to": "Joshcraft2002/farmers-cutting"
+  },
+  {
+   "type": "reference",
+   "from": "ars-nouveau-s-flavors-delight",
+   "to": "Minecraft-LightLand/Ars-Nouveau-Flavors-Delight"
+  },
+  {
+   "type": "reference",
+   "from": "avaritia-s-delight",
+   "to": "Nova-Committee/Avaritia-Delight"
+  },
+  {
+   "type": "reference",
+   "from": "occult-delight",
+   "to": "Sebastrn/OccultDelight"
+  },
+  {
+   "type": "reference",
+   "from": "mekanismdelight",
+   "to": "mochi-753/MekanismDelight"
+  },
+  {
+   "type": "reference",
+   "from": "farmer-s-delight-minecolonies-compatibility-patch",
+   "to": "anclyakeks/minecolonies-farmers-delight-compat"
+  },
+  {
+   "type": "derivation",
+   "from": "kubejs-delight",
+   "to": "QinomeD/kubejsdelight",
+   "via": "MehanikTMYT/KubeJSDelight"
+  },
+  {
+   "type": "implementation",
+   "from": "kubejs-delight",
+   "to": "repo:MehanikTMYT/KubeJSDelight"
+  },
+  {
+   "type": "reference",
+   "from": "delightful-creators",
+   "to": "Flomik10002/DelightfulCreatorsForge"
+  },
+  {
+   "type": "reference",
+   "from": "create-ratatouille-fried-delights",
+   "to": "TeamStarfruit/RatatouilleFriedDelights"
+  },
+  {
+   "type": "reference",
+   "from": "ocean-s-delight",
+   "to": "Scouter456/Oceans_Delight"
+  },
+  {
+   "type": "reference",
+   "from": "expanded-delight",
+   "to": "ianm1647/expandeddelight"
+  },
+  {
+   "type": "reference",
+   "from": "my-nether-s-delight",
+   "to": "SoyTutta/MyNethersDelight"
+  },
+  {
+   "type": "reference",
+   "from": "miner-s-delight",
+   "to": "SammySemicolon/MinersDelight"
+  },
+  {
+   "type": "reference",
+   "from": "storage-delight-crate-delight",
+   "to": "axperty/storagedelight"
+  },
+  {
+   "type": "derivation",
+   "from": "modern-industrialization",
+   "to": "AztechMC/Modern-Industrialization",
+   "via": "MehanikTMYT/Modern-Industrialization"
+  },
+  {
+   "type": "implementation",
+   "from": "modern-industrialization",
+   "to": "repo:MehanikTMYT/Modern-Industrialization"
+  },
+  {
+   "type": "reference",
+   "from": "tesseract-api",
+   "to": "Swedz/tesseract-neoforge"
+  },
+  {
+   "type": "derivation",
+   "from": "extended-industrialization",
+   "to": "Swedz/Extended-Industrialization",
+   "via": "MehanikTMYT/Extended-Industrialization"
+  },
+  {
+   "type": "implementation",
+   "from": "extended-industrialization",
+   "to": "repo:MehanikTMYT/Extended-Industrialization"
+  },
+  {
+   "type": "derivation",
+   "from": "industrialization-overdrive",
+   "to": "Phantom-n-Co/Industrialization-Overdrive",
+   "via": "MehanikTMYT/Industrialization-Overdrive"
+  },
+  {
+   "type": "implementation",
+   "from": "industrialization-overdrive",
+   "to": "repo:MehanikTMYT/Industrialization-Overdrive"
+  },
+  {
+   "type": "derivation",
+   "from": "yet-another-industrialization",
+   "to": "Luligabi1/YetAnotherIndustrialization",
+   "via": "MehanikTMYT/YetAnotherIndustrialization"
+  },
+  {
+   "type": "implementation",
+   "from": "yet-another-industrialization",
+   "to": "repo:MehanikTMYT/YetAnotherIndustrialization"
+  },
+  {
+   "type": "reference",
+   "from": "mi-tweaks",
+   "to": "Swedz/MI-Tweaks"
+  },
+  {
+   "type": "reference",
+   "from": "mi-sound-addon",
+   "to": "TheStaticVoid/MI-Sound-Addon"
+  },
+  {
+   "type": "reference",
+   "from": "mekanism-generators-tools-additions-version-locked",
+   "to": "mekanism/Mekanism"
+  },
+  {
+   "type": "derivation",
+   "from": "applied-mekanistics",
+   "to": "AppliedEnergistics/Applied-Mekanistics",
+   "via": "MehanikTMYT/Applied-Mekanistics"
+  },
+  {
+   "type": "implementation",
+   "from": "applied-mekanistics",
+   "to": "repo:MehanikTMYT/Applied-Mekanistics"
+  },
+  {
+   "type": "reference",
+   "from": "mekanism-extras",
+   "to": "lostmyself8/Mekanism-Extras"
+  },
+  {
+   "type": "reference",
+   "from": "evolved-mekanism",
+   "to": "git-em.iglee.fr"
+  },
+  {
+   "type": "reference",
+   "from": "evolved-mekanism-extras",
+   "to": "masyumero/EvolvedMekanismExtras"
+  },
+  {
+   "type": "reference",
+   "from": "mekanism-more-machine",
+   "to": "lostmyself8/Mekanism-MoreMachine"
+  },
+  {
+   "type": "reference",
+   "from": "ender-io",
+   "to": "Team-EnderIO/EnderIO"
+  },
+  {
+   "type": "reference",
+   "from": "endergy",
+   "to": "Team-EnderIO/Endergy"
+  },
+  {
+   "type": "derivation",
+   "from": "applied-energistics-2",
+   "to": "AppliedEnergistics/Applied-Energistics-2",
+   "via": "MehanikTMYT/Applied-Energistics-2"
+  },
+  {
+   "type": "implementation",
+   "from": "applied-energistics-2",
+   "to": "repo:MehanikTMYT/Applied-Energistics-2"
+  },
+  {
+   "type": "derivation",
+   "from": "create-stock-bridge",
+   "to": "tom5454/Create-Stock-Bridge",
+   "via": "MehanikTMYT/Create-Stock-Bridge"
+  },
+  {
+   "type": "implementation",
+   "from": "create-stock-bridge",
+   "to": "repo:MehanikTMYT/Create-Stock-Bridge"
+  },
+  {
+   "type": "derivation",
+   "from": "advancedae",
+   "to": "pedroksl/AdvancedAE",
+   "via": "MehanikTMYT/AdvancedAE"
+  },
+  {
+   "type": "implementation",
+   "from": "advancedae",
+   "to": "repo:MehanikTMYT/AdvancedAE"
+  },
+  {
+   "type": "derivation",
+   "from": "expandedae",
+   "to": "AE2-Unofficial-Extended-Life-Modern/expandedae",
+   "via": "MehanikTMYT/expandedae"
+  },
+  {
+   "type": "implementation",
+   "from": "expandedae",
+   "to": "repo:MehanikTMYT/expandedae"
+  },
+  {
+   "type": "reference",
+   "from": "extendedae",
+   "to": "GlodBlock/ExtendedAE"
+  },
+  {
+   "type": "reference",
+   "from": "mega-cells",
+   "to": "62832/MEGACells"
+  },
+  {
+   "type": "reference",
+   "from": "ae2-things",
+   "to": "Technici4n/AE2Things-Forge"
+  },
+  {
+   "type": "derivation",
+   "from": "better-p2p",
+   "to": "LasmGratel/BetterP2P",
+   "via": "MehanikTMYT/BetterP2P"
+  },
+  {
+   "type": "implementation",
+   "from": "better-p2p",
+   "to": "repo:MehanikTMYT/BetterP2P"
+  },
+  {
+   "type": "reference",
+   "from": "kotlin-for-forge",
+   "to": "thedarkcolour/KotlinForForge"
+  },
+  {
+   "type": "reference",
+   "from": "applied-botanics",
+   "to": "ramidzkh/Applied-Botanics"
+  },
+  {
+   "type": "derivation",
+   "from": "polymorph",
+   "to": "Aminoquiz/polymorph_plus",
+   "via": "forks/ae-stack/core/polymorph_plus"
+  },
+  {
+   "type": "implementation",
+   "from": "polymorph",
+   "to": "repo:forks/ae-stack/core/polymorph_plus"
+  },
+  {
+   "type": "derivation",
+   "from": "construction-sticks",
+   "to": "Mrbysco/ConstructionSticks",
+   "via": "MehanikTMYT/ConstructionSticks"
+  },
+  {
+   "type": "implementation",
+   "from": "construction-sticks",
+   "to": "repo:MehanikTMYT/ConstructionSticks"
+  },
+  {
+   "type": "derivation",
+   "from": "building-gadgets-2",
+   "to": "Direwolf20-MC/BuildingGadgets2 (ветка 21.6 = 26.1.2)",
+   "via": "forks/ae-stack/core/BuildingGadgets2-26"
+  },
+  {
+   "type": "implementation",
+   "from": "building-gadgets-2",
+   "to": "repo:forks/ae-stack/core/BuildingGadgets2-26"
+  },
+  {
+   "type": "reference",
+   "from": "applied-generators",
+   "to": "sapporo1101/AppliedGenerators"
+  },
+  {
+   "type": "derivation",
+   "from": "polymorphic-energistics",
+   "to": "62832/PolymorphicEnergistics",
+   "via": "MehanikTMYT/PolymorphicEnergistics"
+  },
+  {
+   "type": "implementation",
+   "from": "polymorphic-energistics",
+   "to": "repo:MehanikTMYT/PolymorphicEnergistics"
+  },
+  {
+   "type": "implementation",
+   "from": "ae-compendium",
+   "to": "repo:MehanikTMYT/AE-Compendium"
+  },
+  {
+   "type": "derivation",
+   "from": "ae2wtlib",
+   "to": "Mari023/AE2WirelessTerminalLibrary (тег 26.1.1-beta)",
+   "via": "forks/ae-stack/addons/AE2WTLib"
+  },
+  {
+   "type": "implementation",
+   "from": "ae2wtlib",
+   "to": "repo:forks/ae-stack/addons/AE2WTLib"
+  },
+  {
+   "type": "reference",
+   "from": "curios",
+   "to": "TheIllusiveC4/Curios (ветка 26.1.2)"
+  },
+  {
+   "type": "derivation",
+   "from": "blockui",
+   "to": "ldtteam/BlockUI",
+   "via": "MehanikTMYT/BlockUI"
+  },
+  {
+   "type": "implementation",
+   "from": "blockui",
+   "to": "repo:MehanikTMYT/BlockUI"
+  },
+  {
+   "type": "derivation",
+   "from": "domum-ornamentum",
+   "to": "ldtteam/Domum-Ornamentum",
+   "via": "MehanikTMYT/Domum-Ornamentum"
+  },
+  {
+   "type": "implementation",
+   "from": "domum-ornamentum",
+   "to": "repo:MehanikTMYT/Domum-Ornamentum"
+  },
+  {
+   "type": "derivation",
+   "from": "structurize",
+   "to": "ldtteam/Structurize",
+   "via": "MehanikTMYT/Structurize"
+  },
+  {
+   "type": "implementation",
+   "from": "structurize",
+   "to": "repo:MehanikTMYT/Structurize"
+  },
+  {
+   "type": "derivation",
+   "from": "multi-piston",
+   "to": "ldtteam/Piston-Unlimited",
+   "via": "MehanikTMYT/Piston-Unlimited"
+  },
+  {
+   "type": "implementation",
+   "from": "multi-piston",
+   "to": "repo:MehanikTMYT/Piston-Unlimited"
+  },
+  {
+   "type": "derivation",
+   "from": "minecolonies",
+   "to": "ldtteam/minecolonies",
+   "via": "MehanikTMYT/minecolonies"
+  },
+  {
+   "type": "implementation",
+   "from": "minecolonies",
+   "to": "repo:MehanikTMYT/minecolonies"
+  },
+  {
+   "type": "derivation",
+   "from": "trade-post",
+   "to": "armele/mctradepost-retro",
+   "via": "MehanikTMYT/mctradepost-retro"
+  },
+  {
+   "type": "implementation",
+   "from": "trade-post",
+   "to": "repo:MehanikTMYT/mctradepost-retro"
+  },
+  {
+   "type": "derivation",
+   "from": "warehouse-workshop",
+   "to": "armele/warehouseWorkshop",
+   "via": "MehanikTMYT/warehouseWorkshop"
+  },
+  {
+   "type": "implementation",
+   "from": "warehouse-workshop",
+   "to": "repo:MehanikTMYT/warehouseWorkshop"
+  },
+  {
+   "type": "reference",
+   "from": "greenhouse-gardener",
+   "to": "armele/greenhousegardener"
+  },
+  {
+   "type": "derivation",
+   "from": "volcanic-mason",
+   "to": "ferriarnus/VolcanicMason",
+   "via": "MehanikTMYT/VolcanicMason"
+  },
+  {
+   "type": "implementation",
+   "from": "volcanic-mason",
+   "to": "repo:MehanikTMYT/VolcanicMason"
+  },
+  {
+   "type": "derivation",
+   "from": "pathfinding-edition",
+   "to": "ARxyt/ColonyPathingEdition",
+   "via": "MehanikTMYT/ColonyPathingEdition"
+  },
+  {
+   "type": "implementation",
+   "from": "pathfinding-edition",
+   "to": "repo:MehanikTMYT/ColonyPathingEdition"
+  },
+  {
+   "type": "derivation",
+   "from": "jadecolonies",
+   "to": "uecasm/jadecolonies",
+   "via": "MehanikTMYT/jadecolonies"
+  },
+  {
+   "type": "implementation",
+   "from": "jadecolonies",
+   "to": "repo:MehanikTMYT/jadecolonies"
+  },
+  {
+   "type": "derivation",
+   "from": "minecolonies-jade-crops",
+   "to": "alexkond12/MineColonies-Jade-crops",
+   "via": "MehanikTMYT/MineColonies-Jade-crops"
+  },
+  {
+   "type": "implementation",
+   "from": "minecolonies-jade-crops",
+   "to": "repo:MehanikTMYT/MineColonies-Jade-crops"
+  },
+  {
+   "type": "derivation",
+   "from": "colony4cc",
+   "to": "uecasm/colony4cc",
+   "via": "MehanikTMYT/colony4cc"
+  },
+  {
+   "type": "implementation",
+   "from": "colony4cc",
+   "to": "repo:MehanikTMYT/colony4cc"
+  },
+  {
+   "type": "derivation",
+   "from": "minecolonies-compatibility",
+   "to": "gisellevonbingen-Minecraft/MineColonies_Compatibility",
+   "via": "MehanikTMYT/MineColonies_Compatibility"
+  },
+  {
+   "type": "implementation",
+   "from": "minecolonies-compatibility",
+   "to": "repo:MehanikTMYT/MineColonies_Compatibility"
+  },
+  {
+   "type": "derivation",
+   "from": "minecolonies-tweaks",
+   "to": "gisellevonbingen-Minecraft/MineColonies_Tweaks",
+   "via": "forks/colonial-addons/MineColonies_Tweaks"
+  },
+  {
+   "type": "implementation",
+   "from": "minecolonies-tweaks",
+   "to": "repo:forks/colonial-addons/MineColonies_Tweaks"
+  },
+  {
+   "type": "reference",
+   "from": "civillis",
+   "to": "MaoxnZ/Civillis"
+  },
+  {
+   "type": "reference",
+   "from": "war-n-taxes",
+   "to": "mchivelli/War-N-Taxes-Mod-Minecolonies-Addon"
+  },
+  {
+   "type": "reference",
+   "from": "talking-colonists",
+   "to": "talking-colonists/talking-colonists"
+  },
+  {
+   "type": "reference",
+   "from": "easycolony",
+   "to": "Sxtkl123/EasyColony"
+  },
+  {
+   "type": "reference",
+   "from": "better-with-minecolonies",
+   "to": "gitlab:kreezxil/better-with-minecolonies"
+  },
+  {
+   "type": "reference",
+   "from": "minecolonies-curios-compat",
+   "to": "pcbzzz/colony-curios"
+  },
+  {
+   "type": "derivation",
+   "from": "colonylink",
+   "to": "am0rphe/ColonyLink",
+   "via": "MehanikTMYT/ColonyLink"
+  },
+  {
+   "type": "implementation",
+   "from": "colonylink",
+   "to": "repo:MehanikTMYT/ColonyLink"
+  },
+  {
+   "type": "derivation",
+   "from": "minecolonies-universal-resources",
+   "to": "AymanDev/MineColonies-Universal-Resources",
+   "via": "MehanikTMYT/MineColonies-Universal-Resources"
+  },
+  {
+   "type": "implementation",
+   "from": "minecolonies-universal-resources",
+   "to": "repo:MehanikTMYT/MineColonies-Universal-Resources"
+  },
+  {
+   "type": "derivation",
+   "from": "palette-swap-for-minecolonies",
+   "to": "DarkAges773/minecolonies-tfc",
+   "via": "MehanikTMYT/minecolonies-tfc"
+  },
+  {
+   "type": "implementation",
+   "from": "palette-swap-for-minecolonies",
+   "to": "repo:MehanikTMYT/minecolonies-tfc"
+  },
+  {
+   "type": "derivation",
+   "from": "minecolonies-terrafirmacraft",
+   "to": "DarkAges773/minecolonies-tfc",
+   "via": "MehanikTMYT/minecolonies-tfc"
+  },
+  {
+   "type": "implementation",
+   "from": "minecolonies-terrafirmacraft",
+   "to": "repo:MehanikTMYT/minecolonies-tfc"
+  },
+  {
+   "type": "derivation",
+   "from": "ae2-minecolonies-colony-exporter",
+   "to": "Lysdex/AE2-Minecolonies-Integrator-MC-1.21.1-v2",
+   "via": "MehanikTMYT/AE2-Minecolonies-Integrator-MC-1.21.1-v2"
+  },
+  {
+   "type": "implementation",
+   "from": "ae2-minecolonies-colony-exporter",
+   "to": "repo:MehanikTMYT/AE2-Minecolonies-Integrator-MC-1.21.1-v2"
+  },
+  {
+   "type": "implementation",
+   "from": "colonialsuite",
+   "to": "repo:MehanikTMYT/ColonialSuite"
+  },
+  {
+   "type": "implementation",
+   "from": "colonial-computers",
+   "to": "repo:MehanikTMYT/ColonialSuite"
+  },
+  {
+   "type": "implementation",
+   "from": "colonial-logistics",
+   "to": "repo:MehanikTMYT/ColonialSuite"
+  },
+  {
+   "type": "implementation",
+   "from": "colonial-construction",
+   "to": "repo:MehanikTMYT/ColonialSuite"
+  },
+  {
+   "type": "implementation",
+   "from": "colonial-ai-performance",
+   "to": "repo:MehanikTMYT/ColonialSuite"
+  },
+  {
+   "type": "implementation",
+   "from": "colonial-borders",
+   "to": "repo:MehanikTMYT/ColonialSuite"
+  },
+  {
+   "type": "derivation",
+   "from": "codechickenlib",
+   "to": "TheCBProject/CodeChickenLib",
+   "via": "MehanikTMYT/CodeChickenLib"
+  },
+  {
+   "type": "implementation",
+   "from": "codechickenlib",
+   "to": "repo:MehanikTMYT/CodeChickenLib"
+  },
+  {
+   "type": "derivation",
+   "from": "brandon-s-core",
+   "to": "Draconic-Inc/BrandonsCore",
+   "via": "MehanikTMYT/BrandonsCore"
+  },
+  {
+   "type": "implementation",
+   "from": "brandon-s-core",
+   "to": "repo:MehanikTMYT/BrandonsCore"
+  },
+  {
+   "type": "derivation",
+   "from": "draconic-evolution",
+   "to": "Draconic-Inc/Draconic-Evolution",
+   "via": "MehanikTMYT/Draconic-Evolution"
+  },
+  {
+   "type": "implementation",
+   "from": "draconic-evolution",
+   "to": "repo:MehanikTMYT/Draconic-Evolution"
+  },
+  {
+   "type": "derivation",
+   "from": "chaotic-energy-crystal",
+   "to": "lostmyself8/Chaotic-Energy-Crystal",
+   "via": "MehanikTMYT/Chaotic-Energy-Crystal"
+  },
+  {
+   "type": "implementation",
+   "from": "chaotic-energy-crystal",
+   "to": "repo:MehanikTMYT/Chaotic-Energy-Crystal"
+  },
+  {
+   "type": "reference",
+   "from": "retro-draconic",
+   "to": "Ocle42/Retro-Draconic"
+  },
+  {
+   "type": "reference",
+   "from": "draconic-additions",
+   "to": "FoxMcloud5655/Draconic-Additions"
+  },
+  {
+   "type": "reference",
+   "from": "draconic-insight",
+   "to": "tassis/draconic-insight"
+  },
+  {
+   "type": "reference",
+   "from": "re-avaritia",
+   "to": "Nova-Committee/Re-Avaritia"
+  },
+  {
+   "type": "reference",
+   "from": "extended-crafting",
+   "to": "BlakeBr0/ExtendedCrafting"
+  },
+  {
+   "type": "reference",
+   "from": "re-avaritia-io",
+   "to": "A8T1N/Re-Avaritia-IO"
+  },
+  {
+   "type": "reference",
+   "from": "tacz-renovated",
+   "to": "q14433686-arch/TaCZ_Renovated"
+  },
+  {
+   "type": "derivation",
+   "from": "tacz-addon",
+   "to": "Mafuyu404/TACZ-addon",
+   "via": "MehanikTMYT/TACZ-addon"
+  },
+  {
+   "type": "implementation",
+   "from": "tacz-addon",
+   "to": "repo:MehanikTMYT/TACZ-addon"
+  },
+  {
+   "type": "reference",
+   "from": "tacz-npcs",
+   "to": "Corrinedev/tacznpcs_refactor"
+  },
+  {
+   "type": "reference",
+   "from": "superb-warfare",
+   "to": "Mercurows/SuperbWarfare"
+  },
+  {
+   "type": "reference",
+   "from": "superb-extras",
+   "to": "thefakedevs/superb_extras"
+  },
+  {
+   "type": "reference",
+   "from": "better-combat",
+   "to": "ZsoltMolnarrr/BetterCombat"
+  },
+  {
+   "type": "reference",
+   "from": "the-hordes",
+   "to": "SmileycorpMC/The-Hordes"
+  },
+  {
+   "type": "derivation",
+   "from": "silent-gear",
+   "to": "SilentChaos512/Silent-Gear (ветка 26.1.x)",
+   "via": "forks/silent-stack/Silent-Gear"
+  },
+  {
+   "type": "implementation",
+   "from": "silent-gear",
+   "to": "repo:forks/silent-stack/Silent-Gear"
+  },
+  {
+   "type": "reference",
+   "from": "silent-lib",
+   "to": "SilentChaos512/SilentLib"
+  },
+  {
+   "type": "reference",
+   "from": "occultism",
+   "to": "klikli-dev/occultism"
+  },
+  {
+   "type": "reference",
+   "from": "theurgy",
+   "to": "klikli-dev/theurgy"
+  },
+  {
+   "type": "reference",
+   "from": "neo-vitae",
+   "to": "breakinblocks/NeoVitae"
+  },
+  {
+   "type": "reference",
+   "from": "ars-nouveau",
+   "to": "baileyholl/Ars-Nouveau"
+  },
+  {
+   "type": "reference",
+   "from": "ars-elemental",
+   "to": "Lyrellion/Ars-Elemancy"
+  },
+  {
+   "type": "reference",
+   "from": "ars-additions",
+   "to": "Jarva/Ars-Additions"
+  },
+  {
+   "type": "reference",
+   "from": "starbuncle-mania",
+   "to": "Alexthw46/StarbuncleMania"
+  },
+  {
+   "type": "reference",
+   "from": "not-enough-glyphs",
+   "to": "Alexthw46/NotEnoughGlyphs"
+  },
+  {
+   "type": "reference",
+   "from": "ars-technica",
+   "to": "zeroregard/Ars-Technica"
+  },
+  {
+   "type": "reference",
+   "from": "botania",
+   "to": "VazkiiMods/Botania"
+  },
+  {
+   "type": "reference",
+   "from": "iron-s-spells-n-spellbooks",
+   "to": "iron431/irons-spells-n-spellbooks"
+  },
+  {
+   "type": "derivation",
+   "from": "regrowth",
+   "to": "mactso/Regrowth",
+   "via": "MehanikTMYT/Regrowth"
+  },
+  {
+   "type": "implementation",
+   "from": "regrowth",
+   "to": "repo:MehanikTMYT/Regrowth"
+  },
+  {
+   "type": "reference",
+   "from": "dynamic-trees",
+   "to": "DynamicTreesTeam/DynamicTrees"
+  },
+  {
+   "type": "reference",
+   "from": "oh-the-trees-you-ll-grow",
+   "to": "CorgiTaco/Oh-The-Trees-Youll-Grow"
+  },
+  {
+   "type": "derivation",
+   "from": "regions-unexplored",
+   "to": "Apollounknowndev/RegionsUnexplored",
+   "via": "MehanikTMYT/RegionsUnexplored"
+  },
+  {
+   "type": "implementation",
+   "from": "regions-unexplored",
+   "to": "repo:MehanikTMYT/RegionsUnexplored"
+  },
+  {
+   "type": "reference",
+   "from": "lithostitched",
+   "to": "Apollounknowndev/lithostitched"
+  },
+  {
+   "type": "reference",
+   "from": "oh-the-biomes-we-ve-gone",
+   "to": "Potion-Studios/Oh-The-Biomes-Weve-Gone"
+  },
+  {
+   "type": "reference",
+   "from": "biomes-o-plenty",
+   "to": "Glitchfiend/BiomesOPlenty"
+  },
+  {
+   "type": "reference",
+   "from": "chunky",
+   "to": "pop4959/Chunky"
+  },
+  {
+   "type": "reference",
+   "from": "yung-s-better-mineshafts",
+   "to": "YUNG-GANG/YUNGs-Better-Mineshafts"
+  },
+  {
+   "type": "reference",
+   "from": "yung-s-better-dungeons",
+   "to": "YUNG-GANG/YUNGs-Better-Dungeons"
+  },
+  {
+   "type": "reference",
+   "from": "yung-s-better-strongholds",
+   "to": "YUNG-GANG/YUNGs-Better-Strongholds"
+  },
+  {
+   "type": "reference",
+   "from": "yung-s-better-ocean-monuments",
+   "to": "YUNG-GANG/YUNGs-Better-Ocean-Monuments"
+  },
+  {
+   "type": "reference",
+   "from": "sparse-structures",
+   "to": "MaxenceDC/sparsestructures"
+  },
+  {
+   "type": "reference",
+   "from": "lootr",
+   "to": "noobanidus/lootr"
+  },
+  {
+   "type": "derivation",
+   "from": "gachaaddiction",
+   "to": "Wang-Xiao-Jing/GachaAddiction",
+   "via": "MehanikTMYT/GachaAddiction"
+  },
+  {
+   "type": "implementation",
+   "from": "gachaaddiction",
+   "to": "repo:MehanikTMYT/GachaAddiction"
+  },
+  {
+   "type": "reference",
+   "from": "treasure-bags",
+   "to": "SilentChaos512/Treasure-Bags"
+  },
+  {
+   "type": "reference",
+   "from": "loot-bundles",
+   "to": "JDKDigital/lootbundles"
+  },
+  {
+   "type": "reference",
+   "from": "colortooltips",
+   "to": "Yanbwe/ColorTooltips"
+  },
+  {
+   "type": "reference",
+   "from": "confluence-magic-lib",
+   "to": "Magic-team-jvav/Confluence-Magic-Lib"
+  },
+  {
+   "type": "reference",
+   "from": "clavis",
+   "to": "Octo-Studios/clavis"
+  },
+  {
+   "type": "reference",
+   "from": "journeymap",
+   "to": "TeamJM/journeymap"
+  },
+  {
+   "type": "reference",
+   "from": "journeymap-teams",
+   "to": "mysticdrew/journeymap-teams"
+  },
+  {
+   "type": "reference",
+   "from": "nature-s-compass",
+   "to": "MattCzyr/NaturesCompass"
+  },
+  {
+   "type": "reference",
+   "from": "explorer-s-compass",
+   "to": "MattCzyr/ExplorersCompass"
+  },
+  {
+   "type": "reference",
+   "from": "waystones",
+   "to": "TwelveIterations/Waystones"
+  },
+  {
+   "type": "reference",
+   "from": "cc-tweaked",
+   "to": "cc-tweaked/CC-Tweaked"
+  },
+  {
+   "type": "reference",
+   "from": "advanced-peripherals",
+   "to": "IntelligenceModding/AdvancedPeripherals"
+  },
+  {
+   "type": "reference",
+   "from": "simple-voice-chat",
+   "to": "henkelmax/simple-voice-chat"
+  },
+  {
+   "type": "reference",
+   "from": "flashback",
+   "to": "Moulberry/Flashback"
+  },
+  {
+   "type": "derivation",
+   "from": "replay-module",
+   "to": "ReplayMod/ReplayMod",
+   "via": "forks/client-mods/ReplayMod/neoforge"
+  },
+  {
+   "type": "implementation",
+   "from": "replay-module",
+   "to": "repo:forks/client-mods/ReplayMod/neoforge"
+  },
+  {
+   "type": "reference",
+   "from": "sinytra-connector",
+   "to": "Sinytra/Connector"
+  },
+  {
+   "type": "reference",
+   "from": "forgified-fabric-api",
+   "to": "Sinytra/ForgifiedFabricAPI"
+  },
+  {
+   "type": "reference",
+   "from": "connector-extras",
+   "to": "Sinytra/ConnectorExtras"
+  },
+  {
+   "type": "reference",
+   "from": "spark",
+   "to": "lucko/spark"
+  },
+  {
+   "type": "reference",
+   "from": "lithium",
+   "to": "caffeinemc/lithium-fabric"
+  },
+  {
+   "type": "derivation",
+   "from": "optimization-compendium",
+   "to": "own (forks/Optimization-Compendium, merge-modjars.py)",
+   "via": "forks/Optimization-Compendium"
+  },
+  {
+   "type": "implementation",
+   "from": "optimization-compendium",
+   "to": "repo:forks/Optimization-Compendium"
+  },
+  {
+   "type": "derivation",
+   "from": "staaaaaaaaaaaack",
+   "to": "frank89722/Staaaaaaaaaaaack",
+   "via": "forks/Staaaaaaaaaaaack"
+  },
+  {
+   "type": "implementation",
+   "from": "staaaaaaaaaaaack",
+   "to": "repo:forks/Staaaaaaaaaaaack"
+  },
+  {
+   "type": "reference",
+   "from": "obe",
+   "to": "maDU59/OptimisedBlockEntities"
+  },
+  {
+   "type": "derivation",
+   "from": "particle-core",
+   "to": "fzzyhmstrs/pc",
+   "via": "forks/optimization/ParticleCore"
+  },
+  {
+   "type": "implementation",
+   "from": "particle-core",
+   "to": "repo:forks/optimization/ParticleCore"
+  },
+  {
+   "type": "reference",
+   "from": "async",
+   "to": "AxalotLDev/Async"
+  },
+  {
+   "type": "reference",
+   "from": "voxy",
+   "to": "MCRcortex/voxy"
+  },
+  {
+   "type": "reference",
+   "from": "vulkanmod",
+   "to": "xCollateral/VulkanMod"
+  },
+  {
+   "type": "reference",
+   "from": "mods-optimizer",
+   "to": "MarkusBordihn/BOs-Mods-Optimizer"
+  },
+  {
+   "type": "reference",
+   "from": "sodium",
+   "to": "CaffeineMC/sodium"
+  },
+  {
+   "type": "reference",
+   "from": "ferritecore",
+   "to": "malte0811/FerriteCore"
+  },
+  {
+   "type": "reference",
+   "from": "modernfix",
+   "to": "embeddedt/ModernFix"
+  },
+  {
+   "type": "reference",
+   "from": "immediatelyfast",
+   "to": "RaphiMC/ImmediatelyFast"
+  },
+  {
+   "type": "reference",
+   "from": "entity-culling",
+   "to": "tr7zw/EntityCulling"
+  },
+  {
+   "type": "derivation",
+   "from": "more-culling",
+   "to": "fxmorin/moreculling",
+   "via": "forks/optimization/MoreCulling"
+  },
+  {
+   "type": "implementation",
+   "from": "more-culling",
+   "to": "repo:forks/optimization/MoreCulling"
+  },
+  {
+   "type": "reference",
+   "from": "i-m-fast",
+   "to": "Gabriel-Hiss/Im-Fast"
+  },
+  {
+   "type": "reference",
+   "from": "iris",
+   "to": "IrisShaders/Iris"
+  },
+  {
+   "type": "reference",
+   "from": "distant-horizons",
+   "to": "gitlab:distant-horizons-team/distant-horizons"
+  },
+  {
+   "type": "reference",
+   "from": "c2me",
+   "to": "RelativityMC/C2ME-fabric"
+  },
+  {
+   "type": "reference",
+   "from": "ftb-backups-3",
+   "to": "FTBTeam/FTB-Backups-3"
+  },
+  {
+   "type": "reference",
+   "from": "servercore",
+   "to": "Wesley1808/ServerCore"
+  },
+  {
+   "type": "derivation",
+   "from": "in-control",
+   "to": "McJtyMods/InControl",
+   "via": "forks/InControl"
+  },
+  {
+   "type": "implementation",
+   "from": "in-control",
+   "to": "repo:forks/InControl"
+  },
+  {
+   "type": "reference",
+   "from": "badoptimizations",
+   "to": "ItsThosea/BadOpitmizations"
+  },
+  {
+   "type": "reference",
+   "from": "fastsuite",
+   "to": "Shadows-of-Fire/FastSuite"
+  },
+  {
+   "type": "reference",
+   "from": "fastworkbench",
+   "to": "Shadows-of-Fire/FastWorkbench"
+  },
+  {
+   "type": "reference",
+   "from": "fastfurnace",
+   "to": "Shadows-of-Fire/FastFurnace"
+  },
+  {
+   "type": "reference",
+   "from": "clumps",
+   "to": "jaredlll08/Clumps"
+  },
+  {
+   "type": "reference",
+   "from": "alternate-current",
+   "to": "SpaceWalkerRS/alternate-current"
+  },
+  {
+   "type": "reference",
+   "from": "scalablelux",
+   "to": "RelativityMC/ScalableLux"
+  },
+  {
+   "type": "reference",
+   "from": "dynamic-fps",
+   "to": "juliand665/Dynamic-FPS"
+  },
+  {
+   "type": "reference",
+   "from": "ai-improvements",
+   "to": "BuiltBrokenModding/AI-Improvements"
+  },
+  {
+   "type": "reference",
+   "from": "neruina",
+   "to": "Benjamin-Norton/Neruina"
+  },
+  {
+   "type": "reference",
+   "from": "packet-fixer",
+   "to": "TonimatasDEV/PacketFixer"
+  },
+  {
+   "type": "reference",
+   "from": "quick-pack",
+   "to": "DrexHD/quick-pack"
+  },
+  {
+   "type": "reference",
+   "from": "carbonfast",
+   "to": "0x1bd/Carbon"
+  },
+  {
+   "type": "reference",
+   "from": "ksyxis",
+   "to": "VidTu/Ksyxis"
+  },
+  {
+   "type": "integration",
+   "from": "enderio",
+   "to": "ae2",
+   "note": "ME conduits in our port (official 9.0.6-alpha lacks them)"
+  },
+  {
+   "type": "integration",
+   "from": "enderio",
+   "to": "refined-storage",
+   "note": "RS conduits (official)"
+  },
+  {
+   "type": "integration",
+   "from": "enderio",
+   "to": "mekanism",
+   "note": "chem/heat conduits - N16 in progress"
+  },
+  {
+   "type": "integration",
+   "from": "applied-mekanistics",
+   "to": "ae2",
+   "note": "chemical storage in AE2"
+  },
+  {
+   "type": "integration",
+   "from": "applied-mekanistics",
+   "to": "mekanism",
+   "note": "transactions API"
+  },
+  {
+   "type": "integration",
+   "from": "minecolonies",
+   "to": "structurize",
+   "note": "base dependency"
+  },
+  {
+   "type": "integration",
+   "from": "minecolonies",
+   "to": "domum-ornamentum",
+   "note": "base dependency"
+  },
+  {
+   "type": "integration",
+   "from": "minecolonies",
+   "to": "blockui",
+   "note": "base dependency"
+  },
+  {
+   "type": "integration",
+   "from": "emi-compendium",
+   "to": "emi",
+   "note": "EMI plugin"
+  },
+  {
+   "type": "integration",
+   "from": "sg-pack-materials",
+   "to": "silent-gear",
+   "note": "materials pack"
+  },
+  {
+   "type": "integration",
+   "from": "sg-pack-materials",
+   "to": "beheading",
+   "note": "upgrade parts optional"
+  },
+  {
+   "type": "integration",
+   "from": "beheading",
+   "to": "silent-gear",
+   "note": "trait runtime"
+  },
+  {
+   "type": "integration",
+   "from": "modpack-guide",
+   "to": "guideme",
+   "note": "book registration"
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 # Матрица QA — 2026-10-28
 
+> Обновление ~22:10: N15 полные сборки PASS — Structurize build+test 4м42с (`/tmp/stx-build2-20261028.log`); MineColonies build+test 3м05с (`/tmp/mc-build2-20261028.log`); обе с `-PopcScript=<local>`; без него — FAIL (groovy-cache bug `getDisablePropertyName`). CI: при первом стрижке без обхода нет артефактов — чистые сборки требуют доп. слежения.
+
 Статусы: PASS / FAIL / BLOCKED / NOT_RUN / N/A. PASS требует: команду/лог/дату/SHA. Результаты, полученные только по отчёту или на старте другого SHA — помечены (по коммиту X).
 
 ## Основные моды-порты

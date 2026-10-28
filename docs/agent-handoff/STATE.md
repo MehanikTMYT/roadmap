@@ -1,5 +1,16 @@
 # STATE — фактическое состояние (2026-10-28, PC OpenCode сессия 1)
 
+## Обновление 2026-10-28 22:35 — вторая волна (PC-агент)
+
+- N13: 33 push-а (26 репо + 6 форков + beheading репо main/feature) — см. docs/global-audit/EVIDENCE_INDEX «Push-партии 2026-10-28»; секрет-скан 0 хитов.
+- N15: Structurize full build PASS 4м42с (wrapper 9.4.0 + opcScript); MineColonies full build PASS 3м05с (9.2.1 + opcScript); без обхода — FAIL (groovy-cache getDisablePropertyName).
+- N10/N17: EO форк MehanikTMYT/EnderIO; port/26.1-nl (b2ff370b) опубликована (ls-remote OK).
+- PL-адаптер: спасён в Git (beheading feature/sg-upgrade-adapter 0219788 + a32d948; compileJava/qaJar PASS; merge в main — только после server probe). /tmp-архив PL сохранён (sha256 95f35067…).
+- N18: Mekanism-Extras — 17 dirty-файлов = работа другого NL-агента по Version-Lock 7e07b3d (provenance в корне репо); НЕ трогать, push/merge — за владельцем.
+- PC: JDK25 найден (jdk-25.0.4.101-hotspot); QA-Set A (20 jar + SHA) доставлен; PC7 GUI NOT_RUN (ручной запуск); handoff PC.md добавлен.
+- Graph A: data/graphs/mods-graph.json (278 узлов / 316 рёбер) готов к коммиту после refresh.
+- N14: scripts/refresh.py идёт в фоне (PID 176990, лог /tmp/refresh-20261028.log; CurseForge пропущен).
+
 ## Выполнено 2026-10-28 (NL-сессия 2: Ender IO + апстрим-сверка + локализация)
 
 9. **Ender IO — порт запущен и базово валидирован** (`upstream-refs/enderio`, ветка `port/26.1-nl`):    - базовая сборка неизменённой upstream-ветки 26.1 (e0a4647f, NeoForge 26.1.2.40-beta): BUILD

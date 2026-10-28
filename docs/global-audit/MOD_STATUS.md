@@ -21,8 +21,8 @@
 | Silent Lib | PORT | PASS | runtime в SGQA-моде | NOT_RUN | ru ru 100 % (7f7a27c) |
 | Beheading | (новый, наш) | PASS | run6 smoke PASS | NOT_RUN (в игре) | SG-адаптер не опубликован; реальные дропы не проверены |
 | SG Pack Materials | (новый, наш) | PASS (data-only) | run6: MOD loaded; tag-ERROR изол. runtime | NOT_RUN (SG GUI) | проверить на полном модпаке |
-| MineColonies | PORT | compileJava PASS (после +11 пиков) | ранее PASS (1.1.1397) | частично (визуальная колония ✓ ранее) | ahead 13, push N11 |
-| Structurize | PORT | compileJava PASS (после +6 пиков) | ранее PASS | NOT_RUN | ahead 5, push N11 |
+| MineColonies | PORT | **full build PASS 3м05с** (opcScript-обход) | ранее PASS (1.1.1397) | частично (визуальная колония ✓ ранее) | ahead 13 → опубликовано (ebd515a132) |
+| Structurize | PORT | **full build PASS 4м42с** (wrapper 9.4.0 + opcScript) | ранее PASS | NOT_RUN | ahead 5 → опубликовано (1312edb81) |
 | EMI Compendium | QA | PASS + SHA 361c07ce | packaged server PASS (Done, exit 0) | NOT_RUN | 0.2.0 = наш `forks/EMI-Compendium` 4627b1f |
 | Universal Resources | QA | PASS | PASS (universal-build*.log) | NOT_RUN | сценарии N4 |
 | Volcanic Mason | QA | PASS + qaJar | PASS (colony packet before/after) | NOT_RUN | сохранения колонии — N5 |
@@ -30,7 +30,7 @@
 | greenhousegardener | QA | PASS (fix 496d82d) | PASS (dedicated) | NOT_RUN | 32 tests PASS |
 | ExpandedAE | QA | PASS (± WTLib) | PASS (регрессия как объект) | NOT_RUN | f088488 — guard WTLib |
 | Applied Mekanistics | (наш порт) | PASS | 1051 assertions + runtime | NOT_RUN | jar в exports, ahead 1 |
-| Mekanism-Extras | IN PROGRESS | PASS ранее | NOT_RUN (recheck заблокирован) после dirty | NOT_RUN | 18 dirty-файлов другого агента (N3) |
+| Mekanism-Extras | IN PROGRESS | PASS ранее | NOT_RUN (provenance-сверка сделана) | NOT_RUN | 18 dirty-файлов = работа другого NL-агента: основа `7e07b3d` (Version-Locked), provenance `SOURCE_PROVENANCE_NL.md` (в корне репо): Gradle 9.6.1/MDG 2.0.146/NF .122, Mek 10.8 homebaked mavenLocal, SEMI 1.1.24; 17 M-файлов (463+/559−) — чистка Windows-paths и локальные конфиги; изменения Mek/AE2/MoreMachine — НЕ внесены (по provenance). Push/merge — задача владельца. |
 | Mekanism-MoreMachine | IN PROGRESS | PASS (rebase/26.1-nl) | PASS ранее? — EMI off | NOT_RUN | ahead 1 |
 | Mekanism (стек) | USE_OURS | PASS | PASS (10.8.0 homebaked) | частично | lang 100 % (4 ns); ветка fleet/backport-26.3 dirty 65 файлов (интегр.) |
 | Modern Industrialization | USE_OURS | PASS | PASS (mi-stack port) | визуальный QA ✓ 10-10 | lang 100 %; KubeJS 8 восстановлен |

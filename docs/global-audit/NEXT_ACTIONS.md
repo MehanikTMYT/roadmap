@@ -1,5 +1,16 @@
 # Следующие действия (план) — 2026-10-28
 
+## Обновление 2026-10-28 ~22:10 (PC-агент, вторая волна — фактические результаты)
+
+- **N13/публикация — ВЫПОЛНЕНА.** 26 репо запушено в origin (см. EVIDENCE_INDEX «Push-партии 2026-10-28»); 7 репо с upstream-remote переведены в REQUIRES_FORK и их форки созданы штатно: SilentLib, FastWorkbench, Mekanism-MoreMachine, Applied-Mekanistics, UniversalEnchantmentInfo, The-Hordes (+ flywheel-26 — Create-стек, НЕ трогаем). `beheading`: репо создано (main `c218ce7` + ветка adapter).
+- **N15 — ВЫПОЛНЕНО:** Structurize full `./gradlew build` **PASS (4м42с)** (wrapper 9.4.0 + `-PopcScript=<local>`); MineColonies full build **PASS (3м05с)** (wrapper 9.2.1 + тот же обход). Логи: `/tmp/stx-build2-20261028.log`, `/tmp/mc-build2-20261028.log`. Голые `build` без opcScript — FAIL (groovy-cache; зарегистрирован как известный блокер).
+- **N10/N17 — ВЫПОЛНЕНО:** создан форк `MehanikTMYT/EnderIO`, ветка `port/26.1-nl` опубликована (`b2ff370b`, подтверждено `ls-remote`).
+- **PL-адаптер — СПАСЁН В GIT:** `forks/beheading` ветка `feature/sg-upgrade-adapter` (коммиты `0219788` [25 файлов, +315/−17] и `a32d948` [build.gradle qa-sourceSet]); `compileJava` PASS (EXIT=0, только deprecation-note). Оригинал PL заархивирован: `nl:/root/home/agent-work/sg-adapter-20261028.tar.gz` (sha256 `95f35067…`); `SilentGearBonus.java`, тест и `neoforge.mods.toml` — идентичны main.
+- **PC:** JDK 25 найден (`jdk-25.0.4.101-hotspot`); QA-набор A (20 jar + SHA256SUMS) доставлен в `mcqa-2612/mods`; PC7 GUI-проверки — NOT_RUN до ручного запуска.
+- **N14 refresh:** `scripts/refresh.py` выполняется в фоне (PID 176990, лог `/tmp/refresh-20261028.log`; CurseForge пропущен — CF_API_KEY не задан).
+- **Graph A:** `data/graphs/mods-graph.json` (278 узлов, 316 рёбер) создан из `mods.yaml`; коммит в roadmap — после завершения refresh.
+- **N16 (EO-Mek-кондуиты)** — не начат по коду; остаётся крупнейшей открытой задачей.
+
 Схема ID: Nn = NL, Pn = PL, Fn = FI, PCn = PC. Дубликаты существующих ID-задач из `docs/agent-handoff/TASKS.md` не используются повторно — существующие N1..N12/P1/F1..F3 сохраняют формулировки в source репозитории roadmap; здесь — новые/откорректированные.
 
 ## NL (ssh nl)

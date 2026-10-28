@@ -28,6 +28,49 @@
 | modpack-guide (FI) | 531e0d4 (книга) + cd652fc (guidance) | nl forks/modpack-guide (integration) |
 | KubeJS Delight | 334d25e | nl food-addons/KubeJSDelight |
 
+## Push-партии 2026-10-28 (N13 — 26 репо + 6 форков + beheading)
+
+Общие правила партий: pre-push diff-скан секретов (regex `api_key|token|BEGIN (RSA|OPENSSH|EC) PRIVATE` — хиты 0 во всех партиях); force-push не использовался.
+
+| Репо (nl:) | Ветка | ref-update (push-лог) |
+|---|---|---|
+| silent-stack/Silent-Gear | fleet/26.1.x | 012ffa34..03da9e23 |
+| GachaAddiction | port/neoforge-26.1.2 | 2d3e333..5a64e20 |
+| colonial-addons/MineColonies_Tweaks | port/26.1.2 | 460115a..f460023 |
+| colonial-addons/warehouseWorkshop | main | 8bac912..4e0490a |
+| colonial-addons/mctradepost-retro | port/26.1.2 | e8153cdc..f51dda1e |
+| colonial-addons/ColonyPathingEdition | port/26.1.2 | 254e51b4..a8ea5aee |
+| colonial-addons/greenhousegardener | main | f6961c7..a574f42 |
+| colonial-addons/minecolonies-tfc | port/26.1.2 | 552d2ac..6789be5 |
+| colonial-addons/MineColonies_Compatibility | port/26.1.2 | 96640688..43fc9573 |
+| colonial-addons/AE2Colonies | port/26.1.2 | fe95c19..807d88d |
+| colonial-addons/VolcanicMason | port/26.1.2 | 5968063..1fb51af |
+| colonial-addons/ColonyLink | port/26.1.2 | 551ac86..5337d14 |
+| optimization/ParticleCore | fleet/26.1-java | a9fcebc..9a86b5f |
+| optimization/MoreCulling | fleet/26.1 | 455139c..fa22239 |
+| gacha-deps/Confluence-Magic-Lib | port/neoforge-26.1.2 | 9cb449d..81cf602 |
+| gacha-deps/Treasure-Bags | port/neoforge-26.1.2 | 3b37544..87170b9 |
+| gacha-deps/ColorTooltips | port/neoforge-26.1.2 | 77651f5..a728cef |
+| mi-stack/Modern-Industrialization | port/26.1.2 | b19e7ba9d..a8729d93a |
+| ae-stack/core/Applied-Energistics-2 | main | 4ef3aa810..57288ed4a |
+| ae-stack/core/BuildingGadgets2-26 | fleet/21.6 | 050fa42..ac54310 |
+| ae-stack/addons/AE2WTLib | fleet/26.1.2 | 1c6decc9..b810ccca |
+| ae-stack/addons/MEGACells | fleet/26.1 | d147587..f1f3510 |
+| ae-stack/addons/AE2Things | fleet/master | 1a57a0d..c4c0589 |
+| EMI-Compendium | feature/beacons-conduits | 31c5433..4627b1f |
+| MineColonies | port/26.1 | a2de8ded5d..ebd515a132 |
+| Structurize | version/26.1.2---port | 77b005d4d..1312edb81 |
+| SilentLib (форк новый) | 26.1.x | bea6a1f..7f7a27c |
+| FastWorkbench (форк новый) | 26.1 | 1dd2f31..c7f2ddb |
+| Mekanism-MoreMachine (форк новый) | rebase/26.1-nl | new branch |
+| Applied-Mekanistics (форк новый) | port/26.1-nl | new branch |
+| UniversalEnchantmentInfo (форк новый) | 26.1.2 | 7cf870f..cedfc27 |
+| The-Hordes (форк новый) | 1.21 | 2105b3f..52d2d8a |
+| beheading (репо создан MehanikTMYT/beheading) | main + feature/sg-upgrade-adapter | new branch (c218ce7 / a32d948) |
+| EnderIO (форк новый, N10/N17) | port/26.1-nl | new branch (b2ff370b, подтверждён ls-remote) |
+
+REQUIRES_FORK-остатки: flywheel-26 (Create-стек — не пушим). Артефакт PL-адаптера: `nl:/root/home/agent-work/sg-adapter-20261028.tar.gz` sha256 `95f35067a22eb79650e34f78315dd1c470a8728338244e142de16c2a99f6ca88`. QA-набор PC7: `nl:/root/home/agent-work/mcqa-2612-mods-A.tar.gz` (90 636 480 B, 22 файла) → PC `...\Temp\opencode\mcqa-2612\mods\`.
+
 ## Логи (без содержимого в отчётах — только refs)
 
 - EO: nl:`/root/home/agent-work/enderio-port-20261028/{baseline-build.log, neo122-build.log, gametest-run1.log, gametest-summary-20261028.md, smoke-core.log, smoke-setblock{,2,3}-*, smoke-persist-*rcon.log, smoke-format-probe-rcon.txt, eio-official-url.txt, publish-web.log, mc-upstream-picks-build{,2,3}.log, stx-upstream-picks-build*.log}`.

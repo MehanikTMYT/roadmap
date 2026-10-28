@@ -6,7 +6,7 @@
 - NL версия (опубликованная): trait-level путь (`TraitHelper.getTraitLevel` в старой версии файла — уровень = трейту).
 - Причина: PL-агент не имел доступа к коммиту своей версии (не оформил ветку/коммит) и работал в /tmp; NL-агент не видел PL-правок.
 - Рекомендация: PL оформляет патч в отдельной ветке (`feature/sg-upgrade-adapter`) в `forks/beheading`, либо передаёт diff на NL; merge вручную с runServer-проверкой 4 уровней. Риск: низкий (уникальные файлы), но требует осознанного выбора логики (parts vs trait).
-- Статус: UNRESOLVED (работа не потеряна — файлы в /tmp живы на момент аудита).
+- **Статус (обновление 22:05): RESOLVED-PUBLISH.** PL-набор перенесён в git: ветка `feature/sg-upgrade-adapter`, коммиты `0219788` (25 файлов, +315/−17) и `a32d948` (qa-sourceSet build.gradle); `compileJava` PASS (EXIT=0, deprecation-note only); ветка запушена в origin `MehanikTMYT/beheading`. Слияние в main НЕ выполняется — ожидает серверной прогон-проверки (P3). Оригинал PL: `nl:/root/home/agent-work/sg-adapter-20261028.tar.gz` (sha256 `95f35067…`); файлы PL не удалены.
 
 ## D2. Silent Gear jar «состояние вне Git» (PL-операция)
 - Факт: `forks/pack-libs/compat/silent-gear-26.1.2-neoforge-4.2.3.jar` изменён (mtime 10-28 15:44), рядом созданы 2 backup-jar (-clean-oct16 и -fleet.1-shadow-20261028). Это каталог библиотек вне Git.

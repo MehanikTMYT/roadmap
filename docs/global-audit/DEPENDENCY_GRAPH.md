@@ -1,5 +1,12 @@
 # Зависимости и Graphify — 2026-10-28
 
+## Graph A — мод-координационный охват (обновление 22:20)
+
+- Файл: `data/graphs/mods-graph.json` (roadmap): **278 узлов** (все моды `mods.yaml` с id/section/plan/status/source/fork) + **316 рёбер** (303 derivation/reference/implementation из полей source/fork + 13 интеграционных, извлечённых из аудита DEPENDENCY_GRAPH).
+- Статусный разрез сходится: DONE 1, USE_READY 67, USE_OURS 2, QA 76, PORT 32, MERGE 27, REF 14, WAIT 18, OPTIONAL 13, SKIP 9, BLOCKED_LICENSE 14.
+- Разделы: settings 51 tools, 37 minecolonies, 32 world, 29 core, 28 create (EXTERNAL/DO_NOT_TOUCH), 20 food, 18 ae2, 13 combat, 12 magic, 8 mi, 7 mekanism/draconic/bootstrap, 6 avaritia, 3 enderio.
+- Create-стек сознательно не пушился; в Graphify он остаётся внешним узлом.
+
 ## Фактическая установка Graphify (не «какая-то hypothetical»)
 
 - CLI: `/root/.local/bin/graphify` (сим리нк → `~/.local/share/uv/tools/graphifyy/bin/graphify`).

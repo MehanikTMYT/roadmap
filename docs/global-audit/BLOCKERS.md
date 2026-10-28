@@ -1,8 +1,8 @@
 # Блокеры — 2026-10-28 (в порядке силы влияния)
 
-## 1. Публикация локальных работ (высший приоритет)
-- ~25 репо с ru_ru коммитами в ветках не запушены (evidence: sweep ahead 1–13, e.g. Silent-Gear ahead 3, MineColonies ahead 13, Structurize ahead 5, MI a8729d93a ahead 1, и ещё 20+ `ahead=1`); N11.
-- Отсутствуют GitHub-форки для наших QA-портов (roadmap «fork not found on GitHub»: Advanced Loot Info, UEI, JEB, STV, Collapsible Groups, JEF, AE2Colonies, KubeJS Delight, Polymorph, Building Gadgets 2, AE Compendium, AE2WTLib, MineColonies Tweaks, Silent Gear, Beheading, sg-pack-materials; Ender IO — fork Team-EnderIO не создан, N10. Сноска: EMI Compendium — форк уже есть, `MehanikTMYT/EMI-Compendium`).
+## 1. Публикация локальных работ (частично снято обновлением 22:10)
+- Незапушенные коммиты: **26 репо запушено** (см. Push-партии в EVIDENCE_INDEX, «N13 выполнена» в NEXT_ACTIONS); REQUIRES_FORK-репо (7) получили собственные форки и ветки опубликованы; beheading получил репо `MehanikTMYT/beheading`. Остаток — Create-стек (не трогаем) и отдельные «новые» ветки вне задачи.
+- Утративший релевантность пункт «fork not found on GitHub» — требует перегенерации STATUS после refresh (N14).
 - Риск: потеря неподтверждённых коммитов при пересоздании деревьев/cleaning на NL (диск забит частично).
 
 ## 2. Кросс-агентная координация dirty gradle.properties (.122)

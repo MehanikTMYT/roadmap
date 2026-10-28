@@ -1,4 +1,15 @@
-# Краткая сводка глобального аудита — 2026-10-28 (20:40 UTC+3)
+# Краткая сводка глобального аудита — 2026-10-28 (обновлено ~22:25, вторая волна PC-координации)
+
+## Результаты второй волны (22:00–22:25)
+
+- **N13 публикация — ВЫПОЛНЕНА:** 26 репозиториев запушено в origin + 6 штатных форков (SilentLib, FastWorkbench, Mekanism-MoreMachine, Applied-Mekanistics, UniversalEnchantmentInfo, The-Hordes) + новый репо `MehanikTMYT/beheading` (main + `feature/sg-upgrade-adapter`). Полный ref-map — в EVIDENCE_INDEX «Push-партии 2026-10-28». Force-push не использовался; pre-push diff-скан секретов — 0 хитов во всех партиях.
+- **N15 — PASS:** Structurize full build+test 4м42с (wrapper 9.4.0 + локальный `-PopcScript`); MineColonies full build+test 3м05с (wrapper 9.2.1 + тот же обход). Без обхода — FAIL (`getDisablePropertyName` groovy-cache; задокументировано).
+- **N10/N17 EO — ВЫПОЛНЕНО:** создан форк `MehanikTMYT/EnderIO`; ветка `port/26.1-nl` (`b2ff370b`) опубликована, подтверждена `ls-remote`.
+- **PL-адаптер — спасён в Git** (см. D1 в DUPLICATES_AND_CONFLICTS): ветка `feature/sg-upgrade-adapter`, коммиты `0219788`/`a32d948`, compileJava PASS; merge в main — только после серверной проверки уровней (P3).
+- **PC:** JDK 25 найден (`jdk-25.0.4.101-hotspot`); QA-Set A (20 jar + SHA256SUMS, 90.6 МБ) доставлен; PC7 GUI — NOT_RUN до ручного запуска (инструкция: `...\Temp\opencode\mcqa-2612\PC7_INSTRUCTIONS.md`).
+- **N14 refresh** — выполняется в фоне (лог `/tmp/refresh-20261028.log`); по промежуточным данным: Jade `26.1.12+neoforge`, KubeJS `26.1.2-8.0.7+neoforge`, Rhino `2101.2.8-build.91+Rhino-1.21`, BetterAdvancedTooltips `2601.1.0-build.11` — новые готовые релизы 26.1.2.
+- **Graph A** — `data/graphs/mods-graph.json`: 278 узлов / 316 рёбер (278 derivation/reference/implementation + 13 integration-рёбер по audit); готов к коммиту после refresh.
+- **Открытыми остаются:** N16 (EO-Mek-кондуиты ~1.9k строк), P3 (серверный probe 4 уровней адаптера), PC7 GUI-волна.
 
 ## Основные числа (roadmap, проверено по `data/mods.yaml`, 278 записей)
 
