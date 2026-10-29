@@ -10,7 +10,7 @@
 |---|---|---|
 | Курьерские дроны / посылки | доставка предметов по адресам (Create packagers, Oritech drone ports) | сеть Create отложена; Oritech — транспортные порты |
 | Программируемые роботы | Lua-управление инвентарём/действиями (turtles, OC-роботы, AC-Drones) | CC: Tweaked — база; OC: Modernized — WAIT |
-| Строительные рои | автоматическая установка блоков по схемам (Applied Automata, Building Gadgets) | Waiting license-check; BG2 уже в системе |
+| Строительные рои | автоматическая установка блоков по схемам (Applied Automata, Building Gadgets) | Applied Automata — WAIT до проверки лицензии; Building Gadgets 2 уже в системе |
 | Личные дроны-спутники | боевые/шахтёрские компаньоны (Modular Drones, Buddy Drones, Robit) | Modular Drones — кандидат |
 | Мини-роботы-компаньоны | Robit (Mekanism), turtles CC:T | присутствуют в существующих модах |
 
@@ -41,11 +41,11 @@ JDT Time Accelerators (26.1.2) — автоматизация Time Wand; AE2-к�
 Обе живые системы — **1.21.1 only**: Create без официальной 26.1.2-сборки, и оба аддона требуют
 Create ≥ 6.0.9 API. Наш Create — собственный порт для 26.1.2 (`QA`). Порядок:
 
-1. Ждать официальные 26.1.2-сборки Mobile Packages / Expanded Logistics ИЛИ сверить API наших строк;
+1. Ждать официальные 26.1.2-сборки Mobile Packages / Expanded Logistics ИЛИ сверить API против наших сборок Create;
 2. выбрать **одну** систему доставки (обоснованно, после QA):
    - Mobile Packages — MIT, открытый код, Robo Bee + адресные посылки + логистические сети;
    - Expanded Logistics — MIT, только CF, исходники не найдены; при наличии репозитория — сравнить
-     функциональность (Delivery Drones, Freight Scanner, CC:T-периферия: НУЖНА для программируемой логистики);
+     функциональность (Delivery Drones, Freight Scanner, CC:T-периферия нужна для программируемой логистики);
 3. Beyond the Belt — исключён (LICENSE ARR + заявленный ai_content + нет исходников);
 4. «Bumblebot» — не подтверждён отказ; функционально ниша закрыта п. 1–2.
 
@@ -99,7 +99,7 @@ Oritech drone ports (межизмеримая отправка) — «тяжёл
 5. Crash-consistency: дрон/робот после рестарта сервера не должен «восстанавливаться с дублированием»
    содержимого; при неопределённом состоянии — сброс в инвентарь владельца, не into мир.
 6. Кросс-измерения: любой межизмеренный перенос — только через собственные «дорогие» механики
-   (Oritech drone ports exp8 не проверен на пропускную/цену — тест), без обхода загрузки чанков.
+   (drone ports Oritech: цена/пропускная способность exp8 не проверены — обязательный тест), без обхода загрузки чанков.
 7. Обязательные QA-сценарии → `docs/industrial-balance-matrix.md` §7 (рои, 100/500/1000 машин,
    MSPT/TPS профилирование Spark).
 
@@ -112,7 +112,7 @@ Oritech drone ports (межизмеримая отправка) — «тяжёл
 | Строительство | Building Gadgets 2 (в системе) → заменить/дополнить Applied Automata, если лицензия проверена |
 | Доставка посылок | Create: Mobile Packages ИЛИ Expanded Logistics — один после 26.1.2-статуса; Oritech ports как «промышленный канал» |
 | Личные дроны-спутники | Modular Drones (после QA зависимостей) |
-| Двойные/тяжёлые системы | Не ставить: д Override Beyond the Belt, AC-Drones, Buddy Drones вместе с Modular Drones |
+| Двойные/тяжёлые системы | Не ставить: Beyond the Belt (ARR), AC-Drones; Buddy Drones не ставить вместе с Modular Drones |
 
 ## 9. Ссылки
 

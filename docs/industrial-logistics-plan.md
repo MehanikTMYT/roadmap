@@ -11,7 +11,7 @@
 | Решение | Содержание |
 |---|---|
 | ThermaDucts | основной кандидат «Thermal Dynamics» под 26.1.2: NeoForge-only 1.0.2 (2026-10-10), код MIT, ассеты CC BY-NC-SA 4.0. `plan USE`, `status USE_READY` — нужен QA + проверка баланса Cryo-Stabilized |
-| DynamiDucts | оригинал ThermaDucts (`OPTIONAL/WAIT`): альтернатива для сравнения, в пачку с ThermaDucts не ставится |
+| DynamiDucts | upstream-оригинал ThermaDucts (`OPTIONAL/WAIT`): альтернатива для сравнения, в пачку с ThermaDucts не ставится |
 | Another Dynamics / Modern Dynamics / Pipez | резервы-альтернативы (`OPTIONAL`), одновременно с ThermaDucts не устанавливаются |
 | Официальная Thermal Series (CoFH) | стоп на 1.20.1/11.x, веток 26.x нет → `REF` для всех девяти модов; самостоятельный порт — не приоритет |
 | Oritech | `USE/USE_READY` (26.1.2 exp-ветка) — уникальные механики в дополнение к MI, не вторая основная ветка |
@@ -47,7 +47,7 @@ CurseForge-only модов в запуске. Всё это — обязател
 (требует NeoForge ≥ 26.1.2.76; наша базовая платформа .122 — совместимо по диапазону).
 **Лицензия:** `MIT AND CC-BY-NC-SA-4.0` (код MIT, clean-room; ассеты — производные от Thermal Foundation /
 Thermal Dynamics 1.12 под CC BY-NC-SA 4.0). **Зависимости: не объявлены** (standalone).
-**Происхождение:** форк DynamiDucts (Leclowndu93150), перецелен с 1.21.x на 26.1.2 только-NéoForge.
+**Происхождение:** форк DynamiDucts (Leclowndu93150), перецелен с 1.21.x на 26.1.2 (только NeoForge).
 
 Функции (по описанию проекта и changelog 1.0.0–1.0.2):
 
@@ -57,11 +57,11 @@ Thermal Dynamics 1.12 под CC BY-NC-SA 4.0). **Зависимости: не о
 - **Сервоприводы, ретриверы, фильтры — по 5 тиров**; whitelist/blacklist, сортировка по моду, component-match;
 - Редстоун-управление (Disabled/Low/High) на приводах, 16-канальные redstone-реле;
 - **Transport Ducts (viaducts)** — перенос игроков; Structural Ducts; Lux Ducts; Covers;
-- 9 сплавов с отдельными рецептами (Lead, Tin, Silver, Invar, Electrum, Bronze, **Signalum, Endérium, Lumium**).
+- 9 сплавов с отдельными рецептами (Lead, Tin, Silver, Invar, Electrum, Bronze, **Signalum, Enderium, Lumium**).
 
 Служебное (для QA): в 1.0.2 закрыт многопользовательский exploit (телепорт в чужую транспортную сеть и
-дистанционная правка чужих каналов обойдённым клиентом) —.Security-регресс проверять присоединением
-втором клиентом.
+дистанционная правка чужих каналов обойдённым клиентом). Security-регресс проверять с подключением
+второго клиента.
 
 ### 2.1. Уровни флюсдуков
 
@@ -87,21 +87,21 @@ Thermal Dynamics 1.12 под CC BY-NC-SA 4.0). **Зависимости: не о
 План ограничений:
 
 1. **Не менять класс** ThermaDucts. Ограничение делается поверх: конфиг (`config`-ключ ThermaDucts, если
-   живой) или собственным мостом из Compact Industry: `CryoGate` — EnergyStorage-обертыш между сетью
-   и/или storage узлами (лимит, конфигурируемый KubeJS/конфиг-завшего).
-2. Обязательная проверка переполнения types: суточная сеть на нескольких Cryo-каналах многоуровневых
-   FE-источников (MI reactor / Mekanism generator / Draconic) с Spark-профилированием.
-3. Endgame-рецепт должен быть дорогим и требовать поздних материалов (см. §3.2 и
+   живой) или собственным мостом из Compact Industry: `CryoGate` — обёртка EnergyStorage между сетью
+   и/или storage-узлами (лимит, конфигурируемый KubeJS или конфиг-ключом).
+2. Обязательная проверка переполнения числовых типов: сеть на нескольких Cryo-каналах от многоуровневых
+   FE-источников (MI reactor / Mekanism reactor / Draconic) с Spark-профилированием.
+3. Endgame-рецепт должен быть дорогим и требовать поздних материалов (см. `docs/compact-industry-design.md` §1 и
    `docs/industrial-balance-matrix.md`).
 
 ### 2.3. Cryo-Stabilized: необходимые условия
 
-- **Есть**beat в ThermaDucts (внутреннее имя `SUPERCONDUCTOR`, рендер с криотеемом внутри) — живой тир.
+- **Есть** в ThermaDucts (внутреннее имя `SUPERCONDUCTOR`, рендер с криотеумом внутри) — живой тир.
 - Прогрессия тиров (как запрошено): Leadstone → Hardened → Redstone/Signalum → Resonant → Cryo-Stabilized.
   Названия и скорости сверить с фактической реализацией (см. выше; значения по коду, не официальные).
 - Рецепт: проверяется при QA. Если криотеум недоступен без CoFH (ThermaDucts включает 9 сплавов standalone;
-  наличие «cryo-theum» в наборе — сверить), предложить **наш рецепт через Resource Unification / KubeJS**:
-  поздние материалы (на собержении MI/Mekanism/EI, эндериум-подобные), дорогой состав, гейт
+  наличие «cryotheum» в наборе — сверить), предложить **наш рецепт через Resource Unification / KubeJS**:
+  поздние материалы (на экономике MI/Mekanism/Ender IO, эндериум-подобные), дорогой состав, гейт
   Progression Core. Не вводить новую руду.
 
 ## 3. Энергетические сети сборки
@@ -109,10 +109,10 @@ Thermal Dynamics 1.12 под CC BY-NC-SA 4.0). **Зависимости: не о
 | Слой | Владелец | Комментарий |
 |---|---|---|
 | FE-магистраль | **ThermaDucts** (6 тиров) | основной перенос FE между машинами |
-| Машкины подключение | ThermaDucts servos/ducts ↔ capabilities модов | IEnergyStorage (FE) у MI, Mek, EIO, Oritech, Compact Industry |
-| MI внутренняя сеть | MI cables (у MI порт шелест) | не заменять; ThermaDucts НЕ подключается вместо кабелей MI |
-| Mekanism | Mekanism (наш порт, `QA`): universal cables в переписи модуля Mek-conduits | концентрат химии и heat — отдельно |
-| Create | SU — без прямого конверсий | мост только через наш Hybrid Kinetics |
+| Подключение машин | ThermaDucts servos/ducts ↔ capabilities модов | IEnergyStorage (FE) у MI, Mek, EIO, Oritech, Compact Industry |
+| MI внутренняя сеть | собственные cables MI | не заменять; ThermaDucts НЕ ставится вместо кабелей MI |
+| Mekanism | Mekanism (наш порт, `QA`): universal cables в переписи модуля Mek-conduits | концентрация химии и heat — отдельно |
+| Create | SU, без прямых конверсий | мост только через наш Hybrid Kinetics |
 | ME-запас | AE2 (FE-in-ME = транспорт, не генерация) | правило уже закреплено (`docs/architecture.md`) |
 | Конверсия FE↔EU↔Joules | Hybrid Kinetics / отдельные мосты | не встраивать в ThermaDucts |
 
@@ -126,7 +126,7 @@ Thermal Dynamics 1.12 под CC BY-NC-SA 4.0). **Зависимости: не о
 
 - сторона/направление (Extract/Insert/None) выставляется **на живом канале** (по модели Thermal Dynamics);
 - приоритет маршрутов — nearest/round-robin и др.; редстоун-режим на приводе;
-- фильтры 5 тиров и ретриверы с дистанцией — от малого тира без blockplace-exploit (#)**;
+- фильтры 5 тиров и ретриверы с дистанцией — от младшего тира; проверка отсутствия exploit'ов (создание/уничтожение блоков);
 - интеграционный тест для каждого донора из матрицы: extract→insert, keep in machine, redstone toggle,
   авто-выгрузка в трубы при незанятых слотах.
 
@@ -169,7 +169,7 @@ Ender IO conduits остаются отдельной нишей (компакт
   out of the box») — отдельный модуль AE Compendium для Oritech не создаётся без специальной потребности.
 - **GuideME / Modpack Guide Integration**: книги встроек JDT (Patchouli) и Oritech (Oracle Index) —
   не дублировать GuideME; события в аудите адаптеров.
-- **KubeJS**: балансировка ThermaDucts-конфигов, mushrooms Oritech через `kjs-oritech` (ARR), рецепты
+- **KubeJS**: балансировка ThermaDucts-конфигов, рецепты Oritech через `kjs-oritech` (ARR), рецепты
   Compact Industry через собственные serializers.
 - **MineColonies**: снабжение колонии (Volcanic Mason — существующая колониальная генерация камня;
   Compact Industry генератор камня обоих источников сонастраивается под общий тег).
@@ -179,12 +179,11 @@ Ender IO conduits остаются отдельной нишей (компакт
 ## 8. Порядок работ (не в активной очереди портов)
 
 1. **QA ThermaDucts 1.0.2** (см. тест-матрицу): выделяемый сервер, сети, servos к машинам, Cryo-проверка.
-2. Проверка и легирование блоков Fe-перегрузок/атрибута ассетов нет: jar цельный — а attributive данные в
-   `CREDITS`/`LICENSE`-разделе сборки.
+2. Проверка лицензии/атрибуции ThermaDucts при включении в сборку: jar распространяется целиком, ссылки на его `LICENSE`/`CREDITS` — в документации сборки.
 3. Только после: план балансировки Cryo (конфиг/мост), сетевая интеграция в пачку (Pack Compendium
    очередной набор), recipe-гейты Progression Core.
-4. Compact Industry — только после утверждения спецификации (doc C) и на отдельном дереве; P0 релиз —
-   сначала отдельный jar, не в Compendium-альбом.
+4. Compact Industry — только после утверждения спецификации (документ C) и на отдельном дереве; P0-релиз —
+   сначала отдельный jar, не модуль Compendium-сборки.
 
 ## 9. Ссылки
 
