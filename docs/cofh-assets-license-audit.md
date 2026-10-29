@@ -52,6 +52,24 @@ Thermal-серии легально — без нарушения прав и б
   2026-10-28 (сравнение md5 выборки против `CoFH/ThermalFoundation-1.12-Legacy` /
   `CoFH/ThermalDynamics-1.12-Legacy`): часть файлов /**byte-identical**/** к 1.12-легаси (ветки
   `src/main/resources/assets/thermaducts/...`).
+
+### 2.1. Лицензионная проверка ThermaDucts 1.0.2 пофайловой сессией (2026-10-29)
+
+При QA сессии дополнительно сверено (исходный клон ветки `26.1.2`, обновлён 2026-10-29):
+
+- `README.md`: Attribution-текст подтверждает происхождение ассетов от Thermal Foundation /
+  Thermal Dynamics 1.12 legacy (CC BY-NC-SA 4.0) и clean-room код; «per the CoFH "Don't Be a Jerk"
+  license, this project maintains a visible public repository» — правило DBaJ уважено.
+- `LICENSE` — MIT (©2026 Leclowndu93150, ©2026 mervyn); в `neoforge.mods.toml` — `license = "MIT"`;
+  jar не содержит отдельного ресурсного LICENSE-файла — ссылаться на README/репозиторий.
+- Рецепты в jar (105) — собственные datapack-рецепты мода; «криотеум» отсутствует, Cryo-рецепт —
+  electrum + hardened glass + blue ice (целосные ванильные/свои материалы).
+- Репозиторий `ImEden6/ThermaDucts`: issues отключены (`has_issues: false`) — известные критические
+  ошибки через публичный трекер не фиксировались; проверка changelog 1.0.0–1.0.2: закрыты missing
+  models/recipes/loot, attachments-drop, multiplayer exploit (телепорт/правку чужих сетей), relay-меню.
+
+Вывод: включение ThermaDucts jar в пачку целиком (без нарезки ресурсов) и ссылка на его
+LICENSE/README — легально; мы не используем их ассеты как «наши» и не копируем код.
 - **DynamiDucts** — родительский проект ThermaDucts, та же практика атрибуции.
 - **Modern Dynamics** — README: «Reusing TD's textures (modified) is allowed by TD's license. All code
   is original» + указание CC BY-NC-SA 4.0 для арт/звука (©2012–2017 CoFH).
@@ -103,6 +121,10 @@ Thermal-серии легально — без нарушения прав и б
   Source: https://github.com/CoFH/…».
 - Отдельные LICENSE-файлы: LICENSE (код мода), LICENSE-ASSETS (CC BY-NC-SA 4.0 для выбранных файлов),
   LEGAL (свод). Репозиторий ThermaDucts — ссылка на его LICENSE (MIT + CC BY-NC-SA) в сборке.
+- **Реестр ассетов Compact Industry** (формат: файл, автор, источник, лицензия, изменения) —
+  ведётся в репозитории мода (`assets/ATTRIBUTION.md`, CSV-дополнение) и описан в
+  `docs/compact-industry-design.md` §21; предусловие: файл без строки реестра не переносится.
+  Первое заполнение — до S0 (спецификация готова 2026-10-29).
 
 ## 6. Что делаем своими руками (замена)
 

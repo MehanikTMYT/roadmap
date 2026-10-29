@@ -21,6 +21,7 @@
 | [`docs/ai-policy.md`](docs/ai-policy.md) | политики upstream по ИИ: где ИИ-работа запрещена (TFMG), где нельзя отправлять ИИ-код в PR | вручную, при добавлении модов |
 | [`docs/performance.md`](docs/performance.md) | профили stable/experimental, собственный Performance Suite, regression-метрики | вручную |
 | [`docs/industrial-logistics-plan.md`](docs/industrial-logistics-plan.md) · [`docs/compact-industry-design.md`](docs/compact-industry-design.md) · [`docs/drones-and-robotics.md`](docs/drones-and-robotics.md) | промышленно-логистическое направление: ThermaDucts/энергия/Cryo, собственный мод Compact Industry, дроны и роботы | вручную |
+| [`docs/thermaducts-qa.md`](docs/thermaducts-qa.md) | QA ThermaDucts 1.0.2 на 26.1.2.122: механика сетей (буфер/Pass-through Cryo), тиры FE, производительность, известные дефекты и открытые сценарии | вручную, за сессией QA |
 | [`docs/cofh-assets-license-audit.md`](docs/cofh-assets-license-audit.md) · [`docs/industrial-balance-matrix.md`](docs/industrial-balance-matrix.md) | лицензии CoFH-ассетов и баланс/тесты промышленного направления | вручную |
 | [`docs/history/`](docs/history) | зафиксированные снимки master-list | только добавлять |
 | [**Граф плана**](https://graph.mehhost.ru/overview/plan/graph.html) | шаги работ, статусы и зависимости (Graphify, узлы `plan::*`); исходник — `graphs/plan/plan.dot` в Graphify workspace | вручную + `scripts/plan-graph.py` |

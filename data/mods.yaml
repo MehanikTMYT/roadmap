@@ -2922,13 +2922,12 @@
 - section: thermal
   name: ThermaDucts
   plan: USE
-  status: USE_READY
+  status: QA
   source: ImEden6/ThermaDucts
   modrinth: thermaducts
   curseforge: thermaducts
   fork: ''
-  notes: '2026-10-29: приоритетный кандидат логистики. NeoForge-only 26.1.2: 1.0.2 release (2026-10-10, требует NeoForge 26.1.2.76+); Modrinth iPz0KUii + CF (id 1590868). Форк DynamiDucts: код MIT (clean-room, публичный репо по правилу DBaJ), ассеты из Thermal 1.12 legacy под CC BY-NC-SA 4.0 — см. docs/cofh-assets-license-audit.md. Функции: fluxducts 6 тиров Leadstone→Cryo-Stabilized (внутр. SUPERCONDUCTOR; по чтению кода FE/t 1000/4k/9k/16k/25k, Cryo = Integer.MAX_VALUE — ПРОВЕРИТЬ НА МЕСТЕ и ограничить конфигом/мостом до разумного потолка, не бесконечность), fluidducts Basic/Hardened/Super-Laminar/Signalum-Plated, itemducts Basic/Dense/Impulse/Vacuum/Flux-Plated, servos/retrievers/filters 5 тиров, redstone relay 16 каналов, transport ducts (viaducts), lux ducts, 9 отдельно-крафтимых сплавов. Зависимостей не объявлено. В 1.0.2 закрыт сетевой exploit телепорта/переименования чужих сетей. QA: сети item/fluid/FE подключать к MI/Mek/Create/EIO, MSPT при 1000+ машин, числовая точность при огромных
-    потоках FE, выравнивание сплавов в Resource Unification'
+  notes: '2026-10-29 (QA, первая headless-сессия): приоритетный кандидат логистики. NeoForge-only 26.1.2: 1.0.2 release (2026-10-10, требует NeoForge 26.1.2.76+); Modrinth iPz0KUii + CF (id 1590868). Форк DynamiDucts: код MIT (clean-room, публичный репо по правилу DBaJ), ассеты из Thermal 1.12 legacy под CC BY-NC-SA 4.0 — см. docs/cofh-assets-license-audit.md. Полный отчёт: docs/thermaducts-qa.md (артефакты agent-work/thermaducts-qa-20261029). Подтверждено runtime-сервером 26.1.2.122: старт PASS; сети item 100/500/1000 PASS (TPS 20,00; JFR ~10 мс/тик CPU при 2000+ труб); item E2E (basic и impulse) PASS; save/restart и выгрузка чанков PASS; приводы (5 тиров 60..10 т, Redstone Disabled/Low/High; дефолт HIGH = «спит» без сигнала — гайд) сохраняются. Энергия: тиры 1000/4k/9k/16k/25k FE/t (конфиг baseTransfer 100..10000), буфер сети int, наполнение ТОЛЬКО пушем доноров; Cryo = SuperConductorGrid pass-through без буфера: тянет MAX_INT из источников и раздаёт атомарно, остаток возвращается; конфигом НЕ ограничивается (ограничение — только внешним мостом); O(s×n) вставок/тик — риск гига-сетей. Cryo-рецепт: Resonant-empty + electrum + hardened glass → empty (×6), + blue_ice → duct; криотеум не нужен. Fluid: сеть = один танк, throughput НА СЕТЬ (120/240/1920 mB/t), «unlimited» Super-Laminar в README НЕ соответствует коду (×16). Открыто: клиентские сценарии (меню труб, security со вторым клиентом, FE-перенос между машинами — доноры обязаны push, fluid-runtime, интеграции MI/Mek/Create/EIO/Oritech/JDT/MineColonies); предметы в полёте при рестарте НЕ сохраняются и НЕ дропаются (issue автору, обход — стоп приводов перед save); из-за этого USE_READY снят, статус QA до клиентской сессии'
   id: thermaducts
 - section: thermal
   name: DynamiDucts

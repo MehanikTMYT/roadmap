@@ -18,6 +18,10 @@
 | 2026-10-28 | Silent Gear runServer probe4 (qaJar через mods/-папку) | PASS (7/8): найден дефект no-op smithing — matches() пропускал дубликат upgrade, рецепт съедал ингредиенты без результата | silentgear-runserver-probe4.log |
 | 2026-10-28 | Silent Gear smithing no-op fix | коммит 2f47afd7 (fleet/26.1.x) | matches+assemble защищены: дубликат/невалидный input не потребляет ингредиенты |
 | 2026-10-28 | Silent Gear runServer probe5 после fix 2f47afd7 | **PASS 13/13 + SGQA COMPLETE** | silentgear-runserver-probe5.log; smithing-контракт runtime-подтверждён |
+| 2026-10-29 | ThermaDucts 1.0.2 dedicated сервер (26.1.2.122, Java 25, изоляция srv26-therma) | PASS старт (Done 21.5/9.7 s), kqueue-noise не модовый | agent-work/thermaducts-qa-20261029/server-test1.log |
+| 2026-10-29 | ThermaDucts: сети itemducts 100/500/1000 + 17 резонант-серво + 305 energy ducts | PASS: TPS 20,00–20,03 (vanilla /debug 600–1204 тиков), JFR ~20–25 % тика; ~/1,1 ГБ RSS |thermaqa*.jfr + build*.log |
+| 2026-10-29 | ThermaDucts item E2E: basic 11 труб; impulse 10 труб; рестарт-проверки | PASS delivery (source опустел, приёмник получил 64/стик) | /data get NBT в server-test1.log |
+| 2026-10-29 | ThermaDucts energy-механика: чтение MIT-кода + NBT (EnergyShare, GridEnergyStorage, SuperConductorGrid) | факты зафиксированы в docs/thermaducts-qa.md; FE-перенос между машинами требует клиента | docs/thermaducts-qa.md |
 | 2026-10-28 | Beheading `./gradlew build` | PASS | beheading-0.2.0.jar (42 файла; mods.toml, GLM json, heads, trait, lang) |
 | 2026-10-28 | Beheading runServer smoke1 | FAIL: JPMS ResolutionException — silent-gear jar (shadowed) уже содержит классы Silent Lib; отдельный silent-lib мод дублирует пакеты | beheading-runserver-smoke1.log; фикс df6e039 (localRuntime только silentgear jar) |
 | 2026-10-28 | Beheading runServer smoke2 (после df6e039) | FAIL: silentgear мод загрузился, но требовал silentlib (required-зависимость в mods.toml) — single-jar вариант не работает | beheading-runserver-smoke2.log |

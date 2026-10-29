@@ -212,3 +212,212 @@ Compact Industry
 3. Включение в пачку: отдельный jar (предложение) или сборка через Pack Compendium.
 4. Список P1: финальное решение после compare-analysis (пересечения с Oritech и аграрными модами).
 5. Нужен ли `world-interaction` режим в релизе (может остаться dev-only).
+
+# Часть II. Техническая спецификация реализации (ревизия 2026-10-29)
+
+Дополнение по итогам QA ThermaDucts 1.0.2 (`docs/thermaducts-qa.md`) и сверки NeoForge 26.1.2
+Transfer/Config API. Спецификация доведена до уровня, при котором эксплуатационный тик — S0/S1 —
+начинается без дополнительных архитектурных решений. Открытые вопросы (§11) не блокируют S0/S1,
+кроме финального имени mod id (до решения используется рабочее `compactindustry`).
+
+## 12. Технологический базис
+
+- NeoForge **26.1.2.122** (проверенная серверная база — факты в QA-отчёте ThermaDucts §1), Java 25.
+- Вся передача предметов/жидкостей/энергии — через **новый Transfer API 26.x**:
+  `ResourceHandler<ItemResource>`, `ResourceHandler<FluidResource>`, `EnergyHandler`,
+  `Transaction`/`TransactionContext`. Это тот же интерфейс, который проходил QA ThermaDucts —
+  совместимость межмодовая становится проверенной практикой, а не гипотезой.
+- Устаревшие `IItemHandler`/`IFluidHandler` в новых классах не используем (в 26.1.2 они помечены
+  к удалению; исключение — тонкие bridge-адаптеры для модов, ещё переходящих с legacy, — отдельная
+  обёртка, не в ядре).
+- Регистрация капабилити: `RegisterCapabilitiesEvent` per BlockEntityType + per-side фабрика
+  (паттерн фактически проверен: так сделаны ThermaDucts и MI-порт).
+- Зависимости: CoFH Core не нужен и не используется; чистий clean-room относительно кода CoFH.
+
+## 13. Модульная структура репозитория
+
+```
+compactindustry/
+├── core/
+│   ├── registration/   DeferredRegister: blocks, items, BE types, menus, serializers, аугменты
+│   ├── config/         ModConfigSpec: тиры, бюджет бачинга, лимиты аугментов
+│   ├── net/            payloads инкрементальной синхронизации BE
+│   └── world/          protection-адаптеры (FTB Chunks/Teams; optional), чанковые утилиты
+├── machine/
+│   ├── MachineBlockEntityBase        каналы, side-mask, буферы, redstone, бачинг
+│   ├── MachineItems/MachineFluid/MachineEnergy   обёртки Transfer API над буферами
+│   ├── MachineTickingService         серверный планировщик пакетов (§16)
+│   └── SideConfig                    маска: NONE / INSERT_ONLY / EXTRACT_ONLY / BOTH
+├── augments/           AugmentItem, AugmentRegistry, правила наложения (§17)
+├── recipes/            RecipeType + Serializer (датапак JSON), datagen, KubeJS-хук
+├── machines/
+│   ├── stonegenerator/ P0 каменный генератор
+│   └── aquousaccumulator/ P0 водный аккумулятор
+├── compat/
+│   ├── emi/            EMI plugin: категории машин
+│   ├── jade/           Jade provider: прогресс, буферы, side-config
+│   └── ftb/            защита мира (optional-адаптер)
+├── tests/              gametests + стресс-харнесс (100/500/1000 машин)
+└── assets/             собственные текстуры, ATTRIBUTION.md + LICENSE-ASSETS
+```
+
+## 14. Базовая модель машины
+
+Все машины — наследники `MachineBlockEntityBase` с общей логикой (server-authoritative):
+
+- **Side-каналы.** Три канала — items / fluids / energy — настраиваются независимо по каждой из
+  6 сторон: `NONE / INSERT_ONLY / EXTRACT_ONLY / BOTH` (для энергии: `NONE / INSERT_ONLY /
+  EXTRACT_ONLY`; BOTH у энергии не смыслён). Дефолты: items DOWN = EXTRACT_ONLY (выдача буфера),
+  fluid все стороны NONE, energy все стороны INSERT_ONLY (заряд). Дефолт-матрица переопределяется
+  конфигом и GUI.
+- **Буферы.** Items — слоты фиксированного размера по тиру (cap в конфиге); fluids — до двух
+  баков (входной/выходной) ёмкостью по тиру; energy — int-буфер (NeoForge int API; тот факт, что
+  долгие буферы не требуются, подтверждён QA ThermaDucts §3.4: перфект объёма достигается в
+  машинах, а не в сетях).
+- **Redstone:** `ALWAYS_ACTIVE / REDSTONE_LOW / REDSTONE_HIGH`. Дефолт — ALWAYS_ACTIVE.
+  Урок из QA ThermaDucts (§5.3): «свежепоставленный привод молчит до neighbor-update» не
+  повторяем — наша машина активна сразу, режим меняется только пользователем.
+- **Аугмент-слоты:** 3 универсальных (§17), расширяются для P1/P2-машин.
+- **Рецепт:** активный id + progress (тико-счётчик) + окно бачинга.
+- **Состояние сохраняется как схема v1**: BE ValueOutput/ValueInput 26.1.2, versioned codec,
+  миграции по version-полю; инвариант теста — save/load идентичен, не теряет и не дублирует.
+
+Инварианты (обязательные gametests):
+
+1. Мутация буферов только через один `Transaction` на операцию-батч (атомарность; откат при отказе).
+2. Нет частично выполненных операций: extract/fluid/energy согласованы в одной транзакции.
+3. Клиентская синхронизация — дифф (progress, целые уровни буферов, режим), не полный BE-save;
+   троттлинг ≤ 8 Гц на BE.
+4. World-interaction (P1+, opt-in) проверяет protection-адаптер; ни одна штатная P0/P1 механика
+   не трогает мир (сравни Cobblegen/CobbleGen-референсы — они «микр» по дизайну).
+
+## 15. Рецепты (data-driven)
+
+Тип `compactindustry:stone_generator` (схема-draft, datagen + KubeJS-хук — свои сериализаторы):
+
+```json
+{
+  "machine": "stone_generator",
+  "extra_inputs": { "lava": 900, "water": 1500 },
+  "catalyst": "#minecraft:blue_ice",
+  "output": { "id": "minecraft:cobblestone", "count": 1 },
+  "fe_per_block": 200,
+  "ticks_per_block": 20
+}
+```
+
+- Входные fluids разрешаются через fluid-теги общего состава (Industrial Fluid Unification),
+  выходной предмет — канонический id/тег Unification; своих дублей ресурсов мод вводит ноль.
+- Разница тиров — формулы масштабирования (конфиг), не тиражирование JSON.
+- Катализатор (item-тег) опционален: включён только для рецептов типа basalt.
+
+Таблица базовых рецептов (буферный режим 1 `consumption`, расчёт на 1 блок):
+
+| Выход | Ввод | Катализатор | FE/блок | Тков/блок |
+|---|---|---|---|---|
+| Булыжник | 1 mB воды + 1 mB лавы | — | 200 | 20 |
+| Камень | 2 mB воды + 2 mB лавы (медленное остывание медленнее) | — | 300 | 40 |
+| Базальт | 1 mB лавы | `#compactindustry:basalt_catalyst` (blue ice) | 450 | 40 |
+| Обсидиан | 5 mB лавы (без воды — «остывание» отдельно) | — | 800 (мин. 20× время) | 400+ |
+
+Это стартовые значения калибровки; финальные — после баланс-тестов против Create/MI/Mekanism и
+Volcanic Mason (см. `docs/industrial-balance-matrix.md` §4: генерация камня — владение только
+Compact Industry; REF-моды Cobblegen Galore/CobbleGen/Haven не в пачке).
+
+## 16. Пакетная обработка (batching) — текст задания «не выполнять десятки отдельных операций»
+
+`MachineTickingService` — один планировщик на ServerLevel (по образцу NetworkManager ThermaDucts):
+
+- Машины живут в round-robin bucket списке; за тик обрабатывается конфигурируемый чанк
+  (дефолт 128 машин). Каждая машина тикает раз в bucket-интервал, а не каждый тик.
+- Один тик машины = одно полное batch-действие: выдача `batchCount` блоков одной вставкой
+  `ItemResource × count` (Transfer API: один insert с amount > 1), а не batchCount
+  отдельных вставок.
+- Расход лавы/воды также одним вызовом (суммарный объём пары fluid за batch ≤ 2 вызова).
+- Пересчёт конфигурации (recipe/tier-индекс) — не чаще 1 раза в 20 тиков на машину.
+- БЕ вне загруженных чанков в bucket не попадают (список обновляется по чанковые события).
+- Цель S4-стресс: ≤ 3 мс/тик на весь сервис при 1000 машин (методика замера как в QA ThermaDucts §6).
+
+## 17. Аугменты
+
+Слоты: 3 универсальных для P0; специальные P1/P2 — отдельные слоты. Универсальные типы:
+
+| Аугмент | Эффект | Ограничение |
+|---|---|---|
+| Speed I–IV | множитель скорости ×2/×3/×4/×5 + пропорциональный рост FE-нагрузки | итог капается config.maxMultiplier |
+| Throughput I–III | буфер ×2/×3/×4 | итоговый объём cap (дефолт 4096 блоков) |
+| Efficiency I–III | −15 %/−25 %/−35 % FE на блок | ниже 40 % исходного не опускается |
+| Extra Slots I–II | +1/+2 слота выходного буфера | в пределах лимита тира |
+| Batch I–III | пакет ×2/×4/×8 за окно | не быстрее «естественного» потолка тира |
+| Machine-specific (P1+) | режимы машины (например, obsidian-концентрация) | per-machine, по правилам этого раздела |
+
+Правила наложения:
+
+- Разные типы stack **с полным перемножением**; одинаковый тип — НЕ stack (побеждает максимальный).
+- Итоговый множитель: `clamp(произведение, 1, maxMultiplier)`; глобальный cap по умолчанию ×10.
+- Извлечение аугментов — только wrench-режимом; никаких «инвентарных» побочных маршрутов.
+- Идентификация через DataComponents, не через ad-hoc NBT.
+- Без бесконечного роста характеристик: каждое приращение ограничено cap конфига.
+
+## 18. Матрица сторон блока (per-channel) — детализация
+
+| Сторона | ITEM (дефолт) | FLUID (дефолт) | ENERGY (дефолт) |
+|---|---|---|---|
+| Down | EXTRACT_ONLY (выдача буфера) | NONE | INSERT_ONLY (заряд) |
+| Up | NONE | NONE | INSERT_ONLY |
+| North/South | NONE | NONE | INSERT_ONLY |
+| West/East | NONE | NONE | INSERT_ONLY |
+
+Гуй: все 6 сторон × 3 канала; режимы item/fluid — None/In/Out/Both; энергия — None/In/Out.
+Семантика повторяет проверенный у ThermaDucts ConnectionType (NORMAL/BLOCKED/ENERGY/FORCED) с
+исправленным UX (первый серверный «установился-и-молчит» не повторяется).
+
+## 19. Интеграция с ThermaDucts и трубами
+
+- Совместимость через стандартные `Capabilities.*` 26.1.2: ThermaDucts-сервоприводы/фильтры
+  «видят» машины как обычный контейнер (QA-достойный способ — способ из ThermaDucts §3: servos
+  работают с любым инвентарём). Жёсткой зависимости от ThermaDucts нет: если в пачке владелец
+  выбрана иная трубо-система (DynamiDucts / EIO), всё работает так же.
+- Обязательные интеграционные сценарии (сценарии QA ThermaDucts §8 и матрицы):
+  extract→insert во всех схемах; keep-in-machine при заполнении; redstone toggle; side-aware
+  поведение; повторные тесты для item/fluid/energy отдельно.
+- Согласование прогрессии: базовые тиры Compact Industry работают уже с Leadstone-трубами
+  (1 000 FE/t — факты ThermaDucts QA §3.1), поздние тиры — от Signalum до Resonant.
+
+## 20. GUI, EMI, Jade, конфиги
+
+- **GUI** (native Menu/Screen 26.1.2): слоты выходного буфера, fluid-баки, energy bar,
+  side-config overlay, augment slots, redstone режим, batching-инфо. Текстуры — собственные
+  в Thermal-стиле (не копии аутентичного CoFH-арта);
+  требования — `docs/cofh-assets-license-audit.md` §5–6 (ATTRIBUTION + LICENSE-ASSETS).
+- **EMI** plugin (в этом же дереве мода): категории каменного генератора/аккумулятора с
+  тир-вариантами, катализаторными входами; рецепты читаются через тот же Serializer.
+- **Jade** provider: прогресс, буферные уровни, активный режим, side-config.
+- **Конфиги**: `server.toml` = производственные капы и batch-бюджет; `common.toml` = режимы тиров.
+- **Datapack-рецепты**: §15; KubeJS умеет overlay рецепты (тот же Serializer).
+
+## 21. Asset-реестр (обязателен до S1)
+
+Мы не копируем современный CoFH-арт (1.16+ требует Discord-запроса). Источники: собственные
+текстуры; при заимствовании — только 1.12-legacy под CC BY-NC-SA 4.0 с атрибуцией и записью
+производного эффекта ShareAlike. Формат (`assets/ATTRIBUTION.md`) — строка на файл:
+
+| Файл | Автор | Источник | Лицензия | Изменения |
+|---|---|---|---|---|
+| assets/compactindustry/textures/…/stone_generator_*.png | собственная работа | — | CC-BY-NC-SA-4.0 (производный стиль, не копия) | redraw под 26.1.2 |
+
+Правило: **файл без подтверждённой лицензии в реестре — не переносится**; проверка в сборке
+(скрипт-валидатор перед release-пакетом).
+
+## 22. План реализации (обновлён по итогу QA 2026-10-29)
+
+| Этап | Объём | Критерий сдачи |
+|---|---|---|
+| S0 | scaffolding + базовый BE (§12–§18) | dedicated server стартует, блоки регистрируются |
+| S1 | P0-машины (§1.1–1.2, §15–§16) | gametests: производство без мир-блоков/сущностей; буфер; auto-output; redstone; save/load; чанки |
+| S2 | аугменты (§17), EMI/Jade/KubeJS, Unification-теги | полная связка с EMI plugin |
+| S3 | P1-машины только после compare-analysis | отчёт по каждому агрегату |
+| S4 | стресс 100/500/1000 машин + Spark | в пределах budgets: ≤ 3 мс/тик |
+| S5 | Pack Compendium интеграция, Progression Core, quest-gates | отчёт по правилам handoff |
+
+Порядок сдачи каждого этапа — по правилам docs/active-work-2026-10-27.md.
