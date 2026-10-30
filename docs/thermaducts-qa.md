@@ -8,7 +8,7 @@
 ветки `26.1.2`, полный лог серверной сессии `server-test1.log`, JFR-профили `thermaqa*.jfr`,
 логи RCON-сессий `build*.log`. Дополнительные артефакты вечернего probe-прохода (§9) и
 исправления (§10): `agent-work/thermaducts-qa-20261029/probe/` — `therma_probe-1.0.0-26.1.2.jar`
-(SHA-256 `d6ef1d36…`, пакет `/tmp/opencode/therma-probe/`) — инструментальный QA-мод
+(SHA-256 `d6ef1d36…`, пакет `agent-work/thermaducts-qa-20261029/probe-src/`) — инструментальный QA-мод
 (бесконечный FE-источ­ник, drain/pull/push-счётчики в NBT с опциональным per-op cap,
 fluid-источник/приёмник с точными счётчиками mB); в сборку не входит.
 
