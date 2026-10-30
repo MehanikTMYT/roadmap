@@ -410,7 +410,6 @@ ThermaDucts, где тот же merge-подход заработал; прич�
 исправлений (fair-share, flight-persistence, cap-free super-laminar), кроме танка-журнала.
 
 ## 13. Ссылки
-## 13. Ссылки
 - docs/industrial-balance-matrix.md — обязательный тест-план (§7) и роли модов.
 - docs/industrial-logistics-plan.md — роли и энергетический план.
 - docs/cofh-assets-license-audit.md — происхождение текстур; ThermaDucts-использование jar целиком.
