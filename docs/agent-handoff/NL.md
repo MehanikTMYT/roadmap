@@ -3,6 +3,26 @@
 Работа ведётся в `/root/home/forks` (Graphify workspace доступен: `/root/home/forks/.graphify-workspace`,
 CLI `/root/.local/bin/graphify`).
 
+## ThermaDucts исправления — состояние 2026-10-30 (QA-сессия, ЗАКРЫТО по §10.3)
+
+- Ветка исходников: `/root/home/agent-work/thermaducts-qa-20261029/src-thermaducts`,
+  `qa-fixes-2026-10-29` (upstream `8043845` + `1960e60` → `e0aa7cd` → `3f1921b` → `8ffb075`).
+  Финальный jar: `thermaducts-1.0.2-qa-fixes-final.jar`, SHA-256
+  `138bc99287556a24be7dbb6f87618e2ac080f16aa92d8743eacb106d98f5e1e5` (в
+  `agent-work/thermaducts-qa-20261029/`, там же `qa-fixes-final-sha256.txt`).
+- Все пункты §10.3 закрыты 2026-10-30: Super-Laminar halving найден и чинен
+  (`FluidGridTank` — один персистентный `SnapshotJournal` вместо per-op; NeoForge FIFO
+  close-order — мотивация описана в комментарии класса), fair-share на приёмниках ровно 50/50
+  без потерь; item-flight persistence — два mid-flight рестарта вернули ровно 256 стиков;
+  буфер Energy-сетей — `EnergyShare=125000` на диске, после reload донор не доливает (буфер полный).
+  Стресс на fix jar (~2100 Super-Cryo + fluid/item): TPS 20,01, JFR в тике 9,9 %, RSS ~1,7 ГБ,
+  исключений от мода нет. Unit-тесты 176/176.
+- Полное описание: `docs/thermaducts-qa.md` §10. Остаток — только клиентская QA и решение
+  владельца о включении ветки (fix-артефакт в пачку не ставится; ThermaDucts остаётся `QA`).
+- ThermaDucts остаётся `QA`; roadmap-док обновлён (§10). Контекст для Compact Industry:
+  «трубы — транспорт, энергетика в машинах» и `INSERT_ONLY` на ввода — уже описаны в
+  `compact-industry-design.md` §14/§19.
+
 ## Состояние на 2026-10-28 (PC OpenCode сессия 1)
 
 1. **Silent Gear — сделано (PC-агент, подтверждено runtime):**

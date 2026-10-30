@@ -185,6 +185,7 @@ EMI Compendium; AE Compendium — только небольшие AE-интег�
 | itemducts: внешняя дверь insert/extract == 0 — hoppers/машины не ходят в сеть напрямую (runtime §9.4) | приводы обязательны на входе; «hopper-driven» сценарии в пачке не работают — выдержать в guide |
 | ёмкость обычной сети = Σ узлов-с-машинами × tier-ёмкость (runtime §9.2.3) | расчёт буфера идти от числа машинных подключений, а не от числа труб |
 | маршруты BFS O(n²) на изменение топологии; retriever O(n) на действие | лимит числа ретриверов в гига-сетях — конфиг/гайд |
+| **2026-10-30: ветка исправлений `qa-fixes-2026-10-29` (src-thermaducts, коммиты `1960e60`→`8ffb075`, jar `138bc992…`)** | fair-share энергии (Cryo+обычные), одно-node Cryo, Super-Laminar pass-through int-max, item-flight persistence, ownership буфера — **все runtime PASS 2026-10-30** (`thermaducts-qa.md` §10.2/§10.3); стресс на fix jar ~2100 Cryo-труб: TPS 20,01, JFR в тике 9,9 %; unit 176/176; ветка не в пачке до решения владельца, ThermaDucts остаётся QA до клиентской валидации |
 
 ## 9. Ссылки
 

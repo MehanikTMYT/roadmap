@@ -22,6 +22,11 @@
 | 2026-10-29 | ThermaDucts: сети itemducts 100/500/1000 + 17 резонант-серво + 305 energy ducts | PASS: TPS 20,00–20,03 (vanilla /debug 600–1204 тиков), JFR ~20–25 % тика; ~/1,1 ГБ RSS |thermaqa*.jfr + build*.log |
 | 2026-10-29 | ThermaDucts item E2E: basic 11 труб; impulse 10 труб; рестарт-проверки | PASS delivery (source опустел, приёмник получил 64/стик) | /data get NBT в server-test1.log |
 | 2026-10-29 | ThermaDucts energy-механика: чтение MIT-кода + NBT (EnergyShare, GridEnergyStorage, SuperConductorGrid) | факты зафиксированы в docs/thermaducts-qa.md; FE-перенос между машинами требует клиента | docs/thermaducts-qa.md |
+| 2026-10-30 | Super-Laminar halving найден и чинен: per-op SnapshotJournal танка + FIFO close-order NeoForge; `FluidGridTank` → один персистентный journal (коммит `8ffb075`) | PASS: приёмник=1 → int-max mB/тик; 2 приёмника → ровно 50/50 (Δ81 mB/~260 G); totals=поставке | logfix-1030/, jar `138bc992…` |
+| 2026-10-30 | Item-flight persistence: два mid-flight рестарта (chest→40 труб→barrel) | PASS: приёмник собрал ровно 256/256 стиков, без дублей/потерь | logfix-1030/final-jar-server.log |
+| 2026-10-30 | Energy-буфер при unload/reload: заряд resonant-сети (donor push 125 000) → stop → region-дамп → reload | PASS: `EnergyShare=125000` на диске; после reload `pushedTotal` не растёт (буфер полный) | logfix-1030/region-bes.txt |
+| 2026-10-30 | Стресс на fix jar: ~2100 Super-Cryo + fluid/item сети + активные доноры | PASS: TPS 20,01 (1202 тика/60 с), JFR в тике 9,9 %, RSS ~1,7 ГБ | fixstress2.jfr |
+| 2026-10-30 | Финальный чистый build fix-ветки без debug-логов | PASS: unit 176/176; jar SHA `138bc992…`; debug-билд `87b9c3c5…` сохранён | qa-fixes-final-sha256.txt |
 | 2026-10-28 | Beheading `./gradlew build` | PASS | beheading-0.2.0.jar (42 файла; mods.toml, GLM json, heads, trait, lang) |
 | 2026-10-28 | Beheading runServer smoke1 | FAIL: JPMS ResolutionException — silent-gear jar (shadowed) уже содержит классы Silent Lib; отдельный silent-lib мод дублирует пакеты | beheading-runserver-smoke1.log; фикс df6e039 (localRuntime только silentgear jar) |
 | 2026-10-28 | Beheading runServer smoke2 (после df6e039) | FAIL: silentgear мод загрузился, но требовал silentlib (required-зависимость в mods.toml) — single-jar вариант не работает | beheading-runserver-smoke2.log |
