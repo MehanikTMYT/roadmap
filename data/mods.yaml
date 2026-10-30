@@ -2937,7 +2937,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: '2026-10-29: оригинал, форком которого является ThermaDucts (MIT код + CC BY-NC-SA 4.0 ассеты из Thermal 1.12 legacy). CF-файл NeoForge 26.1.2 1.2.0 от 2026-10-28 виден в файлах CF — подтвердить прямым скачиванием. Альтернатива ThermaDucts; устанавливать один мод из пары. Решение после QA обеих сборок 26.1.2 (multiversion-обслуживание vs одиночный 26.1.2-таргет)'
+  notes: '2026-10-30 (сравнение с ThermaDucts): оригинал, форком которого является ThermaDucts (MIT код + CC BY-NC-SA 4.0 ассеты Thermal 1.12). Скачивание подтверждено прямым CF-URL (cfwidget+api/v1, БЕЗ CF_API_KEY): dynamiducts-26.1.2-NeoForge-1.2.0.jar, SHA 586cc47b… (9351469, 2026-10-28). Старт 26.1.2.122 PASS (Done 28 c); swap вместо ThermaDucts мягкий (BE-скип, без краша). Состав блоков тот же; отличия от ThermaDucts 1.0.2: (а) капы разных дефектов ThermaDucts upstream (1→N first-takes-all, потеря предметов в полёте на рестарте, super-laminar cap 1920) — ВСЕ ПРИСУТСТВУЮТ в dyna (нет FairAllocator/TravelingItemSaveState/FluidGridSuper); (б) tank rollback-halving в dyna ОТСУТСТВУЕТ (их FluidGridTank уже один персистентный SnapshotJournal — канонический паттерн); (в) headless-серво не запускается (source держит 64, sink 0 в 5- и 40-трубном тесте при том же merge-формате), причина не локализована — нужен клиент для обоих модов. Вывод: multiversion-обслуживание дублировало бы дефекты; fix-ветка применима по смыслу к ThermaDucts, для DynamiDucts потребовалась бы своя (кроме танка). Решение «один из пары» — после клиентской QA'
   id: dynamiducts
 - section: thermal
   name: Another Dynamics

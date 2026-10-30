@@ -378,9 +378,43 @@ Mekanism 10.8.0-homebaked co-load PASS (каждый рестарт). «Труб
 §8. MI/Create/EIO/AE2/Oritech/JDT/MineColonies в этом профиле не запускались — статусы не
 менялись; «не считать co-load полноценной проверкой передачи ресурсов» соблюдено.
 
-## 11. Ссылки
+## 12. Сравнение с DynamiDucts 1.2.0 (26.1.2, 2026-10-30)
+
+Прямое скачивание CF (id 1504254, файл 9351469): `dynamiducts-26.1.2-NeoForge-1.2.0.jar`,
+SHA-256 `586cc47bd4cd511ee52f0aaea50cbbd97a0f6af1d66971532594897bc047e836` — **скачивается без
+CF_API_KEY** (cfwidget + `/api/v1/.../download`), что опровергает прежнее «CF-блокировка» для
+этого пути. Состав блоков — тот же список (6 энерготиров incl. superconductor, fluid incl.
+super, item 6, приводы/фильтры/ретриверы), modid `dynamiducts`, лицензия MIT,
+NeoForge `[26.1.2,)`.
+
+Статический разбор (javap):
+
+| Соответствие дефекта ThermaDucts upstream 1.0.2 | В DynamiDucts 1.2.0 |
+|---|---|
+| 1→N «первый узел забирает всё» (SuperConductorGrid.distributeToOthers) | **тот же код** (нет FairAllocator) |
+| Super-Laminar «unlimited» в README, фактически cap ×16 = 1920 mB/t (runtime-замер: last=1920/t) | **тот же cap**; intake при этом int-max |
+| потеря предметов в полёте на save/restart | **тот же дефект** (нет TravelingItemSaveState-класса) |
+| буфер Energy-сети после reload | восстановление не отличимо от upstream: после reload донор не доливал (буфер полон) — паттерн как наш fix, но сравнение смешано с pass-through-фидом донора; однозначный дискриминатор требует клиентской сессии |
+| per-op journal танка (halving NB: восстановление резерва) | **отсутствует**: их `FluidGridTank` уже extends SnapshotJournal (один журнал; canonical) — значит «halving» в DynamiDucts невозможен |
+
+Runtime-валидация: мод стартует (Done 28,0 s), swap jar из пачки рядом ThermaDucts мягкий
+(«Skipping block entity with invalid type» — без краша), probe-мод работает. Различие:
+в headless их серво-контур не запустился (չest 64 остозвала 25–30 c — source держит 64, sink 0
+на 5- и 40-трубных сетях при том же merge-сформате Attachments) — в отличие от fix-jar
+ThermaDucts, где тот же merge-подход заработал; причина не локализована, однозначный вывод о
+рабочем состоянии привода DynamiDucts требует клиентской сессии.
+
+Экспорт для владельца: решения по «один из пары» после клиентской QA; фикс-ветка
+`qa-fixes-2026-10-29` целиком применима по смыслу к ThermaDucts; для DynamiDucts большая часть
+дефектов остаётся апстримной — если владелец выберет DynamiDucts, понадобится аналогичная ветка
+исправлений (fair-share, flight-persistence, cap-free super-laminar), кроме танка-журнала.
+
+## 13. Ссылки
+## 13. Ссылки
 - docs/industrial-balance-matrix.md — обязательный тест-план (§7) и роли модов.
 - docs/industrial-logistics-plan.md — роли и энергетический план.
 - docs/cofh-assets-license-audit.md — происхождение текстур; ThermaDucts-использование jar целиком.
-- Артефакты: /root/home/agent-work/thermaducts-qa-20261029/ (jar + sha256, src clone, server log,
-  JFR, probe-моды).
+- Артефакты: /root/home/agent-work/thermaducts-qa-20261029/ — jar'ы (ThermaDucts upstream
+  `8b55326a…`, fix-debug `87b9c3c5…`, fix-final `138bc992…`, DynamiDucts `586cc47b…`), src-клоны
+  (upstream 26.1.2 + qa-fixes ветка), probe-мод, логи сессий (logfix-1030: key-lines.log,
+  region-bes.txt, финальные и сравнительные логи), JFR-профили stress.

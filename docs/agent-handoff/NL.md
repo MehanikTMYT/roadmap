@@ -19,9 +19,10 @@ CLI `/root/.local/bin/graphify`).
   исключений от мода нет. Unit-тесты 176/176.
 - Полное описание: `docs/thermaducts-qa.md` §10. Остаток — только клиентская QA и решение
   владельца о включении ветки (fix-артефакт в пачку не ставится; ThermaDucts остаётся `QA`).
-- ThermaDucts остаётся `QA`; roadmap-док обновлён (§10). Контекст для Compact Industry:
-  «трубы — транспорт, энергетика в машинах» и `INSERT_ONLY` на ввода — уже описаны в
-  `compact-industry-design.md` §14/§19.
+- ThermaDucts остаётся `QA`; roadmap-док обновлён (§10 + §12 сравнение с DynamiDucts). Контекст
+  для Compact Industry: «трубы — транспорт, энергетика в машинах» и `INSERT_ONLY` на ввода — уже описаны в
+  `compact-industry-design.md` §14/§19. DynamiDucts 1.2.0 скачан и сравнен (§12 QA-отчёта):
+  большинство дефектов в dyna апстримные; решение «один из пары» — после клиентской QA.
 
 ## Состояние на 2026-10-28 (PC OpenCode сессия 1)
 
