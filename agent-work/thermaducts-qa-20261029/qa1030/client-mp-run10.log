@@ -1,0 +1,1469 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/root/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Reusing configuration cache.
+> Task :generateModMetadata UP-TO-DATE
+> Task :downloadAssets UP-TO-DATE
+> Task :prepareClientRun UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :classes UP-TO-DATE
+
+> Task :runClient
+2026-10-30T13:35:51.921500411Z main WARN Advanced terminal features are not available in this environment
+[16:35:54] [main/INFO] [ne.ne.fm.st.Entrypoint/]: JVM Uptime at startup: 1497ms
+[16:35:54] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Starting FancyModLoader version 11.0.15 (CLIENT in DEV)
+[16:35:54] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Game directory: /root/home/agent-work/thermaducts-qa-20261029/client-run/run
+[16:35:54] [main/DEBUG] [ne.ne.fm.lo.FMLPaths/CORE]: Path GAMEDIR is /root/home/agent-work/thermaducts-qa-20261029/client-run/run
+[16:35:54] [main/DEBUG] [ne.ne.fm.lo.FMLPaths/CORE]: Path JIJ_CACHEDIR is /root/home/agent-work/thermaducts-qa-20261029/client-run/run/.cache/jij
+[16:35:54] [main/DEBUG] [ne.ne.fm.lo.FMLPaths/CORE]: Path MODSDIR is /root/home/agent-work/thermaducts-qa-20261029/client-run/run/mods
+[16:35:54] [main/DEBUG] [ne.ne.fm.lo.FMLPaths/CORE]: Path CONFIGDIR is /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config
+[16:35:54] [main/DEBUG] [ne.ne.fm.lo.FMLPaths/CORE]: Path FMLCONFIG is /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/fml.toml
+[16:35:55] [main/DEBUG] [ne.ne.fm.lo.EarlyServiceDiscovery/]: /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/11.0.15/b254aa4ec40828f8ce65411dcb7fb9f6ce008064/earlydisplay-11.0.15.jar contains early service net.neoforged.neoforgespi.earlywindow.ImmediateWindowProvider
+[16:35:55] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.EarlyServiceDiscovery/]: /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar contains early service net.neoforged.neoforgespi.locating.IModFileReader
+[16:35:55] [main/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/11.0.15/b254aa4ec40828f8ce65411dcb7fb9f6ce008064/earlydisplay-11.0.15.jar with languages []
+[16:35:55] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar with languages []
+[16:35:55] [main/INFO] [ne.ne.fm.lo.EarlyServiceDiscovery/]: Found 2 early service jars (out of 98) in 307ms
+[16:35:55] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Early Services:
+[16:35:55] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/11.0.15/b254aa4ec40828f8ce65411dcb7fb9f6ce008064/earlydisplay-11.0.15.jar
+[16:35:55] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:35:55] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 0 implementations of GraphicsBootstrapper:
+[16:35:55] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[16:35:55] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 1 implementations of ImmediateWindowProvider:
+[16:35:55] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	net.neoforged.fml.earlydisplay.DisplayWindow from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/11.0.15/b254aa4ec40828f8ce65411dcb7fb9f6ce008064/earlydisplay-11.0.15.jar
+[16:35:56] [main/DEBUG] [ne.ne.fm.ea.th.ThemeLoader/]: Loading built-in theme default
+[16:36:05] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 4 implementations of IModFileCandidateLocator:
+[16:36:05] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	    1000 - [built-in] net.neoforged.fml.loading.moddiscovery.locators.GameLocator from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:05] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	    1000 - [built-in] net.neoforged.fml.loading.moddiscovery.locators.InDevFolderLocator from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:05] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	    1000 - [built-in] net.neoforged.fml.loading.moddiscovery.locators.InDevJarLocator from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:05] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	       0 - [built-in] net.neoforged.fml.loading.moddiscovery.locators.ModsFolderLocator from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:05] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 2 implementations of IModFileReader:
+[16:36:05] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	       0 - net.neoforged.fml.loading.moddiscovery.readers.JarModsDotTomlModFileReader from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:05] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	   -1000 - net.neoforged.fml.loading.moddiscovery.readers.NestedLibraryModReader from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:06] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 1 implementations of IDependencyLocator:
+[16:36:06] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	       0 - net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:06] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.lo.RequiredSystemFiles/]: Found NeoForge MANIFEST.MF in jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar)
+[16:36:06] [ForkJoinPool.commonPool-worker-3/INFO] [ne.ne.fm.lo.mo.lo.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[16:36:08] [fml-loadingscreen/INFO] [ne.ne.fm.ea.re.LoadingScreenRenderer/]: GL info: llvmpipe (LLVM 20.1.2, 256 bits) GL version 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.4, Mesa
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file minecraft-patched-26.1.2.122.jar with {minecraft} mods - versions {26.1.2}
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/build/moddev/artifacts/minecraft-patched-26.1.2.122.jar with languages [LanguageSpec[languageName=minecraft, acceptedVersions=1]]
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file neoforge-26.1.2.122-universal.jar with {neoforge} mods - versions {26.1.2.122}
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[3,]]]
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Found mixin config MixinConfig[config=neoforge.mixins.json, requiredMods=[], behaviorVersion=null]
+[16:36:09] [ForkJoinPool.commonPool-worker-3/INFO] [ne.ne.fm.lo.mo.lo.InDevFolderLocator/CORE]: Got mod coordinates thermaducts%%/root/home/agent-work/thermaducts-qa-20261029/client-run/build/classes/java/main:thermaducts%%/root/home/agent-work/thermaducts-qa-20261029/client-run/build/resources/main from env
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/home/agent-work/thermaducts-qa-20261029/client-run/build/classes/java/main
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file main with {thermaducts} mods - versions {1.0.2}
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/build/classes/java/main with languages [LanguageSpec[languageName=javafml, acceptedVersions=[4,)]]
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Found mixin config MixinConfig[config=thermaducts.mixins.json, requiredMods=[], behaviorVersion=null]
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModDiscoverer/]: Skipping /root/home/agent-work/thermaducts-qa-20261029/client-run/build/moddev/artifacts/minecraft-patched-26.1.2.122.jar because it was already located earlier
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModDiscoverer/]: Skipping /root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar because it was already located earlier
+[16:36:09] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/.gradle/caches/modules-2/files-2.1/curse.maven/jade-324717/8251883/af77fa75b9c90171d0c693f5d5184034643e8de7/jade-324717-8251883.jar
+[16:36:10] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file jade-324717-8251883.jar with {jade} mods - versions {26.1.3+neoforge}
+[16:36:10] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/curse.maven/jade-324717/8251883/af77fa75b9c90171d0c693f5d5184034643e8de7/jade-324717-8251883.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=*]]
+[16:36:10] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Found mixin config MixinConfig[config=jade.mixins.json, requiredMods=[], behaviorVersion=null]
+[16:36:10] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/.gradle/caches/modules-2/files-2.1/mezz.jei/jei-26.1.2-neoforge/29.5.0.27/39a6ed28b29d766d2d9f117b8877a241e633350d/jei-26.1.2-neoforge-29.5.0.27.jar
+[16:36:10] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file jei-26.1.2-neoforge-29.5.0.27.jar with {jei} mods - versions {29.5.0.27}
+[16:36:10] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/mezz.jei/jei-26.1.2-neoforge/29.5.0.27/39a6ed28b29d766d2d9f117b8877a241e633350d/jei-26.1.2-neoforge-29.5.0.27.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[4,)]]
+[16:36:12] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar with languages []
+[16:36:13] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/home/agent-work/thermaducts-qa-20261029/client-run/run/mods/Mekanism-26.1.2-10.8.0.homebaked.jar
+[16:36:13] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file Mekanism-26.1.2-10.8.0.homebaked.jar with {mekanism} mods - versions {10.8.0}
+[16:36:13] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/mods/Mekanism-26.1.2-10.8.0.homebaked.jar with languages [LanguageSpec[languageName=null, acceptedVersions=null]]
+[16:36:13] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/home/agent-work/thermaducts-qa-20261029/client-run/run/mods/therma_probe-1.0.0-26.1.2.jar
+[16:36:13] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file therma_probe-1.0.0-26.1.2.jar with {therma_probe} mods - versions {1.0.0-26.1.2}
+[16:36:13] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/mods/therma_probe-1.0.0-26.1.2.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[4,)]]
+[16:36:15] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/.cache/jij/f0c3e3c1ad835b80e70cb3f78359b71f107f74689523b4fb391f160ee487cfbf/mixinextras-neoforge-0.5.5.jar with languages []
+[16:36:15] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/.cache/jij/909b72f1d8225a13c4f00a23b3a5d04217543745de857d98694d4943708fc969/net.neoforged.neoforge-coremods-26.1.2.122.jar with languages []
+[16:36:16] [ForkJoinPool.commonPool-worker-3/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[16:36:16] [ForkJoinPool.commonPool-worker-3/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Jade 26.1.3+neoforge (jade)
+		Just Enough Items 29.5.0.27 (jei)
+		Mekanism 10.8.0 (mekanism)
+		Minecraft 26.1.2 (minecraft)
+		NeoForge 26.1.2.122 (neoforge)
+		Therma Probe 1.0.0-26.1.2 (therma_probe)
+		ThermaDucts 1.0.2 (thermaducts)
+[16:36:16] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.ModSorter/]: Configured system mods: [minecraft, neoforge]
+[16:36:16] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.ModSorter/]: Found system mod: minecraft
+[16:36:16] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.ModSorter/]: Found system mod: neoforge
+[16:36:16] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.ModSorter/LOADING]: Found 11 mod requirements (9 mandatory, 2 optional)
+[16:36:17] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.ModSorter/LOADING]: Found 0 mod requirements missing (0 mandatory, 0 optional)
+[16:36:24] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/root/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/5f66cc9f59b8efaa942155a3d5a30599bf6640dd/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=FML Env=CLIENT
+[16:36:24] [main/DEBUG] [mixin/]: Initialising Mixin Platform Manager
+[16:36:24] [main/DEBUG] [mixin/]: Adding mixin platform agents for container ContainerHandleVirtual(fml:18c85)
+[16:36:24] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for ContainerHandleVirtual(fml:18c85)
+[16:36:24] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container ContainerHandleVirtual(fml:18c85)
+[16:36:24] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for ContainerHandleVirtual(fml:18c85)
+[16:36:24] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container ContainerHandleVirtual(fml:18c85)
+[16:36:24] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleVirtual(fml:18c85)]
+[16:36:24] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleVirtual(fml:18c85)]
+[16:36:24] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Plugins:
+[16:36:24] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar
+[16:36:24] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 2 implementations of IModLanguageLoader:
+[16:36:24] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	net.neoforged.fml.javafmlmod.FMLJavaModLanguageProvider from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:24] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	net.neoforged.fml.mclanguageprovider.MinecraftModLanguageProvider from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:24] [main/DEBUG] [ne.ne.fm.lo.LanguageProviderLoader/CORE]: Found language provider javafml, version 11.0
+[16:36:24] [main/DEBUG] [ne.ne.fm.lo.LanguageProviderLoader/CORE]: Found language provider minecraft, version 11.0
+[16:36:24] [main/DEBUG] [ne.ne.fm.lo.FMLLoader/]: Adding Access Transformer META-INF/accesstransformer.cfg in jar(mods/Mekanism-26.1.2-10.8.0.homebaked.jar)
+[16:36:25] [main/DEBUG] [ne.ne.fm.lo.FMLLoader/]: Adding Access Transformer META-INF/accesstransformer.cfg in jar(/root/.gradle/caches/modules-2/files-2.1/curse.maven/jade-324717/8251883/af77fa75b9c90171d0c693f5d5184034643e8de7/jade-324717-8251883.jar)
+[16:36:25] [main/DEBUG] [ne.ne.fm.lo.FMLLoader/]: Adding Access Transformer META-INF/accesstransformer.cfg in composite(folder(/root/home/agent-work/thermaducts-qa-20261029/client-run/build/classes/java/main), folder(/root/home/agent-work/thermaducts-qa-20261029/client-run/build/resources/main))
+[16:36:25] [main/DEBUG] [ne.ne.fm.lo.FMLLoader/]: Adding Access Transformer META-INF/accesstransformer.cfg in composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar)))
+[16:36:26] [main/DEBUG] [ne.ne.fm.lo.FMLLoader/]: Adding Access Transformer META-INF/accesstransformergenerated.cfg in composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar)))
+[16:36:26] [main/DEBUG] [ne.ne.fm.lo.FMLLoader/]: Adding Access Transformer META-INF/accesstransformer.cfg in jar(/root/.gradle/caches/modules-2/files-2.1/mezz.jei/jei-26.1.2-neoforge/29.5.0.27/39a6ed28b29d766d2d9f117b8877a241e633350d/jei-26.1.2-neoforge-29.5.0.27.jar)
+[16:36:27] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 5 implementations of ClassProcessor:
+[16:36:27] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	[built-in] net.neoforged.fml.common.asm.AccessTransformerService from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:27] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	[built-in] net.neoforged.fml.common.asm.enumextension.RuntimeEnumExtender from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:27] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	[built-in] net.neoforged.fml.common.asm.SimpleProcessorsGroup from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:27] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	[built-in] net.neoforged.fml.loading.moddiscovery.locators.NeoForgeDevDistCleaner from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:27] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	[built-in] net.neoforged.fml.loading.mixin.FMLMixinClassProcessor from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[16:36:27] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 1 implementations of ClassProcessorProvider:
+[16:36:27] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	net.neoforged.neoforge.coremods.NeoForgeCoreMod from /root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar
+[16:36:27] [main/DEBUG] [ne.ne.fm.lo.FMLLoader/]: Masking classpath elements: [/root/home/agent-work/thermaducts-qa-20261029/client-run/build/moddev/artifacts/minecraft-patched-26.1.2.122.jar, /root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar, /root/.gradle/caches/modules-2/files-2.1/mezz.jei/jei-26.1.2-neoforge/29.5.0.27/39a6ed28b29d766d2d9f117b8877a241e633350d/jei-26.1.2-neoforge-29.5.0.27.jar, /root/home/agent-work/thermaducts-qa-20261029/client-run/build/classes/java/main, /root/.gradle/caches/modules-2/files-2.1/curse.maven/jade-324717/8251883/af77fa75b9c90171d0c693f5d5184034643e8de7/jade-324717-8251883.jar, /root/home/agent-work/thermaducts-qa-20261029/client-run/build/resources/main, /root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar]
+[16:36:27] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Building game content classloader:
+ - jade (jar(/root/.gradle/caches/modules-2/files-2.1/curse.maven/jade-324717/8251883/af77fa75b9c90171d0c693f5d5184034643e8de7/jade-324717-8251883.jar))
+ - jei (jar(/root/.gradle/caches/modules-2/files-2.1/mezz.jei/jei-26.1.2-neoforge/29.5.0.27/39a6ed28b29d766d2d9f117b8877a241e633350d/jei-26.1.2-neoforge-29.5.0.27.jar))
+ - mekanism (jar(mods/Mekanism-26.1.2-10.8.0.homebaked.jar))
+ - minecraft (composite(filtered(jar(/root/home/agent-work/thermaducts-qa-20261029/client-run/build/moddev/artifacts/minecraft-patched-26.1.2.122.jar)), filtered(jar(/root/home/agent-work/thermaducts-qa-20261029/client-run/build/moddev/artifacts/minecraft-patched-26.1.2.122.jar))))
+ - mixinextras.neoforge (jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))))
+ - net.covers1624.quack (jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+ - therma_probe (jar(mods/therma_probe-1.0.0-26.1.2.jar))
+ - thermaducts (composite(folder(/root/home/agent-work/thermaducts-qa-20261029/client-run/build/classes/java/main), folder(/root/home/agent-work/thermaducts-qa-20261029/client-run/build/resources/main)))
+[16:36:28] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Built game content classloader in 689ms
+[16:36:29] [main/DEBUG] [mixin/]: Processing launch tasks for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleVirtual(fml:18c85)]
+[16:36:29] [main/DEBUG] [mixin/]: Processing launch tasks for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleVirtual(fml:18c85)]
+[16:36:29] [main/DEBUG] [mixin/]: Adding agents for Mixin Container composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Adding mixin platform agents for container composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)
+[16:36:29] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)
+[16:36:29] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Adding agents for Mixin Container composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Adding mixin platform agents for container composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)
+[16:36:29] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)
+[16:36:29] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Registering mixin config: mixinextras.init.mixins.json source=composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Registering mixin config: mixinextras.init.mixins.json source=composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Adding agents for Mixin Container jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Adding mixin platform agents for container jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)
+[16:36:29] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Instancing new MixinPlatformAgentDefault for jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)
+[16:36:29] [main/DEBUG] [mixin/]: MixinPlatformAgentDefault accepted container jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)
+[16:36:29] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: inject() running with 4 agents
+[16:36:29] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleVirtual(fml:18c85)]
+[16:36:29] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleVirtual(fml:18c85)]
+[16:36:29] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)]
+[16:36:29] [main/DEBUG] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[16:36:29] [main/DEBUG] [mixin/]: Selecting config jade.mixins.json
+[16:36:29] [main/DEBUG] [mixin/]: Selecting config thermaducts.mixins.json
+[16:36:30] [main/DEBUG] [mixin/]: Selecting config neoforge.mixins.json
+[16:36:30] [main/DEBUG] [mixin/]: Selecting config mixinextras.init.mixins.json
+[16:36:31] [main/DEBUG] [MixinExtras|Service/]: com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5) is taking over from null
+[16:36:32] [main/DEBUG] [mixin/]: Registering new injector for @Inject with org.spongepowered.asm.mixin.injection.struct.CallbackInjectionInfo
+[16:36:32] [main/DEBUG] [mixin/]: Registering new injector for @ModifyArg with org.spongepowered.asm.mixin.injection.struct.ModifyArgInjectionInfo
+[16:36:32] [main/DEBUG] [mixin/]: Registering new injector for @ModifyArgs with org.spongepowered.asm.mixin.injection.struct.ModifyArgsInjectionInfo
+[16:36:32] [main/DEBUG] [mixin/]: Registering new injector for @Redirect with org.spongepowered.asm.mixin.injection.struct.RedirectInjectionInfo
+[16:36:32] [main/DEBUG] [mixin/]: Registering new injector for @ModifyVariable with org.spongepowered.asm.mixin.injection.struct.ModifyVariableInjectionInfo
+[16:36:32] [main/DEBUG] [mixin/]: Registering new injector for @ModifyConstant with org.spongepowered.asm.mixin.injection.struct.ModifyConstantInjectionInfo
+[16:36:33] [main/DEBUG] [mixin/]: Preparing jade.mixins.json (14)
+[16:36:39] [main/DEBUG] [mixin/]: Preparing thermaducts.mixins.json (2)
+[16:36:39] [main/DEBUG] [mixin/]: Preparing neoforge.mixins.json (2)
+[16:36:40] [main/DEBUG] [mixin/]: Preparing mixinextras.init.mixins.json (0)
+[16:36:40] [main/DEBUG] [mixin/]: Prepared 18 mixins in 10.508 sec (583.8ms avg) (0ms load, 0ms transform, 0ms plugin)
+[16:36:44] [main/DEBUG] [io.ne.ut.in.lo.InternalLoggerFactory/]: Using SLF4J as the default logging framework
+[16:36:44] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.level: simple
+[16:36:44] [main/DEBUG] [io.ne.ut.ResourceLeakDetector/]: -Dio.netty.leakDetection.targetRecords: 4
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /proc/self/auxv
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /proc/self/auxv
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /proc/stat
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/topology/core_id
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/topology/core_id
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/topology/physical_package_id
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/topology/physical_package_id
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cpu_capacity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/type
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/type
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/ways_of_associativity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/ways_of_associativity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/coherency_line_size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/coherency_line_size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/type
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/type
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/ways_of_associativity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/ways_of_associativity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/coherency_line_size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/coherency_line_size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/type
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/type
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/ways_of_associativity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/ways_of_associativity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/coherency_line_size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/coherency_line_size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/type
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/type
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/ways_of_associativity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/ways_of_associativity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/coherency_line_size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/coherency_line_size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/topology/core_id
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/topology/core_id
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/topology/physical_package_id
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/topology/physical_package_id
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cpu_capacity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/type
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/type
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/ways_of_associativity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/ways_of_associativity
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/coherency_line_size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/coherency_line_size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/size
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/level
+[16:37:02] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/topology/core_id
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/topology/core_id
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/topology/physical_package_id
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/topology/physical_package_id
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cpu_capacity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/topology/core_id
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/topology/core_id
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/topology/physical_package_id
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/topology/physical_package_id
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cpu_capacity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/level
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/type
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/ways_of_associativity
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/coherency_line_size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/size
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /proc/cpuinfo
+[16:37:03] [main/DEBUG] [os.ut.FileUtil/]: Reading file /proc/cpuinfo
+[16:37:11] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 294 Datafixer optimizations took 12508 milliseconds
+[16:37:22] [main/DEBUG] [os.ut.FileUtil/]: Reading file /proc/meminfo
+[16:37:22] [main/DEBUG] [os.ut.FileUtil/]: Reading file /proc/meminfo
+[16:37:22] [pool-6-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[16:37:23] [pool-6-thread-1/DEBUG] [mixin/]: Registering new injector for @SugarWrapper with com.llamalad7.mixinextras.sugar.impl.SugarWrapperInjectionInfo
+[16:37:23] [pool-6-thread-1/DEBUG] [mixin/]: Registering new injector for @FactoryRedirectWrapper with com.llamalad7.mixinextras.wrapper.factory.FactoryRedirectWrapperInjectionInfo
+[16:37:23] [pool-6-thread-1/DEBUG] [mixin/]: Registering new injector for @ExpressionInjectorWrapper with com.llamalad7.mixinextras.expression.impl.wrapper.ExpressionInjectorWrapperInjectionInfo
+[16:37:23] [pool-6-thread-1/DEBUG] [mixin/]: Mixing MappedRegistryAccessor from neoforge.mixins.json into net.minecraft.core.MappedRegistry
+[16:37:23] [pool-6-thread-1/DEBUG] [mixin/]: neoforge.mixins.json:MappedRegistryAccessor from mod neoforge: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:37:26] [pool-6-thread-1/DEBUG] [mixin/]: Mixing EntityAccess from jade.mixins.json into net.minecraft.world.entity.Entity
+[16:37:26] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:EntityAccess from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:37:27] [pool-6-thread-1/DEBUG] [mixin/]: Mixing LivingEntityMixin from jade.mixins.json into net.minecraft.world.entity.LivingEntity
+[16:37:27] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:LivingEntityMixin from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:37:28] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:LivingEntityMixin from mod jade->@Inject::jade$addEffect(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V doesn't use it's CallbackInfoReturnable
+[16:37:28] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:LivingEntityMixin from mod jade->@Inject::jade$addEffect(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V has 0 override(s) in child classes
+[16:37:28] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:LivingEntityMixin from mod jade->@Inject::jade$addEffect(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V won't be passed a CallbackInfoReturnable as a result
+[16:37:42] [pool-6-thread-1/DEBUG] [mixin/]: Mixing MobEffectInstanceMixin from jade.mixins.json into net.minecraft.world.effect.MobEffectInstance
+[16:37:42] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:MobEffectInstanceMixin from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:37:42] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:MobEffectInstanceMixin from mod jade->@Inject::jade$onEffectAdded(Lnet/minecraft/world/entity/LivingEntity;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V doesn't use it's CallbackInfo
+[16:37:42] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:MobEffectInstanceMixin from mod jade->@Inject::jade$onEffectAdded(Lnet/minecraft/world/entity/LivingEntity;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V has 0 override(s) in child classes
+[16:37:42] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:MobEffectInstanceMixin from mod jade->@Inject::jade$onEffectAdded(Lnet/minecraft/world/entity/LivingEntity;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V won't be passed a CallbackInfo as a result
+[16:37:44] [pool-6-thread-1/DEBUG] [mixin/]: Mixing BlockEntityTypeAccessor from neoforge.mixins.json into net.minecraft.world.level.block.entity.BlockEntityType
+[16:37:44] [pool-6-thread-1/DEBUG] [mixin/]: neoforge.mixins.json:BlockEntityTypeAccessor from mod neoforge: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:37:59] [pool-6-thread-1/DEBUG] [mixin/]: Mixing ServerPlayerMixin from jade.mixins.json into net.minecraft.server.level.ServerPlayer
+[16:37:59] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:ServerPlayerMixin from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:38:21] [pool-6-thread-1/DEBUG] [mixin/]: Mixing AbstractHorseAccess from jade.mixins.json into net.minecraft.world.entity.animal.equine.AbstractHorse
+[16:38:21] [pool-6-thread-1/DEBUG] [mixin/]: jade.mixins.json:AbstractHorseAccess from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:38:25] [pool-6-thread-1/DEBUG] [mixin/]: Mixing UseOnContextMixin from thermaducts.mixins.json into net.minecraft.world.item.context.UseOnContext
+[16:38:25] [pool-6-thread-1/DEBUG] [mixin/]: thermaducts.mixins.json:UseOnContextMixin from mod thermaducts: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:39:29] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[16:39:29] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[16:39:30] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[16:39:30] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[16:39:30] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[16:39:30] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, set, time] and [time, set, timemarker] with inputs: [0, 0s, 0d, 0t]
+[16:39:30] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, set, timemarker] and [time, set, time] with inputs: [012]
+[16:39:30] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, of, clock, set, time] and [time, of, clock, set, timemarker] with inputs: [0, 0s, 0d, 0t]
+[16:39:30] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, of, clock, set, timemarker] and [time, of, clock, set, time] with inputs: [012]
+[16:39:30] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [waypoint, modify, waypoint, color, reset] and [waypoint, modify, waypoint, color, color] with inputs: [reset]
+[16:39:31] [main/DEBUG] [ne.ne.fm.ModWorkManager/LOADING]: Using 4 threads for parallel mod-loading
+[16:39:32] [main/DEBUG] [ne.ne.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for therma_probe with entrypoints [com.bssyt.thermaprobe.TheraProbe]
+[16:39:32] [main/DEBUG] [ne.ne.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for mekanism with entrypoints [mekanism.common.Mekanism, mekanism.client.MekanismClient]
+[16:39:32] [main/DEBUG] [ne.ne.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for jade with entrypoints [snownee.jade.util.CommonProxy]
+[16:39:32] [main/DEBUG] [ne.ne.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for thermaducts with entrypoints [com.mervyn.thermaducts.ThermaDucts]
+[16:39:32] [main/DEBUG] [ne.ne.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for neoforge with entrypoints [net.neoforged.neoforge.common.NeoForgeMod, net.neoforged.neoforge.common.OnlyInWarningsHandler, net.neoforged.neoforge.client.ClientNeoForgeMod]
+[16:39:32] [main/DEBUG] [ne.ne.fm.ja.FMLModContainer/LOADING]: Creating FMLModContainer instance for jei with entrypoints [mezz.jei.neoforge.JustEnoughItems]
+[16:39:33] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for therma_probe
+[16:39:33] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.bssyt.thermaprobe.ProbeCaps for @SubscribeEvent-annotated methods
+[16:39:33] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.bssyt.thermaprobe.ProbeCaps.registerCapabilities(net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent) to the event bus of mod therma_probe
+[16:39:33] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.bssyt.thermaprobe.ProbeEvents for @SubscribeEvent-annotated methods
+[16:39:33] [modloading-worker-0/DEBUG] [mixin/]: Mixing KeyAccess from jade.mixins.json into com.mojang.blaze3d.platform.InputConstants$Key
+[16:39:33] [modloading-worker-0/DEBUG] [mixin/]: jade.mixins.json:KeyAccess from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:39:33] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.bssyt.thermaprobe.ProbeEvents.onRegisterCommands(net.neoforged.neoforge.event.RegisterCommandsEvent) to the game event bus
+[16:39:34] [modloading-worker-0/DEBUG] [mixin/]: Mixing key_extension.KeyMappingMixin from jade.mixins.json into net.minecraft.client.KeyMapping
+[16:39:34] [modloading-worker-0/DEBUG] [mixin/]: jade.mixins.json:key_extension.KeyMappingMixin from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:39:34] [modloading-worker-0/DEBUG] [mixin/]: Renaming synthetic method lambda$keyEx$resetMapping$0(Lnet/minecraft/client/KeyMapping;)Z to md202b7c$jade$lambda$keyEx$resetMapping$0$0 in jade.mixins.json:key_extension.KeyMappingMixin from mod jade
+[16:39:34] [modloading-worker-0/DEBUG] [mixin/]: jade.mixins.json:key_extension.KeyMappingMixin from mod jade->@Inject::keyEx$checkDirty(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V doesn't use it's CallbackInfo
+[16:39:34] [modloading-worker-0/DEBUG] [mixin/]: jade.mixins.json:key_extension.KeyMappingMixin from mod jade->@Inject::keyEx$checkDirty(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V doesn't use it's CallbackInfo
+[16:39:34] [modloading-worker-0/DEBUG] [mixin/]: jade.mixins.json:key_extension.KeyMappingMixin from mod jade->@Inject::keyEx$resetMapping(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V doesn't use it's CallbackInfo
+[16:39:35] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.1.2.122, for MC 26.1.2
+[16:39:36] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file neoforge-server.toml for neoforge tracking
+[16:39:36] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file neoforge-common.toml for neoforge tracking
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file thermaducts-common.toml for thermaducts tracking
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for thermaducts
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.mervyn.thermaducts.ThermaDucts$ClientEvents for @SubscribeEvent-annotated methods
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.ThermaDucts$ClientEvents.renderMultipartHighlight(net.neoforged.neoforge.client.event.ExtractBlockOutlineRenderStateEvent) to the game event bus
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.mervyn.thermaducts.MNConfig for @SubscribeEvent-annotated methods
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method static void com.mervyn.thermaducts.MNConfig.onLoad(net.neoforged.fml.event.config.ModConfigEvent) to the event bus of mod thermaducts
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.mervyn.thermaducts.ThermaDucts$ClientModEvents for @SubscribeEvent-annotated methods
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.ThermaDucts$ClientModEvents.registerSpecialModelRenderers(net.neoforged.neoforge.client.event.RegisterSpecialModelRendererEvent) to the event bus of mod thermaducts
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.ThermaDucts$ClientModEvents.registerScreens(net.neoforged.neoforge.client.event.RegisterMenuScreensEvent) to the event bus of mod thermaducts
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.ThermaDucts$ClientModEvents.registerRenderers(net.neoforged.neoforge.client.event.EntityRenderersEvent$RegisterRenderers) to the event bus of mod thermaducts
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.ThermaDucts$ClientModEvents.registerItemExtensions(net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent) to the event bus of mod thermaducts
+[16:39:37] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.mervyn.thermaducts.client.renderer.TransportSectionRenderer for @SubscribeEvent-annotated methods
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.client.renderer.TransportSectionRenderer.onAddSectionGeometry(net.neoforged.neoforge.client.event.AddSectionGeometryEvent) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.mervyn.thermaducts.client.TransportClientHandler for @SubscribeEvent-annotated methods
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.client.TransportClientHandler.onRenderPlayer(net.neoforged.neoforge.client.event.RenderPlayerEvent$Pre) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.client.TransportClientHandler.onRenderPlayerPost(net.neoforged.neoforge.client.event.RenderPlayerEvent$Post) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.client.TransportClientHandler.onClientTick(net.neoforged.neoforge.client.event.ClientTickEvent$Post) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.mervyn.thermaducts.client.ClientTooltipHandler for @SubscribeEvent-annotated methods
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.client.ClientTooltipHandler.onItemTooltip(net.neoforged.neoforge.event.entity.player.ItemTooltipEvent) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.mervyn.thermaducts.core.tick.PlayerLoginHandler for @SubscribeEvent-annotated methods
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.core.tick.PlayerLoginHandler.onPlayerLogin(net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerLoggedInEvent) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.core.tick.PlayerLoginHandler.onPlayerLogout(net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerLoggedOutEvent) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.core.tick.PlayerLoginHandler.onEntityMount(net.neoforged.neoforge.event.entity.EntityMountEvent) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.core.tick.PlayerLoginHandler.onServerTick(net.neoforged.neoforge.event.tick.ServerTickEvent$Post) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.mervyn.thermaducts.core.tick.GridTickHandler for @SubscribeEvent-annotated methods
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.core.tick.GridTickHandler.onLevelTickPre(net.neoforged.neoforge.event.tick.LevelTickEvent$Pre) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.core.tick.GridTickHandler.onLevelTickPost(net.neoforged.neoforge.event.tick.LevelTickEvent$Post) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.core.tick.GridTickHandler.onLevelUnload(net.neoforged.neoforge.event.level.LevelEvent$Unload) to the game event bus
+[16:39:38] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.mervyn.thermaducts.init.DDCapabilities for @SubscribeEvent-annotated methods
+[16:39:39] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.init.DDCapabilities.registerCapabilities(net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent) to the event bus of mod thermaducts
+[16:39:39] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class com.mervyn.thermaducts.gametest.DuctGameTests for @SubscribeEvent-annotated methods
+[16:39:39] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void com.mervyn.thermaducts.gametest.DuctGameTests.registerTests(net.neoforged.neoforge.event.RegisterGameTestsEvent) to the event bus of mod thermaducts
+[16:39:39] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file jei-server.toml for jei tracking
+[16:39:39] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file neoforge-client.toml for neoforge tracking
+[16:39:40] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file Mekanism/client.toml for mekanism tracking
+[16:39:40] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file Mekanism/common.toml for mekanism tracking
+[16:39:40] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file Mekanism/general.toml for mekanism tracking
+[16:39:40] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file Mekanism/gear.toml for mekanism tracking
+[16:39:40] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file Mekanism/startup.toml for mekanism tracking
+[16:39:40] [modloading-worker-0/DEBUG] [me.je.co.pl.Services/]: Loaded mezz.jei.neoforge.platform.PlatformHelper@7caaed0d for service interface mezz.jei.common.platform.IPlatformHelper
+[16:39:40] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for neoforge
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class net.neoforged.neoforge.attachment.AttachmentInternals for @SubscribeEvent-annotated methods
+[16:39:41] [modloading-worker-0/DEBUG] [me.je.co.co.fi.ConfigSchema/]: Localization has not loaded yet, waiting to save the config file until JEI starts.
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void net.neoforged.neoforge.attachment.AttachmentInternals.onLivingConvert(net.neoforged.neoforge.event.entity.living.LivingConversionEvent$Post) to the game event bus
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void net.neoforged.neoforge.attachment.AttachmentInternals.onPlayerClone(net.neoforged.neoforge.event.entity.player.PlayerEvent$Clone) to the game event bus
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class net.neoforged.neoforge.attachment.AttachmentSync for @SubscribeEvent-annotated methods
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Loaded TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/Mekanism/startup.toml
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void net.neoforged.neoforge.attachment.AttachmentSync.onChunkSent(net.neoforged.neoforge.event.level.ChunkWatchEvent$Sent) to the game event bus
+[16:39:41] [modloading-worker-0/DEBUG] [me.je.co.co.fi.ConfigSchema/]: Localization has not loaded yet, waiting to save the config file until JEI starts.
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class net.neoforged.neoforge.client.BlockEntityRenderBoundsDebugRenderer for @SubscribeEvent-annotated methods
+[16:39:41] [modloading-worker-0/DEBUG] [me.je.co.co.fi.ConfigSchema/]: Localization has not loaded yet, waiting to save the config file until JEI starts.
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void net.neoforged.neoforge.client.BlockEntityRenderBoundsDebugRenderer.onExtractLevelRenderState(net.neoforged.neoforge.client.event.ExtractLevelRenderStateEvent) to the game event bus
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void net.neoforged.neoforge.client.BlockEntityRenderBoundsDebugRenderer.onRenderLevelStage(net.neoforged.neoforge.client.event.RenderLevelStageEvent$AfterOpaqueFeatures) to the game event bus
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void net.neoforged.neoforge.client.BlockEntityRenderBoundsDebugRenderer.onRegisterClientCommands(net.neoforged.neoforge.client.event.RegisterClientCommandsEvent) to the game event bus
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class net.neoforged.neoforge.client.NeoForgeRenderPipelines for @SubscribeEvent-annotated methods
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Watching TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/Mekanism/startup.toml for changes
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file Mekanism/machine-storage.toml for mekanism tracking
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file Mekanism/tiers.toml for mekanism tracking
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file Mekanism/machine-usage.toml for mekanism tracking
+[16:39:41] [modloading-worker-0/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Config file Mekanism/world.toml for mekanism tracking
+[16:39:42] [modloading-worker-0/DEBUG] [me.je.co.co.fi.ConfigSchema/]: Localization has not loaded yet, waiting to save the config file until JEI starts.
+[16:39:42] [modloading-worker-0/INFO] [me.je.li.lo.PluginCaller/]: Sending ConfigManager...
+[16:39:42] [modloading-worker-0/DEBUG] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:minecraft...
+[16:39:42] [modloading-worker-0/DEBUG] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending ConfigManager: mekanism:jei_plugin...
+[16:39:42] [modloading-worker-0/DEBUG] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending ConfigManager: jade:main...
+[16:39:42] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method static void net.neoforged.neoforge.client.NeoForgeRenderPipelines.registerPipelines(net.neoforged.neoforge.client.event.RegisterRenderPipelinesEvent) to the event bus of mod neoforge
+[16:39:42] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class net.neoforged.neoforge.client.network.ClientPayloadHandler for @SubscribeEvent-annotated methods
+[16:39:42] [modloading-worker-0/INFO] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending ConfigManager: jade:main took 81.19 milliseconds
+[16:39:42] [modloading-worker-0/DEBUG] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending ConfigManager: thermaducts:jei_plugin...
+[16:39:42] [modloading-worker-0/DEBUG] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:gui...
+[16:39:42] [modloading-worker-0/DEBUG] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:debug...
+[16:39:42] [modloading-worker-0/DEBUG] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:neoforge_gui...
+[16:39:42] [modloading-worker-0/INFO] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:neoforge_gui took 11.82 milliseconds
+[16:39:42] [modloading-worker-0/DEBUG] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending ConfigManager: jei:internal...
+[16:39:42] [modloading-worker-0/INFO] [me.je.li.lo.PluginCaller/]: Sending ConfigManager took 578.8 milliseconds
+[16:39:42] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for jei
+[16:39:42] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for jade
+[16:39:42] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method private static void net.neoforged.neoforge.client.network.ClientPayloadHandler.register(net.neoforged.neoforge.client.network.event.RegisterClientPayloadHandlersEvent) to the event bus of mod neoforge
+[16:39:42] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class net.neoforged.neoforge.common.MonsterRoomHooks for @SubscribeEvent-annotated methods
+[16:39:42] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void net.neoforged.neoforge.common.MonsterRoomHooks.onDataMapsUpdated(net.neoforged.neoforge.registries.datamaps.DataMapsUpdatedEvent) to the game event bus
+[16:39:42] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class net.neoforged.neoforge.model.data.ModelDataManager for @SubscribeEvent-annotated methods
+[16:39:42] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void net.neoforged.neoforge.model.data.ModelDataManager.onChunkUnload(net.neoforged.neoforge.event.level.ChunkEvent$Unload) to the game event bus
+[16:39:42] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class net.neoforged.neoforge.network.ConfigurationInitialization for @SubscribeEvent-annotated methods
+[16:39:43] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method private static void net.neoforged.neoforge.network.ConfigurationInitialization.configureModdedClient(net.neoforged.neoforge.network.event.RegisterConfigurationTasksEvent) to the event bus of mod neoforge
+[16:39:43] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class net.neoforged.neoforge.network.NetworkInitialization for @SubscribeEvent-annotated methods
+[16:39:43] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method private static void net.neoforged.neoforge.network.NetworkInitialization.register(net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent) to the event bus of mod neoforge
+[16:39:43] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class net.neoforged.neoforge.network.filters.GenericPacketSplitter for @SubscribeEvent-annotated methods
+[16:39:43] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: Java version: 25
+[16:39:43] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: -Dio.netty.noUnsafe: false
+[16:39:43] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe.theUnsafe: available
+[16:39:43] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: sun.misc.Unsafe base methods: all available
+[16:39:43] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.Buffer.address: available
+[16:39:43] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: direct buffer constructor: unavailable: Reflective setAccessible(true) disabled
+[16:39:43] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.Bits.unaligned: available, true
+[16:39:43] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable: symbolic reference class is not accessible: class jdk.internal.misc.Unsafe, from class io.netty.util.internal.PlatformDependent0 (unnamed module @6aba2b86)
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent0/]: java.nio.DirectByteBuffer.<init>(long, {int,long}): unavailable
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: sun.misc.Unsafe: available
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.tmpdir: /tmp (java.io.tmpdir)
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.bitMode: 64 (sun.arch.data.model)
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.maxDirectMemory: -1 bytes
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.in.CleanerJava9/]: java.nio.ByteBuffer.cleaner(): available
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.noPreferDirect: false
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.in.PlatformDependent/]: -Dio.netty.jfr.enabled: true
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.bu.AbstractByteBuf/]: -Dio.netty.buffer.checkAccessible: true
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.bu.AbstractByteBuf/]: -Dio.netty.buffer.checkBounds: true
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.ResourceLeakDetectorFactory/]: Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@7f135e
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.in.InternalThreadLocalMap/]: -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.in.InternalThreadLocalMap/]: -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.bu.AdaptiveByteBufAllocator/]: -Dio.netty.allocator.useCachedMagazinesForNonEventLoopThreads: false
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.Recycler/]: -Dio.netty.recycler.maxCapacityPerThread: 4096
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.Recycler/]: -Dio.netty.recycler.ratio: 8
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.Recycler/]: -Dio.netty.recycler.chunkSize: 32
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.Recycler/]: -Dio.netty.recycler.blocking: false
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.ut.Recycler/]: -Dio.netty.recycler.batchFastThreadLocalOnly: true
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.bu.ByteBufUtil/]: -Dio.netty.allocator.type: adaptive
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.bu.ByteBufUtil/]: -Dio.netty.threadLocalDirectBufferSize: 0
+[16:39:44] [modloading-worker-0/DEBUG] [io.ne.bu.ByteBufUtil/]: -Dio.netty.maxThreadLocalCharBufferSize: 16384
+[16:39:44] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method private static void net.neoforged.neoforge.network.filters.GenericPacketSplitter.register(net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent) to the event bus of mod neoforge
+[16:39:59] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Initialising FrequencyTypes
+[16:39:59] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Attempting to inject @EventBusSubscriber classes into the eventbus for mekanism
+[16:39:59] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class mekanism.client.ClientRegistration for @SubscribeEvent-annotated methods
+[16:39:59] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.init(net.neoforged.fml.event.lifecycle.FMLClientSetupEvent) to the event bus of mod mekanism
+[16:39:59] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerScreens(net.neoforged.neoforge.client.event.RegisterMenuScreensEvent) to the event bus of mod mekanism
+[16:39:59] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerRenderers(net.neoforged.neoforge.client.event.EntityRenderersEvent$RegisterRenderers) to the event bus of mod mekanism
+[16:39:59] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerKeybindings(net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent) to the event bus of mod mekanism
+[16:39:59] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.itemProps(net.neoforged.neoforge.client.event.RegisterSelectItemModelPropertyEvent) to the event bus of mod mekanism
+[16:39:59] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.onRegisterConditionalItemModelProperties(net.neoforged.neoforge.client.event.RegisterConditionalItemModelPropertyEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerOverlays(net.neoforged.neoforge.client.event.RegisterGuiLayersEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerLayer(net.neoforged.neoforge.client.event.EntityRenderersEvent$RegisterLayerDefinitions) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerClientReloadListeners(net.neoforged.neoforge.client.event.AddClientReloadListenersEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerSpecialRenderer(net.neoforged.neoforge.client.event.RegisterSpecialModelRendererEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerModels(net.neoforged.neoforge.client.event.RegisterBlockStateModels) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerModelLoaders(net.neoforged.neoforge.client.event.ModelEvent$RegisterLoaders) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerAdditionalModels(net.neoforged.neoforge.client.event.ModelEvent$RegisterStandalone) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.fluidModels(net.neoforged.neoforge.client.event.RegisterFluidModelsEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerParticleFactories(net.neoforged.neoforge.client.event.RegisterParticleProvidersEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerBlockColorHandlers(net.neoforged.neoforge.client.event.RegisterColorHandlersEvent$BlockTintSources) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerItemColorHandlers(net.neoforged.neoforge.client.event.RegisterColorHandlersEvent$ItemTintSources) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerItemDecorations(net.neoforged.neoforge.client.event.RegisterItemDecorationsEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerClientExtensions(net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.addLayers(net.neoforged.neoforge.client.event.EntityRenderersEvent$AddLayers) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.onModelBake(net.neoforged.neoforge.client.event.ModelEvent$BakingCompleted) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.ClientRegistration.registerItemModels(net.neoforged.neoforge.client.event.RegisterItemModelsEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class mekanism.client.MekanismClient for @SubscribeEvent-annotated methods
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.MekanismClient.onCloneRespawn(net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent$Clone) to the game event bus
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.MekanismClient.onJoinServer(net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent$LoggingIn) to the game event bus
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.MekanismClient.onLeaveServer(net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent$LoggingOut) to the game event bus
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.MekanismClient.recipesUpdated(net.neoforged.neoforge.client.event.RecipesReceivedEvent) to the game event bus
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class mekanism.client.render.MekanismRenderer for @SubscribeEvent-annotated methods
+[16:40:00] [modloading-worker-0/DEBUG] [mixin/]: Mixing GuiGraphicsExtractorMixin from jade.mixins.json into net.minecraft.client.gui.GuiGraphicsExtractor
+[16:40:00] [modloading-worker-0/DEBUG] [mixin/]: jade.mixins.json:GuiGraphicsExtractorMixin from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:40:00] [modloading-worker-0/DEBUG] [mixin/]: jade.mixins.json:GuiGraphicsExtractorMixin from mod jade->@Inject::jade$containsPointInScissor(IILorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V does use it's CallbackInfoReturnable
+[16:40:00] [modloading-worker-0/DEBUG] [mixin/]: jade.mixins.json:GuiGraphicsExtractorMixin from mod jade->@Inject::jade$appendModName(Lnet/minecraft/client/gui/Font;Ljava/util/List;IILnet/minecraft/client/gui/screens/inventory/tooltip/ClientTooltipPositioner;Lnet/minecraft/resources/Identifier;ZLorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V doesn't use it's CallbackInfo
+[16:40:00] [modloading-worker-0/DEBUG] [mixin/]: jade.mixins.json:GuiGraphicsExtractorMixin from mod jade->@Inject::jade$appendModName(Lnet/minecraft/client/gui/Font;Ljava/util/List;IILnet/minecraft/client/gui/screens/inventory/tooltip/ClientTooltipPositioner;Lnet/minecraft/resources/Identifier;ZLorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V has 0 override(s) in child classes
+[16:40:00] [modloading-worker-0/DEBUG] [mixin/]: jade.mixins.json:GuiGraphicsExtractorMixin from mod jade->@Inject::jade$appendModName(Lnet/minecraft/client/gui/Font;Ljava/util/List;IILnet/minecraft/client/gui/screens/inventory/tooltip/ClientTooltipPositioner;Lnet/minecraft/resources/Identifier;ZLorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V won't be passed a CallbackInfo as a result
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.render.MekanismRenderer.onStitch(net.neoforged.neoforge.client.event.TextureAtlasStitchedEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class mekanism.client.sound.SoundHandler for @SubscribeEvent-annotated methods
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.client.sound.SoundHandler.onSoundEngineSetup(net.neoforged.neoforge.client.event.sound.SoundEngineLoadEvent) to the event bus of mod mekanism
+[16:40:00] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class mekanism.common.lib.inventory.personalstorage.PersonalStorageManager for @SubscribeEvent-annotated methods
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.common.lib.inventory.personalstorage.PersonalStorageManager.serverStarted(net.neoforged.neoforge.event.server.ServerStartedEvent) to the game event bus
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method static void mekanism.common.lib.inventory.personalstorage.PersonalStorageManager.serverStopped(net.neoforged.neoforge.event.server.ServerStoppedEvent) to the game event bus
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class mekanism.common.lib.multiblock.MultiblockManager for @SubscribeEvent-annotated methods
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method static void mekanism.common.lib.multiblock.MultiblockManager.endOfTickEvent(net.neoforged.neoforge.event.tick.ServerTickEvent$Post) to the game event bus
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class mekanism.common.lib.radiation.MeltdownLevelData for @SubscribeEvent-annotated methods
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.common.lib.radiation.MeltdownLevelData.tickWorld(net.neoforged.neoforge.event.tick.LevelTickEvent$Post) to the game event bus
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class mekanism.common.lib.radiation.PlayerExposure for @SubscribeEvent-annotated methods
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.common.lib.radiation.PlayerExposure.onLivingTick(net.neoforged.neoforge.event.tick.EntityTickEvent$Post) to the game event bus
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Scanning class mekanism.common.lib.transmitter.TransmitterNetworkRegistry for @SubscribeEvent-annotated methods
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.common.lib.transmitter.TransmitterNetworkRegistry.onTick(net.neoforged.neoforge.event.tick.ServerTickEvent$Post) to the game event bus
+[16:40:01] [modloading-worker-0/DEBUG] [ne.ne.fm.ja.AutomaticEventSubscriber/LOADING]: Subscribing method public static void mekanism.common.lib.transmitter.TransmitterNetworkRegistry.onTicketLevelChange(net.neoforged.neoforge.event.level.ChunkTicketLevelUpdatedEvent) to the game event bus
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Loading configs type CLIENT
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.ne.co.NeoForgeMod/FORGEMOD]: Loaded NeoForge config file neoforge-client.toml
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Loaded TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/neoforge-client.toml
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Watching TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/neoforge-client.toml for changes
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Loaded TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/Mekanism/client.toml
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Watching TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/Mekanism/client.toml for changes
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Loading configs type COMMON
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.ne.co.NeoForgeMod/FORGEMOD]: Loaded NeoForge config file neoforge-common.toml
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Loaded TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/neoforge-common.toml
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Watching TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/neoforge-common.toml for changes
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Loaded TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/thermaducts-common.toml
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Watching TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/thermaducts-common.toml for changes
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Loaded TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/Mekanism/common.toml
+[16:40:13] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Watching TOML config file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/Mekanism/common.toml for changes
+[16:40:17] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[16:40:17] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[16:40:19] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.4.1+2
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/topology/core_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/topology/core_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/topology/physical_package_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/topology/physical_package_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cpu_capacity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/topology/core_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/topology/core_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/topology/physical_package_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/topology/physical_package_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cpu_capacity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/topology/core_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/topology/core_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/topology/physical_package_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/topology/physical_package_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cpu_capacity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/type
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/ways_of_associativity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/coherency_line_size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/size
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/topology/core_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/topology/core_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/topology/physical_package_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/topology/physical_package_id
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cpu_capacity
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/level
+[16:40:20] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/level
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/type
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/type
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/ways_of_associativity
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/ways_of_associativity
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/coherency_line_size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/coherency_line_size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/level
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/level
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/type
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/type
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/ways_of_associativity
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/ways_of_associativity
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/coherency_line_size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/coherency_line_size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/level
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/level
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/type
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/type
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/ways_of_associativity
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/ways_of_associativity
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/coherency_line_size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/coherency_line_size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/level
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/level
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/type
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/type
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/ways_of_associativity
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/ways_of_associativity
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/coherency_line_size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/coherency_line_size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/size
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /proc/cpuinfo
+[16:40:21] [Render thread/DEBUG] [os.ut.FileUtil/]: Reading file /proc/cpuinfo
+[16:40:28] [Render thread/INFO] [minecraft/Minecraft]: Using optional rendering extensions: GL_ARB_buffer_storage, GL_KHR_debug, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
+[16:40:30] [Render thread/DEBUG] [mixin/]: Mixing LanguageManagerMixin from jade.mixins.json into net.minecraft.client.resources.language.LanguageManager
+[16:40:30] [Render thread/DEBUG] [mixin/]: jade.mixins.json:LanguageManagerMixin from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:40:30] [Render thread/DEBUG] [mixin/]: jade.mixins.json:LanguageManagerMixin from mod jade->@Inject::jade$onResourceManagerReload(Lnet/minecraft/server/packs/resources/ResourceManager;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V doesn't use it's CallbackInfo
+[16:40:30] [Render thread/DEBUG] [mixin/]: jade.mixins.json:LanguageManagerMixin from mod jade->@Inject::jade$onResourceManagerReload(Lnet/minecraft/server/packs/resources/ResourceManager;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V has 0 override(s) in child classes
+[16:40:30] [Render thread/DEBUG] [mixin/]: jade.mixins.json:LanguageManagerMixin from mod jade->@Inject::jade$onResourceManagerReload(Lnet/minecraft/server/packs/resources/ResourceManager;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V won't be passed a CallbackInfo as a result
+[16:40:35] [Render thread/DEBUG] [mixin/]: Mixing FogRendererMixin from jade.mixins.json into net.minecraft.client.renderer.fog.FogRenderer
+[16:40:35] [Render thread/DEBUG] [mixin/]: jade.mixins.json:FogRendererMixin from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:40:35] [Render thread/DEBUG] [mixin/]: jade.mixins.json:FogRendererMixin from mod jade->@Inject::jade$setupFog(Lnet/minecraft/client/Camera;ILnet/minecraft/client/DeltaTracker;FLnet/minecraft/client/multiplayer/ClientLevel;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V doesn't use it's CallbackInfoReturnable
+[16:40:35] [Render thread/DEBUG] [mixin/]: jade.mixins.json:FogRendererMixin from mod jade->@Inject::jade$setupFog(Lnet/minecraft/client/Camera;ILnet/minecraft/client/DeltaTracker;FLnet/minecraft/client/multiplayer/ClientLevel;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V has 0 override(s) in child classes
+[16:40:35] [Render thread/DEBUG] [mixin/]: jade.mixins.json:FogRendererMixin from mod jade->@Inject::jade$setupFog(Lnet/minecraft/client/Camera;ILnet/minecraft/client/DeltaTracker;FLnet/minecraft/client/multiplayer/ClientLevel;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V won't be passed a CallbackInfoReturnable as a result
+[16:40:35] [Render thread/DEBUG] [mixin/]: Mixing CameraMixin from thermaducts.mixins.json into net.minecraft.client.Camera
+[16:40:35] [Render thread/DEBUG] [mixin/]: thermaducts.mixins.json:CameraMixin from mod thermaducts: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:40:35] [Render thread/DEBUG] [mixin/]: thermaducts.mixins.json:CameraMixin from mod thermaducts->@Inject::modularNetworks$skipClipInTransport(FLorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V does use it's CallbackInfoReturnable
+[16:40:37] [Render thread/DEBUG] [mixin/]: Mixing BossHealthOverlayMixin from jade.mixins.json into net.minecraft.client.gui.components.BossHealthOverlay
+[16:40:37] [Render thread/DEBUG] [mixin/]: jade.mixins.json:BossHealthOverlayMixin from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:40:37] [Render thread/DEBUG] [mixin/]: jade.mixins.json:BossHealthOverlayMixin from mod jade->@Inject::jade$render(Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V does use it's CallbackInfo
+[16:40:37] [Render thread/DEBUG] [mixin/]: jade.mixins.json:BossHealthOverlayMixin from mod jade->@Inject::jade$captureHeight(Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V doesn't use it's CallbackInfo
+[16:40:37] [Render thread/DEBUG] [mixin/]: jade.mixins.json:BossHealthOverlayMixin from mod jade->@Inject::jade$captureHeight(Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V has 0 override(s) in child classes
+[16:40:37] [Render thread/DEBUG] [mixin/]: jade.mixins.json:BossHealthOverlayMixin from mod jade->@Inject::jade$captureHeight(Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V won't be passed a CallbackInfo as a result
+[16:40:44] [modloading-worker-0/INFO] [me.co.Mekanism/]: Version 10.8.0 initializing...
+[16:40:44] [modloading-worker-0/INFO] [me.co.Mekanism/]: Initialized HolidayManager.
+[16:40:44] [modloading-worker-0/INFO] [me.co.Mekanism/]: Fake player readout: UUID = 46e82cd0-d480-3d48-800a-77431ede078e, name = [Mekanism]
+[16:40:44] [modloading-worker-0/INFO] [me.co.Mekanism/]: Mod loaded.
+[16:40:44] [modloading-sync-worker/DEBUG] [ne.ne.fm.DeferredWorkQueue/LOADING]: Dispatching synchronous work for work queue Common setup: 2 jobs
+[16:40:46] [modloading-sync-worker/WARN] [ne.ne.fm.DeferredWorkQueue/LOADING]: Mod 'mekanism' took 1.411 s to run a deferred task.
+[16:40:46] [modloading-sync-worker/DEBUG] [ne.ne.fm.DeferredWorkQueue/LOADING]: Synchronous work queue completed in 1.500 s
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_module_container' from 'mekanism' for new module container 'mekanism:meka_tool' with an imcMethod 'add_meka_tool_modules'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_module_container' from 'mekanism' for new module container 'mekanism:mekasuit_helmet' with an imcMethod 'add_meka_suit_helmet_modules'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_module_container' from 'mekanism' for new module container 'mekanism:mekasuit_bodyarmor' with an imcMethod 'add_meka_suit_bodyarmor_modules'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_module_container' from 'mekanism' for new module container 'mekanism:mekasuit_pants' with an imcMethod 'add_meka_suit_pants_modules'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_module_container' from 'mekanism' for new module container 'mekanism:mekasuit_boots' with an imcMethod 'add_meka_suit_boots_modules'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_tool_modules' from 'mekanism' for module 'mekanism:energy_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_tool_modules' from 'mekanism' for module 'mekanism:attack_amplification_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_tool_modules' from 'mekanism' for module 'mekanism:silk_touch_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_tool_modules' from 'mekanism' for module 'mekanism:fortune_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_tool_modules' from 'mekanism' for module 'mekanism:blasting_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_tool_modules' from 'mekanism' for module 'mekanism:vein_mining_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_tool_modules' from 'mekanism' for module 'mekanism:farming_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_tool_modules' from 'mekanism' for module 'mekanism:shearing_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_tool_modules' from 'mekanism' for module 'mekanism:teleportation_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_tool_modules' from 'mekanism' for module 'mekanism:excavation_escalation_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_helmet_modules' from 'mekanism' for module 'mekanism:energy_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_helmet_modules' from 'mekanism' for module 'mekanism:color_modulation_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_helmet_modules' from 'mekanism' for module 'mekanism:laser_dissipation_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_helmet_modules' from 'mekanism' for module 'mekanism:radiation_shielding_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_helmet_modules' from 'mekanism' for module 'mekanism:electrolytic_breathing_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_helmet_modules' from 'mekanism' for module 'mekanism:inhalation_purification_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_helmet_modules' from 'mekanism' for module 'mekanism:vision_enhancement_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_helmet_modules' from 'mekanism' for module 'mekanism:nutritional_injection_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_bodyarmor_modules' from 'mekanism' for module 'mekanism:energy_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_bodyarmor_modules' from 'mekanism' for module 'mekanism:color_modulation_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_bodyarmor_modules' from 'mekanism' for module 'mekanism:laser_dissipation_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_bodyarmor_modules' from 'mekanism' for module 'mekanism:radiation_shielding_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_bodyarmor_modules' from 'mekanism' for module 'mekanism:jetpack_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_bodyarmor_modules' from 'mekanism' for module 'mekanism:gravitational_modulating_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_bodyarmor_modules' from 'mekanism' for module 'mekanism:charge_distribution_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_bodyarmor_modules' from 'mekanism' for module 'mekanism:dosimeter_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_bodyarmor_modules' from 'mekanism' for module 'mekanism:geiger_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_bodyarmor_modules' from 'mekanism' for module 'mekanism:elytra_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_pants_modules' from 'mekanism' for module 'mekanism:energy_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_pants_modules' from 'mekanism' for module 'mekanism:color_modulation_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_pants_modules' from 'mekanism' for module 'mekanism:laser_dissipation_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_pants_modules' from 'mekanism' for module 'mekanism:radiation_shielding_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_pants_modules' from 'mekanism' for module 'mekanism:locomotive_boosting_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_pants_modules' from 'mekanism' for module 'mekanism:gyroscopic_stabilization_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_pants_modules' from 'mekanism' for module 'mekanism:hydrostatic_repulsor_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_pants_modules' from 'mekanism' for module 'mekanism:motorized_servo_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_boots_modules' from 'mekanism' for module 'mekanism:energy_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_boots_modules' from 'mekanism' for module 'mekanism:color_modulation_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_boots_modules' from 'mekanism' for module 'mekanism:laser_dissipation_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_boots_modules' from 'mekanism' for module 'mekanism:radiation_shielding_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_boots_modules' from 'mekanism' for module 'mekanism:hydraulic_propulsion_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_boots_modules' from 'mekanism' for module 'mekanism:magnetic_attraction_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_boots_modules' from 'mekanism' for module 'mekanism:frost_walker_unit'.
+[16:40:48] [modloading-worker-0/DEBUG] [me.co.Mekanism/]: Received IMC message 'add_meka_suit_boots_modules' from 'mekanism' for module 'mekanism:soul_surfer_unit'.
+[16:40:48] [modloading-sync-worker/DEBUG] [ne.ne.fm.DeferredWorkQueue/LOADING]: Dispatching synchronous work for work queue Complete loading of 7 mods: 1 jobs
+[16:40:49] [modloading-sync-worker/INFO] [sn.ja.Jade/]: Start loading plugin from Mekanism: mekanism.common.integration.lookingat.jade.MekanismJadePlugin
+[16:40:49] [modloading-sync-worker/INFO] [sn.ja.Jade/]: mekanism.common.integration.lookingat.jade.MekanismJadePlugin loaded: 91.37 ms
+[16:40:49] [modloading-sync-worker/INFO] [sn.ja.Jade/]: Start loading plugin from Jade: snownee.jade.addon.access.AccessibilityPlugin
+[16:40:49] [modloading-sync-worker/INFO] [sn.ja.Jade/]: snownee.jade.addon.access.AccessibilityPlugin loaded: 119.6 ms
+[16:40:49] [modloading-sync-worker/INFO] [sn.ja.Jade/]: Start loading plugin from Jade: snownee.jade.addon.core.CorePlugin
+[16:40:49] [modloading-sync-worker/INFO] [sn.ja.Jade/]: snownee.jade.addon.core.CorePlugin loaded: 198.0 ms
+[16:40:49] [modloading-sync-worker/INFO] [sn.ja.Jade/]: Start loading plugin from Jade: snownee.jade.addon.debug.DebugPlugin
+[16:40:50] [modloading-sync-worker/INFO] [sn.ja.Jade/]: snownee.jade.addon.debug.DebugPlugin loaded: 19.05 ms
+[16:40:50] [modloading-sync-worker/INFO] [sn.ja.Jade/]: Start loading plugin from Jade: snownee.jade.addon.universal.UniversalPlugin
+[16:40:50] [modloading-sync-worker/INFO] [sn.ja.Jade/]: snownee.jade.addon.universal.UniversalPlugin loaded: 295.5 ms
+[16:40:50] [modloading-sync-worker/INFO] [sn.ja.Jade/]: Start loading plugin from Jade: snownee.jade.addon.vanilla.VanillaPlugin
+[16:40:50] [modloading-sync-worker/INFO] [sn.ja.Jade/]: snownee.jade.addon.vanilla.VanillaPlugin loaded: 495.3 ms
+[16:40:50] [modloading-sync-worker/INFO] [sn.ja.Jade/]: Start loading plugin from ThermaDucts: com.mervyn.thermaducts.compat.jade.DDJadePlugin
+[16:40:50] [modloading-sync-worker/INFO] [sn.ja.Jade/]: com.mervyn.thermaducts.compat.jade.DDJadePlugin loaded: 34.17 μs
+[16:40:55] [modloading-sync-worker/WARN] [ne.ne.fm.DeferredWorkQueue/LOADING]: Mod 'jade' took 6.191 s to run a deferred task.
+[16:40:55] [modloading-sync-worker/DEBUG] [ne.ne.fm.DeferredWorkQueue/LOADING]: Synchronous work queue completed in 6.193 s
+[16:41:00] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/therma_probe, mod/mekanism, mod/jade, mod/thermaducts, mod/neoforge, mod/jei
+[16:41:23] [resourceLoad/WARN] [minecraft/SpriteContents]: Unused frames in sprite mekanism:item/alloy_atomic: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[16:41:24] [resourceLoad/WARN] [minecraft/SpriteContents]: Unused frames in sprite mekanism:item/enriched_refined_obsidian: [0, 1]
+[16:41:24] [resourceLoad/WARN] [minecraft/SpriteContents]: Unused frames in sprite mekanism:item/network_reader: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+[16:41:28] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-17.0.01.hex, loading
+[16:41:29] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_pua-17.0.01.hex, loading
+[16:41:33] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-17.0.01.hex, loading
+[16:42:00] [resourceLoad/WARN] [minecraft/ModelDiscovery]: Missing block model: mekanism:block/bounding_block
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_empty_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_long_range_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/lux_duct_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_opaque_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_linking_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_hardened_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_basic_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_opaque_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_opaque_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_opaque_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_opaque_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_basic_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_opaque_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_opaque_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_opaque_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_opaque_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_basic_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_opaque_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_empty_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_basic_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_opaque_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/structural_duct_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_opaque_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_opaque_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_hardened_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_empty_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_linking_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_frame_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_opaque_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_opaque_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_opaque_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_opaque_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_long_range_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_long_range_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_empty_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_opaque_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_linking_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_opaque_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_opaque_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/lux_duct_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_opaque_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_opaque_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_frame_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_basic_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_opaque_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_opaque_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/structural_duct_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_opaque_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_opaque_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_empty_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_empty_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_opaque_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_empty_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_opaque_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_basic_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_frame_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_hardened_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_linking_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_opaque_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_empty_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_opaque_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_opaque_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_opaque_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_opaque_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_basic_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_empty_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_empty_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_opaque_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_opaque_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/lux_duct_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_empty_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_opaque_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_hardened_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_long_range_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/lux_duct_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_linking_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_empty_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_opaque_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_opaque_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_hardened_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_empty_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/lux_duct_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_opaque_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/structural_duct_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_opaque_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/lux_duct_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_opaque_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_empty_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_long_range_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_empty_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_opaque_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_empty_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_opaque_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_frame_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_empty_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_empty_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_opaque_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_frame_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_opaque_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_opaque_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_opaque_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_opaque_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_empty_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_opaque_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/structural_duct_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_opaque_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_basic_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_basic_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_basic_opaque_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_empty_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_opaque_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_resonant_empty_arm_south:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_energy_opaque_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_long_range_arm_east:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_opaque_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_arm_down:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_basic_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/structural_duct_arm_west:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_opaque_arm_north:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_opaque_arm_up:
+    particle
+[16:42:18] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_basic_arm_down:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_super_arm_up:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/structural_duct_arm_up:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_arm_south:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_fast_arm_east:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_opaque_arm_up:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/fluid_duct_hardened_opaque_arm_west:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_basic_arm_south:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_dense_opaque_arm_east:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_frame_arm_north:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_reinforced_empty_arm_east:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_hardened_arm_north:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_arm_west:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_arm_west:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_superconductor_empty_arm_south:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/transport_duct_linking_arm_down:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_energy_fast_arm_west:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_vacuum_arm_north:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_arm_west:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/item_duct_basic_opaque_arm_south:
+    particle
+[16:42:19] [resourceLoad/WARN] [minecraft/ModelManager]: Missing texture references in model thermaducts:block/energy_duct_signalum_empty_arm_down:
+    particle
+[16:42:21] [Render thread/WARN] [mojang/GlProgram]: neoforge:pipeline/item_cutout_unlit shader program does not use sampler Sampler2 defined in the pipeline. This might be a bug.
+[16:42:22] [Render thread/WARN] [mojang/GlProgram]: neoforge:pipeline/item_translucent_unlit shader program does not use sampler Sampler2 defined in the pipeline. This might be a bug.
+[16:42:22] [Render thread/INFO] [mojang/Library]: OpenAL initialized on device ALSA Default
+[16:42:22] [Render thread/INFO] [minecraft/SoundEngine]: Sound engine started
+[16:42:22] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[16:42:23] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[16:42:23] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x0 minecraft:textures/atlas/armor_trims.png-atlas
+[16:42:24] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[16:42:24] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[16:42:24] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x2 minecraft:textures/atlas/blocks.png-atlas
+[16:42:28] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[16:42:28] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[16:42:28] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 mekanism:textures/atlas/robit.png-atlas
+[16:42:28] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[16:42:28] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/beds.png-atlas
+[16:42:28] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[16:42:28] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[16:42:29] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[16:42:29] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/signs.png-atlas
+[16:42:29] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[16:42:32] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:player
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:player
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:player
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:player
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:husk
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:husk
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:stray
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:stray
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:armor_stand
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:armor_stand
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:piglin
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:piglin
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:wither_skeleton
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:wither_skeleton
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:skeleton
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:skeleton
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:zombie
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:zombie
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:bogged
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:bogged
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:zombified_piglin
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:zombified_piglin
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:parched
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:parched
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:drowned
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:drowned
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:zombie_villager
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:zombie_villager
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Elytra Layer to entity of type: minecraft:piglin_brute
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:piglin_brute
+[16:42:34] [Render thread/DEBUG] [me.co.Mekanism/]: Added Mekanism Armor Layer to entity of type: minecraft:giant
+[16:42:39] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 jei:textures/atlas/gui.png-atlas
+[16:42:39] [Render thread/DEBUG] [ne.ne.fm.cl.tr.ClassTransformStatistics/]: Transformed/total loaded classes: 485/9955 (4.87%) and 53 parsed for mixin
+[16:42:40] [Render thread/DEBUG] [io.ne.ut.in.ThreadLocalRandom/]: -Dio.netty.initialSeedUniquifier: 0xc70948fab331dca7
+[16:42:40] [Render thread/INFO] [minecraft/ConnectScreen]: Connecting to 127.0.0.1, 25941
+[16:42:41] [Render thread/DEBUG] [mixin/]: Mixing PreparedTextBuilderMixin from jade.mixins.json into net.minecraft.client.gui.Font$PreparedTextBuilder
+[16:42:41] [Render thread/DEBUG] [mixin/]: jade.mixins.json:PreparedTextBuilderMixin from mod jade: Class version 69 required is higher than the class version supported by the current version of Mixin (JAVA_21 supports class version 65)
+[16:42:41] [Render thread/DEBUG] [mixin/]: jade.mixins.json:PreparedTextBuilderMixin from mod jade->@Inject::jade$accept(ILnet/minecraft/network/chat/Style;Lnet/minecraft/client/gui/font/glyphs/BakedGlyph;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V does use it's CallbackInfoReturnable
+[16:42:50] [Server Connector #1/DEBUG] [io.ne.ch.kq.KQueue/]: KQueue support is not available: null
+[16:42:50] [Server Connector #1/DEBUG] [io.ne.ut.in.NativeLibraryLoader/]: -Dio.netty.native.workdir: /tmp (io.netty.tmpdir)
+[16:42:50] [Server Connector #1/DEBUG] [io.ne.ut.in.NativeLibraryLoader/]: -Dio.netty.native.deleteLibAfterLoading: true
+[16:42:50] [Server Connector #1/DEBUG] [io.ne.ut.in.NativeLibraryLoader/]: -Dio.netty.native.tryPatchShadedId: true
+[16:42:50] [Server Connector #1/DEBUG] [io.ne.ut.in.NativeLibraryLoader/]: -Dio.netty.native.detectNativeLibraryDuplicates: true
+[16:42:51] [Server Connector #1/DEBUG] [io.ne.ut.in.NativeLibraryLoader/]: Successfully loaded the library /tmp/libnetty_transport_native_epoll_x86_641899926342494851342.so
+[16:42:51] [Server Connector #1/DEBUG] [io.ne.ut.NetUtil/]: -Djava.net.preferIPv4Stack: false
+[16:42:51] [Server Connector #1/DEBUG] [io.ne.ut.NetUtil/]: -Djava.net.preferIPv6Addresses: system
+[16:42:51] [Server Connector #1/DEBUG] [io.ne.ut.NetUtilInitializations/]: Loopback interface: lo (lo, 0:0:0:0:0:0:0:1%lo)
+[16:42:51] [Server Connector #1/DEBUG] [io.ne.ut.NetUtil/]: /proc/sys/net/core/somaxconn: 4096
+[16:42:51] [Server Connector #1/DEBUG] [ne.ne.ne.ne.DualStackUtils/]: Detected IPv4 address: "127.0.0.1"
+[16:42:51] [Server Connector #1/DEBUG] [io.ne.ch.MultithreadEventLoopGroup/]: -Dio.netty.eventLoopThreads: 8
+[16:42:54] [Server Connector #1/DEBUG] [io.ne.ut.co.GlobalEventExecutor/]: -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+[16:42:54] [Server Connector #1/DEBUG] [io.ne.ut.in.PlatformDependent/]: org.jctools-core.MpscChunkedArrayQueue: available
+[16:42:55] [Server Connector #1/DEBUG] [io.ne.ch.DefaultChannelId/]: -Dio.netty.processId: 738138 (auto-detected)
+[16:42:55] [Server Connector #1/DEBUG] [io.ne.ch.DefaultChannelId/]: -Dio.netty.machineId: ee:c5:62:ff:fe:71:6d:30 (auto-detected)
+[16:42:55] [Server Connector #1/DEBUG] [io.ne.bo.ChannelInitializerExtensions/]: -Dio.netty.bootstrap.extensions: null
+[16:42:59] [Netty Epoll IO #0/DEBUG] [ne.ne.ne.ne.fi.NetworkFilters/]: Injected net.neoforged.neoforge.network.filters.GenericPacketSplitter@75d010ca into net.minecraft.network.Connection@2e39c77d
+[ALSOFT] (EE) available update failed: Broken pipe
+[16:43:07] [Render thread/DEBUG] [ne.ne.ne.co.NeoForgeMod/FORGEMOD]: NeoForge config just got changed on the file system!
+[16:43:07] [Render thread/WARN] [ne.ne.ne.co.ModConfigSpec/CORE]: Configuration LoadedConfig[config=SynchronizedConfig{DataHolder:{logPackets=false, allowChunkloading=true, blockDeactivationDelay=60, aestheticWorldDamage=true, transmitterAlloyUpgrade=true, maxUpgradeMultiplier=10, maxSolarNeutronActivatorRate=64, heater=SynchronizedConfig{DataHolder:{heatPerFuelTick=400.0, fuelwoodTickMultiplier=1, resistiveEfficiency=0.6}}, cardboard_box=SynchronizedConfig{DataHolder:{strictUnboxing=false, modBlacklist=[]}}, item_fill_rate=SynchronizedConfig{DataHolder:{fluid=1024, chemical=1024}}, dynamic_tank=SynchronizedConfig{DataHolder:{mBPerTank=16000000}}, auto_eject=SynchronizedConfig{DataHolder:{fluid=1024, chemical=1024, dumpExcessKeepRatio=0.85}}, prefilled=SynchronizedConfig{DataHolder:{fluidTanks=true, chemicalTanks=true}}, energy_conversion=SynchronizedConfig{DataHolder:{maxEnergyPerSteam=10}}, radiation=SynchronizedConfig{DataHolder:{enabled=true, chunkCheckRadius=5, sourceDecayRate=0.9995, targetDecayRate=0.9995, negativeEffectsMinSeverity=0.1, wasteBarrelCapacity=512000, wasteBarrelProcessTicks=20, wasteBarrelDecayAmount=1}}, digital_miner=SynchronizedConfig{DataHolder:{silkMultiplier=12, maxRadius=32, ticksPerMine=80, easyMinerFilters=false}}, laser=SynchronizedConfig{DataHolder:{range=64, energyPerHardness=100000, energyPerDamage=2500}}, oredictionificator=SynchronizedConfig{DataHolder:{validItemFilters=[c:dusts/, c:ingots/, c:nuggets/, c:ores/, c:raw_materials/, c:storage_blocks/]}}, pump=SynchronizedConfig{DataHolder:{range=80, pumpInfiniteFluidSources=false, heavyWaterAmount=10, maxPlenisherNodes=4000}}, quantum_entangloporter=SynchronizedConfig{DataHolder:{energyBuffer=256000000, fluidBuffer=256000, chemicalBuffer=8192000}}, security=SynchronizedConfig{DataHolder:{allowProtection=true, opsBypassRestrictions=false}}, nutritional_paste=SynchronizedConfig{DataHolder:{saturation=0.8, mbPerFood=50}}, boiler=SynchronizedConfig{DataHolder:{waterPerTank=16000, steamPerTank=160000, heatedCoolantPerTank=256000, cooledCoolantPerTank=256000, waterConductivity=0.7, superheatingHeatTransfer=1.6E7}}, thermal_evaporation=SynchronizedConfig{DataHolder:{heatDissipation=0.02, solarMultiplier=0.2, tempMultiplier=0.4, heatCapacity=100.0, fluidPerTank=64000, outputTankCapacity=10000}}, sps=SynchronizedConfig{DataHolder:{inputPerAntimatter=1000, outputTankCapacity=1000, energyPerInput=1000000}}}}, path=null, modConfig=net.neoforged.fml.config.ModConfig@7bee2d7f] is not correct. Correcting
+[16:43:07] [Render thread/WARN] [ne.ne.ne.co.ModConfigSpec/CORE]: Incorrect key alphaWarning was corrected from null to its default, true. 
+[16:43:07] [Render thread/DEBUG] [ne.ne.ne.co.ModConfigSpec/CORE]: The comment on key alphaWarning does not match the spec. This may create a backup.
+[16:43:19] [Render thread/DEBUG] [me.je.ne.st.StartEventObserver/]: JEI StartEventObserver received event: class net.neoforged.neoforge.event.TagsUpdatedEvent$ClientPacketReceived
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) available update failed: Broken pipe
+[16:44:15] [Render thread/DEBUG] [me.je.ne.st.StartEventObserver/]: JEI StartEventObserver received event: class net.neoforged.neoforge.client.event.RecipesReceivedEvent
+[16:44:17] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from Dev due to missing Services public key
+[16:44:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Mekanism] Warning: Mekanism is currently in alpha, and is not recommended for widespread use in modpacks. There are likely to be game breaking bugs, and various other issues that you can read more about here.
+[16:44:19] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 6 advancements
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[16:44:40] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[16:44:43] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[16:44:50] [Render thread/WARN] [minecraft/LevelLoadTracker]: Timed out while waiting for the client to load chunks, letting the player into the world anyway
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[16:45:07] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 2 reached during a single frame. New capacity will be 16.
+[16:45:12] [Render thread/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Unloading configs type SERVER
+[16:45:12] [Render thread/DEBUG] [me.je.ne.st.StartEventObserver/]: JEI StartEventObserver received event: class net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent$LoggingOut
+[16:45:12] [Render thread/DEBUG] [me.je.ne.st.StartEventObserver/]: JEI StartEventObserver transitioning state from LISTENING to LISTENING
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[16:45:15] [Render thread/WARN] [minecraft/ClientCommonPacketListenerImpl]: Client disconnected with reason: Server closed
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe
+[ALSOFT] (EE) mmap commit error: Broken pipe

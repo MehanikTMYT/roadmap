@@ -1,0 +1,164 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/root/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Reusing configuration cache.
+> Task :generateModMetadata UP-TO-DATE
+> Task :downloadAssets UP-TO-DATE
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :prepareClientRun UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+
+> Task :runClient
+2026-10-30T11:53:46.260907771Z main WARN Advanced terminal features are not available in this environment
+[14:53:46] [main/INFO] [ne.ne.fm.st.Entrypoint/]: JVM Uptime at startup: 438ms
+[14:53:46] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Starting FancyModLoader version 11.0.15 (CLIENT in DEV)
+[14:53:46] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Game directory: /root/home/agent-work/thermaducts-qa-20261029/client-run/run
+[14:53:46] [main/DEBUG] [ne.ne.fm.lo.FMLPaths/CORE]: Path GAMEDIR is /root/home/agent-work/thermaducts-qa-20261029/client-run/run
+[14:53:46] [main/DEBUG] [ne.ne.fm.lo.FMLPaths/CORE]: Path JIJ_CACHEDIR is /root/home/agent-work/thermaducts-qa-20261029/client-run/run/.cache/jij
+[14:53:46] [main/DEBUG] [ne.ne.fm.lo.FMLPaths/CORE]: Path MODSDIR is /root/home/agent-work/thermaducts-qa-20261029/client-run/run/mods
+[14:53:46] [main/DEBUG] [ne.ne.fm.lo.FMLPaths/CORE]: Path CONFIGDIR is /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config
+[14:53:46] [main/DEBUG] [ne.ne.fm.lo.FMLPaths/CORE]: Path FMLCONFIG is /root/home/agent-work/thermaducts-qa-20261029/client-run/run/config/fml.toml
+[14:53:46] [main/DEBUG] [ne.ne.fm.lo.EarlyServiceDiscovery/]: /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/11.0.15/b254aa4ec40828f8ce65411dcb7fb9f6ce008064/earlydisplay-11.0.15.jar contains early service net.neoforged.neoforgespi.earlywindow.ImmediateWindowProvider
+[14:53:46] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.EarlyServiceDiscovery/]: /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar contains early service net.neoforged.neoforgespi.locating.IModFileReader
+[14:53:46] [main/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/11.0.15/b254aa4ec40828f8ce65411dcb7fb9f6ce008064/earlydisplay-11.0.15.jar with languages []
+[14:53:46] [ForkJoinPool.commonPool-worker-3/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar with languages []
+[14:53:46] [main/INFO] [ne.ne.fm.lo.EarlyServiceDiscovery/]: Found 2 early service jars (out of 97) in 61ms
+[14:53:46] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Early Services:
+[14:53:46] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/11.0.15/b254aa4ec40828f8ce65411dcb7fb9f6ce008064/earlydisplay-11.0.15.jar
+[14:53:46] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[14:53:46] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 0 implementations of GraphicsBootstrapper:
+[14:53:46] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[14:53:46] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 1 implementations of ImmediateWindowProvider:
+[14:53:46] [main/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	net.neoforged.fml.earlydisplay.DisplayWindow from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/11.0.15/b254aa4ec40828f8ce65411dcb7fb9f6ce008064/earlydisplay-11.0.15.jar
+[14:53:47] [main/DEBUG] [ne.ne.fm.ea.th.ThemeLoader/]: Loading built-in theme default
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 4 implementations of IModFileCandidateLocator:
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	    1000 - [built-in] net.neoforged.fml.loading.moddiscovery.locators.GameLocator from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	    1000 - [built-in] net.neoforged.fml.loading.moddiscovery.locators.InDevFolderLocator from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	    1000 - [built-in] net.neoforged.fml.loading.moddiscovery.locators.InDevJarLocator from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	       0 - [built-in] net.neoforged.fml.loading.moddiscovery.locators.ModsFolderLocator from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 2 implementations of IModFileReader:
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	       0 - net.neoforged.fml.loading.moddiscovery.readers.JarModsDotTomlModFileReader from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	   -1000 - net.neoforged.fml.loading.moddiscovery.readers.NestedLibraryModReader from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: Found 1 implementations of IDependencyLocator:
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.ut.ServiceLoaderUtil/CORE]: 	       0 - net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator from /root/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.15/69ddd98736a6b095783523404d1af8992842722/loader-11.0.15.jar
+[14:53:48] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.lo.RequiredSystemFiles/]: Found NeoForge MANIFEST.MF in jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar)
+[14:53:48] [ForkJoinPool.commonPool-worker-1/INFO] [ne.ne.fm.lo.mo.lo.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[14:53:49] [fml-loadingscreen/INFO] [ne.ne.fm.ea.re.LoadingScreenRenderer/]: GL info: llvmpipe (LLVM 20.1.2, 256 bits) GL version 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.4, Mesa
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file minecraft-patched-26.1.2.122.jar with {minecraft} mods - versions {26.1.2}
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/build/moddev/artifacts/minecraft-patched-26.1.2.122.jar with languages [LanguageSpec[languageName=minecraft, acceptedVersions=1]]
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file neoforge-26.1.2.122-universal.jar with {neoforge} mods - versions {26.1.2.122}
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[3,]]]
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Found mixin config MixinConfig[config=neoforge.mixins.json, requiredMods=[], behaviorVersion=null]
+[14:53:49] [ForkJoinPool.commonPool-worker-1/INFO] [ne.ne.fm.lo.mo.lo.InDevFolderLocator/CORE]: Got mod coordinates thermaducts%%/root/home/agent-work/thermaducts-qa-20261029/client-run/build/classes/java/main:thermaducts%%/root/home/agent-work/thermaducts-qa-20261029/client-run/build/resources/main from env
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/home/agent-work/thermaducts-qa-20261029/client-run/build/classes/java/main
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file main with {thermaducts} mods - versions {1.0.2}
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/build/classes/java/main with languages [LanguageSpec[languageName=javafml, acceptedVersions=[4,)]]
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Found mixin config MixinConfig[config=thermaducts.mixins.json, requiredMods=[], behaviorVersion=null]
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModDiscoverer/]: Skipping /root/home/agent-work/thermaducts-qa-20261029/client-run/build/moddev/artifacts/minecraft-patched-26.1.2.122.jar because it was already located earlier
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModDiscoverer/]: Skipping /root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar because it was already located earlier
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/.gradle/caches/modules-2/files-2.1/curse.maven/jade-324717/8251883/af77fa75b9c90171d0c693f5d5184034643e8de7/jade-324717-8251883.jar
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file jade-324717-8251883.jar with {jade} mods - versions {26.1.3+neoforge}
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/curse.maven/jade-324717/8251883/af77fa75b9c90171d0c693f5d5184034643e8de7/jade-324717-8251883.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=*]]
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Found mixin config MixinConfig[config=jade.mixins.json, requiredMods=[], behaviorVersion=null]
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/.gradle/caches/modules-2/files-2.1/mezz.jei/jei-26.1.2-neoforge/29.5.0.26/3341cfa3b1139c3a5793df3fb05ff2a4001e3b69/jei-26.1.2-neoforge-29.5.0.26.jar
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file jei-26.1.2-neoforge-29.5.0.26.jar with {jei} mods - versions {29.5.0.26}
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/mezz.jei/jei-26.1.2-neoforge/29.5.0.26/3341cfa3b1139c3a5793df3fb05ff2a4001e3b69/jei-26.1.2-neoforge-29.5.0.26.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[4,)]]
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar with languages []
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileParser/LOADING]: Considering mod file candidate /root/home/agent-work/thermaducts-qa-20261029/client-run/run/mods/Mekanism-26.1.2-10.8.0.homebaked.jar
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFileInfo/LOADING]: Found valid mod file Mekanism-26.1.2-10.8.0.homebaked.jar with {mekanism} mods - versions {10.8.0}
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/mods/Mekanism-26.1.2-10.8.0.homebaked.jar with languages [LanguageSpec[languageName=null, acceptedVersions=null]]
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/.cache/jij/f0c3e3c1ad835b80e70cb3f78359b71f107f74689523b4fb391f160ee487cfbf/mixinextras-neoforge-0.5.5.jar with languages []
+[14:53:49] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.mo.ModFile/LOADING]: Loading mod file /root/home/agent-work/thermaducts-qa-20261029/client-run/run/.cache/jij/909b72f1d8225a13c4f00a23b3a5d04217543745de857d98694d4943708fc969/net.neoforged.neoforge-coremods-26.1.2.122.jar with languages []
+[14:53:50] [ForkJoinPool.commonPool-worker-1/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[14:53:50] [ForkJoinPool.commonPool-worker-1/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Jade 26.1.3+neoforge (jade)
+		Just Enough Items 29.5.0.26 (jei)
+		Mekanism 10.8.0 (mekanism)
+		Minecraft 26.1.2 (minecraft)
+		NeoForge 26.1.2.122 (neoforge)
+		ThermaDucts 1.0.2 (thermaducts)
+[14:53:50] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.ModSorter/]: Configured system mods: [minecraft, neoforge]
+[14:53:50] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.ModSorter/]: Found system mod: minecraft
+[14:53:50] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.ModSorter/]: Found system mod: neoforge
+[14:53:50] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.ModSorter/LOADING]: Found 9 mod requirements (7 mandatory, 2 optional)
+[14:53:50] [ForkJoinPool.commonPool-worker-1/DEBUG] [ne.ne.fm.lo.ModSorter/LOADING]: Found 1 mod requirements missing (0 mandatory, 1 optional)
+[14:53:50] [ForkJoinPool.commonPool-worker-1/ERROR] [ne.ne.fm.lo.ModSorter/LOADING]: Unsupported installed optional dependencies:
+	Mod ID: 'jei', Requested by: 'mekanism', Expected range: '[29.5.0.27,)', Actual version: '29.5.0.26'
+[14:53:50] [main/ERROR] [ne.ne.fm.lo.FMLLoader/]: Mod mekanism only supports jei 29.5.0.27 or above
+Currently, jei is 29.5.0.26
+[14:53:50] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Closing FML Loader 7caa550
+[14:53:50] [main/ERROR] [ne.ne.fm.lo.mo.BackgroundScanHandler/SCAN]: An error occurred scanning file composite(filtered(jar(/root/home/agent-work/thermaducts-qa-20261029/client-run/build/moddev/artifacts/minecraft-patched-26.1.2.122.jar)), filtered(jar(/root/home/agent-work/thermaducts-qa-20261029/client-run/build/moddev/artifacts/minecraft-patched-26.1.2.122.jar)))
+java.util.concurrent.CancellationException: null
+	at java.base/java.util.concurrent.CompletableFuture.cancel(CompletableFuture.java:2552) [?:?] {}
+	at net.neoforged.fml.loading.moddiscovery.ModFile.close(ModFile.java:246) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.loading.FMLLoader.close(FMLLoader.java:239) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.loading.FMLLoader.create(FMLLoader.java:415) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.startup.Entrypoint.startup(Entrypoint.java:65) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:17) [loader-11.0.15.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[14:53:50] [main/ERROR] [ne.ne.fm.lo.mo.BackgroundScanHandler/SCAN]: An error occurred scanning file composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar)))
+java.util.concurrent.CancellationException: null
+	at java.base/java.util.concurrent.CompletableFuture.cancel(CompletableFuture.java:2552) [?:?] {}
+	at net.neoforged.fml.loading.moddiscovery.ModFile.close(ModFile.java:246) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.loading.FMLLoader.close(FMLLoader.java:239) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.loading.FMLLoader.create(FMLLoader.java:415) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.startup.Entrypoint.startup(Entrypoint.java:65) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:17) [loader-11.0.15.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[14:53:50] [main/ERROR] [ne.ne.fm.lo.mo.BackgroundScanHandler/SCAN]: An error occurred scanning file composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar)
+java.util.concurrent.CancellationException: null
+	at java.base/java.util.concurrent.CompletableFuture.cancel(CompletableFuture.java:2552) [?:?] {}
+	at net.neoforged.fml.loading.moddiscovery.ModFile.close(ModFile.java:246) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.loading.FMLLoader.close(FMLLoader.java:242) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.loading.FMLLoader.create(FMLLoader.java:415) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.startup.Entrypoint.startup(Entrypoint.java:65) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:17) [loader-11.0.15.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[14:53:50] [main/ERROR] [ne.ne.fm.lo.mo.BackgroundScanHandler/SCAN]: An error occurred scanning file composite(filtered(jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar))) > jar(/root/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.1.2.122/dc8fb88129b30b1afe62cb59a047eb3f837220b8/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar)
+java.util.concurrent.CancellationException: null
+	at java.base/java.util.concurrent.CompletableFuture.cancel(CompletableFuture.java:2552) [?:?] {}
+	at net.neoforged.fml.loading.moddiscovery.ModFile.close(ModFile.java:246) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.loading.FMLLoader.close(FMLLoader.java:245) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.loading.FMLLoader.create(FMLLoader.java:415) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.startup.Entrypoint.startup(Entrypoint.java:65) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:17) [loader-11.0.15.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[14:53:50] [main/ERROR] [ne.ne.fm.lo.mo.BackgroundScanHandler/SCAN]: An error occurred scanning file jar(/root/.gradle/caches/modules-2/files-2.1/net.covers1624/Quack/0.4.10.115/d8176ae3ecf9fdc01961bea1d9cc8ae60d6a32df/Quack-0.4.10.115.jar)
+java.util.concurrent.CancellationException: null
+	at java.base/java.util.concurrent.CompletableFuture.cancel(CompletableFuture.java:2552) [?:?] {}
+	at net.neoforged.fml.loading.moddiscovery.ModFile.close(ModFile.java:246) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.loading.FMLLoader.close(FMLLoader.java:245) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.loading.FMLLoader.create(FMLLoader.java:415) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.startup.Entrypoint.startup(Entrypoint.java:65) [loader-11.0.15.jar:11.0] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:17) [loader-11.0.15.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[14:53:50] [main/INFO] [ne.ne.fm.ModLoader/]: Clearing ModLoader
+[14:53:50] [main/ERROR] [ne.ne.fm.st.Entrypoint/]: Failed to start FML: net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	- Mod mekanism only supports jei 29.5.0.27 or above
+	  Currently, jei is 29.5.0.26
+
+	at net.neoforged.fml.loading.FMLLoader.create(FMLLoader.java:356)
+	at net.neoforged.fml.startup.Entrypoint.startup(Entrypoint.java:65)
+	at net.neoforged.fml.startup.Client.main(Client.java:17)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at net.neoforged.devlaunch.Main.main(Main.java:57)
+

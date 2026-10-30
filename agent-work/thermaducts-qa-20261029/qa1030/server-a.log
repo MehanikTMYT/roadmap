@@ -1,0 +1,1097 @@
+2026-10-30T10:21:33.149255413Z main WARN Advanced terminal features are not available in this environment
+[13:21:33] [main/INFO] [ne.ne.fm.st.Entrypoint/]: JVM Uptime at startup: 499ms
+[13:21:33] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Starting FancyModLoader version 11.0.15 (DEDICATED_SERVER in PROD)
+[13:21:33] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Game directory: /root/home/forks/.port-tools/srv26-therma
+[13:21:34] [main/INFO] [ne.ne.fm.lo.EarlyServiceDiscovery/]: Found 2 early service jars (out of 71) in 121ms
+[13:21:34] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Early Services:
+[13:21:34] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/earlydisplay/11.0.15/earlydisplay-11.0.15.jar
+[13:21:34] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/loader/11.0.15/loader-11.0.15.jar
+[13:21:34] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: Not loading early display in headless mode.
+[13:21:34] [main/INFO] [ne.ne.fm.lo.mo.lo.GameLocator/]: Failed to find common Minecraft classes and resources on the classpath. Assuming we're launching production.
+[13:21:36] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[13:21:36] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Mekanism 10.8.0 (mekanism)
+		Minecraft 26.1.2 (minecraft)
+		NeoForge 26.1.2.122 (neoforge)
+		spark 1.10.187 (spark)
+		Therma Probe 1.0.0-26.1.2 (therma_probe)
+		ThermaDucts 1.0.2 (thermaducts)
+[13:21:39] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/root/home/forks/.port-tools/srv26-therma/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=FML Env=SERVER
+[13:21:39] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Plugins:
+[13:21:39] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - ~libraries/net/neoforged/neoforge/26.1.2.122/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar
+[13:21:40] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Building game content classloader:
+ - mekanism (jar(mods/Mekanism-26.1.2-10.8.0.homebaked.jar))
+ - minecraft (jar(~libraries/net/neoforged/minecraft-server-patched/26.1.2.122/minecraft-server-patched-26.1.2.122.jar))
+ - mixinextras.neoforge (jar(~libraries/net/neoforged/neoforge/26.1.2.122/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (jar(~libraries/net/neoforged/neoforge/26.1.2.122/neoforge-26.1.2.122-universal.jar))
+ - net.covers1624.quack (jar(mods/thermaducts-1.0.2-qa-fixes-final.jar > Quack-0.4.10.115.jar))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+ - spark (jar(mods/spark-1.10.187-neoforge.jar))
+ - therma_probe (jar(mods/therma_probe-1.0.0-26.1.2.jar))
+ - thermaducts (jar(mods/thermaducts-1.0.2-qa-fixes-final.jar))
+[13:21:41] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Built game content classloader in 282ms
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.sun.jna.Native in an unnamed module (file:/root/home/forks/.port-tools/srv26-therma/libraries/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+[13:21:49] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/root/home/forks/.port-tools/srv26-therma/libraries/org/joml/joml/1.10.8/joml-1.10.8.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[13:22:15] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.1.2.122, for MC 26.1.2
+[13:22:20] [modloading-worker-0/INFO] [me.co.Mekanism/]: Version 10.8.0 initializing...
+[13:22:20] [modloading-worker-0/INFO] [me.co.Mekanism/]: Initialized HolidayManager.
+[13:22:20] [modloading-worker-0/INFO] [me.co.Mekanism/]: Fake player readout: UUID = 46e82cd0-d480-3d48-800a-77431ede078e, name = [Mekanism]
+[13:22:20] [modloading-worker-0/INFO] [me.co.Mekanism/]: Mod loaded.
+[13:22:21] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[13:22:22] [main/WARN] [ne.ne.ne.co.CommonHooks/WP]: The following mods have version differences that were not resolved:
+dynamiducts (version 1.2.0 -> MISSING)
+Things may not work well.
+[13:22:37] [main/INFO] [minecraft/RecipeManager]: Loaded 3288 recipes
+[13:22:37] [main/INFO] [minecraft/AdvancementTree]: Loaded 1819 advancements
+[13:22:37] [main/INFO] [ne.ne.ne.co.cr.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[13:22:38] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 26.1.2
+[13:22:38] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[13:22:38] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[13:22:38] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[13:22:38] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25941
+2026-10-30T10:22:38.507254296Z Server thread ERROR An exception occurred processing Appender DebugFile
+org.apache.logging.log4j.core.appender.AppenderLoggingException: java.lang.NoClassDefFoundError: Could not initialize class io.netty.channel.kqueue.Native
+	at org.apache.logging.log4j.core.config.AppenderControl.tryCallAppender(AppenderControl.java:164)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender0(AppenderControl.java:133)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppenderPreventRecursion(AppenderControl.java:124)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:88)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:711)
+	at org.apache.logging.log4j.core.config.LoggerConfig.processLogEvent(LoggerConfig.java:669)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:645)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:554)
+	at org.apache.logging.log4j.core.config.AwaitCompletionReliabilityStrategy.log(AwaitCompletionReliabilityStrategy.java:67)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:173)
+	at org.apache.logging.slf4j.Log4jLogger.log(Log4jLogger.java:374)
+	at io.netty.util.internal.logging.LocationAwareSlf4JLogger.log(LocationAwareSlf4JLogger.java:46)
+	at io.netty.util.internal.logging.LocationAwareSlf4JLogger.debug(LocationAwareSlf4JLogger.java:129)
+	at io.netty.channel.kqueue.KQueue.<clinit>(KQueue.java:54)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.network.EventLoopGroupHolder.remote(EventLoopGroupHolder.java:59)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.network.ServerConnectionListener.startTcpServerListener(ServerConnectionListener.java:57)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:261)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:735)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.NoClassDefFoundError: Could not initialize class io.netty.channel.kqueue.Native
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:547)
+	at org.apache.logging.log4j.util.LoaderUtil.loadClass(LoaderUtil.java:212)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer.lambda$static$1(ThrowableExtendedStackTraceRenderer.java:196)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer$ExtendedContext.loadClass(ThrowableExtendedStackTraceRenderer.java:180)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer$ExtendedContext.createClassResourceInfoByName(ThrowableExtendedStackTraceRenderer.java:166)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer$ExtendedContext.ofThrowable(ThrowableExtendedStackTraceRenderer.java:96)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer$ExtendedContext.access$000(ThrowableExtendedStackTraceRenderer.java:81)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer.createContext(ThrowableExtendedStackTraceRenderer.java:43)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer.createContext(ThrowableExtendedStackTraceRenderer.java:34)
+	at org.apache.logging.log4j.core.pattern.ThrowableStackTraceRenderer.renderThrowable(ThrowableStackTraceRenderer.java:55)
+	at org.apache.logging.log4j.core.pattern.ThrowablePatternConverter.format(ThrowablePatternConverter.java:130)
+	at org.apache.logging.log4j.core.layout.PatternLayout$NoFormatPatternSerializer.toSerializable(PatternLayout.java:354)
+	at org.apache.logging.log4j.core.layout.PatternLayout.toText(PatternLayout.java:251)
+	at org.apache.logging.log4j.core.layout.PatternLayout.encode(PatternLayout.java:237)
+	at org.apache.logging.log4j.core.layout.PatternLayout.encode(PatternLayout.java:57)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.directEncodeEvent(AbstractOutputStreamAppender.java:227)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.tryAppend(AbstractOutputStreamAppender.java:220)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:211)
+	at org.apache.logging.log4j.core.appender.RollingRandomAccessFileAppender.append(RollingRandomAccessFileAppender.java:275)
+	at org.apache.logging.log4j.core.config.AppenderControl.tryCallAppender(AppenderControl.java:160)
+	... 19 more
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.IllegalStateException: Only supported on OSX/BSD [in thread "Server thread"]
+	at io.netty.channel.kqueue.Native.loadNativeLibrary(Native.java:159)
+	at io.netty.channel.kqueue.Native.<clinit>(Native.java:76)
+	at io.netty.channel.kqueue.KQueue.<clinit>(KQueue.java:38)
+	... 6 more
+
+[13:22:38] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[13:22:38] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[13:22:38] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[13:22:38] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[13:22:39] [Server thread/INFO] [spark/]: Starting background profiler...
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by me.lucko.spark.lib.asyncprofiler.AsyncProfiler in module spark (file:/root/home/forks/.port-tools/srv26-therma/mods/spark-1.10.187-neoforge.jar)
+WARNING: Use --enable-native-access=spark to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+[13:22:40] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world-therma"
+[13:22:42] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 1078 persistent chunks...
+[13:22:42] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:43] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:43] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:44] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:44] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:45] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:45] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:46] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:46] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:47] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:47] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:48] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:48] [Worker-Main-2/ERROR] [minecraft/SerializableChunkData]: Recoverable errors when loading section [-3, -2, 3]: (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: dynamiducts:energy_duct_resonant -> using default)
+[13:22:48] [Worker-Main-1/ERROR] [minecraft/SerializableChunkData]: Recoverable errors when loading section [-3, -2, 4]: (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: dynamiducts:item_duct_basic -> using default); (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: dynamiducts:fluid_duct_super -> using default)
+[13:22:48] [Worker-Main-1/ERROR] [minecraft/SerializableChunkData]: Recoverable errors when loading section [-1, -2, 4]: (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: dynamiducts:item_duct_basic -> using default)
+[13:22:48] [Worker-Main-3/ERROR] [minecraft/SerializableChunkData]: Recoverable errors when loading section [-2, -2, 4]: (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: dynamiducts:item_duct_basic -> using default)
+[13:22:48] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:48] [Worker-Main-2/ERROR] [minecraft/SerializableChunkData]: Recoverable errors when loading section [-3, -2, 2]: (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: dynamiducts:item_duct_basic -> using default)
+[13:22:49] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:49] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:50] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:50] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:51] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:51] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:52] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:52] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:53] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:53] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:54] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:54] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[13:22:55] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 1%
+[13:22:55] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 1%
+[13:22:56] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 1%
+[13:22:56] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 1%
+[13:22:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 1%
+[13:22:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 1%
+[13:22:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 1%
+[13:22:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 2%
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:58] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:22:58] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:22:59] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 15%
+[13:22:59] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
+[13:23:00] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 17%
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:energy_duct_resonant"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:energy_duct_resonant
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:energy_duct_resonant"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:energy_duct_resonant"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:energy_duct_resonant
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:energy_duct_resonant"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:energy_duct_resonant"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:energy_duct_resonant
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:energy_duct_resonant"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:energy_duct_resonant"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:energy_duct_resonant
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:energy_duct_resonant"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:fluid_duct_super"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:fluid_duct_super
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:fluid_duct_super"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:fluid_duct_super"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:fluid_duct_super
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:fluid_duct_super"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:fluid_duct_super"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:fluid_duct_super
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:fluid_duct_super"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:fluid_duct_super"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:fluid_duct_super
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:fluid_duct_super"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:fluid_duct_super"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:fluid_duct_super
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:fluid_duct_super"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:item_duct_basic"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:item_duct_basic
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:item_duct_basic"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:fluid_duct_super"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:fluid_duct_super
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:fluid_duct_super"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:fluid_duct_super"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:fluid_duct_super
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:fluid_duct_super"
+[13:23:00] [Server thread/ERROR] [minecraft/CompoundTag]: Failed to read field (id="dynamiducts:fluid_duct_super"): Unknown registry key in ResourceKey[minecraft:root / minecraft:block_entity_type]: dynamiducts:fluid_duct_super
+[13:23:00] [Server thread/ERROR] [minecraft/BlockEntity]: Skipping block entity with invalid type: "dynamiducts:fluid_duct_super"
+[13:23:00] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 21%
+[13:23:01] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 21%
+[13:23:01] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 23%
+[13:23:02] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 25%
+[13:23:02] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 26%
+[13:23:03] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 27%
+[13:23:03] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 36%
+[13:23:04] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 50%
+[13:23:04] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 69%
+[13:23:04] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Time elapsed: 22369 ms
+[13:23:05] [Server thread/INFO] [minecraft/DedicatedServer]: Done (26.157s)! For help, type "help"
+[13:23:05] [Server thread/INFO] [minecraft/DedicatedServer]: Starting remote control listener
+[13:23:05] [Server thread/INFO] [minecraft/GenericThread]: Thread RCON Listener started
+[13:23:05] [Server thread/INFO] [minecraft/RconThread]: RCON running on 0.0.0.0:25942
+[13:23:05] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world-therma]'/minecraft:overworld
+[13:23:15] [spark-monitoring-2-thread-2/WARN] [spark/]: Timed out waiting for world statistics
+[13:23:15] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world-therma]'/minecraft:the_end
+[13:23:15] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world-therma]'/minecraft:the_nether
+[13:23:15] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[13:23:15] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[13:23:15] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[13:23:15] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[13:23:15] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[13:24:09] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:25:49] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:27:29] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:29:09] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:30:49] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:32:29] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:34:09] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:35:49] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:37:29] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:39:09] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:40:49] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:42:29] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:44:10] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:45:49] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:45:53] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[13:45:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Rcon] NL-QA-agent: server online
+[13:45:53] [RCON Client /127.0.0.1 #2/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[13:46:03] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[13:46:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Automatic saving is now disabled]
+[13:46:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[13:46:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[13:46:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[13:46:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[13:46:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Saved the game]
+[13:46:04] [RCON Client /127.0.0.1 #3/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[13:46:06] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[13:46:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Automatic saving is now enabled]
+[13:46:06] [RCON Client /127.0.0.1 #4/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[13:47:29] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:49:09] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:50:25] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2003ms or 40 ticks behind
+[13:50:47] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 6515ms or 130 ticks behind
+[13:51:01] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:51:04] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2505ms or 50 ticks behind
+[13:52:40] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2015ms or 40 ticks behind
+[13:52:43] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:54:16] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2002ms or 40 ticks behind
+[13:54:24] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:55:00] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2419ms or 48 ticks behind
+[13:56:08] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:57:47] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[13:59:27] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[14:01:07] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[14:02:47] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[14:04:26] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[14:06:06] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[14:07:46] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[14:09:26] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[14:11:06] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[14:12:46] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[14:13:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[14:13:25] [spark-monitoring-2-thread-3/WARN] [spark/]: Timed out waiting for world statistics
+[14:13:35] [spark-monitoring-2-thread-1/WARN] [spark/]: Timed out waiting for world statistics
+[14:13:38] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[14:13:45] [spark-monitoring-2-thread-1/WARN] [spark/]: Timed out waiting for world statistics
+[14:13:45] [spark-async-sampler-worker-3-thread-1/WARN] [spark/]: Timed out waiting for world statistics
+[14:13:55] [spark-monitoring-2-thread-1/WARN] [spark/]: Timed out waiting for world statistics
+[14:14:05] [spark-monitoring-2-thread-3/WARN] [spark/]: Timed out waiting for world statistics
+[14:14:11] [Server Watchdog/ERROR] [minecraft/ServerWatchdog]: A single server tick took 60.00 seconds (should be max 0.05)
+[14:14:11] [Server Watchdog/ERROR] [minecraft/ServerWatchdog]: Considering it to be crashed, server will forcibly shutdown.
+[14:14:15] [spark-monitoring-2-thread-3/WARN] [spark/]: Timed out waiting for world statistics
+[14:14:20] [Server Watchdog/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 38da23c9-e6fc-4b71-8312-3d2766eb37fd
+Crash report:
+---- Minecraft Crash Report ----
+// I bet Cylons wouldn't have this problem.
+
+Time: 2026-10-30 14:14:17
+Description: Watching Server
+
+java.lang.Error: ServerWatchdog detected that a single server tick took 60.00 seconds (should be max 0.05)
+	at java.base/jdk.internal.misc.Unsafe.park(Native Method) ~[?:?] {}
+	at java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271) ~[?:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.waitForTasks(BlockableEventLoop.java:158) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:148) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.level.ServerChunkCache.getChunk(ServerChunkCache.java:169) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.Level.getChunk(Level.java:208) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.LevelReader.getChunk(LevelReader.java:128) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.Level.getChunk(Level.java:203) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.level.ServerLevel.setChunkForced(ServerLevel.java:1523) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.commands.ForceLoadCommand.changeForceLoad(ForceLoadCommand.java:160) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.commands.ForceLoadCommand.lambda$register$1(ForceLoadCommand.java:50) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.commands.ForceLoadCommand$$Lambda/0x00000000283e8f00.run(Unknown Source) ~[?:?] {}
+	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:29) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.UnboundEntryAction$$Lambda/0x000000002873b6e8.execute(Unknown Source) ~[?:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:100) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.Commands.executeCommandInContext(Commands.java:414) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.Commands.performCommand(Commands.java:338) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:314) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.DedicatedServer.lambda$runCommand$0(DedicatedServer.java:763) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.DedicatedServer$$Lambda/0x0000000028738b20.run(Unknown Source) ~[?:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.lambda$submitAsync$0(BlockableEventLoop.java:68) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop$$Lambda/0x0000000028738d50.get(Unknown Source) ~[?:?] {}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.TickTask.run(TickTask.java:18) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:163) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:934) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:194) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:137) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:917) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:911) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:147) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:884) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:782) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer$$Lambda/0x00000000284d4400.run(Unknown Source) ~[?:?] {}
+	at java.base/java.lang.Thread.runWith(Thread.java:1487) ~[?:?] {}
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?] {}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Server Watchdog
+Stacktrace:
+	at java.base/jdk.internal.misc.Unsafe.park(Native Method) ~[?:?] {}
+	at java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271) ~[?:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.waitForTasks(BlockableEventLoop.java:158) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:148) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.level.ServerChunkCache.getChunk(ServerChunkCache.java:169) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.Level.getChunk(Level.java:208) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.LevelReader.getChunk(LevelReader.java:128) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.Level.getChunk(Level.java:203) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.level.ServerLevel.setChunkForced(ServerLevel.java:1523) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.commands.ForceLoadCommand.changeForceLoad(ForceLoadCommand.java:160) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.commands.ForceLoadCommand.lambda$register$1(ForceLoadCommand.java:50) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.commands.ForceLoadCommand$$Lambda/0x00000000283e8f00.run(Unknown Source) ~[?:?] {}
+	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:29) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.UnboundEntryAction$$Lambda/0x000000002873b6e8.execute(Unknown Source) ~[?:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:100) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.Commands.executeCommandInContext(Commands.java:414) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.Commands.performCommand(Commands.java:338) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:314) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.DedicatedServer.lambda$runCommand$0(DedicatedServer.java:763) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.DedicatedServer$$Lambda/0x0000000028738b20.run(Unknown Source) ~[?:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.lambda$submitAsync$0(BlockableEventLoop.java:68) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop$$Lambda/0x0000000028738d50.get(Unknown Source) ~[?:?] {}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.TickTask.run(TickTask.java:18) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:163) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:934) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:194) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:137) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:917) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:911) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:147) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:884) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:782) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) ~[minecraft-server-patched-26.1.2.122.jar:?] {neoforge:access_transformer}
+-- Thread Dump --
+Details:
+	Threads: "main" prio=5 Id=3 WAITING on java.lang.Thread@388096a0
+	at java.base@25.0.4.1/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.Thread@388096a0
+	at java.base@25.0.4.1/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.4.1/java.lang.Thread.join(Thread.java:1887)
+	at java.base@25.0.4.1/java.lang.Thread.join(Thread.java:1963)
+	at app//net.neoforged.fml.startup.Server.main(Server.java:26)
+
+
+"Reference Handler" daemon prio=10 Id=13 RUNNABLE
+	at java.base@25.0.4.1/java.lang.ref.Reference.waitForReferencePendingList(Native Method)
+	at java.base@25.0.4.1/java.lang.ref.Reference.processPendingReferences(Reference.java:246)
+	at java.base@25.0.4.1/java.lang.ref.Reference$ReferenceHandler.run(Reference.java:208)
+
+
+"Finalizer" daemon prio=8 Id=14 WAITING on java.lang.ref.ReferenceQueue$Lock@16f012c1
+	at java.base@25.0.4.1/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@16f012c1
+	at java.base@25.0.4.1/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.4.1/java.lang.Object.wait(Object.java:351)
+	at java.base@25.0.4.1/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:137)
+	at java.base@25.0.4.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:215)
+	at java.base@25.0.4.1/java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:165)
+
+
+"Signal Dispatcher" daemon prio=9 Id=15 RUNNABLE
+
+
+"Notification Thread" daemon prio=9 Id=21 RUNNABLE
+
+
+"Common-Cleaner" daemon prio=8 Id=22 TIMED_WAITING on java.lang.ref.ReferenceQueue$Lock@53f28e7b
+	at java.base@25.0.4.1/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@53f28e7b
+	at java.base@25.0.4.1/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.4.1/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+	at java.base@25.0.4.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+	at java.base@25.0.4.1/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:146)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.4.1/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"JNA Cleaner" daemon prio=5 Id=35 TIMED_WAITING on java.lang.ref.ReferenceQueue$Lock@c68a045
+	at java.base@25.0.4.1/java.lang.Object.wait0(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@c68a045
+	at java.base@25.0.4.1/java.lang.Object.wait(Object.java:389)
+	at java.base@25.0.4.1/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+	at java.base@25.0.4.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+	at app//com.sun.jna.internal.Cleaner$CleanerThread.run(Cleaner.java:154)
+
+
+"Timer hack thread" daemon prio=5 Id=36 TIMED_WAITING
+	at java.base@25.0.4.1/java.lang.Thread.sleepNanos0(Native Method)
+	at java.base@25.0.4.1/java.lang.Thread.sleepNanos(Thread.java:509)
+	at java.base@25.0.4.1/java.lang.Thread.sleep(Thread.java:540)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.Util$9.run(Util.java:924)
+
+
+"FileSystemWatchService" daemon prio=5 Id=41 RUNNABLE (in native)
+	at java.base@25.0.4.1/sun.nio.fs.LinuxWatchService.poll(Native Method)
+	at java.base@25.0.4.1/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:307)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+	at java.base@25.0.4.1/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+
+"config-file-watcher-0-0" daemon prio=5 Id=42 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@626bd80c
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@626bd80c
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedBlockingDeque.pollFirst(LinkedBlockingDeque.java:516)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedBlockingDeque.poll(LinkedBlockingDeque.java:684)
+	at java.base@25.0.4.1/sun.nio.fs.AbstractWatchService.poll(AbstractWatchService.java:108)
+	at app//com.electronwill.nightconfig.core.file.FileWatcher$FsWatcher.run(FileWatcher.java:531)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"modloading-sync-worker" daemon prio=5 Id=43 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@741ba89a
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@741ba89a
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"HolidayManager Day Checker" daemon prio=5 Id=45 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@33dd7134
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@33dd7134
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"Yggdrasil Key Fetcher" daemon prio=5 Id=47 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@7a7e9582
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@7a7e9582
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"Worker-Main-1" daemon prio=5 Id=50 RUNNABLE
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.Aquifer$NoiseBasedAquifer.computeSubstance(Aquifer.java:231)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseChunk.lambda$new$0(NoiseChunk.java:165)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseChunk$$Lambda/0x0000000027116b08.calculate(Unknown Source)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.material.MaterialRuleList.calculate(MaterialRuleList.java:12)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseChunk.getInterpolatedState(NoiseChunk.java:186)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator.doFill(NoiseBasedChunkGenerator.java:423)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator.lambda$fillFromNoise$0(NoiseBasedChunkGenerator.java:362)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator$$Lambda/0x00000000287548d0.get(Unknown Source)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-2" daemon prio=5 Id=51 RUNNABLE
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.synth.PerlinNoise.getValue(PerlinNoise.java:150)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.synth.PerlinNoise.getValue(PerlinNoise.java:141)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.synth.NormalNoise.getValue(NormalNoise.java:79)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunction$NoiseHolder.getValue(DensityFunction.java:90)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$Noise.compute(DensityFunctions.java:858)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$PureTransformer.compute(DensityFunctions.java:892)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$Ap2.compute(DensityFunctions.java:270)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$Ap2.compute(DensityFunctions.java:270)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseChunk$CacheOnce.compute(NoiseChunk.java:611)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$RangeChoice.compute(DensityFunctions.java:923)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$Ap2.compute(DensityFunctions.java:276)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$RangeChoice.compute(DensityFunctions.java:924)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$PureTransformer.compute(DensityFunctions.java:892)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$Ap2.compute(DensityFunctions.java:274)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$PureTransformer.compute(DensityFunctions.java:892)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$PureTransformer.compute(DensityFunctions.java:892)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$Ap2.fillArray(DensityFunctions.java:295)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$PureTransformer.fillArray(DensityFunctions.java:897)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.DensityFunctions$TransformerWithContext.fillArray(DensityFunctions.java:1211)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseChunk$NoiseInterpolator.fillArray(NoiseChunk.java:806)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseChunk.fillSlice(NoiseChunk.java:252)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseChunk.advanceCellX(NoiseChunk.java:270)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator.doFill(NoiseBasedChunkGenerator.java:391)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator.lambda$fillFromNoise$0(NoiseBasedChunkGenerator.java:362)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator$$Lambda/0x00000000287548d0.get(Unknown Source)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Worker-Main-3" daemon prio=5 Id=52 RUNNABLE
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.Aquifer$NoiseBasedAquifer.calculatePressure(Aquifer.java:309)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.Aquifer$NoiseBasedAquifer.computeSubstance(Aquifer.java:271)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseChunk.lambda$new$0(NoiseChunk.java:165)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseChunk$$Lambda/0x0000000027116b08.calculate(Unknown Source)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.material.MaterialRuleList.calculate(MaterialRuleList.java:12)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseChunk.getInterpolatedState(NoiseChunk.java:186)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator.doFill(NoiseBasedChunkGenerator.java:423)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator.lambda$fillFromNoise$0(NoiseBasedChunkGenerator.java:362)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator$$Lambda/0x00000000287548d0.get(Unknown Source)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+"Server thread" prio=5 Id=53 TIMED_WAITING on java.lang.String@46e99979
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.lang.String@46e99979
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.waitForTasks(BlockableEventLoop.java:158)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:148)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.level.ServerChunkCache.getChunk(ServerChunkCache.java:169)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.Level.getChunk(Level.java:208)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.LevelReader.getChunk(LevelReader.java:128)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.world.level.Level.getChunk(Level.java:203)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.level.ServerLevel.setChunkForced(ServerLevel.java:1523)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.commands.ForceLoadCommand.changeForceLoad(ForceLoadCommand.java:160)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.commands.ForceLoadCommand.lambda$register$1(ForceLoadCommand.java:50)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.commands.ForceLoadCommand$$Lambda/0x00000000283e8f00.run(Unknown Source)
+	at app//com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:29)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.UnboundEntryAction$$Lambda/0x000000002873b6e8.execute(Unknown Source)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:100)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.Commands.executeCommandInContext(Commands.java:414)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.Commands.performCommand(Commands.java:338)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:314)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.DedicatedServer.lambda$runCommand$0(DedicatedServer.java:763)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.DedicatedServer$$Lambda/0x0000000028738b20.run(Unknown Source)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.lambda$submitAsync$0(BlockableEventLoop.java:68)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop$$Lambda/0x0000000028738d50.get(Unknown Source)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.TickTask.run(TickTask.java:18)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:163)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:934)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:194)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:137)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:917)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:911)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:147)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:884)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:782)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer$$Lambda/0x00000000284d4400.run(Unknown Source)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"Netty Epoll IO #0" daemon prio=5 Id=57 RUNNABLE
+	at app//io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at app//io.netty.channel.epoll.Native.epollWait(Native.java:193)
+	at app//io.netty.channel.epoll.EpollIoHandler.epollWait(EpollIoHandler.java:373)
+	at app//io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:439)
+	at app//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at app//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at app//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
+	at app//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@6f1fa646
+
+
+"HttpClient-2-SelectorManager" daemon prio=5 Id=58 RUNNABLE (in native)
+	at java.base@25.0.4.1/sun.nio.ch.EPoll.wait(Native Method)
+	at java.base@25.0.4.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+	at java.base@25.0.4.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+	-  locked sun.nio.ch.Util$2@37932e40
+	-  locked sun.nio.ch.EPollSelectorImpl@394f6fb5
+	at java.base@25.0.4.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+	at platform/java.net.http@25.0.4.1/jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1338)
+
+
+"spark-monitoring-2-thread-1" daemon prio=5 Id=59 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@33e70bb4
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@33e70bb4
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"spark-monitoring-2-thread-2" daemon prio=5 Id=60 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@33e70bb4
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@33e70bb4
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1161)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"spark-monitoring-2-thread-3" daemon prio=5 Id=61 TIMED_WAITING on java.util.concurrent.CompletableFuture$Signaller@2158b618
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.CompletableFuture$Signaller@2158b618
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1887)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2116)
+	at TRANSFORMER/spark@1.10.187/me.lucko.spark.common.platform.world.AsyncWorldInfoProvider.get(AsyncWorldInfoProvider.java:67)
+	at TRANSFORMER/spark@1.10.187/me.lucko.spark.common.platform.world.AsyncWorldInfoProvider.getCounts(AsyncWorldInfoProvider.java:93)
+	at TRANSFORMER/spark@1.10.187/me.lucko.spark.common.platform.WorldMetricsCollector.run(WorldMetricsCollector.java:51)
+	at java.base@25.0.4.1/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base@25.0.4.1/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:369)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:310)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@79aa1cd8
+
+
+"spark-monitoring-2-thread-4" daemon prio=5 Id=62 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@33e70bb4
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@33e70bb4
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1161)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"spark-worker-pool-1-thread-1" daemon prio=5 Id=63 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@f976d5d
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@f976d5d
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1154)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"spark-async-sampler-worker-3-thread-1" prio=5 Id=65 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@4d6789dd
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@4d6789dd
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+	at java.base@25.0.4.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+	at java.base@25.0.4.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"RCON Listener #1" prio=5 Id=73 RUNNABLE
+	at java.base@25.0.4.1/sun.nio.ch.Net.poll(Native Method)
+	at java.base@25.0.4.1/sun.nio.ch.NioSocketImpl.park(NioSocketImpl.java:190)
+	at java.base@25.0.4.1/sun.nio.ch.NioSocketImpl.timedAccept(NioSocketImpl.java:706)
+	at java.base@25.0.4.1/sun.nio.ch.NioSocketImpl.accept(NioSocketImpl.java:748)
+	at java.base@25.0.4.1/java.net.ServerSocket.implAccept(ServerSocket.java:593)
+	at java.base@25.0.4.1/java.net.ServerSocket.platformImplAccept(ServerSocket.java:560)
+	at java.base@25.0.4.1/java.net.ServerSocket.implAccept(ServerSocket.java:536)
+	at java.base@25.0.4.1/java.net.ServerSocket.implAccept(ServerSocket.java:482)
+	at java.base@25.0.4.1/java.net.ServerSocket.accept(ServerSocket.java:441)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.rcon.thread.RconThread.run(RconThread.java:39)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@46d6916e
+
+
+"Server Watchdog" daemon prio=5 Id=74 RUNNABLE
+	at java.management@25.0.4.1/sun.management.ThreadImpl.dumpThreads0(Native Method)
+	at java.management@25.0.4.1/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:505)
+	at java.management@25.0.4.1/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:493)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.ServerWatchdog.createWatchdogCrashReport(ServerWatchdog.java:89)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.ServerWatchdog.run(ServerWatchdog.java:55)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"IO-Worker-63" prio=5 Id=172 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"IO-Worker-72" prio=5 Id=186 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"IO-Worker-74" prio=5 Id=190 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"IO-Worker-75" prio=5 Id=194 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"RCON Client /127.0.0.1 #5" prio=5 Id=195 WAITING on java.util.concurrent.CompletableFuture$Signaller@16937b49
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.CompletableFuture$Signaller@16937b49
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:223)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1885)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture.waitingGet(CompletableFuture.java:1919)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture.join(CompletableFuture.java:2138)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.executeBlocking(BlockableEventLoop.java:90)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.DedicatedServer.runCommand(DedicatedServer.java:763)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.rcon.thread.RconClient.run(RconClient.java:70)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"IO-Worker-76" prio=5 Id=196 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"IO-Worker-77" prio=5 Id=197 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"IO-Worker-78" prio=5 Id=198 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"IO-Worker-79" prio=5 Id=199 TIMED_WAITING on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$Transferer@225a07da
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+	at java.base@25.0.4.1/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+	at java.base@25.0.4.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+	at java.base@25.0.4.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"RCON Client /127.0.0.1 #6" prio=5 Id=200 WAITING on java.util.concurrent.CompletableFuture$Signaller@67cb3127
+	at java.base@25.0.4.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.CompletableFuture$Signaller@67cb3127
+	at java.base@25.0.4.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:223)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1885)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+	at java.base@25.0.4.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture.waitingGet(CompletableFuture.java:1919)
+	at java.base@25.0.4.1/java.util.concurrent.CompletableFuture.join(CompletableFuture.java:2138)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.util.thread.BlockableEventLoop.executeBlocking(BlockableEventLoop.java:90)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.DedicatedServer.runCommand(DedicatedServer.java:763)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.rcon.thread.RconClient.run(RconClient.java:70)
+	at java.base@25.0.4.1/java.lang.Thread.runWith(Thread.java:1487)
+	at java.base@25.0.4.1/java.lang.Thread.run(Thread.java:1474)
+
+
+"Async-profiler Timer" daemon prio=5 Id=201 RUNNABLE (in native)
+
+
+
+Stacktrace:
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.ServerWatchdog.createWatchdogCrashReport(ServerWatchdog.java:103) ~[minecraft-server-patched-26.1.2.122.jar:?] {}
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.ServerWatchdog.run(ServerWatchdog.java:55) [minecraft-server-patched-26.1.2.122.jar:?] {}
+	at java.base/java.lang.Thread.run(Thread.java:1474) [?:?] {}
+
+
+-- Performance stats --
+Details:
+	Random tick rate: 3
+	Level stats: minecraft:overworld: players: 0, entities: 243,239,30,1087,1087,0,0 [minecraft:falling_block:213,minecraft:chest_minecart:5,minecraft:pig:4,minecraft:cow:4,minecraft:sheep:4], block_entities: 128 [therma_probe:drain:38,minecraft:mob_spawner:22,minecraft:vault:14,minecraft:trial_spawner:14,minecraft:hopper:10], block_ticks: 4563, fluid_ticks: 1876, chunk_source: Chunks[S] W: 5123 E: 247,239,31,1087,1087,0,0,
+minecraft:the_end: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0,
+minecraft:the_nether: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0
+
+-- System Details --
+Details:
+	Minecraft Version: 26.1.2
+	Minecraft Version ID: 26.1.2
+	Operating System: Linux (amd64) version 6.8.0-146-generic
+	Java Version: 25.0.4.1, Ubuntu
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Ubuntu
+	Memory: 409904720 bytes (390 MiB) / 845152256 bytes (806 MiB) up to 1677721600 bytes (1600 MiB)
+	Memory (heap): init: 094MiB, used: 413MiB, committed: 806MiB, max: 1600MiB
+	Memory (non-head): init: 007MiB, used: 172MiB, committed: 188MiB, max: 000MiB
+	CPUs: 4
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD EPYC 7451 24-Core Processor
+	Identifier: AuthenticAMD Family 23 Model 1 Stepping 2
+	Microarchitecture: Zen
+	Frequency (GHz): 2.00
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 4
+	Graphics card #0 name: Virtio 1.0 GPU
+	Graphics card #0 vendor: Red Hat, Inc. (0x1af4)
+	Graphics card #0 VRAM (MiB): 8.02
+	Graphics card #0 deviceId: 0x1050
+	Graphics card #0 versionInfo: unknown
+	Memory slot #0 capacity (MiB): 6144.00
+	Memory slot #0 clockSpeed (GHz): -0.00
+	Memory slot #0 type: RAM
+	Virtual memory max (MiB): 11143.16
+	Virtual memory used (MiB): 6189.00
+	Swap memory total (MiB): 8192.00
+	Swap memory used (MiB): 1058.39
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 40837.19, total: 120345.30
+	Space in storage for workdir (MiB): available: 40837.19, total: 120345.30
+	JVM Flags: 1 total; -Xmx1600m
+	Debug Flags: 0 total; 
+	Server Running: true
+	Player Count: 0 / 20; []
+	Active Data Packs: vanilla, mod_data, mod/therma_probe, mod/spark (incompatible), mod/mekanism, mod/thermaducts, mod/neoforge
+	Available Data Packs: minecart_improvements, redstone_experiments, trade_rebalance, vanilla, mod/mekanism, mod/neoforge, mod/spark (incompatible), mod/therma_probe, mod/thermaducts, mod_data
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: 1705903590363335503
+	Suppressed Exceptions: ~~NONE~~
+	Is Modded: Definitely; Server brand changed to 'neoforge'
+	Type: Dedicated Server
+	Class Processors: 
+		00.00%: neoforge:computing_frames (marker)
+		00.00%: neoforge:runtime_enum_extender
+		03.26%: neoforge:access_transformer
+		00.08%: neoforge:mixin
+		00.00%: neoforge:simple_processors_default (marker)
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.biome.biome
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.block.flowerpotblock
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.levelgen.structure.structure
+		00.32%: neoforge.coremods:method_redirector
+	Mod List: 
+		Mekanism-26.1.2-10.8.0.homebaked.jar              |Mekanism                      |mekanism                      |10.8.0              |Manifest: 81fd57c4d2424981b206b05771fdddf97fb5bea3a9bab27db35dd0e484f0d58f
+		minecraft-server-patched-26.1.2.122.jar           |Minecraft                     |minecraft                     |26.1.2              |Manifest: a132e694d1121e9ae319a4899003af847bd614a90c6fbeaefe92d0a30031fcbe
+		neoforge-26.1.2.122-universal.jar                 |NeoForge                      |neoforge                      |26.1.2.122          |Manifest: 650705f7000994a12b2619fabfcaa3d23b5b3361e658a56a17ce7ae2e9b9c213
+		spark-1.10.187-neoforge.jar                       |spark                         |spark                         |1.10.187            |Manifest: 88e7cc1a9ecd4c9ad22434fe2f168155baeb0ce2afba0a30269e542602e9d442
+		therma_probe-1.0.0-26.1.2.jar                     |Therma Probe                  |therma_probe                  |1.0.0-26.1.2        |Manifest: caca9e4989bfcb88b549cf013f417ae4c6f63b3c58d73d8c6e95c1a7b28fa0a7
+		thermaducts-1.0.2-qa-fixes-final.jar              |ThermaDucts                   |thermaducts                   |1.0.2               |Manifest: 138bc99287556a24be7dbb6f87618e2ac080f16aa92d8743eacb106d98f5e1e5
+	Crash Report UUID: 38da23c9-e6fc-4b71-8312-3d2766eb37fd
+	FML: 11.0.15
+	NeoForge: 26.1.2.122

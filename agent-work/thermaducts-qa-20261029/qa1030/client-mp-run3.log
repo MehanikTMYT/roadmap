@@ -1,0 +1,117 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/root/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Calculating task graph as configuration cache cannot be reused because file 'build.gradle' has changed.
+> Task :generateModMetadata UP-TO-DATE
+> Task :downloadAssets UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :prepareClientRun UP-TO-DATE
+
+> Task :compileJava
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:7: error: package mezz.jei.api does not exist
+import mezz.jei.api.IModPlugin;
+                   ^
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:8: error: package mezz.jei.api does not exist
+import mezz.jei.api.JeiPlugin;
+                   ^
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:9: error: package mezz.jei.api.gui.handlers does not exist
+import mezz.jei.api.gui.handlers.IGuiContainerHandler;
+                                ^
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:10: error: package mezz.jei.api.registration does not exist
+import mezz.jei.api.registration.IGuiHandlerRegistration;
+                                ^
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:15: error: cannot find symbol
+public class DDJeiPlugin implements IModPlugin {
+                                    ^
+  symbol: class IModPlugin
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:14: error: cannot find symbol
+@JeiPlugin
+ ^
+  symbol: class JeiPlugin
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:23: error: cannot find symbol
+  public void registerGuiHandlers(IGuiHandlerRegistration registration) {
+                                  ^
+  symbol:   class IGuiHandlerRegistration
+  location: class DDJeiPlugin
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:17: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:22: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:26: error: cannot find symbol
+        new IGuiContainerHandler<>() {
+            ^
+  symbol:   class IGuiContainerHandler
+  location: class DDJeiPlugin
+/root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:27: error: method does not override or implement a method from a supertype
+          @Override
+          ^
+11 errors
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///root/home/agent-work/thermaducts-qa-20261029/client-run/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:23: error: cannot find symbol
+    public void registerGuiHandlers(IGuiHandlerRegistration registration) {
+                                    ^
+    symbol:   class IGuiHandlerRegistration
+    location: class DDJeiPlugin
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:26: error: cannot find symbol
+          new IGuiContainerHandler<>() {
+              ^
+    symbol:   class IGuiContainerHandler
+    location: class DDJeiPlugin
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:17: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:22: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:27: error: method does not override or implement a method from a supertype
+            @Override
+            ^
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:15: error: cannot find symbol
+  public class DDJeiPlugin implements IModPlugin {
+                                      ^
+    symbol: class IModPlugin
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:14: error: cannot find symbol
+  @JeiPlugin
+   ^
+    symbol: class JeiPlugin
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:7: error: package mezz.jei.api does not exist
+  import mezz.jei.api.IModPlugin;
+                     ^
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:8: error: package mezz.jei.api does not exist
+  import mezz.jei.api.JeiPlugin;
+                     ^
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:9: error: package mezz.jei.api.gui.handlers does not exist
+  import mezz.jei.api.gui.handlers.IGuiContainerHandler;
+                                  ^
+  /root/home/agent-work/thermaducts-qa-20261029/client-run/src/main/java/com/mervyn/thermaducts/compat/jei/DDJeiPlugin.java:10: error: package mezz.jei.api.registration does not exist
+  import mezz.jei.api.registration.IGuiHandlerRegistration;
+                                  ^
+  11 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 15s
+6 actionable tasks: 1 executed, 5 up-to-date
+Configuration cache entry stored.

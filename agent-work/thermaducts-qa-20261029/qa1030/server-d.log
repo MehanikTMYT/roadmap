@@ -1,0 +1,587 @@
+2026-10-30T12:17:40.608239920Z main WARN Advanced terminal features are not available in this environment
+[15:17:44] [main/INFO] [ne.ne.fm.st.Entrypoint/]: JVM Uptime at startup: 4001ms
+[15:17:44] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Starting FancyModLoader version 11.0.15 (DEDICATED_SERVER in PROD)
+[15:17:44] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Game directory: /root/home/forks/.port-tools/srv26-therma
+[15:17:48] [main/INFO] [ne.ne.fm.lo.EarlyServiceDiscovery/]: Found 2 early service jars (out of 71) in 998ms
+[15:17:48] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Early Services:
+[15:17:48] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/earlydisplay/11.0.15/earlydisplay-11.0.15.jar
+[15:17:48] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/loader/11.0.15/loader-11.0.15.jar
+[15:17:49] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: Not loading early display in headless mode.
+[15:17:50] [main/INFO] [ne.ne.fm.lo.mo.lo.GameLocator/]: Failed to find common Minecraft classes and resources on the classpath. Assuming we're launching production.
+[15:18:01] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[15:18:02] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Mekanism 10.8.0 (mekanism)
+		Minecraft 26.1.2 (minecraft)
+		NeoForge 26.1.2.122 (neoforge)
+		spark 1.10.187 (spark)
+		Therma Probe 1.0.0-26.1.2 (therma_probe)
+		ThermaDucts 1.0.2 (thermaducts)
+[15:18:11] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/root/home/forks/.port-tools/srv26-therma/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=FML Env=SERVER
+[15:18:13] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Plugins:
+[15:18:13] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - ~libraries/net/neoforged/neoforge/26.1.2.122/neoforge-26.1.2.122-universal.jar > net.neoforged.neoforge-coremods-26.1.2.122.jar
+[15:18:18] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Building game content classloader:
+ - mekanism (jar(mods/Mekanism-26.1.2-10.8.0.homebaked.jar))
+ - minecraft (jar(~libraries/net/neoforged/minecraft-server-patched/26.1.2.122/minecraft-server-patched-26.1.2.122.jar))
+ - mixinextras.neoforge (jar(~libraries/net/neoforged/neoforge/26.1.2.122/neoforge-26.1.2.122-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (jar(~libraries/net/neoforged/neoforge/26.1.2.122/neoforge-26.1.2.122-universal.jar))
+ - net.covers1624.quack (jar(mods/thermaducts-1.0.2-qa-fixes-final.jar > Quack-0.4.10.115.jar))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+ - spark (jar(mods/spark-1.10.187-neoforge.jar))
+ - therma_probe (jar(mods/therma_probe-1.0.0-26.1.2.jar))
+ - thermaducts (jar(mods/thermaducts-1.0.2-qa-fixes-final.jar))
+[15:18:20] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Built game content classloader in 2007ms
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.sun.jna.Native in an unnamed module (file:/root/home/forks/.port-tools/srv26-therma/libraries/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+[15:19:19] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/root/home/forks/.port-tools/srv26-therma/libraries/org/joml/joml/1.10.8/joml-1.10.8.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[15:23:04] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.1.2.122, for MC 26.1.2
+[15:23:55] [modloading-worker-0/INFO] [me.co.Mekanism/]: Version 10.8.0 initializing...
+[15:23:55] [modloading-worker-0/INFO] [me.co.Mekanism/]: Initialized HolidayManager.
+[15:23:55] [modloading-worker-0/INFO] [me.co.Mekanism/]: Fake player readout: UUID = 46e82cd0-d480-3d48-800a-77431ede078e, name = [Mekanism]
+[15:23:55] [modloading-worker-0/INFO] [me.co.Mekanism/]: Mod loaded.
+[15:24:01] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[15:25:17] [main/INFO] [minecraft/RecipeManager]: Loaded 3288 recipes
+[15:25:17] [main/INFO] [minecraft/AdvancementTree]: Loaded 1819 advancements
+[15:25:18] [main/INFO] [ne.ne.ne.co.cr.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[15:25:20] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 26.1.2
+[15:25:20] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[15:25:20] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[15:25:20] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[15:25:21] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25941
+2026-10-30T12:25:22.215617192Z Server thread ERROR An exception occurred processing Appender DebugFile
+org.apache.logging.log4j.core.appender.AppenderLoggingException: java.lang.NoClassDefFoundError: Could not initialize class io.netty.channel.kqueue.Native
+	at org.apache.logging.log4j.core.config.AppenderControl.tryCallAppender(AppenderControl.java:164)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender0(AppenderControl.java:133)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppenderPreventRecursion(AppenderControl.java:124)
+	at org.apache.logging.log4j.core.config.AppenderControl.callAppender(AppenderControl.java:88)
+	at org.apache.logging.log4j.core.config.LoggerConfig.callAppenders(LoggerConfig.java:711)
+	at org.apache.logging.log4j.core.config.LoggerConfig.processLogEvent(LoggerConfig.java:669)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:645)
+	at org.apache.logging.log4j.core.config.LoggerConfig.log(LoggerConfig.java:554)
+	at org.apache.logging.log4j.core.config.AwaitCompletionReliabilityStrategy.log(AwaitCompletionReliabilityStrategy.java:67)
+	at org.apache.logging.log4j.core.Logger.logMessage(Logger.java:173)
+	at org.apache.logging.slf4j.Log4jLogger.log(Log4jLogger.java:374)
+	at io.netty.util.internal.logging.LocationAwareSlf4JLogger.log(LocationAwareSlf4JLogger.java:46)
+	at io.netty.util.internal.logging.LocationAwareSlf4JLogger.debug(LocationAwareSlf4JLogger.java:129)
+	at io.netty.channel.kqueue.KQueue.<clinit>(KQueue.java:54)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.network.EventLoopGroupHolder.remote(EventLoopGroupHolder.java:59)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.network.ServerConnectionListener.startTcpServerListener(ServerConnectionListener.java:57)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:261)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:735)
+	at TRANSFORMER/minecraft@26.1.2/net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.NoClassDefFoundError: Could not initialize class io.netty.channel.kqueue.Native
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:547)
+	at org.apache.logging.log4j.util.LoaderUtil.loadClass(LoaderUtil.java:212)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer.lambda$static$1(ThrowableExtendedStackTraceRenderer.java:196)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer$ExtendedContext.loadClass(ThrowableExtendedStackTraceRenderer.java:180)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer$ExtendedContext.createClassResourceInfoByName(ThrowableExtendedStackTraceRenderer.java:166)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer$ExtendedContext.ofThrowable(ThrowableExtendedStackTraceRenderer.java:96)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer$ExtendedContext.access$000(ThrowableExtendedStackTraceRenderer.java:81)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer.createContext(ThrowableExtendedStackTraceRenderer.java:43)
+	at org.apache.logging.log4j.core.pattern.ThrowableExtendedStackTraceRenderer.createContext(ThrowableExtendedStackTraceRenderer.java:34)
+	at org.apache.logging.log4j.core.pattern.ThrowableStackTraceRenderer.renderThrowable(ThrowableStackTraceRenderer.java:55)
+	at org.apache.logging.log4j.core.pattern.ThrowablePatternConverter.format(ThrowablePatternConverter.java:130)
+	at org.apache.logging.log4j.core.layout.PatternLayout$NoFormatPatternSerializer.toSerializable(PatternLayout.java:354)
+	at org.apache.logging.log4j.core.layout.PatternLayout.toText(PatternLayout.java:251)
+	at org.apache.logging.log4j.core.layout.PatternLayout.encode(PatternLayout.java:237)
+	at org.apache.logging.log4j.core.layout.PatternLayout.encode(PatternLayout.java:57)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.directEncodeEvent(AbstractOutputStreamAppender.java:227)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.tryAppend(AbstractOutputStreamAppender.java:220)
+	at org.apache.logging.log4j.core.appender.AbstractOutputStreamAppender.append(AbstractOutputStreamAppender.java:211)
+	at org.apache.logging.log4j.core.appender.RollingRandomAccessFileAppender.append(RollingRandomAccessFileAppender.java:275)
+	at org.apache.logging.log4j.core.config.AppenderControl.tryCallAppender(AppenderControl.java:160)
+	... 19 more
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.IllegalStateException: Only supported on OSX/BSD [in thread "Server thread"]
+	at io.netty.channel.kqueue.Native.loadNativeLibrary(Native.java:159)
+	at io.netty.channel.kqueue.Native.<clinit>(Native.java:76)
+	at io.netty.channel.kqueue.KQueue.<clinit>(KQueue.java:38)
+	... 6 more
+
+[15:25:23] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:25:23] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[15:25:23] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:25:23] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:25:27] [Server thread/INFO] [spark/]: Starting background profiler...
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by me.lucko.spark.lib.asyncprofiler.AsyncProfiler in module spark (file:/root/home/forks/.port-tools/srv26-therma/mods/spark-1.10.187-neoforge.jar)
+WARNING: Use --enable-native-access=spark to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+[15:25:29] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world-therma"
+[15:25:35] [spark-monitoring-2-thread-4/WARN] [spark/]: Timed out waiting for world statistics
+[15:25:40] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 1084 persistent chunks...
+[15:25:40] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:41] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:41] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:42] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:42] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:43] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:43] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:44] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:44] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:45] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:45] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:46] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:46] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:47] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:47] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:48] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:48] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:49] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:49] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:50] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:50] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:51] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:51] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:52] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:52] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:53] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:53] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:54] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:54] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:55] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:55] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:56] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:56] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:59] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:25:59] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:00] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:00] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:01] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:01] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:02] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:02] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:03] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:03] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:04] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:04] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:05] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:05] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:06] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:06] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:07] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:07] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:08] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:08] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:09] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:09] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:10] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:10] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:11] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:11] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:12] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:12] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:13] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:13] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:14] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:14] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 0%
+[15:26:15] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 1%
+[15:26:15] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 1%
+[15:26:16] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 3%
+[15:26:16] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 3%
+[15:26:17] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 3%
+[15:26:17] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 3%
+[15:26:18] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 4%
+[15:26:18] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 4%
+[15:26:19] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 4%
+[15:26:19] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 4%
+[15:26:20] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 4%
+[15:26:20] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 4%
+[15:26:21] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 4%
+[15:26:21] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 4%
+[15:26:22] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 4%
+[15:26:22] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 5%
+[15:26:23] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 5%
+[15:26:24] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 5%
+[15:26:24] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 5%
+[15:26:24] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 5%
+[15:26:25] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 5%
+[15:26:25] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:26] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:26] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:27] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:27] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:28] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:28] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:29] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:29] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:30] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:30] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:31] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:31] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:32] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:32] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:33] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:33] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:34] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:34] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:35] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:35] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:36] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:36] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 6%
+[15:26:37] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 7%
+[15:26:37] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 8%
+[15:26:38] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 10%
+[15:26:38] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:39] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:39] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:40] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:40] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:41] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:41] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:42] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:42] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:43] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:43] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 11%
+[15:26:44] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 12%
+[15:26:44] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 12%
+[15:26:46] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 12%
+[15:26:46] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 12%
+[15:26:46] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 12%
+[15:26:46] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 12%
+[15:26:47] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 13%
+[15:26:47] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 13%
+[15:26:48] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 13%
+[15:26:48] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 13%
+[15:26:49] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
+[15:26:49] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 17%
+[15:26:50] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 18%
+[15:26:50] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 18%
+[15:26:51] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 18%
+[15:26:51] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 18%
+[15:26:52] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 19%
+[15:26:52] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 19%
+[15:26:53] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 19%
+[15:26:53] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 20%
+[15:26:54] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 20%
+[15:26:54] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 20%
+[15:26:55] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 21%
+[15:26:55] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 21%
+[15:26:56] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 21%
+[15:26:56] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 21%
+[15:26:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 22%
+[15:26:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 23%
+[15:26:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 23%
+[15:26:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 23%
+[15:26:59] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 23%
+[15:26:59] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 23%
+[15:27:00] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 24%
+[15:27:00] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 24%
+[15:27:01] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 24%
+[15:27:01] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 24%
+[15:27:02] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 24%
+[15:27:02] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 24%
+[15:27:03] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 25%
+[15:27:03] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 27%
+[15:27:04] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 28%
+[15:27:04] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 28%
+[15:27:05] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 29%
+[15:27:05] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 29%
+[15:27:06] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 34%
+[15:27:06] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 35%
+[15:27:07] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 35%
+[15:27:07] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 35%
+[15:27:08] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 37%
+[15:27:08] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 39%
+[15:27:09] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 41%
+[15:27:09] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 42%
+[15:27:10] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 46%
+[15:27:10] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 49%
+[15:27:11] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 54%
+[15:27:11] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 59%
+[15:27:12] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 60%
+[15:27:12] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 60%
+[15:27:13] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 65%
+[15:27:13] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 79%
+[15:27:14] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 85%
+[15:27:14] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 86%
+[15:27:15] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:15] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:16] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:16] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:17] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:17] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:18] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:18] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:19] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:19] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:20] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:20] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:21] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:21] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:22] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:22] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:23] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:23] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:24] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:24] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:25] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:25] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:26] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:26] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:27] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:27] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:28] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:28] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:29] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:29] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:30] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:30] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:31] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:31] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:32] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:32] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:33] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:33] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:34] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:34] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 99%
+[15:27:34] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Time elapsed: 114006 ms
+[15:27:34] [Server thread/INFO] [minecraft/DedicatedServer]: Done (131.082s)! For help, type "help"
+[15:27:34] [Server thread/INFO] [minecraft/DedicatedServer]: Starting remote control listener
+[15:27:34] [Server thread/INFO] [minecraft/GenericThread]: Thread RCON Listener started
+[15:27:34] [Server thread/INFO] [minecraft/RconThread]: RCON running on 0.0.0.0:25942
+[15:27:34] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world-therma]'/minecraft:overworld
+[15:27:44] [spark-monitoring-2-thread-2/WARN] [spark/]: Timed out waiting for world statistics
+[15:27:54] [spark-monitoring-2-thread-4/WARN] [spark/]: Timed out waiting for world statistics
+[15:28:04] [spark-monitoring-2-thread-3/WARN] [spark/]: Timed out waiting for world statistics
+[15:28:14] [spark-monitoring-2-thread-4/WARN] [spark/]: Timed out waiting for world statistics
+[15:28:25] [spark-monitoring-2-thread-3/WARN] [spark/]: Timed out waiting for world statistics
+[15:28:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world-therma]'/minecraft:the_end
+[15:28:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world-therma]'/minecraft:the_nether
+[15:28:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:28:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:28:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:28:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[15:28:29] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[15:28:35] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3813ms or 76 ticks behind
+[15:28:45] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:29:02] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 12402ms or 248 ticks behind
+[15:29:28] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:29:28] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:29:29] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:30:06] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:30:11] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1 accept=1 here=25, 96, 75
+[15:30:43] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:30:54] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:31:09] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:31:21] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:31:37] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:31:58] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:32:19] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:32:36] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:32:49] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:33:02] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:33:13] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:33:45] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:33:51] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:34:28] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:34:28] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:34:29] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:35:06] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:35:11] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1 accept=1 here=25, 96, 75
+[15:35:43] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:35:54] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:36:09] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:36:21] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:36:37] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:36:58] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:37:08] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:37:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Killed 213 entities]
+[15:37:08] [RCON Client /127.0.0.1 #2/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:37:20] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:37:28] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:37:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 21, 96, 78]
+[15:37:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 20, 96, 78]
+[15:37:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Changed the block at 21, 95, 78]
+[15:37:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Modified block data of 20, 96, 78]
+[15:37:29] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:37:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Modified block data of 24, 96, 76]
+[15:37:29] [RCON Client /127.0.0.1 #3/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:37:36] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:37:49] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:38:02] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:38:14] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:38:19] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:38:33] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2097ms or 41 ticks behind
+[15:38:47] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:38:53] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2003ms or 40 ticks behind
+[15:38:55] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:39:01] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:39:02] [RCON Client /127.0.0.1 #4/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:39:13] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:39:32] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:39:32] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:39:33] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:40:03] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:40:10] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:40:15] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1 accept=1 here=25, 96, 75
+[15:40:46] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2001ms or 40 ticks behind
+[15:40:50] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:40:51] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:40:51] [RCON Client /127.0.0.1 #5/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:40:55] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:41:02] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:41:15] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:41:27] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:41:43] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:41:47] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3444ms or 68 ticks behind
+[15:41:49] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:42:09] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 6556ms or 131 ticks behind
+[15:42:14] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:42:36] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:42:45] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:42:52] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:43:05] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:43:18] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:43:29] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:43:35] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:43:50] [Server thread/INFO] [minecraft/PlayerList]: Dev[/127.0.0.1:33172] logged in with entity id 369 at (-418.5, 68.0, 42.5)
+[15:43:50] [Server thread/INFO] [minecraft/MinecraftServer]: Dev joined the game
+[15:43:51] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2161ms or 43 ticks behind
+[15:44:05] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:44:11] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:44:12] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2027ms or 40 ticks behind
+[15:44:29] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:44:46] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 4123ms or 82 ticks behind
+[15:44:54] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:44:54] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:44:56] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:45:03] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2547ms or 50 ticks behind
+[15:45:24] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2447ms or 48 ticks behind
+[15:45:26] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:45:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Made Dev a server operator]
+[15:45:26] [RCON Client /127.0.0.1 #6/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:45:28] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:45:36] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:45:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: Set own game mode to Creative Mode]
+[15:45:40] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1 accept=1 here=25, 96, 75
+[15:46:12] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:46:18] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:46:23] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:46:38] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:46:50] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:47:06] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:47:08] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:47:26] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:47:26] [RCON Client /127.0.0.1 #7/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:47:27] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:47:49] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:47:58] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:48:05] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:48:18] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:48:25] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:48:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Teleported Dev to 25.500000, 96.500000, 48.500000]
+[15:48:25] [RCON Client /127.0.0.1 #8/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:48:33] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:48:42] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:48:48] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:49:14] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:49:20] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:49:38] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:49:57] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:49:57] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:49:58] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:50:02] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:50:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Set minecraft:overworld to time marker minecraft:day]
+[15:50:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Teleported Dev to 25.500000, 100.000000, 48.500000]
+[15:50:02] [RCON Client /127.0.0.1 #9/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:50:28] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:50:30] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:50:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Teleported Dev to 25.500000, 99.000000, 55.500000]
+[15:50:31] [RCON Client /127.0.0.1 #10/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:50:35] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:50:40] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1 accept=1 here=25, 96, 75
+[15:51:12] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:51:18] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:51:23] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:51:38] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:51:50] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:52:06] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:52:08] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:52:27] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:52:38] [Netty Epoll IO #1/ERROR] [minecraft/Connection]: Exception caught in connection
+io.netty.channel.unix.Errors$NativeIoException: recvAddress(..) failed with error(-104): Connection reset by peer
+[15:52:38] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: Disconnected
+[15:52:38] [Server thread/INFO] [minecraft/MinecraftServer]: Dev left the game
+[15:52:49] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:52:58] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:53:05] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:53:18] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:53:32] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:53:42] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:53:48] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:54:14] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:54:16] [Server thread/INFO] [minecraft/PlayerList]: Dev[/127.0.0.1:47228] logged in with entity id 1740 at (25.5, 99.0, 55.5)
+[15:54:16] [Server thread/INFO] [minecraft/MinecraftServer]: Dev joined the game
+[15:54:20] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:54:38] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:54:57] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:54:57] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=25, 96, 75
+[15:54:58] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:55:28] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1073741824 accept=1073741824 here=21, 95, 78
+[15:55:35] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:55:40] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=1 accept=1 here=25, 96, 75
+[15:55:47] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:55:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Successfully filled 1 block(s)]
+[15:55:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Set minecraft:overworld to time marker minecraft:day]
+[15:55:47] [RCON Client /127.0.0.1 #11/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:55:50] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:55:50] [RCON Client /127.0.0.1 #12/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:55:58] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:56:04] [spark-monitoring-2-thread-4/WARN] [spark/]: Timed out waiting for world statistics
+[15:56:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Marked 35 chunks in Overworld from [15, 2] to [21, 6] to be force loaded]
+[15:56:05] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 7225ms or 144 ticks behind
+[15:56:05] [RCON Client /127.0.0.1 #13/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:56:11] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:56:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Successfully filled 31008 block(s)]
+[15:56:12] [RCON Client /127.0.0.1 #14/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:56:19] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:56:19] [RCON Client /127.0.0.1 #15/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:56:19] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:56:23] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:56:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Teleported Dev to 25.500000, 98.000000, 52.500000]
+[15:56:23] [RCON Client /127.0.0.1 #16/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:56:29] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:56:29] [RCON Client /127.0.0.1 #17/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:56:30] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:56:45] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=2147483647 accept=2147483647 here=511, -33, 560
+[15:56:48] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:56:48] [RCON Client /127.0.0.1 #18/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:56:57] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:57:13] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:57:34] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=357913941 accept=357913941 here=24, 96, 76
+[15:57:42] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:57:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Modified block data of 30, 96, 80]
+[15:57:42] [RCON Client /127.0.0.1 #19/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:57:56] [Server thread/INFO] [co.bs.th.FluidDrainBlockEntity/]: drain accept offer=715827882 accept=715827882 here=25, 96, 75
+[15:58:08] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[15:58:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Stopping the server]
+[15:58:08] [RCON Client /127.0.0.1 #20/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[15:58:08] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[15:58:08] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[15:58:08] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[15:58:10] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world-therma]'/minecraft:overworld
+[15:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world-therma]'/minecraft:the_end
+[15:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world-therma]'/minecraft:the_nether
+[15:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[15:58:18] [Server thread/INFO] [minecraft/GenericThread]: Thread RCON Listener stopped
+[15:58:18] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Closing FML Loader 23dda3ed
+[15:58:18] [main/INFO] [ne.ne.fm.ModLoader/]: Clearing ModLoader
