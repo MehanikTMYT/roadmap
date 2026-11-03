@@ -28,6 +28,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARGET_MC = os.environ.get("TARGET_MC", "26.1.2")
 UA = "MehanikTMYT-roadmap-refresh (+https://github.com/MehanikTMYT/roadmap)"
 
+try:      # slug -> CurseForge projectId (harvest из curse.maven-координат в build.gradle других модов)
+    CF_IDS = {k: int(v) for k, v in json.load(open(os.path.join(ROOT, "data", "curseforge-ids.json"))).items()}
+except Exception:
+    CF_IDS = {}
+
 SECTIONS = {
     "core": "1. Базовое ядро",
     "create": "2. Create ecosystem",
@@ -95,15 +100,25 @@ def modrinth(slug):
 def curseforge(slug, key):
     if not slug or not key:
         return None
-    h = {"x-api-key": key}
-    found = http_json("https://api.curseforge.com/v1/mods/search?" + urllib.parse.urlencode(
-        {"gameId": 432, "classId": 6, "slug": slug}), h)
+    mid = CF_IDS.get(slug)  # /v1/mods/search отдаёт 403 части ключей/регионам — ID добываются harvest'ом (curse.maven в build.gradle)
+    if mid:
+        mod = (http_json(f"https://api.curseforge.com/v1/mods/{mid}", {"x-api-key": key}) or {}).get("data") or {}
+        if mod.get("slug") == slug:
+            files = (http_json(f"https://api.curseforge.com/v1/mods/{mid}/files?" + urllib.parse.urlencode(
+                {"gameVersion": TARGET_MC, "modLoaderType": 6, "pageSize": 1}), {"x-api-key": key}) or {}).get("data") or []
+            return {"neoforge": bool(files), "latest": files[0]["displayName"] if files else None,
+                    "date": files[0]["fileDate"][:10] if files else None, "url": (mod.get("links") or {}).get("websiteUrl")}
+    try:
+        found = http_json("https://api.curseforge.com/v1/mods/search?" + urllib.parse.urlencode(
+            {"gameId": 432, "classId": 6, "slug": slug}), {"x-api-key": key}, retries=1)  # search у части ключей 403 — быстро фейлимся, ID приходят из CF_IDS
+    except RuntimeError as e:
+        return {"error": str(e)[:200]}
     mods = (found or {}).get("data") or []
     if not mods:
         return {"error": "project not found"}
     mod = mods[0]
     files = (http_json(f"https://api.curseforge.com/v1/mods/{mod['id']}/files?" + urllib.parse.urlencode(
-        {"gameVersion": TARGET_MC, "modLoaderType": 6, "pageSize": 1}), h) or {}).get("data") or []
+        {"gameVersion": TARGET_MC, "modLoaderType": 6, "pageSize": 1}), {"x-api-key": key}) or {}).get("data") or []
     return {"neoforge": bool(files), "latest": files[0]["displayName"] if files else None,
             "date": files[0]["fileDate"][:10] if files else None, "url": (mod.get("links") or {}).get("websiteUrl")}
 

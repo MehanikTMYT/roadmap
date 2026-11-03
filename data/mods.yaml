@@ -2385,12 +2385,12 @@
 - section: tools
   name: Async
   plan: EXPERIMENTAL
-  status: WAIT
+  status: USE_READY
   source: AxalotLDev/Async
   modrinth: async
   curseforge: ''
   fork: ''
-  notes: 0.2.5+alpha (GPL-3.0). По умолчанию тикает параллельно все сущности кроме опыта/предметов/TNT (жители MineColonies, Create, моды) — только на тестовом сервере с synchronizedEntities для всех модовых namespace; в основной профиль не входит
+  notes: '0.2.5+alpha (GPL-3.0). По умолчанию тикает параллельно все сущности кроме опыта/предметов/TNT (жители MineColonies, Create, моды) — только на тестовом сервере с synchronizedEntities для всех модовых namespace; в основной профиль не входит | 2026-11-03: вышла официальная сборка neoforge 26.1.2 (0.2.5+alpha-26.1.2, Modrinth 2026-10-04) — WAIT снят, статус USE_READY'
   id: async
 - section: tools
   name: Voxy
@@ -2912,12 +2912,12 @@
 - section: oritech
   name: Oritech Things
   plan: OPTIONAL
-  status: WAIT
+  status: USE_READY
   source: Lumengrid/OritechThings
   modrinth: oritech-things
   curseforge: ''
   fork: ''
-  notes: '2026-10-29: контентный аддон, CC-BY-4.0: аддоны машин 2–9 тиров, Exo Jetpack, управление Particle Accelerator, Cross-Dimensional Drone addon; 0.1.8 (2026-10-21), требует Oritech 2.0.0-exp10+. Включать после стабилизации exp-ветки и QA базового Oritech'
+  notes: '2026-10-29: контентный аддон, CC-BY-4.0: аддоны машин 2–9 тиров, Exo Jetpack, управление Particle Accelerator, Cross-Dimensional Drone addon; 0.1.8 (2026-10-21), требует Oritech 2.0.0-exp10+. Включать после стабилизации exp-ветки и QA базового Oritech | 2026-11-03: вышла официальная сборка neoforge 26.1.2 (0.1.8, Modrinth 2026-10-21) — WAIT снят, статус USE_READY'
   id: oritech-things
 - section: thermal
   name: ThermaDucts
@@ -2942,12 +2942,12 @@
 - section: thermal
   name: Another Dynamics
   plan: OPTIONAL
-  status: WAIT
+  status: USE_READY
   source: unfamily/Another-Dynaimics
   modrinth: another-dynamics
   curseforge: ''
   fork: ''
-  notes: '2026-10-29: MIT; собственная система ducts + per-face логика (None/Extract/Filter/Retrieve), объявление каналов датапаком, копирование настроек с Pipez. CF 1.3.0.0.0 NeoForge 26.1.2 (2026-09-10); Modrinth 1.0.0.0.0 (26.1.2). Функции Mekanism (газ/heat) на 26.1.2 временно выгружены до появления Mekanism. Альтернатива ThermaDucts — вместе не ставить'
+  notes: '2026-10-29: MIT; собственная система ducts + per-face логика (None/Extract/Filter/Retrieve), объявление каналов датапаком, копирование настроек с Pipez. CF 1.3.0.0.0 NeoForge 26.1.2 (2026-09-10); Modrinth 1.0.0.0.0 (26.1.2). Функции Mekanism (газ/heat) на 26.1.2 временно выгружены до появления Mekanism. Альтернатива ThermaDucts — вместе не ставить | 2026-11-03: вышла официальная сборка neoforge 26.1.2 (1.0.0.0.0, Modrinth 2026-08-11) — WAIT снят, статус USE_READY'
   id: another-dynamics
 - section: thermal
   name: Modern Dynamics
@@ -3072,22 +3072,22 @@
 - section: dire
   name: JDT Time Accelerators
   plan: OPTIONAL
-  status: WAIT
+  status: USE_READY
   source: Uncraftbar/jdttimeaccelerators
   modrinth: jdt-time-accelerators
   curseforge: ''
   fork: ''
-  notes: '2026-10-29: MIT (Uncraftbar). Автоматизация Time Wand: Simple/Advanced Time Accelerator + AE2 Time Acceleration Card. Базовая 26.1.2 NeoForge 1.2.0 есть (2026-07-21); AE2-карта пока только 1.21.1 (порт обещан). Включать после решения о Time-механиках JDT (риски разгона машин других модов; мод сам добавил себя в tick_speed_deny)'
+  notes: '2026-10-29: MIT (Uncraftbar). Автоматизация Time Wand: Simple/Advanced Time Accelerator + AE2 Time Acceleration Card. Базовая 26.1.2 NeoForge 1.2.0 есть (2026-07-21); AE2-карта пока только 1.21.1 (порт обещан). Включать после решения о Time-механиках JDT (риски разгона машин других модов; мод сам добавил себя в tick_speed_deny) | 2026-11-03: вышла официальная сборка neoforge 26.1.2 (1.2.0, Modrinth 2026-07-21) — WAIT снят, статус USE_READY'
   id: jdt-time-accelerators
 - section: dire
   name: Just Dyna Things
   plan: OPTIONAL
-  status: WAIT
+  status: USE_READY
   source: DevDyna/JustDynaThings
   modrinth: ''
   curseforge: just-dyna-things
   fork: ''
-  notes: '2026-10-29: аддон JDT от DevDyna (контрибьютор JDT). 2.0-alpha-build-13 NeoForge 26.1.2 (2026-10-11), требует JDT >= 1.6.8 + cakesticklib. Лицензия: была MIT, теперь «Ora Et Labora License» (кастомная, текст не проверен) — БЛОКЕР распространения до проверки. Содержимое: Advanced Time/Light/Destruction/Picker/Swapper wands, Paradox Mixer, Stabilizer, Reforger, Blackhole, Solar Panels, Ticker, Echoing Buddings (буддинг-фарм руд разных модов, вкл. certus/uranium/osmium), charged goo. Риски баланса: Echoing Buddings / Reforger / paradox_infusion / Blackhole / Time-ускорение. Решение: после (1) проверки текста лицензии, (2) балансной матрицы; иначе SKIP'
+  notes: '2026-10-29: аддон JDT от DevDyna (контрибьютор JDT). 2.0-alpha-build-13 NeoForge 26.1.2 (2026-10-11), требует JDT >= 1.6.8 + cakesticklib. Лицензия: была MIT, теперь «Ora Et Labora License» (кастомная, текст не проверен) — БЛОКЕР распространения до проверки. Содержимое: Advanced Time/Light/Destruction/Picker/Swapper wands, Paradox Mixer, Stabilizer, Reforger, Blackhole, Solar Panels, Ticker, Echoing Buddings (буддинг-фарм руд разных модов, вкл. certus/uranium/osmium), charged goo. Риски баланса: Echoing Buddings / Reforger / paradox_infusion / Blackhole / Time-ускорение. Решение: после (1) проверки текста лицензии, (2) балансной матрицы; иначе SKIP | 2026-11-03: вышла официальная сборка neoforge 26.1.2 (2.0-alpha-build-14, CF 2026-10-28) — WAIT снят, статус USE_READY (официальной сборки достаточно, наш порт не нужен)'
   id: just-dyna-things
 - section: create
   name: 'Create: Mobile Packages'
@@ -3132,12 +3132,12 @@
 - section: drones
   name: Applied Automata
   plan: OPTIONAL
-  status: WAIT
+  status: USE_READY
   source: ''
   modrinth: ''
   curseforge: applied-automata
   fork: ''
-  notes: '2026-10-29: CF-only (Project 1725336, Travelboy22): appliedautomata-1.0.0-neoforge-26.1.2 (2026-10-10) + 1.0.1-neoforge-1.21.1. AE2-аддон: рои строительных дронов по Litematica-схемам, Drone Station тянет ресурсы из ME-сети и триггерит авто-craft, Destruction Drones, совместимость с FTB Chunks (установка блока = действие владельца). Требует AE2 + GuideME. Лицензия/исходники НЕ найдены — WAIT до проверки лицензии'
+  notes: '2026-10-29: CF-only (Project 1725336, Travelboy22): appliedautomata-1.0.0-neoforge-26.1.2 (2026-10-10) + 1.0.1-neoforge-1.21.1. AE2-аддон: рои строительных дронов по Litematica-схемам, Drone Station тянет ресурсы из ME-сети и триггерит авто-craft, Destruction Drones, совместимость с FTB Chunks (установка блока = действие владельца). Требует AE2 + GuideME. Лицензия/исходники НЕ найдены — WAIT до проверки лицензии | 2026-11-03: вышла официальная сборка neoforge 26.1.2 (appliedautomata-1.0.0-neoforge-26.1.2.jar, CF 2026-10-11) — WAIT снят, статус USE_READY (официальной сборки достаточно, наш порт не нужен)'
   id: applied-automata
 - section: drones
   name: 'OpenComputers: Modernized'

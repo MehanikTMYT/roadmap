@@ -206,7 +206,13 @@
   }
  },
  "applied-automata": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-11",
+   "latest": "appliedautomata-1.0.0-neoforge-26.1.2.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/applied-automata"
+  }
  },
  "applied-botanics": {
   "checked": "2026-11-03",
@@ -249,6 +255,12 @@
  },
  "applied-generators": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-20",
+   "latest": "applied-generators-0.3.1+26.1.2.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/applied-generators"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -321,7 +333,7 @@
    "default_branch": "main",
    "license": "NOASSERTION",
    "port_branches": [],
-   "pushed": "2026-11-02"
+   "pushed": "2026-11-03"
   },
   "modrinth": {
    "date": null,
@@ -346,6 +358,12 @@
  },
  "ars-technica": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ars-technica"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21.X",
@@ -399,6 +417,12 @@
  },
  "automotives": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-04-25",
+   "latest": "Create: Automotives - 1.21.1 - V2",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-automotives"
+  },
   "modrinth": {
    "date": null,
    "latest": null,
@@ -413,6 +437,12 @@
  },
  "avaritia-s-delight": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/avaritias-delight"
+  },
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -536,6 +566,12 @@
  },
  "biomes-o-plenty": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-06-13",
+   "latest": "Biomes O' Plenty NeoForge 26.1.2-26.1.2.0.21",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -627,6 +663,12 @@
  },
  "byzantine-shogun-nile-styles": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/byzantine-styles-pack-for-minecolonies"
+  },
   "modrinth": {
    "date": null,
    "latest": null,
@@ -703,6 +745,12 @@
  },
  "central-kitchen": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen"
+  },
   "fork": {
    "archived": false,
    "default_branch": "1.21.1/6.0.0-dev",
@@ -780,6 +828,12 @@
  },
  "clavis": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/clavis"
+  },
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -829,6 +883,12 @@
  },
  "cobblegen-galore": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-06-09",
+   "latest": "cobblegengalore-26.1.2-0.2.9.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/cobblegen-galore"
+  },
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -996,6 +1056,12 @@
  },
  "colortooltips": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/colortooltips"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.20.1-forge",
@@ -1021,6 +1087,12 @@
  },
  "connector-extras": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-14",
+   "latest": "ConnectorExtras 2.0.4+26.1.2",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/connector-extras"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.2.x",
@@ -1169,6 +1241,12 @@
  },
  "create-constellation": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-constellation"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1208,7 +1286,13 @@
   }
  },
  "create-expanded-logistics": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-expanded-logistics"
+  }
  },
  "create-heat": {
   "checked": "2026-11-03",
@@ -1236,7 +1320,13 @@
   }
  },
  "create-mob-farming": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-mob-farming"
+  }
  },
  "create-mobile-packages": {
   "checked": "2026-11-03",
@@ -1278,6 +1368,12 @@
  },
  "create-ratatouille-fried-delights": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-ratatouille-fried-delights"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1293,6 +1389,12 @@
  },
  "create-stock-bridge": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/create-stock-bridge"
+  },
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -1310,6 +1412,12 @@
  },
  "curios": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-07-19",
+   "latest": "curios-neoforge-15.0.0+26.1.2.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/curios"
+  },
   "github": {
    "error": "https://api.github.com/repos/TheIllusiveC4/Curios (ветка 26.1.2): URL can't contain control characters. '/repos/TheIllusiveC4/Curios (ветка 26.1.2)' (found at least ' ')"
   },
@@ -1321,6 +1429,12 @@
  },
  "delightful-creators": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/delightful-creators-forge"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1376,6 +1490,12 @@
  },
  "draconic-additions": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/draconicadditions"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -1408,6 +1528,12 @@
  },
  "draconic-insight": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/draconic-insight"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1496,6 +1622,12 @@
  },
  "easycolony": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/easycolony-addon-for-minecolonies"
+  },
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -1586,6 +1718,12 @@
  },
  "end-s-delight": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ends-delight"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1667,6 +1805,12 @@
  },
  "evolved-mekanism-extras": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/evolved-mekanism-extras"
+  },
   "github": {
    "archived": false,
    "default_branch": "forge1.20.1",
@@ -1677,6 +1821,12 @@
  },
  "expanded-delight": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/expanded-delight"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21-neo",
@@ -1692,6 +1842,12 @@
  },
  "expandedae": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/expanded-ae"
+  },
   "fork": {
    "archived": false,
    "default_branch": "forge/1.20.1",
@@ -1773,6 +1929,12 @@
  },
  "extendedae": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-11",
+   "latest": "ExtendedAE-26.1-1.0.5-neoforge.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ex-pattern-provider"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.1.2-neoforge",
@@ -1817,6 +1979,12 @@
  },
  "farmer-s-cutting-biomes-o-plenty": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-cutting-biomes-o-plenty"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1832,6 +2000,12 @@
  },
  "farmer-s-cutting-oh-the-biomes-we-ve-gone": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-cutting-oh-the-biomes-weve-gone"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1847,6 +2021,12 @@
  },
  "farmer-s-cutting-regions-unexplored": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-cutting-regions-unexplored"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1862,6 +2042,12 @@
  },
  "farmer-s-delight-minecolonies-compatibility-patch": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight-minecolonies-compatibility-patch"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1872,6 +2058,12 @@
  },
  "farmers-delight": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight"
+  },
   "fork": {
    "archived": false,
    "default_branch": "1.21",
@@ -1995,6 +2187,12 @@
  },
  "forgified-fabric-api": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-23",
+   "latest": "[26.1.2] Forgified Fabric API 0.155.3+26.1.2+3.5.10",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -2018,6 +2216,12 @@
  },
  "ftb-chunks": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-30",
+   "latest": "FTB Chunks Neoforge 26.1.2.10",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2030,6 +2234,12 @@
  },
  "ftb-library": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-29",
+   "latest": "FTB Library Neoforge 26.1.2.11",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge"
+  },
   "github": {
    "archived": false,
    "default_branch": "dev",
@@ -2043,6 +2253,12 @@
  },
  "ftb-quests": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-07",
+   "latest": "FTB Quests Neoforge 26.1.2.9",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2053,6 +2269,12 @@
  },
  "ftb-ranks": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-09-14",
+   "latest": "FTB Ranks Neoforge 26.1.2.4",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-ranks-forge"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2065,6 +2287,12 @@
  },
  "ftb-teams": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-11-02",
+   "latest": "FTB Teams Neoforge 26.1.2.5",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2077,6 +2305,12 @@
  },
  "ftb-xmod-compat": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-20",
+   "latest": "FTB XMod Compat Neoforge 26.1.2.5",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2087,6 +2321,12 @@
  },
  "gachaaddiction": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/gachaaddiction"
+  },
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -2146,7 +2386,13 @@
   }
  },
  "haven-cobble-generators": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-06-19",
+   "latest": "HavenCobbleGenerators-26.1.2-1.1.1.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/haven-cobble-generators"
+  }
  },
  "hyperlaunch": {
   "checked": "2026-11-03"
@@ -2217,6 +2463,12 @@
  },
  "in-control": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/in-control"
+  },
   "fork": {
    "error": "repository not found"
   },
@@ -2362,7 +2614,13 @@
   }
  },
  "jade-farmer-s-delight-compatibility": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/jade-farmers-delight-compatibility"
+  }
  },
  "jadecolonies": {
   "checked": "2026-11-03",
@@ -2444,6 +2702,12 @@
  },
  "just-dire-things": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-06-15",
+   "latest": "JustDireThings-1.6.11",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/just-dire-things"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2454,6 +2718,12 @@
  },
  "just-dyna-things": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-28",
+   "latest": "2.0-alpha-build-14",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/just-dyna-things"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -2513,6 +2783,12 @@
  },
  "kotlin-for-forge": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-10",
+   "latest": "Kotlin for Forge 6.4.0",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge"
+  },
   "github": {
    "archived": false,
    "default_branch": "6.x",
@@ -2558,6 +2834,12 @@
  },
  "kubejs-delight": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/kubejs-delight"
+  },
   "fork": {
    "archived": false,
    "default_branch": "port/26.1.2",
@@ -2619,6 +2901,12 @@
  },
  "loot-bundles": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/loot-bundles"
+  },
   "github": {
    "archived": false,
    "default_branch": "dev-1.21.0",
@@ -2649,6 +2937,12 @@
  },
  "mapfrontiers": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-09-24",
+   "latest": "26.1.2-3.0.0-beta.13-neoforge",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/mapfrontiers"
+  },
   "modrinth": {
    "date": "2026-09-24",
    "latest": "26.1.2-3.0.0-beta.13-neoforge",
@@ -2684,6 +2978,12 @@
  },
  "mekanism-generators-tools-additions-version-locked": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-09-27",
+   "latest": "MekanismTools-Version-Locked-26.1.2-1.0.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-tools-version-locked"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -2716,6 +3016,12 @@
  },
  "mekanismdelight": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/mekanismdelight"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2811,7 +3117,13 @@
   }
  },
  "minecolonies-gun-tweaks": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies-gun-tweaks"
+  }
  },
  "minecolonies-jade-crops": {
   "checked": "2026-11-03",
@@ -2856,6 +3168,12 @@
  },
  "minecolonies-tweaks": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies-tweaks"
+  },
   "fork": {
    "error": "repository not found"
   },
@@ -3072,6 +3390,12 @@
  },
  "my-nether-s-delight": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/my-nethers-delight"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -3136,7 +3460,13 @@
   }
  },
  "not-enough-creepers": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/not-enough-creepers-mod"
+  }
  },
  "not-enough-glyphs": {
   "checked": "2026-11-03",
@@ -3164,7 +3494,7 @@
     "26.2",
     "neoforge-26.1.2"
    ],
-   "pushed": "2026-10-30"
+   "pushed": "2026-11-03"
   },
   "modrinth": {
    "date": "2026-10-28",
@@ -3173,10 +3503,22 @@
   }
  },
  "observable-remake": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-09-14",
+   "latest": "Observable-Remake-V1.0.3-NeoForge-26.1.2.74.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/observable-remake"
+  }
  },
  "occult-delight": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/occult-delight"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -3213,6 +3555,12 @@
  },
  "ocean-s-delight": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/oceans-delight"
+  },
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -3264,7 +3612,13 @@
   }
  },
  "olaf-s-relatively-placed-blocks": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/olafs-relatively-placed-blocks-unofficial-neoforge"
+  }
  },
  "opencomputers-modernized": {
   "checked": "2026-11-03",
@@ -3304,6 +3658,12 @@
  },
  "oritech": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-18",
+   "latest": "Oritech 2.0.0-exp12",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/oritech"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -3645,6 +4005,12 @@
  },
  "retro-draconic": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/retro-draconic"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -3694,6 +4060,12 @@
  },
  "semi": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-09-22",
+   "latest": "SEMI 1.1.24+26.1.2 NeoForge",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/semi-seasonal-emi"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -3735,6 +4107,12 @@
  },
  "silent-gear": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-08-26",
+   "latest": "4.2.3 for NeoForge 26.1.2",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/silent-gear"
+  },
   "fork": {
    "error": "https://api.github.com/repos/forks/silent-stack/Silent-Gear (fleet/26.1.x): URL can't contain control characters. '/repos/forks/silent-stack/Silent-Gear (fleet/26.1.x)' (found at least ' ')"
   },
@@ -3749,6 +4127,12 @@
  },
  "silent-lib": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-04-16",
+   "latest": "11.2.0 for Neoforge 26.1.x",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/silent-lib"
+  },
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -3791,6 +4175,12 @@
  },
  "sinytra-connector": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-30",
+   "latest": "Connector 3.0.0 beta 7",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/sinytra-connector"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.2.x",
@@ -3901,6 +4291,12 @@
  },
  "starbuncle-mania": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/starbunclemania"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -4075,6 +4471,12 @@
  },
  "tacz-renovated": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-27",
+   "latest": "tacz-1.1.8+neoforge.26.1.2.R3-hotfix4.jar",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/unofficial-tacz-renovated"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -4146,6 +4548,12 @@
  },
  "the-factory-must-work": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/tfmw"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -4171,6 +4579,12 @@
  },
  "thermaducts": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-10-10",
+   "latest": "ThermaDucts 1.0.2",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/thermaducts"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -4314,6 +4728,12 @@
  },
  "trade-post": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/mc-trade-post"
+  },
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -4363,6 +4783,12 @@
  },
  "treasure-bags": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/treasure-bags"
+  },
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -4372,7 +4798,13 @@
   }
  },
  "ultimate-avaritia-additions": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": "2026-08-27",
+   "latest": "Ultimate Avaritia Additions-26.1.2-2.0.0-NeoForge",
+   "neoforge": true,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/ultimate-avaritia-additions"
+  }
  },
  "universal-enchantment-info": {
   "checked": "2026-11-03",
@@ -4393,6 +4825,12 @@
  },
  "volcanic-mason": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/volcanic-mason"
+  },
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -4441,7 +4879,13 @@
   }
  },
  "war-n-nobility": {
-  "checked": "2026-11-03"
+  "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/war-n-nobility"
+  }
  },
  "war-n-taxes": {
   "checked": "2026-11-03",
@@ -4460,6 +4904,12 @@
  },
  "warehouse-workshop": {
   "checked": "2026-11-03",
+  "curseforge": {
+   "date": null,
+   "latest": null,
+   "neoforge": false,
+   "url": "https://www.curseforge.com/minecraft/mc-mods/warehouse-workshop-a-minecolonies-add-on"
+  },
   "fork": {
    "archived": false,
    "default_branch": "main",
