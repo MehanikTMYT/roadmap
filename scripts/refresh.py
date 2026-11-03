@@ -54,11 +54,11 @@ SECTIONS = {
 STATUS_ICON = {
     "DONE": "✅", "USE_READY": "🟢", "USE_OURS": "🟢", "QA": "🧪", "REBASE": "🔁", "PORT": "🛠️",
     "MERGE": "🧩", "REF": "📚", "WAIT": "⏳", "OPTIONAL": "➖", "SKIP": "⛔",
-    "BLOCKED_LICENSE": "🔒", "BLOCKED_SOURCE": "❓",
+    "BLOCKED_LICENSE": "🔒", "BLOCKED_DEPS": "🧱", "BLOCKED_SOURCE": "❓",
 }
 
 # statuses that mean "we still have to build or port something ourselves"
-NEEDS_WORK = {"PORT", "REBASE", "WAIT", "BLOCKED_LICENSE", "BLOCKED_SOURCE"}
+NEEDS_WORK = {"PORT", "REBASE", "WAIT", "BLOCKED_LICENSE", "BLOCKED_DEPS", "BLOCKED_SOURCE"}
 
 
 def http_json(url, headers=None, retries=3):

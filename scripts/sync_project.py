@@ -31,6 +31,7 @@ STATUSES = [  # (name, colour, description) — order is the column order on the
     ("REF", "BLUE", "донор идей"),
     ("WAIT", "GRAY", "ждём ветку, релиз или решение по зависимости"),
     ("BLOCKED_LICENSE", "PINK", "ARR, нестандартная или отсутствующая лицензия"),
+    ("BLOCKED_DEPS", "PINK", "упирается в зависимости (Create)"),
     ("BLOCKED_SOURCE", "PINK", "нет исходников"),
     ("OPTIONAL", "GRAY", "необязательная ветка"),
     ("SKIP", "GRAY", "сознательно не используем"),

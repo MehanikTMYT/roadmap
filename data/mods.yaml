@@ -283,7 +283,7 @@
 - section: create
   name: Create
   plan: PORT
-  status: QA
+  status: BLOCKED_DEPS
   source: Creators-of-Create/Create
   modrinth: create
   curseforge: ''
@@ -294,7 +294,7 @@
 - section: create
   name: The Factory Must Grow (TFMG)
   plan: USE
-  status: WAIT
+  status: BLOCKED_DEPS
   source: DrMango14/Create-The_Factory_Must_Grow
   modrinth: create-tfmg
   curseforge: ''
@@ -304,7 +304,7 @@
 - section: create
   name: The Factory Must Work!
   plan: REF
-  status: REF
+  status: BLOCKED_DEPS
   source: FluffyCommando/The-Factory-Must-Work
   modrinth: ''
   curseforge: tfmw
@@ -314,7 +314,7 @@
 - section: create
   name: Steam 'n' Rails
   plan: PORT
-  status: PORT
+  status: BLOCKED_DEPS
   source: Layers-of-Railways/Railway
   modrinth: create-steam-n-rails
   curseforge: ''
@@ -324,7 +324,7 @@
 - section: create
   name: Hypertubes
   plan: PORT
-  status: PORT
+  status: BLOCKED_DEPS
   source: PedroRok/CreateHypertubes
   modrinth: hypertube
   curseforge: ''
@@ -334,7 +334,7 @@
 - section: create
   name: Create Big Cannons
   plan: PORT
-  status: PORT
+  status: BLOCKED_DEPS
   source: Cannoneers-of-Create/CreateBigCannons
   modrinth: create-big-cannons
   curseforge: ''
@@ -344,7 +344,7 @@
 - section: create
   name: Enchantment Industry
   plan: PORT
-  status: PORT
+  status: BLOCKED_DEPS
   source: DragonsPlusMinecraft/CreateEnchantmentIndustry
   modrinth: create-enchantment-industry
   curseforge: ''
@@ -354,7 +354,7 @@
 - section: create
   name: 'Create: Connected'
   plan: PORT
-  status: PORT
+  status: BLOCKED_DEPS
   source: hlysine/create_connected
   modrinth: create-connected
   curseforge: ''
@@ -364,7 +364,7 @@
 - section: create
   name: Copycats+
   plan: PORT
-  status: BLOCKED_LICENSE
+  status: BLOCKED_DEPS
   source: copycats-plus/copycats
   modrinth: copycats
   curseforge: ''
@@ -374,7 +374,7 @@
 - section: create
   name: Integrated Farming
   plan: PORT
-  status: PORT
+  status: BLOCKED_DEPS
   source: DragonsPlusMinecraft/CreateIntegratedFarming
   modrinth: create-integrated-farming
   curseforge: ''
@@ -384,7 +384,7 @@
 - section: create
   name: Factory Logistics
   plan: PORT
-  status: BLOCKED_LICENSE
+  status: BLOCKED_DEPS
   source: zznty/CreateFactoryLogistics
   modrinth: create_factory_logistics
   curseforge: ''
@@ -394,7 +394,7 @@
 - section: create
   name: Railways Navigator
   plan: PORT
-  status: PORT
+  status: BLOCKED_DEPS
   source: MisterJulsen/Create-Train-Navigator
   modrinth: create-railways-navigator
   curseforge: ''
@@ -404,7 +404,7 @@
 - section: create
   name: Automotives
   plan: USE
-  status: QA
+  status: BLOCKED_DEPS
   source: ''
   modrinth: create-automotives
   curseforge: create-automotives
@@ -414,7 +414,7 @@
 - section: create
   name: Slice & Dice
   plan: OPTIONAL
-  status: BLOCKED_LICENSE
+  status: BLOCKED_DEPS
   source: PssbleTrngle/SliceAndDice
   modrinth: slice-and-dice
   curseforge: ''
@@ -424,7 +424,7 @@
 - section: create
   name: 'Create: Atomic'
   plan: OPTIONAL
-  status: OPTIONAL
+  status: BLOCKED_DEPS
   source: mrh0/createatomic
   modrinth: createatomic
   curseforge: ''
@@ -434,7 +434,7 @@
 - section: create
   name: 'Create: Heat'
   plan: OPTIONAL
-  status: OPTIONAL
+  status: BLOCKED_DEPS
   source: ffSupver/CreateHeat
   modrinth: ''
   curseforge: ''
@@ -444,7 +444,7 @@
 - section: create
   name: Diesel Generators
   plan: OPTIONAL
-  status: REF
+  status: BLOCKED_DEPS
   source: george8188625/Create-Diesel-Generators
   modrinth: create-diesel-generators
   curseforge: ''
@@ -454,7 +454,7 @@
 - section: create
   name: Interiors
   plan: OPTIONAL
-  status: OPTIONAL
+  status: BLOCKED_DEPS
   source: aesefficio/CreateInteriorsMod
   modrinth: interiors
   curseforge: ''
@@ -464,7 +464,7 @@
 - section: create
   name: Bells & Whistles
   plan: OPTIONAL
-  status: OPTIONAL
+  status: BLOCKED_DEPS
   source: aesefficio/BellsAndWhistlesMod
   modrinth: bellsandwhistles
   curseforge: ''
@@ -474,7 +474,7 @@
 - section: create
   name: Create Deco
   plan: OPTIONAL
-  status: OPTIONAL
+  status: BLOCKED_DEPS
   source: talrey/CreateDeco
   modrinth: create-deco
   curseforge: ''
@@ -484,7 +484,7 @@
 - section: create
   name: Create Mob Farming
   plan: USE
-  status: BLOCKED_LICENSE
+  status: BLOCKED_DEPS
   source: ''
   modrinth: ''
   curseforge: create-mob-farming
@@ -494,7 +494,7 @@
 - section: create
   name: Create Jetpack
   plan: PORT
-  status: PORT
+  status: BLOCKED_DEPS
   source: PssbleTrngle/CreateJetpack
   modrinth: create-jetpack
   curseforge: ''
@@ -504,7 +504,7 @@
 - section: create
   name: 'Create: Power Loader'
   plan: MERGE
-  status: MERGE
+  status: BLOCKED_DEPS
   source: hlysine/create_power_loader
   modrinth: create-power-loader
   curseforge: ''
@@ -514,7 +514,7 @@
 - section: create
   name: Train Perspective
   plan: MERGE
-  status: MERGE
+  status: BLOCKED_DEPS
   source: der-fruhling/create-train-perspective
   modrinth: create-train-perspective
   curseforge: ''
@@ -524,7 +524,7 @@
 - section: create
   name: Trading Floor
   plan: OPTIONAL
-  status: MERGE
+  status: BLOCKED_DEPS
   source: cakeGit/Create-Trading-Floor
   modrinth: create-trading-floor
   curseforge: ''
@@ -534,7 +534,7 @@
 - section: create
   name: Create Crafts & Additions
   plan: REF
-  status: REF
+  status: BLOCKED_DEPS
   source: mrh0/createaddition
   modrinth: createaddition
   curseforge: ''
@@ -544,7 +544,7 @@
 - section: create
   name: 'Create: New Age'
   plan: REF
-  status: REF
+  status: BLOCKED_DEPS
   source: gitlab:antarcticgardens/create-new-age
   modrinth: create-new-age
   curseforge: ''
@@ -554,7 +554,7 @@
 - section: create
   name: 'Create: Constellation'
   plan: REF
-  status: REF
+  status: BLOCKED_DEPS
   source: L1kerr/create-constellation
   modrinth: ''
   curseforge: create-constellation
@@ -571,10 +571,10 @@
   fork: MehanikTMYT/FarmersDelight
   notes: добавлен 2026-10-03. MIT; upstream ведёт ветку 26.1 (последний коммит 2026-05-03), релиза 26.1.2 нет. Совместимость с выбранными модами — только через Culinary Compendium, без россыпи мелких FD-аддонов
   id: farmers-delight
-- section: food
+- section: create
   name: Central Kitchen
   plan: MERGE
-  status: MERGE
+  status: BLOCKED_DEPS
   source: DragonsPlusMinecraft/CreateCentralKitchen
   modrinth: create-central-kitchen
   curseforge: create-central-kitchen
@@ -702,10 +702,10 @@
   fork: ''
   notes: Create + FD — пересекается с Central Kitchen; лицензия не указана → только идеи
   id: delightful-creators
-- section: food
+- section: create
   name: 'Create: Ratatouille Fried Delights'
   plan: REF
-  status: BLOCKED_LICENSE
+  status: BLOCKED_DEPS
   source: TeamStarfruit/RatatouilleFriedDelights
   modrinth: create-ratatouille-fried-delights
   curseforge: create-ratatouille-fried-delights
@@ -952,10 +952,10 @@
   fork: MehanikTMYT/Applied-Energistics-2
   notes: 'наш fork: 2026-10-08 бэкпорт upstream ветки 26.1 (22 коммита); JEI/REI удалены, EMI-модуль восстановлен'
   id: applied-energistics-2
-- section: ae2
+- section: create
   name: Create Stock Bridge
   plan: PORT
-  status: QA
+  status: BLOCKED_DEPS
   source: tom5454/Create-Stock-Bridge
   modrinth: ''
   curseforge: create-stock-bridge
@@ -3089,30 +3089,30 @@
   fork: ''
   notes: '2026-10-29: аддон JDT от DevDyna (контрибьютор JDT). 2.0-alpha-build-13 NeoForge 26.1.2 (2026-10-11), требует JDT >= 1.6.8 + cakesticklib. Лицензия: была MIT, теперь «Ora Et Labora License» (кастомная, текст не проверен) — БЛОКЕР распространения до проверки. Содержимое: Advanced Time/Light/Destruction/Picker/Swapper wands, Paradox Mixer, Stabilizer, Reforger, Blackhole, Solar Panels, Ticker, Echoing Buddings (буддинг-фарм руд разных модов, вкл. certus/uranium/osmium), charged goo. Риски баланса: Echoing Buddings / Reforger / paradox_infusion / Blackhole / Time-ускорение. Решение: после (1) проверки текста лицензии, (2) балансной матрицы; иначе SKIP'
   id: just-dyna-things
-- section: drones
+- section: create
   name: 'Create: Mobile Packages'
   plan: WAIT
-  status: WAIT
+  status: BLOCKED_DEPS
   source: timplay33/Create-Mobile-Packages
   modrinth: create-mobile-packages
   curseforge: ''
   fork: ''
   notes: '2026-10-29: MIT, timplay33. Robo Bee + Bee Port (посылки), Logistics Network, Portable Stock Ticker; 1.21.1 (0.7.8, 2026-10-05), сборки 26.1.2 нет → WAIT. Требует Create 6.0.9+ (1.21.1) — при появлении 26.1.2 сверить API с нашим портом Create. Кандидат №1 доставки посылками; вторую систему доставки без обоснования не ставить'
   id: create-mobile-packages
-- section: drones
+- section: create
   name: 'Create: Expanded Logistics'
   plan: WAIT
-  status: WAIT
+  status: BLOCKED_DEPS
   source: ''
   modrinth: ''
   curseforge: create-expanded-logistics
   fork: ''
   notes: '2026-10-29: MIT, CF-only (Project 1527977, OGTEnzoHD); 1.21.1 NeoForge 1.2.1; сборки 26.1.2 нет → WAIT. Delivery Drones + Drone Port/Remote, Freight Scanner, Train Sensors (TTS), CC:T-периферия (funnel/scanner/sensor/speaker). Исходники публично не найдены — перед включением запросить репозиторий; конкурирует с Mobile Packages — выбрать одну систему доставки'
   id: create-expanded-logistics
-- section: drones
+- section: create
   name: 'Create: Beyond the Belt'
   plan: OPTIONAL
-  status: BLOCKED_LICENSE
+  status: BLOCKED_DEPS
   source: ''
   modrinth: create-beyond-the-belt
   curseforge: ''
