@@ -45,7 +45,7 @@
   plan: PORT
   status: QA
   source: yanny7/AdvancedLootInfo
-  modrinth: ''
+  modrinth: advanced-loot-info
   curseforge: ''
   fork: forks/emi-addons/AdvancedLootInfo
   notes: '2026-10-15: ветка 26.1.2 upstream, EMI-плагины ALI/AWI включены и перенесены на 26.1 (SEMI, blocks через BlockRenderState, mouseDragged 26.1, заголовки торговли на рендер-потоке одним пакетом). 4 мода (ACI, ALI, AWI — генерация мира, ALICompat) — jar-модули EMI Compendium. Визуальный QA ✓'
@@ -73,12 +73,12 @@
 - section: core
   name: Smithing Template Viewer
   plan: PORT
-  status: PORT
+  status: USE_READY
   source: Buuz135/SmithingTemplateViewer
-  modrinth: ''
+  modrinth: smithing-template-viewer
   curseforge: ''
   fork: ''
-  notes: MIT по mods.toml (файла LICENSE нет); ветка 26.1.2 есть
+  notes: 'MIT по mods.toml (файла LICENSE нет); ветка 26.1.2 есть | 2026-11-04: официальная сборка Modrinth 26.1.2-1.1.0 (2026-07-10) → USE, свой порт не нужен; наш форк compendium-donors/SmithingTemplateViewer (ветка 26.1.2) оставлен под EMI-модуль.'
   id: smithing-template-viewer
 - section: core
   name: Collapsible Groups
@@ -93,12 +93,12 @@
 - section: core
   name: Just Enough Filters
   plan: PORT
-  status: PORT
+  status: USE_READY
   source: pSUNSET/JustEnoughFilters
-  modrinth: ''
+  modrinth: just-enough-filters
   curseforge: ''
   fork: ''
-  notes: MIT; ветка 26.1.2 есть. Фильтр одним кликом
+  notes: 'MIT; ветка 26.1.2 есть. Фильтр одним кликом | 2026-11-04: официальная Modrinth 3.2.1+neoforge-26.1.2 (2026-09-20) → USE; зеркала watcher''а нет (psunset/justenoughfilters), листинга CurseForge нет.'
   id: just-enough-filters
 - section: core
   name: AE2Colonies
@@ -125,7 +125,7 @@
   plan: PORT
   status: QA
   source: ~flamarine/emiffect (sr.ht)
-  modrinth: ''
+  modrinth: emiffect
   curseforge: ''
   fork: ''
   notes: 'MIT; git.sr.ht/~flamarine/emiffect (клон по HTTPS). Эффекты зелий в EMI; stonecutter, NeoForge с 1.20.6 | 2026-10-27: интегрирован в EMI Compendium 0.2.0; extra_stacks и MIT notice включены. Build, artifact audit и packaged server PASS; клиентский QA эффектов, reload и favorites остаётся.'
@@ -135,7 +135,7 @@
   plan: PORT
   status: SKIP
   source: Abbie5/emi-ores
-  modrinth: ''
+  modrinth: emi-ores
   curseforge: ''
   fork: ''
   notes: 'не нужен: генерацию руд и фич по биомам закрывает AWI (Advanced Worldgen Info) в EMI Compendium'
@@ -556,7 +556,7 @@
   plan: REF
   status: BLOCKED_DEPS
   source: L1kerr/create-constellation
-  modrinth: ''
+  modrinth: create-constellation
   curseforge: create-constellation
   fork: ''
   notes: progression reference
@@ -657,7 +657,7 @@
   plan: MERGE
   status: MERGE
   source: mochi-753/MekanismDelight
-  modrinth: ''
+  modrinth: mekanismdelight
   curseforge: mekanismdelight
   fork: ''
   notes: → Culinary Compendium. MIT; только 1.20.1 Forge — переписать, а не портировать
@@ -697,7 +697,7 @@
   plan: REF
   status: REF
   source: Flomik10002/DelightfulCreatorsForge
-  modrinth: ''
+  modrinth: delightful-creators
   curseforge: delightful-creators-forge
   fork: ''
   notes: Create + FD — пересекается с Central Kitchen; лицензия не указана → только идеи
@@ -920,7 +920,7 @@
   modrinth: enderio
   curseforge: ''
   fork: ''
-  notes: 'Порт NL 2026-10-28: ветка upstream 26.1 → port/26.1-nl в upstream-refs/enderio; NeoForge 26.1.2.122 (b2ff370b), сборка PASS, gametests 114/0, смоуки+пробы PASS. Официальная Modrinth v9.0.6-alpha (26.1.2) тоже грузится на .122, НО не содержит AE2-модуль кондуитов (только RS) — наш порт её перекрывает. Модуль Mek-кондуитов upstream закомментирован — переписать против нашего Mek 10.8.0 (ResourceHandler<ChemicalResource>). Endergy/Evolution не начинать. SG-материалы EO ждут порта (теги c:ingots/c:gems уже генерятся).'
+  notes: 'Порт NL 2026-10-28: ветка upstream 26.1 → port/26.1-nl в upstream-refs/enderio; NeoForge 26.1.2.122 (b2ff370b), сборка PASS, gametests 114/0, смоуки+пробы PASS. Официальная Modrinth v9.0.6-alpha (26.1.2) тоже грузится на .122, НО не содержит AE2-модуль кондуитов (только RS) — наш порт её перекрывает. Модуль Mek-кондуитов upstream закомментирован — переписать против нашего Mek 10.8.0 (ResourceHandler<ChemicalResource>). Endergy/Evolution не начинать. SG-материалы EO ждут порта (теги c:ingots/c:gems уже генерятся). | 2026-11-04: API подтверждает официальную v9.0.6-alpha (2026-09-07) на 26.1.2, но у неё нет AE2-модуля кондуитов — остаёмся REBASE на своём port/26.1-nl (сборка+геймтесты PASS).'
   id: ender-io
 - section: enderio
   name: Endergy
@@ -957,7 +957,7 @@
   plan: PORT
   status: BLOCKED_DEPS
   source: tom5454/Create-Stock-Bridge
-  modrinth: ''
+  modrinth: create-stock-bridge
   curseforge: create-stock-bridge
   fork: MehanikTMYT/Create-Stock-Bridge
   notes: MIT; порт на 26.1.2 (compile, runClientData, выделенный сервер ✓); JEI/REI удалены; осталось — клиентский QA потока AE ↔ Create
@@ -1077,7 +1077,7 @@
   plan: USE
   status: USE_READY
   source: sapporo1101/AppliedGenerators
-  modrinth: ''
+  modrinth: applied-generators
   curseforge: applied-generators
   fork: ''
   notes: 'USE (решение 2026-10-03): готовая сборка 26.1.2 на CurseForge (0.2.5+26.1.2). FE-генерация внутри ME — проверить баланс по принципу «FE-in-ME — транспорт, а не бесплатная энергия»'
@@ -1087,7 +1087,7 @@
   plan: MERGE
   status: QA
   source: 62832/PolymorphicEnergistics
-  modrinth: ''
+  modrinth: polymorphic-energistics
   curseforge: ''
   fork: MehanikTMYT/PolymorphicEnergistics
   notes: '2026-10-10: портирован на 26.1 (против polymorph_plus и нашего AE2), модуль AE Compendium; сервер+клиент ✓, выбор рецепта в терминалах в игре ещё не проверен'
@@ -1167,7 +1167,7 @@
   plan: REBASE
   status: QA
   source: ldtteam/minecolonies
-  modrinth: ''
+  modrinth: minecolonies
   curseforge: ''
   fork: MehanikTMYT/minecolonies
   notes: 'наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream. 2026-10-28 NL: upstream version/1.21 досинхронизирована выборочно (10 cherry-pick: infinite-loop, hotfix 11834, slabs, RECIPE_MODE nullness, eat task, Desert Oasis bps, Caledonia, Moobien, visitors lang, rack persist, bury spam); arrow-crash пропущен — наш фикс полный; build валидация после пикапов — отдельным коммитом (см. QA).'
@@ -1397,7 +1397,7 @@
   plan: PORT
   status: QA
   source: AymanDev/MineColonies-Universal-Resources
-  modrinth: ''
+  modrinth: minecolonies-universal-resources
   curseforge: ''
   fork: MehanikTMYT/MineColonies-Universal-Resources
   notes: '1.21.1 NeoForge 1.3.4, MPL-2.0. Универсальные строительные ресурсы. Нужен сильный rebalance через Progression Analyzer, чтобы механика не стала progression bypass | 2026-10-27: NL build PASS (NeoForge .122, Java 25), packaged dedicated server с MineColonies PASS: Done, exit 0. Клиентский/строительный QA и rebalance ещё не выполнены. Логи /root/home/agent-work/ports-audit-20261027/universal*.log и universal/qa-artifacts/server-smoke.log.'
@@ -1725,12 +1725,12 @@
 - section: combat
   name: Silent Gear
   plan: USE
-  status: PORT
+  status: QA
   source: SilentChaos512/Silent-Gear (ветка 26.1.x)
   modrinth: silent-gear
   curseforge: silent-gear
   fork: forks/silent-stack/Silent-Gear (fleet/26.1.x)
-  notes: 'MIT. Официальный релиз 4.2.3 под 26.1.2 NeoForge (2026-08-26) + Silent Lib 11.2.0. Добавлен 2026-10-16 по запросу владельца. Fleet 4.2.3-fleet.1: JEI-плагин заменён на EMI (8 категорий: крафт снаряжения с подсказками, 4 сплавщика с примерами, грейдер, разборщик, каменная наковальня; подсказки ремкомплектов, инфо-страницы, подтипы кастомных слитков/камней, алиасы материалов); JEI-код в src/disabled. Модуль Silent Gear в MineColonies Compatibility включается вместе с ним'
+  notes: 'MIT. Официальный релиз 4.2.3 под 26.1.2 NeoForge (2026-08-26) + Silent Lib 11.2.0. Добавлен 2026-10-16 по запросу владельца. Fleet 4.2.3-fleet.1: JEI-плагин заменён на EMI (8 категорий: крафт снаряжения с подсказками, 4 сплавщика с примерами, грейдер, разборщик, каменная наковальня; подсказки ремкомплектов, инфо-страницы, подтипы кастомных слитков/камней, алиасы материалов); JEI-код в src/disabled. Модуль Silent Gear в MineColonies Compatibility включается вместе с ним | 2026-11-04: официальная 4.2.3 под 26.1.2 подтверждена и по Modrinth, и по CurseForge (2026-08-26), НО она JEI-only — остаёмся на своём fleet 4.2.3-fleet.1 (EMI-плагин, compileJava на fi ✓ 11-02); статус PORT→QA.'
   id: silent-gear
 - section: combat
   name: Silent Lib
@@ -2077,7 +2077,7 @@
   plan: PORT
   status: QA
   source: SilentChaos512/Treasure-Bags
-  modrinth: ''
+  modrinth: treasure-bags
   curseforge: treasure-bags
   fork: ''
   notes: 'MIT; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/Treasure-Bags (ветка port/neoforge-26.1.2, не опубликован): компиляция, датаген, 14 типов мешков на сервере'
@@ -2087,7 +2087,7 @@
   plan: PORT
   status: BLOCKED_LICENSE
   source: JDKDigital/lootbundles
-  modrinth: ''
+  modrinth: loot-bundles
   curseforge: loot-bundles
   fork: ''
   notes: 'зависимость GachaAddiction. LICENSE.txt = ARR: локальный порт 26.1.2 (forks/gacha-deps/lootbundles) собран, но распространять его нельзя — нужна официальная 26.1.2 от автора, его разрешение или замена (Treasure Bags покрывает похожее)'
@@ -2097,7 +2097,7 @@
   plan: PORT
   status: QA
   source: Yanbwe/ColorTooltips
-  modrinth: ''
+  modrinth: colortooltips
   curseforge: colortooltips
   fork: ''
   notes: 'GPL-3.0; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/ColorTooltips: компиляция, JUnit ✓; отрисовка крупных предметов (PiP) требует визуальной проверки'
@@ -2117,7 +2117,7 @@
   plan: USE
   status: BLOCKED_LICENSE
   source: Octo-Studios/clavis
-  modrinth: ''
+  modrinth: clavis
   curseforge: clavis
   fork: ''
   notes: 'интеграция GachaAddiction (мини-игра вскрытия сундуков). Исходники найдены 2026-10-09: Octo-Studios/clavis (master, 0.2.13, только 1.21.1, Architectury + OctoLib), но mod_license = All Rights Reserved и файла LICENSE нет → свой порт раздавать нельзя. Авторы (SSKirillSS, catboybinary) активно ведут OctoLib: в Octo-Studios/octo-lib уже есть ветки 26.1.2/26.2/26.3 — вероятна официальная сборка Clavis 26.1.2. Варианты: ждать / попросить разрешение на порт. Gacha работает без Clavis; решение 2026-10-09: пользователь написал авторам и ждёт ответа о разрешении на порт'
@@ -2257,7 +2257,7 @@
   plan: OPTIONAL
   status: OPTIONAL
   source: Sinytra/Connector
-  modrinth: ''
+  modrinth: connector
   curseforge: sinytra-connector
   fork: ''
   notes: 'MIT; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности'
@@ -2267,7 +2267,7 @@
   plan: OPTIONAL
   status: OPTIONAL
   source: Sinytra/ForgifiedFabricAPI
-  modrinth: ''
+  modrinth: forgified-fabric-api
   curseforge: forgified-fabric-api
   fork: ''
   notes: 'Apache-2.0; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности'
@@ -2277,7 +2277,7 @@
   plan: OPTIONAL
   status: OPTIONAL
   source: Sinytra/ConnectorExtras
-  modrinth: ''
+  modrinth: connector-extras
   curseforge: connector-extras
   fork: ''
   notes: 'MIT; есть для NeoForge 26.1.2, раздача разрешена. Прослойка для запуска Fabric-модов на NeoForge — брать только если понадобится Fabric-only мод с разрешённой раздачей (Flashback не подходит: запрет раздачи). Добавляет риск стабильности'
@@ -2565,7 +2565,7 @@
   plan: PORT
   status: QA
   source: McJtyMods/InControl
-  modrinth: ''
+  modrinth: in-control
   curseforge: in-control
   fork: forks/InControl
   notes: 'MIT; бэкпорт 26.2_neo → 26.1.2 (ветка port/26.1.2); NeoForge 26.1.2.122 (2026-10-23), сборка ✓. Upstream ушёл в 26.3_neo. Игровой QA впереди'
