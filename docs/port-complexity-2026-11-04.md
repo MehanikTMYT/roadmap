@@ -84,7 +84,7 @@
 |---|---|---|---|
 | Ender IO | REBASE | REBASE | Modrinth `v9.0.6-alpha` (2026-09-07) |
 | Just Enough Filters | PORT | USE_READY | Modrinth `3.2.1+neoforge-26.1.2` (2026-09-20) |
-| Silent Gear | PORT | USE_READY | Modrinth `4.2.3` (2026-08-26); CurseForge `4.2.3 for NeoForge 26.1.2` (2026-08-26) |
+| Silent Gear | PORT | **QA** | Modrinth `4.2.3` (2026-08-26); CurseForge `4.2.3 for NeoForge 26.1.2` (2026-08-26) — но сборка JEI-only, остаёмся на своём `fleet 4.2.3-fleet.1` с EMI-плагином |
 | Smithing Template Viewer | PORT | USE_READY | Modrinth `26.1.2-1.1.0` (2026-07-10) |
 
 ## QA-моды, у которых уже есть официальная 26.1.2 (кандидаты QA→USE)
