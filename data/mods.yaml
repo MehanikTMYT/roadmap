@@ -785,12 +785,12 @@
 - section: mi
   name: Extended Industrialization
   plan: PORT
-  status: PORT
+  status: QA
   source: Swedz/Extended-Industrialization
   modrinth: extended-industrialization
   curseforge: ''
   fork: MehanikTMYT/Extended-Industrialization
-  notes: '2026-11-06 (в работе): ветка port/26.1.2, коммиты b5963a4b (gradle-слой) → e4b54ba8 → 1cf72964; удалены client model-datagen (BlockModelProvider/ItemModelProvider вырезаны из NeoForge 26), массово Identifier(Yarn)→ResourceLocation, отключён отсутствующий guideme-мост Tesseract; ошибки 546 → 378 и продолжаются (BakedModel/рендер-сигнатуры 26.x).'
+  notes: '2026-11-06 (в работе): ветка port/26.1.2, коммиты b5963a4b (gradle-слой) → e4b54ba8 → 1cf72964; удалены client model-datagen (BlockModelProvider/ItemModelProvider вырезаны из NeoForge 26), массово Identifier(Yarn)→ResourceLocation, отключён отсутствующий guideme-мост Tesseract; ошибки 546 → 378 и продолжаются (BakedModel/рендер-сигнатуры 26.x). | 2026-11-06: порт 26.1.2 ЗАВЕРШЁН (codex): 744→0 error:, compileJava/build PASS, jar extended-industrialization-0.0.0-port.1+26.1.2.jar (+sources), коммит a3fbaac на port/26.1.2, PORTING.md. Удалены client model-datagen (вырезаны из NeoForge 26), Identifier→ResourceLocation, отключён guideme-мост Tesseract и JEI (EMI-only). Остаток: runtime-QA (клиент/сервер не запускались), переключение inventory-моделей наносюита/Tesla не перенесено.'
   id: extended-industrialization
 - section: mi
   name: Industrialization Overdrive

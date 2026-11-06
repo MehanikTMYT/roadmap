@@ -67,3 +67,4 @@
 - forks/worktrees/create-deps-26.1.2/ponder `fleet/mc26.1/dev`: 8ec3910 (merge upstream +11), 51769c6 (catalog fix).
 - roadmap: обновлены data/mods.yaml (ae2emiquickfill→QA, industrialization-overdrive→QA, заметки
   по 6 записям + Ponder), STATUS.md перегенерирован, agent-handoff STATE/COMMITS.
+- forks/mi-stack/Extended-Industrialization `port/26.1.2`: b5963a4b, e4b54ba8, 1cf72964, a3fbaac (порт завершён: 0 error:, build PASS, jar 0.0.0-port.1+26.1.2).
