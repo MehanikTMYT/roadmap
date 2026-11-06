@@ -1,5 +1,3 @@
-# Источник истины roadmap. plan — решение пользователя; status — фактическое состояние.
-# Факты (сборки, ветки, лицензии) пишет scripts/refresh.py в data/availability.json.
 - section: core
   name: EMI
   plan: USE
@@ -83,12 +81,12 @@
 - section: core
   name: Collapsible Groups
   plan: PORT
-  status: PORT
+  status: QA
   source: StarskyXIII/Collapsible_Groups
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: 'MIT; ветка 26.1.2 есть. Сворачиваемые группы в списке EMI | 2026-11-06 (в работе): REBASE на апстримную ветку 26.1.2 (merge-base 6babbc8, 58 коммитов впереди), ветка port/26.1.2; JEI полностью вычищается (политика EMI-only), EMI из mavenLocal (1.1.24-semi151a6c88+26.1.2); gradle wrapper поднят до 9.8.2 (Groovy 4 читает class file 69, Groovy 3 в Gradle 8.8 — нет); fabric/forge-модули исключены из settings (fabric-loom требует Java 21 и emi-fabric), сборка только :neoforge; ошибки компиляции идут к нулю (600 → …).'
+  notes: 'MIT; ветка 26.1.2 есть. Сворачиваемые группы в списке EMI | 2026-11-06 (в работе): REBASE на апстримную ветку 26.1.2 (merge-base 6babbc8, 58 коммитов впереди), ветка port/26.1.2; JEI полностью вычищается (политика EMI-only), EMI из mavenLocal (1.1.24-semi151a6c88+26.1.2); gradle wrapper поднят до 9.8.2 (Groovy 4 читает class file 69, Groovy 3 в Gradle 8.8 — нет); fabric/forge-модули исключены из settings (fabric-loom требует Java 21 и emi-fabric), сборка только :neoforge; ошибки компиляции идут к нулю (600 → …). | 2026-11-06: порт 26.1.2 ЗАВЕРШЁН — REBASE на апстримную ветку 26.1.2 (58 коммитов), коммиты cf4ed6f + 6c8c33b (PORTING.md), jar collapsible_groups-neoforge-26.1.2-2.0.0-beta6.jar (neoforge/build/libs), dirty=0. JEI вычищен (EMI-only), gradle wrapper 9.8.2, сборка только :neoforge.'
   id: collapsible-groups
 - section: core
   name: Just Enough Filters
@@ -178,7 +176,7 @@
   modrinth: rhino
   curseforge: ''
   fork: ''
-  notes: 'обязательная зависимость KubeJS; 2101.2.8-build.91 работает с KubeJS 26.1.2-8.0.7'
+  notes: обязательная зависимость KubeJS; 2101.2.8-build.91 работает с KubeJS 26.1.2-8.0.7
   id: rhino
 - section: core
   name: Better Advanced Tooltips
@@ -639,8 +637,7 @@
   modrinth: avaritias-delight
   curseforge: avaritias-delight
   fork: ''
-  notes: '→ Culinary Compendium. Активный upstream Nova-Committee/Avaritia-Delight (старый AvaritiaDelight архивирован): 1.21.1 NeoForge 1.6.3 (2026-05-23), ветка только master. Лицензия: mod_license=MIT в gradle.properties, файла LICENSE нет.
-    Учесть Avaritia rebalance'
+  notes: '→ Culinary Compendium. Активный upstream Nova-Committee/Avaritia-Delight (старый AvaritiaDelight архивирован): 1.21.1 NeoForge 1.6.3 (2026-05-23), ветка только master. Лицензия: mod_license=MIT в gradle.properties, файла LICENSE нет. Учесть Avaritia rebalance'
   id: avaritia-s-delight
 - section: food
   name: Occult Delight
@@ -770,7 +767,8 @@
   modrinth: modern-industrialization
   curseforge: ''
   fork: MehanikTMYT/Modern-Industrialization
-  notes: 'rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован; решение 2026-10-09: MI временно отвечает за нефтехимию сборки (вместо TFMG до его официальной 26.1.2); 2026-10-09: закрыты функциональные TODO 26.1 — capability машин/люков/бака (трубы снова видят машины), топливо предметов (котлы/генераторы/паровой бур), выпадение бочек/баков с содержимым, жидкостные capability дизельных инструментов/джетпака; сервер Done на NeoForge 26.1.2.114. AE2-совместимость включена (dev-runtime с нашим AE2, 99 рецептов, тег P2P), сервер MI+AE2 Done. Броня на игроке, бочка-предмет, pick-block труб, остаток топлива бура, тег ремонта — исправлены; клиент MI+AE2 под Xvfb без ошибок ресурсов. подсказки Jade (полосы прогресса) восстановлены. визуальный QA под Xvfb (снимки): баки, бочки (подписи восстановлены), броня, машины ✓. подсветка мультиблоков, сетка ключа и Jade подтверждены снимками. EU топлива, обводка трубы — восстановлены; зона бура строится (диагностика), жидкость большого бака на снимке не видна — проверить в игре. Осталось 21 TODO (gametests, косметика)'
+  notes: 'rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован; решение 2026-10-09: MI временно отвечает за нефтехимию сборки (вместо TFMG до его официальной 26.1.2); 2026-10-09: закрыты функциональные TODO 26.1 — capability машин/люков/бака (трубы снова видят машины), топливо предметов (котлы/генераторы/паровой бур), выпадение бочек/баков с содержимым, жидкостные capability дизельных инструментов/джетпака; сервер Done на NeoForge 26.1.2.114. AE2-совместимость включена (dev-runtime с нашим AE2, 99 рецептов, тег P2P), сервер MI+AE2 Done. Броня на игроке, бочка-предмет, pick-block труб, остаток топлива бура, тег ремонта — исправлены; клиент MI+AE2 под Xvfb без ошибок ресурсов. подсказки Jade (полосы прогресса) восстановлены. визуальный QA под Xvfb (снимки): баки, бочки (подписи восстановлены), броня, машины ✓. подсветка мультиблоков,
+    сетка ключа и Jade подтверждены снимками. EU топлива, обводка трубы — восстановлены; зона бура строится (диагностика), жидкость большого бака на снимке не видна — проверить в игре. Осталось 21 TODO (gametests, косметика)'
   id: modern-industrialization
 - section: mi
   name: Tesseract API
@@ -800,7 +798,9 @@
   modrinth: industrialization-overdrive
   curseforge: ''
   fork: MehanikTMYT/Industrialization-Overdrive
-  notes: '2026-11-06: порт 26.1.2 завершён (port/26.1.2: e66fb69 gradle-слой → 7d84c01 замена GrandPower на нативный energy-мост MI → f8b9e59 код+миксины → 4e24b14 QA-фиксы). compileJava/build PASS (0 error:), datagen PASS, jar industrialization_overdrive-1.14.0-port.2+26.1.2 (SHA256 6ecd0999…). Серверный smoke PASS: Done 6.951s, saved=yes, errors=0, runtime MI/Tesseract/GuideME/EMI/AE2 подтверждён. EI и AlmostUnified отключены (нет 26.1.2). | 2026-11-06: синк апстрима +8 (Phantom-n-Co 1.21.1) применён, состояние DIRTY (коммитов в ветке нет). Адаптации под 26.1.2: NBT → ValueOutput/ValueInput (raw-passthrough через ExtraCodecs.NBT), GuiGraphics → GuiGraphicsExtractor, ClickType → ContainerInput, Screen.hasShiftDown/hasControlDown → Minecraft.hasShiftDown/hasControlDown, MI26 int-capacity (getTotalCapacityFor/standardSlot), варианты → ItemResource/FluidResource, recipe-билдеры Tesseract под HolderLookup.Provider, дескрипторы миксинов в JVM-формат (слэши), mixins.json → 17 миксинов + IOMixinPlugin (было 4 — ME-hatch миксины вообще не применялись), setupGuide перенесён в client-only (GuideME GuidebookLevel реализует client-only BlockAndTintGetter — сервер падал), JUnit-зависимости апстрима возвращены. Итог: compileJava/build PASS (0 error:), тесты 5/5, серверный smoke PASS Done 8.906s saved=yes errors=0. Остаток: закоммитить синк по регламенту. | 2026-11-07: клиентский QA ПРОЙДЕН (headless Xvfb + -PquickPlay, мир из серверного smoke): миксины 17/17 применены, InjectionError=0, мир загружен (5205 рецептов, 2409 ачивок, spawn area), ввод обработан (Escape → Saving and pausing game). Пойманы 2 бага, невидимых для build и серверного smoke: (1) испорченный дескриптор миксина ItemResource;getMaxStackSize → ItemResource/ItemResourcegetMaxStackSize (скрипт dots→slashes съел ; и удвоил класс) → InjectionError Scanned 0 target(s) — чинил в 2 миксинах, диагностика через mixin.debug.verbose; (2) NPE Components not bound yet в FMLClientSetupEvent: конструктор MEHatchBlockEntity → MEGridNodeHolder.setVisualRepresentation(ItemLike) строил ItemStack до привязки компонентов — отложено в create() (первый тик; AE2 принимает сеттер и до, и после create). Добавлен -PquickPlay в runs.client (паттерн MI) для будущих прогонов; клиентский QA описан в skill mc-fleet-build-qa. Скриншоты на Xvfb отстают от реального окна — истина в логе/jstack.'
+  notes: '2026-11-06: порт 26.1.2 завершён (port/26.1.2: e66fb69 gradle-слой → 7d84c01 замена GrandPower на нативный energy-мост MI → f8b9e59 код+миксины → 4e24b14 QA-фиксы). compileJava/build PASS (0 error:), datagen PASS, jar industrialization_overdrive-1.14.0-port.2+26.1.2 (SHA256 6ecd0999…). Серверный smoke PASS: Done 6.951s, saved=yes, errors=0, runtime MI/Tesseract/GuideME/EMI/AE2 подтверждён. EI и AlmostUnified отключены (нет 26.1.2). | 2026-11-06: синк апстрима +8 (Phantom-n-Co 1.21.1) применён, состояние DIRTY (коммитов в ветке нет). Адаптации под 26.1.2: NBT → ValueOutput/ValueInput (raw-passthrough через ExtraCodecs.NBT), GuiGraphics → GuiGraphicsExtractor, ClickType → ContainerInput, Screen.hasShiftDown/hasControlDown → Minecraft.hasShiftDown/hasControlDown, MI26 int-capacity (getTotalCapacityFor/standardSlot), варианты → ItemResource/FluidResource, recipe-билдеры Tesseract под HolderLookup.Provider, дескрипторы миксинов в JVM-формат (слэши), mixins.json → 17 миксинов + IOMixinPlugin
+    (было 4 — ME-hatch миксины вообще не применялись), setupGuide перенесён в client-only (GuideME GuidebookLevel реализует client-only BlockAndTintGetter — сервер падал), JUnit-зависимости апстрима возвращены. Итог: compileJava/build PASS (0 error:), тесты 5/5, серверный smoke PASS Done 8.906s saved=yes errors=0. Остаток: закоммитить синк по регламенту. | 2026-11-07: клиентский QA ПРОЙДЕН (headless Xvfb + -PquickPlay, мир из серверного smoke): миксины 17/17 применены, InjectionError=0, мир загружен (5205 рецептов, 2409 ачивок, spawn area), ввод обработан (Escape → Saving and pausing game). Пойманы 2 бага, невидимых для build и серверного smoke: (1) испорченный дескриптор миксина ItemResource;getMaxStackSize → ItemResource/ItemResourcegetMaxStackSize (скрипт dots→slashes съел ; и удвоил класс) → InjectionError Scanned 0 target(s) — чинил в 2 миксинах, диагностика через mixin.debug.verbose; (2) NPE Components not bound yet в FMLClientSetupEvent: конструктор MEHatchBlockEntity → MEGridNodeHolder.setVisualRepresentation(ItemLike)
+    строил ItemStack до привязки компонентов — отложено в create() (первый тик; AE2 принимает сеттер и до, и после create). Добавлен -PquickPlay в runs.client (паттерн MI) для будущих прогонов; клиентский QA описан в skill mc-fleet-build-qa. Скриншоты на Xvfb отстают от реального окна — истина в логе/jstack.'
   id: industrialization-overdrive
 - section: mi
   name: Yet Another Industrialization
@@ -830,7 +830,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: 'источник найден: MIT, ветка 1.21 (NeoForge 1.21.1, по умолчанию), активен (2026-08). Звуки частично с Freesound под CC BY 4.0 — при переносе сохранить атрибуцию из README. → MI Compendium'
+  notes: 'источник найден: MIT, ветка 1.21 (NeoForge 1.21.1, по умолчанию), активен (2026-08). Звуки частично с Freesound под CC BY 4.0 — при переносе сохранить атрибуцию из README. → MI Compendium | 2026-11-05: сборка и QA выполнены — jar mi_sound_addon-1.3.1-26.1.2-fleet.1.jar (DE и FI), FI: «final BUILD/SERVER/CLIENT/AUDIO verdicts, port defects, blockers and artifacts», DE: аудит лицензий OGG (акустическая происхождаемость, вердикты и кандидаты на замену). Стадия MERGE сохранена.'
   id: mi-sound-addon
 - section: mi
   name: MI Hand Crank Power
@@ -865,12 +865,12 @@
 - section: mekanism
   name: Mekanism Extras
   plan: USE
-  status: PORT
+  status: QA
   source: lostmyself8/Mekanism-Extras
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: брать в сборку (решение 2026-10-09). MIT, upstream доведён до 1.21.1 (ветки до 1.21.1, 26.x нет) — порт на 26.1.2
+  notes: 'брать в сборку (решение 2026-10-09). MIT, upstream доведён до 1.21.1 (ветки до 1.21.1, 26.x нет) — порт на 26.1.2 | 2026-11-03: порт 26.1.2 ЗАВЕРШЁН на NL — jar mekanism_extras-26.1.2-1.4.2-port1-nl.jar, ветка port/26.1-nl (dirty-правки gradle-слоя 20-23 файла остаются незакоммиченными).'
   id: mekanism-extras
 - section: mekanism
   name: Evolved Mekanism
@@ -1155,12 +1155,12 @@
 - section: minecolonies
   name: Multi-Piston
   plan: REBASE
-  status: REBASE
+  status: QA
   source: ldtteam/Piston-Unlimited
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/Piston-Unlimited
-  notes: наш порт ветка port/26.1; sync→rebase→semantic compare→runtime
+  notes: 'наш порт ветка port/26.1; sync→rebase→semantic compare→runtime | 2026-11-05: ЗАВЕРШЁН на NL и FI — jar multipiston-0.0.1-26.1.2.jar (оба хоста), коммиты 05.11 (NL c048c0c «honor multipiston:moveable_entity_blocks tag», FI 2c2c0b1 «mark block entity changed after applying GUI range/speed»).'
   id: multi-piston
 - section: minecolonies
   name: MineColonies
@@ -1260,7 +1260,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/MineColonies_Compatibility
-  notes: 'GPL-3.0, upstream 1.21.1 3.58. Порт 26.1.2 3.58-fleet.1 (ветка port/26.1.2, 2026-10-17): компиляция ✓, mixin-check 38/0, выделенный сервер ✓ (Done). Модули: AE2 (модели частей — data ae2/parts), Create, Refined Storage 3, Polymorph+ (mod id polymorph_plus), Silent Gear, Jade, Regions Unexplored, Dynamic Trees, Reliquary, Undergarden, Oreberries. Farmer''s Delight (+Fruits/Cultural Delights) — после нашего порта FD; Let''s Do, Aether, Ars, Abnormals, Butchercraft, Cobblemon, Croptopia, Pam''s, IE, Musket, Scorched Guns, TaCZ — в src/disabled до релизов 26.1.2. JEI → EMI: категории исследований/садовника/мясника, перенос рецептов кузнечного стола и камнереза в меню обучения, drag&drop в ghost-слоты. Рецепты читаются через RecipeLookup (сервер — RecipeManager, клиент — ClientRecipeCache MineColonies + досылка SMITHING/STONECUTTING). Клиентский QA впереди. CPE: хук NetworkStorage доставщика восстановлен'
+  notes: 'GPL-3.0, upstream 1.21.1 3.58. Порт 26.1.2 3.58-fleet.1 (ветка port/26.1.2, 2026-10-17): компиляция ✓, mixin-check 38/0, выделенный сервер ✓ (Done). Модули: AE2 (модели частей — data ae2/parts), Create, Refined Storage 3, Polymorph+ (mod id polymorph_plus), Silent Gear, Jade, Regions Unexplored, Dynamic Trees, Reliquary, Undergarden, Oreberries. Farmer''s Delight (+Fruits/Cultural Delights) — после нашего порта FD; Let''s Do, Aether, Ars, Abnormals, Butchercraft, Cobblemon, Croptopia, Pam''s, IE, Musket, Scorched Guns, TaCZ — в src/disabled до релизов 26.1.2. JEI → EMI: категории исследований/садовника/мясника, перенос рецептов кузнечного стола и камнереза в меню обучения, drag&drop в ghost-слоты. Рецепты читаются через RecipeLookup (сервер — RecipeManager, клиент — ClientRecipeCache MineColonies + досылка SMITHING/STONECUTTING). Клиентский QA впереди. CPE: хук NetworkStorage доставщика восстановлен | 2026-11-04: подтверждён jar на NL — MineColonies_Compatibility-26.1.2-3.58-fleet.1.jar.'
   id: minecolonies-compatibility
 - section: minecolonies
   name: MineColonies Tweaks
@@ -1390,7 +1390,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/ColonyLink
-  notes: 'upstream 1.7.0 влит (2026-10-23, стабильные UUID редиректоров, card links); EMI only; AE2 26.1.12-SNAPSHOT; в Colonial Compendium; QA сервер ✓'
+  notes: upstream 1.7.0 влит (2026-10-23, стабильные UUID редиректоров, card links); EMI only; AE2 26.1.12-SNAPSHOT; в Colonial Compendium; QA сервер ✓
   id: colonylink
 - section: minecolonies
   name: 'MineColonies: Universal Resources'
@@ -1405,12 +1405,12 @@
 - section: minecolonies
   name: Palette Swap for MineColonies
   plan: PORT
-  status: PORT
+  status: QA
   source: DarkAges773/minecolonies-tfc
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/minecolonies-tfc
-  notes: Портировать только subproject :replacements / structurizereplacements; TFC-часть не нужна. Подмена материалов blueprint без изменения исходной схемы, GUI + datapack rules + Domum Ornamentum-aware builder integration. GPL-3.0
+  notes: 'Портировать только subproject :replacements / structurizereplacements; TFC-часть не нужна. Подмена материалов blueprint без изменения исходной схемы, GUI + datapack rules + Domum Ornamentum-aware builder integration. GPL-3.0 | 2026-11-04: QA ПРОЙДЕН — palette-swap-pass4: STARTED saved=yes errors=0 (сервер, DE), отчёт .port-tools/qa-out/palette-swap-QA-2026-11-04.md; рабочая копия colonial-addons/minecolonies-tfc-qa-20261104. Проверялся субпроект :replacements (mod_id structurizereplacements); :compat/:firmavanilla остались на Forge 1.20.1.'
   id: palette-swap-for-minecolonies
 - section: minecolonies
   name: MineColonies × TerraFirmaCraft
@@ -1495,12 +1495,12 @@
 - section: draconic
   name: CodeChickenLib
   plan: PORT
-  status: PORT
+  status: QA
   source: TheCBProject/CodeChickenLib
   modrinth: codechicken-lib
   curseforge: ''
   fork: MehanikTMYT/CodeChickenLib
-  notes: '2026-11-06 (в работе): ветка port/26.1.2 (шаг 1 Draconic-цепочки), moddev 2.0.141/Java 25/neo 26.1.2.126; правки ~85 файлов, стабы удалённых в 26.x client-API (SlotGroup, DataSync, CursorHelper, ParticleEngine, BakedQuadVertexBuilder) с пометкой // STUB(port-26.1.2); ошибки 188 → 162 и продолжаются.'
+  notes: '2026-11-06 (в работе): ветка port/26.1.2 (шаг 1 Draconic-цепочки), moddev 2.0.141/Java 25/neo 26.1.2.126; правки ~85 файлов, стабы удалённых в 26.x client-API (SlotGroup, DataSync, CursorHelper, ParticleEngine, BakedQuadVertexBuilder) с пометкой // STUB(port-26.1.2); ошибки 188 → 162 и продолжаются. | 2026-11-06: порт 26.1.2 ЗАВЕРШЁН — коммит e679e28, compile-22 = 0 error:, jar codechickenlib-4.7.0+26.1.2-port.1.jar, dirty=0; compileTest/test отключены (failOnNoDiscoveredTests=false).'
   id: codechickenlib
 - section: draconic
   name: Brandon's Core
@@ -1705,12 +1705,12 @@
 - section: combat
   name: The Hordes
   plan: USE
-  status: PORT
+  status: QA
   source: SmileycorpMC/The-Hordes
   modrinth: the-hordes
   curseforge: ''
   fork: ''
-  notes: 26.1.2 нет → PORT после spawn-control решения
+  notes: '26.1.2 нет → PORT после spawn-control решения | 2026-11-05: порт 26.1.2 ЗАВЕРШЁН — BUILD OK, QA PASSED по всем 5 разделам (dedicated server, horde-циклы, инфекция/зомби-игроки, save/load, клиент/синхронизация), ветка port/26.1.2, jar The-Hordes-26.1.2-1.6.3f.jar. Release candidate: .port-tools/qa-out/hordes-release-2026-11-05/ (READINESS-26.1.2.md, SHA256SUMS). Лицензия LGPL-2.1: статус PRIVATE_QA (условия распространения исправимы, см. PORT-LICENSE-AUDIT-2026-11-05.md); ничего не опубликовано.'
   id: the-hordes
 - section: combat
   name: Not Enough Creepers
@@ -2205,12 +2205,12 @@
 - section: tools
   name: Advanced Peripherals
   plan: OPTIONAL
-  status: PORT
+  status: QA
   source: IntelligenceModding/AdvancedPeripherals
   modrinth: advancedperipherals
   curseforge: ''
   fork: ''
-  notes: 'candidate | 2026-11-06 (в работе): ветка port/26.1.2; CC:Tweaked 26.1.2 найден (cc-tweaked-26.1.2-core/forge 1.119.0); зависимости Create/Ponder/flywheel/Registrate УДАЛЕНЫ (в коде не используются, официальный Create 26.1.2 ещё не вышел — решение владельца); parchment отключён (сборок parchment-26.1.2 нет), toolchain 25, minecraft_version=26.1.2; javac-итерации по 237 файлам.'
+  notes: 'candidate | 2026-11-06 (в работе): ветка port/26.1.2; CC:Tweaked 26.1.2 найден (cc-tweaked-26.1.2-core/forge 1.119.0); зависимости Create/Ponder/flywheel/Registrate УДАЛЕНЫ (в коде не используются, официальный Create 26.1.2 ещё не вышел — решение владельца); parchment отключён (сборок parchment-26.1.2 нет), toolchain 25, minecraft_version=26.1.2; javac-итерации по 237 файлам. | 2026-11-03/06: порт 26.1.2 ЗАВЕРШЁН — NL advanced-peripherals cc43bb91: «stage C+D QA all-PASS on CC 1.120.0 + AE2 26.1.12 (incl. ME round-trip)»; DE mi-stack/AdvancedPeripherals 6d2ff563 (06.11), jar AdvancedPeripherals-26.1.2-0.7.62b.jar (оба хоста). compileTest/test отключены (failOnNoDiscoveredTests=false), exclude-группа flat из-за ложных journeymap-координат в POM minecolonies.'
   id: advanced-peripherals
 - section: tools
   name: Easy Mob Spawn Control
@@ -2568,7 +2568,7 @@
   modrinth: in-control
   curseforge: in-control
   fork: forks/InControl
-  notes: 'MIT; бэкпорт 26.2_neo → 26.1.2 (ветка port/26.1.2); NeoForge 26.1.2.122 (2026-10-23), сборка ✓. Upstream ушёл в 26.3_neo. Игровой QA впереди'
+  notes: MIT; бэкпорт 26.2_neo → 26.1.2 (ветка port/26.1.2); NeoForge 26.1.2.122 (2026-10-23), сборка ✓. Upstream ушёл в 26.3_neo. Игровой QA впереди
   id: in-control
   profile: stable
 - section: tools
@@ -2784,7 +2784,6 @@
   fork: ''
   notes: 'наш, будущий модуль: early boot profiler, persistent mod/resource indexes, cache fingerprinting, deferred initialization, optional CDS'
   id: modpack-performance-bootstrap
-
 - section: core
   name: Modpack Guide Integration
   plan: PORT
@@ -2795,7 +2794,6 @@
   fork: ''
   notes: '2026-10-27: аудит адаптеров продолжается. В forks/modpack-guide создан первый GuideME resource pack: 5 тем × ru/en, нативная книга/навигация, ZIP и статическая валидация PASS. Клиент не проверен; Java core/context и Ponder/EMI/quest adapters ещё не реализованы. План: docs/modpack-guide-integration.md.'
   id: modpack-guide-integration
-
 - section: combat
   name: Beheading — Обезглавливание
   plan: PORT
@@ -2806,9 +2804,6 @@
   fork: ''
   notes: '2026-10-27: в forks/beheading реализован Java 25 calculator/config/stacking core; 10277 математических assertions PASS. Это библиотека, не готовый NeoForge-мод. Enchantment, loot adapters, SG modules, рецепты и runtime QA остаются; аудит API продолжается. План: docs/beheading.md.'
   id: beheading-system
-# === Промышленно-логистическое направление (2026-10-29): ThermaDucts, Oritech, Compact Industry,
-# === Just Dire Things, дроны и роботы. Обоснование и факты — docs/industrial-logistics-plan.md,
-# === docs/drones-and-robotics.md, docs/cofh-assets-license-audit.md, docs/industrial-balance-matrix.md.
 - section: core
   name: GeckoLib
   plan: USE
@@ -2927,7 +2922,11 @@
   modrinth: thermaducts
   curseforge: thermaducts
   fork: ''
-  notes: '2026-10-29 (QA, headless-сессии 1–2): приоритетный кандидат логистики. NeoForge-only 26.1.2: 1.0.2 release (2026-10-10, требует NeoForge 26.1.2.76+); Modrinth iPz0KUii + CF (id 1590868). Форк DynamiDucts: код MIT (clean-room, публичный репо по правилу DBaJ), ассеты из Thermal 1.12 legacy под CC BY-NC-SA 4.0 — см. docs/cofh-assets-license-audit.md. Полный отчёт: docs/thermaducts-qa.md (артефакты agent-work/thermaducts-qa-20261029 + probe). Подтверждено runtime-сервером 26.1.2.122: старт PASS; сети item 100/500/1000 PASS (TPS 20,00; JFR ~10 мс/тик CPU при 2000+ труб); item E2E (basic и impulse) PASS; save/restart и выгрузка чанков PASS; приводы (5 тиров 60..10 т, Redstone Disabled/Low/High; дефолт HIGH = «спит» без сигнала — гайд) сохраняются. Энергия: тиры 1000/4k/9k/16k/25k FE/t (конфиг baseTransfer 100..10000), буфер сети int = Σ узлов-с-машинами × tier-ёмкость (не n труб), наполнение ТОЛЬКО пушем доноров; Cryo = SuperConductorGrid pass-through без буфера: тянет MAX_INT из источников и раздаёт атомарно; runtime (probe-мод, agent-work/…/probe): 1→1 = 2 147 483 647 FE/t, 2→1 = 4 294 967 294 FE/t, 100-трубная линия через границы чанков OK, 12 сетей × 300 Cryo-труб — TPS 19,91–19,92 без деградации; квирки: 1-node Cryo-сеть (источник и потребитель на одной трубе) не переносит, 1→N — «первый узел забирает всё» (round-robin нет), донор-акцептор получает ~50 % потока назад (стороны INSERT_ONLY у наших машин). Конфигом Cryo НЕ ограничивается (ограничение — только внешним мостом). Cryo-рецепт: Resonant-empty + electrum + hardened glass → empty (×6), + blue_ice → duct; криотеум не нужен. Fluid runtime: сеть = один танк, throughput НА СЕТЬ 120/240/1920 mB/t (basic/energy/super) — «unlimited» Super-Laminar в README = ×16; fluid-сети сохраняются честно. Критический факт для сборки: БУФЕР обычных Energy-сетей только в памяти — при unload/reload теряется (shares на диске 0; приёмник после reload получает 0 FE) → энергетическое состояние в пачке держат сами машины, трубы только транспорт; itemducts: внешняя дверь insert/extract == 0 — hoppers не работают, вход только через приводы. Открыто: клиентские сценарии (меню труб, security со вторым клиентом), интеграции MI/Mek/Create/EIO/Oritech/JDT/MineColonies (Mekanism co-load PASS); предметы в полёте при рестарте НЕ сохраняются (issue автору); Итог 2026-10-30: ветка исправлений qa-fixes-2026-10-29 (коммиты 1960e60→8ffb075), финальный jar SHA 138bc992… — все пункты §10.3 закрыты: fair-share энергии (Cryo+обычные), одно-node Cryo, Super-Laminar intake и приёмник до int-max (первопричина halving найдена: per-op SnapshotJournal танка + FIFO порядок close-callbacks NeoForge; fix — один персистентный journal, fair 50/50 без потерь), item-flight persistence (два mid-flight рестарта вернули ровно 256 стиков), ownership буфера (EnergyShare=125000 на диске; после reload донор не доливает). Стресс на fix jar ~2100 Super-Cryo: TPS 20,01, JFR в тике 9,9 %; unit 176/176. Fix-ветка в пачку не ставится до решения владельца; ThermaDucts остаётся QA до клиентской валидации. ФИНАЛ 2026-10-30 (вторая сессия, клиентская QA): меню/Mods/SP-мир/подключение к dedicated/блоки-рендер — PASS (скриншоты qa1030/client-*); NeoForge dev-runtime поднят до 26.1.2.122; fair-share §5 ВСЕ тест-PASS по счётчикам probe (50/50 Δ0.14 %, cap 100k точно, A+B+C exact, 2 источника → intmax на каждого — лимита сети нет, same-segment drain, resonant-tier 12500+12500 Δ4 FE); Super-Laminar §6 fair 50/50 (Δ173 mБ на 557 Г) + same-segment + caps PASS; интеграции: MI co-load + реальная item-цепочка «chest→servo→MI electric_furnace» 16/16 PASS (guideme 26.1.14-beta добавлен как зависимость), Mekanism co-load PASS, EIO/AE2/Create/Oritech BLOCKED по времени (jar-db есть в forks); stress fix-vs-upstream на одинаковых условиях 13 стадий: TPS fix 19.99–20.01 vs upstream 19.989–20.011 (cryo12 fix 20.010 / upstream 19.989), RSS fix ~1.19 ГБ vs upstream ~1.63 ГБ (плотнее ~26 %), JFR both сохранены; DynamiDucts сравнение: perf сопоставима (cryo12 20.033), их servo-NBT формат «Attachments» прямой — головной merge-подход ThermaDucts к ним НЕ применим (см. §12.1 QA-дока), опасный вывод «серво dyna headless не работает» аннулирован. КРИТИЧЕСКАЯ НАХОДКА (P0-кандидат): mid-flight item persistence НЕ подтверждается в рантайме — 3 чистых теста (4×64 @23s; 4×64 @12s; 1×64 @10s): после /stop+рестарта предметы исчезают (не в chest/barrel/drop/BE-NBT), в то время как до рестарта доставка 64/64 и 256/256 PASS. Нужен unit-тест TravelingItemSaveState (pathIndex>8) и возможный доп-коммит в fix-ветку. Отдельно: слоты с count>64 вызывали недоставку (321 из 1024) — кандидат на повтор. Файл статуса: docs/thermaducts-qa.md §13. Клиентская сессия llvmpipe 1–5 fps — перенос на нормальный клиент рекомендован'
+  notes: '2026-10-29 (QA, headless-сессии 1–2): приоритетный кандидат логистики. NeoForge-only 26.1.2: 1.0.2 release (2026-10-10, требует NeoForge 26.1.2.76+); Modrinth iPz0KUii + CF (id 1590868). Форк DynamiDucts: код MIT (clean-room, публичный репо по правилу DBaJ), ассеты из Thermal 1.12 legacy под CC BY-NC-SA 4.0 — см. docs/cofh-assets-license-audit.md. Полный отчёт: docs/thermaducts-qa.md (артефакты agent-work/thermaducts-qa-20261029 + probe). Подтверждено runtime-сервером 26.1.2.122: старт PASS; сети item 100/500/1000 PASS (TPS 20,00; JFR ~10 мс/тик CPU при 2000+ труб); item E2E (basic и impulse) PASS; save/restart и выгрузка чанков PASS; приводы (5 тиров 60..10 т, Redstone Disabled/Low/High; дефолт HIGH = «спит» без сигнала — гайд) сохраняются. Энергия: тиры 1000/4k/9k/16k/25k FE/t (конфиг baseTransfer 100..10000), буфер сети int = Σ узлов-с-машинами × tier-ёмкость (не n труб), наполнение ТОЛЬКО пушем доноров; Cryo = SuperConductorGrid pass-through без буфера: тянет MAX_INT из источников
+    и раздаёт атомарно; runtime (probe-мод, agent-work/…/probe): 1→1 = 2 147 483 647 FE/t, 2→1 = 4 294 967 294 FE/t, 100-трубная линия через границы чанков OK, 12 сетей × 300 Cryo-труб — TPS 19,91–19,92 без деградации; квирки: 1-node Cryo-сеть (источник и потребитель на одной трубе) не переносит, 1→N — «первый узел забирает всё» (round-robin нет), донор-акцептор получает ~50 % потока назад (стороны INSERT_ONLY у наших машин). Конфигом Cryo НЕ ограничивается (ограничение — только внешним мостом). Cryo-рецепт: Resonant-empty + electrum + hardened glass → empty (×6), + blue_ice → duct; криотеум не нужен. Fluid runtime: сеть = один танк, throughput НА СЕТЬ 120/240/1920 mB/t (basic/energy/super) — «unlimited» Super-Laminar в README = ×16; fluid-сети сохраняются честно. Критический факт для сборки: БУФЕР обычных Energy-сетей только в памяти — при unload/reload теряется (shares на диске 0; приёмник после reload получает 0 FE) → энергетическое состояние в пачке держат сами машины, трубы только транспорт;
+    itemducts: внешняя дверь insert/extract == 0 — hoppers не работают, вход только через приводы. Открыто: клиентские сценарии (меню труб, security со вторым клиентом), интеграции MI/Mek/Create/EIO/Oritech/JDT/MineColonies (Mekanism co-load PASS); предметы в полёте при рестарте НЕ сохраняются (issue автору); Итог 2026-10-30: ветка исправлений qa-fixes-2026-10-29 (коммиты 1960e60→8ffb075), финальный jar SHA 138bc992… — все пункты §10.3 закрыты: fair-share энергии (Cryo+обычные), одно-node Cryo, Super-Laminar intake и приёмник до int-max (первопричина halving найдена: per-op SnapshotJournal танка + FIFO порядок close-callbacks NeoForge; fix — один персистентный journal, fair 50/50 без потерь), item-flight persistence (два mid-flight рестарта вернули ровно 256 стиков), ownership буфера (EnergyShare=125000 на диске; после reload донор не доливает). Стресс на fix jar ~2100 Super-Cryo: TPS 20,01, JFR в тике 9,9 %; unit 176/176. Fix-ветка в пачку не ставится до решения владельца; ThermaDucts остаётся
+    QA до клиентской валидации. ФИНАЛ 2026-10-30 (вторая сессия, клиентская QA): меню/Mods/SP-мир/подключение к dedicated/блоки-рендер — PASS (скриншоты qa1030/client-*); NeoForge dev-runtime поднят до 26.1.2.122; fair-share §5 ВСЕ тест-PASS по счётчикам probe (50/50 Δ0.14 %, cap 100k точно, A+B+C exact, 2 источника → intmax на каждого — лимита сети нет, same-segment drain, resonant-tier 12500+12500 Δ4 FE); Super-Laminar §6 fair 50/50 (Δ173 mБ на 557 Г) + same-segment + caps PASS; интеграции: MI co-load + реальная item-цепочка «chest→servo→MI electric_furnace» 16/16 PASS (guideme 26.1.14-beta добавлен как зависимость), Mekanism co-load PASS, EIO/AE2/Create/Oritech BLOCKED по времени (jar-db есть в forks); stress fix-vs-upstream на одинаковых условиях 13 стадий: TPS fix 19.99–20.01 vs upstream 19.989–20.011 (cryo12 fix 20.010 / upstream 19.989), RSS fix ~1.19 ГБ vs upstream ~1.63 ГБ (плотнее ~26 %), JFR both сохранены; DynamiDucts сравнение: perf сопоставима (cryo12 20.033), их servo-NBT
+    формат «Attachments» прямой — головной merge-подход ThermaDucts к ним НЕ применим (см. §12.1 QA-дока), опасный вывод «серво dyna headless не работает» аннулирован. КРИТИЧЕСКАЯ НАХОДКА (P0-кандидат): mid-flight item persistence НЕ подтверждается в рантайме — 3 чистых теста (4×64 @23s; 4×64 @12s; 1×64 @10s): после /stop+рестарта предметы исчезают (не в chest/barrel/drop/BE-NBT), в то время как до рестарта доставка 64/64 и 256/256 PASS. Нужен unit-тест TravelingItemSaveState (pathIndex>8) и возможный доп-коммит в fix-ветку. Отдельно: слоты с count>64 вызывали недоставку (321 из 1024) — кандидат на повтор. Файл статуса: docs/thermaducts-qa.md §13. Клиентская сессия llvmpipe 1–5 fps — перенос на нормальный клиент рекомендован'
   id: thermaducts
 - section: thermal
   name: DynamiDucts
@@ -2937,7 +2936,8 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: '2026-10-30 (сравнение с ThermaDucts): оригинал, форком которого является ThermaDucts (MIT код + CC BY-NC-SA 4.0 ассеты Thermal 1.12). Скачивание подтверждено прямым CF-URL (cfwidget+api/v1, БЕЗ CF_API_KEY): dynamiducts-26.1.2-NeoForge-1.2.0.jar, SHA 586cc47b… (9351469, 2026-10-28). Старт 26.1.2.122 PASS (Done 28 c); swap вместо ThermaDucts мягкий (BE-скип, без краша). Состав блоков тот же; отличия от ThermaDucts 1.0.2: (а) капы разных дефектов ThermaDucts upstream (1→N first-takes-all, потеря предметов в полёте на рестарте, super-laminar cap 1920) — ВСЕ ПРИСУТСТВУЮТ в dyna (нет FairAllocator/TravelingItemSaveState/FluidGridSuper); (б) tank rollback-halving в dyna ОТСУТСТВУЕТ (их FluidGridTank уже один персистентный SnapshotJournal — канонический паттерн); (в) headless-серво не запускается (source держит 64, sink 0 в 5- и 40-трубном тесте при том же merge-формате), причина не локализована — нужен клиент для обоих модов. Вывод: multiversion-обслуживание дублировало бы дефекты; fix-ветка применима по смыслу к ThermaDucts, для DynamiDucts потребовалась бы своя (кроме танка). Решение «один из пары» — после клиентской QA'
+  notes: '2026-10-30 (сравнение с ThermaDucts): оригинал, форком которого является ThermaDucts (MIT код + CC BY-NC-SA 4.0 ассеты Thermal 1.12). Скачивание подтверждено прямым CF-URL (cfwidget+api/v1, БЕЗ CF_API_KEY): dynamiducts-26.1.2-NeoForge-1.2.0.jar, SHA 586cc47b… (9351469, 2026-10-28). Старт 26.1.2.122 PASS (Done 28 c); swap вместо ThermaDucts мягкий (BE-скип, без краша). Состав блоков тот же; отличия от ThermaDucts 1.0.2: (а) капы разных дефектов ThermaDucts upstream (1→N first-takes-all, потеря предметов в полёте на рестарте, super-laminar cap 1920) — ВСЕ ПРИСУТСТВУЮТ в dyna (нет FairAllocator/TravelingItemSaveState/FluidGridSuper); (б) tank rollback-halving в dyna ОТСУТСТВУЕТ (их FluidGridTank уже один персистентный SnapshotJournal — канонический паттерн); (в) headless-серво не запускается (source держит 64, sink 0 в 5- и 40-трубном тесте при том же merge-формате), причина не локализована — нужен клиент для обоих модов. Вывод: multiversion-обслуживание дублировало бы дефекты; fix-ветка
+    применима по смыслу к ThermaDucts, для DynamiDucts потребовалась бы своя (кроме танка). Решение «один из пары» — после клиентской QA'
   id: dynamiducts
 - section: thermal
   name: Another Dynamics
