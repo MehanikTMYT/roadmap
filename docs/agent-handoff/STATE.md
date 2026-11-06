@@ -224,6 +224,14 @@
     BlockAndTintGetter — сервер падал), JUnit-зависимости апстрима возвращены.
     Синк-регрессии пойманы smoke'ом: клиентский класс в общем конструкторе и 3
     несовпадающих дескриптора миксинов (MI26 int вместо long).
+    **Клиентский QA 2026-11-07 ПРОЙДЕН** (Xvfb + `-PquickPlay`, мир из серверного smoke):
+    миксины 17/17, InjectionError=0, мир загружен (5205 рецептов / 2409 ачивок / spawn area),
+    Escape → `Saving and pausing game`. Пойманы 2 бага вне зоны build/server-smoke:
+    испорченный дескриптор миксина (`ItemResource/ItemResourcegetMaxStackSize` — следствие
+    рекурсивного dots→slashes-скрипта) и NPE `Components not bound yet`
+    (`MEGridNodeHolder.setVisualRepresentation` строил ItemStack на FMLClientSetupEvent →
+    отложено в `create()`). `-PquickPlay` добавлен в `runs.client` постоянно;
+    процедура и ловушки описаны в skill mc-fleet-build-qa.
 
 ## Открытые задачи (добавлено 2026-11-06)
 
