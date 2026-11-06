@@ -88,7 +88,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: MIT; ветка 26.1.2 есть. Сворачиваемые группы в списке EMI
+  notes: 'MIT; ветка 26.1.2 есть. Сворачиваемые группы в списке EMI | 2026-11-06 (в работе): REBASE на апстримную ветку 26.1.2 (merge-base 6babbc8, 58 коммитов впереди), ветка port/26.1.2; JEI полностью вычищается (политика EMI-only), EMI из mavenLocal (1.1.24-semi151a6c88+26.1.2); gradle wrapper поднят до 9.8.2 (Groovy 4 читает class file 69, Groovy 3 в Gradle 8.8 — нет); fabric/forge-модули исключены из settings (fabric-loom требует Java 21 и emi-fabric), сборка только :neoforge; ошибки компиляции идут к нулю (600 → …).'
   id: collapsible-groups
 - section: core
   name: Just Enough Filters
@@ -143,12 +143,12 @@
 - section: core
   name: Ae2EmiQuickFill
   plan: PORT
-  status: PORT
+  status: QA
   source: zaixiayesheng/Ae2EmiQuickFill
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: MIT; 1.21.1. Shift-клик по рецепту EMI → в терминал AE2
+  notes: 'MIT; 1.21.1. Shift-клик по рецепту EMI → в терминал AE2 | 2026-11-06: порт 26.1.2 завершён (ветка port/26.1.2: d9740fa + QA-фиксы 76c25c5; moddev 2.0.141, Gradle 9.2.1, neo 26.1.2.126, Java 25). compileJava/build PASS, jar ae2_emi_quick_fill-26.1.2-1.0.1+neoforge.26.1.2-port.1. Серверный smoke PASS (STARTED saved=yes errors=0) — прогон нашёл и починил краш: ae2 в mods.toml был side=BOTH (FML проверяет обязательные зависимости до dist-фильтра). AE2 26.1.12-SNAPSHOT вернул EMI-интеграцию (appeng.client.integrations.emi) — миксин перепоччен, байт-в-байт сверен. Остаток: клиентский QA Shift-клик в 3 терминалах AE2.'
   id: ae2emiquickfill
 - section: core
   name: Jade
@@ -288,7 +288,7 @@
   modrinth: create
   curseforge: ''
   fork: MehanikTMYT/Create-26.1.2
-  notes: 'финальный client QA; 2026-10-08: выделенный сервер исправлен, все @OnlyIn удалены, FTB Chunks map удалён, бэкпорт mc1.21.1/dev (compile ✓), опубликован в mavenLocal; 2026-10-09: Ponder upstream mc26.1/dev (+9, новая система конфигов catnip) отложен — наш Create на старом ConfigBase (15 файлов) и своём слое catnip.net.base (77 файлов); переходить вместе с публичной Create 26.1'
+  notes: 'финальный client QA; 2026-10-08: выделенный сервер исправлен, все @OnlyIn удалены, FTB Chunks map удалён, бэкпорт mc1.21.1/dev (compile ✓), опубликован в mavenLocal; 2026-10-09: Ponder upstream mc26.1/dev (+9, новая система конфигов catnip) отложен — наш Create на старом ConfigBase (15 файлов) и своём слое catnip.net.base (77 файлов); переходить вместе с публичной Create 26.1 | 2026-11-06: Ponder СИНХРОНИЗИРОВАН с апстрим mc26.1/dev (+11 коммитов: catnip config screens, CachedBuffers, config cache, build-logic) — merge 8ec3910 на fleet/mc26.1/dev; конфликты решены в пользу флота (neo 26.1.2.126, локальный flywheel 1.0.6-mc26.1, активная package-infos-логика + апстримный consumable(client)); каталог фиксов: worktrees/create-deps-26.1.2/ponder. Сборка+публикация 1.0.99999+mc26.1.2 выполняется на nl.'
   id: create
   fork_private: true
 - section: create
@@ -780,7 +780,7 @@
   modrinth: tesseract-api
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: '2026-11-06: наш fleet-мост MI: net.swedz:tesseract-api-neoforge:1.13.7-26.1.2-fleet.1 опубликован в mavenLocal (дерево mi-stack/tesseract-neoforge, ветка port/26.1.2-mi, коммит d704c45; 226 MI-классов + tesseract_api_mi.mixin — апстрим его не собирает «TODO wait for MI» в 26.1.2). Потребовался Industrialization Overdrive; MIT сохранён (LICENSE в binary+sources jar).'
   id: tesseract-api
 - section: mi
   name: Extended Industrialization
@@ -790,17 +790,17 @@
   modrinth: extended-industrialization
   curseforge: ''
   fork: MehanikTMYT/Extended-Industrialization
-  notes: ''
+  notes: '2026-11-06 (в работе): ветка port/26.1.2, коммиты b5963a4b (gradle-слой) → e4b54ba8 → 1cf72964; удалены client model-datagen (BlockModelProvider/ItemModelProvider вырезаны из NeoForge 26), массово Identifier(Yarn)→ResourceLocation, отключён отсутствующий guideme-мост Tesseract; ошибки 546 → 378 и продолжаются (BakedModel/рендер-сигнатуры 26.x).'
   id: extended-industrialization
 - section: mi
   name: Industrialization Overdrive
   plan: PORT
-  status: PORT
+  status: QA
   source: Phantom-n-Co/Industrialization-Overdrive
   modrinth: industrialization-overdrive
   curseforge: ''
   fork: MehanikTMYT/Industrialization-Overdrive
-  notes: ''
+  notes: '2026-11-06: порт 26.1.2 завершён (port/26.1.2: e66fb69 gradle-слой → 7d84c01 замена GrandPower на нативный energy-мост MI → f8b9e59 код+миксины → 4e24b14 QA-фиксы). compileJava/build PASS (0 error:), datagen PASS, jar industrialization_overdrive-1.14.0-port.2+26.1.2 (SHA256 6ecd0999…). Серверный smoke PASS: Done 6.951s, saved=yes, errors=0, runtime MI/Tesseract/GuideME/EMI/AE2 подтверждён. EI и AlmostUnified отключены (нет 26.1.2). Остаток: клиентский QA.'
   id: industrialization-overdrive
 - section: mi
   name: Yet Another Industrialization
@@ -1500,7 +1500,7 @@
   modrinth: codechicken-lib
   curseforge: ''
   fork: MehanikTMYT/CodeChickenLib
-  notes: ''
+  notes: '2026-11-06 (в работе): ветка port/26.1.2 (шаг 1 Draconic-цепочки), moddev 2.0.141/Java 25/neo 26.1.2.126; правки ~85 файлов, стабы удалённых в 26.x client-API (SlotGroup, DataSync, CursorHelper, ParticleEngine, BakedQuadVertexBuilder) с пометкой // STUB(port-26.1.2); ошибки 188 → 162 и продолжаются.'
   id: codechickenlib
 - section: draconic
   name: Brandon's Core
@@ -2210,7 +2210,7 @@
   modrinth: advancedperipherals
   curseforge: ''
   fork: ''
-  notes: candidate
+  notes: 'candidate | 2026-11-06 (в работе): ветка port/26.1.2; CC:Tweaked 26.1.2 найден (cc-tweaked-26.1.2-core/forge 1.119.0); зависимости Create/Ponder/flywheel/Registrate УДАЛЕНЫ (в коде не используются, официальный Create 26.1.2 ещё не вышел — решение владельца); parchment отключён (сборок parchment-26.1.2 нет), toolchain 25, minecraft_version=26.1.2; javac-итерации по 237 файлам.'
   id: advanced-peripherals
 - section: tools
   name: Easy Mob Spawn Control

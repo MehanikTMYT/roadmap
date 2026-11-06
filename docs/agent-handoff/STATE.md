@@ -174,3 +174,44 @@
 - В `silent-stack/Silent-Gear` untracked `src/qa/` (SGQA probe) + правки build.gradle
   (qa sourceSet + qaJar) — незакоммиченная работа предыдущего агента (QA-режим), совместимая
   с fix `5cd2bdd4`. См. NL.md, прежде чем трогать.
+
+## Выполнено 2026-11-06 (PC OpenCode сессия: пакетный порт-рейт + интеграции)
+
+14. **Ae2EmiQuickFill → QA** (glm/artemox): port/26.1.2, d9740fa + 76c25c5; moddev 2.0.141,
+    neo 26.1.2.126, Java 25; build PASS, jar 1.0.1+neoforge.26.1.2-port.1. Клиентский EMI-интеграционный
+    мост AE2 восстановлен (appeng.client.integrations.emi в 26.1.12-SNAPSHOT), миксин сверен
+    байт-в-байт. Серверный smoke PASS; пойман и исправлен краш ae2 side=BOTH в mods.toml.
+
+15. **Industrialization Overdrive → QA** (codex gpt-6.1-sol): port/26.1.2, e66fb69→4e24b14;
+    build PASS (0 error:), datagen PASS, jar 1.14.0-port.2+26.1.2. GrandPower заменён нативным
+    energy-мостом MI, EI/AU отключены (нет 26.1.2). Серверный smoke PASS (Done 6.951s, saved=yes,
+    errors=0). Остаток — клиентский QA.
+
+16. **Tesseract MI bridge** (codex): mi-stack/tesseract-neoforge, ветка port/26.1.2-mi, d704c45;
+    перенесён compat/mi (226 классов) из 1.21.1 в 26.1.2, миксин tesseract_api_mi включён;
+    publishToMavenLocal net.swedz:tesseract-api-neoforge:1.13.7-26.1.2-fleet.1 (MIT сохранён).
+
+17. **Ponder синк с апстримом** (выполнено вручную): merge origin/mc26.1/dev (+11 коммитов) в
+    fleet/mc26.1/dev → 8ec3910 + фикс version catalog 51769c6; конфликты решены в пользу флота
+    (neo 26.1.2.126, локальный flywheel, package-infos Round33/34 + consumable(client) апстрима).
+    Сборка/публикация 1.0.99999+mc26.1.2 — на nl (скрипт .ponder-build-nl.sh).
+
+18. **В работе (агенты)**: Collapsible Groups (REBASE на апстрим 26.1.2, JEI→EMI, gradle 9.8.2),
+    Extended Industrialization (546→378 ошибок), Advanced Peripherals (CC:T 26.1.2 найден,
+    Create-блок удалён по решению владельца), CodeChickenLib (188→162, стубы client-API).
+    Все — ветки port/26.1.2, без push.
+
+19. **Инфраструктура**: изоляция рабочих папок агентов (`.agent-sandbox/<slug>/`, правило в
+    system-промпте всех 17 агентов + AGENTS.md; инцидент — клон EI в корень forks устранён,
+    в `_backups/ei-root-clone-20261106`). Креды nl продублированы на de (gh CLI 2.103.3 +
+    auth MehanikTMYT, id_rsa, codex-auth-бэкап, hysteria2-env, mco-gateways tokens) — подготовка
+    к выводу nl из эксплуатации. Интеграция Windows OpenCode (MehTMYT): MCP pc-mcp.py
+    (9 инструментов pc_*), E2E-тест на ПК пройден (glm-5.3-flash-free, variant low).
+
+## Открытые задачи (добавлено 2026-11-06)
+
+- Клиентский QA: Ae2EmiQuickFill, Industrialization Overdrive (Windows ПК / mcqa).
+- Довести до 0 error: Collapsible Groups, Extended Industrialization, Advanced Peripherals, CodeChickenLib;
+  сборка+публикация Ponder на nl; BrandonsCore (клон на nl, старт codex после сброса лимита 12:34).
+- Мониторинг лимитов: ChatGPT (12:34), artemox ($5 бюджет), opencode-free; nl и fi — к выводу,
+  креды уже на de.
