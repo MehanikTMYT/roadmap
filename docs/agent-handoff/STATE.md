@@ -208,6 +208,23 @@
     к выводу nl из эксплуатации. Интеграция Windows OpenCode (MehTMYT): MCP pc-mcp.py
     (9 инструментов pc_*), E2E-тест на ПК пройден (glm-5.3-flash-free, variant low).
 
+## Выполнено 2026-11-06 (de: синк Industrialization Overdrive +8)
+
+17. **Industrialization Overdrive: синк апстрима +8 (Phantom-n-Co 1.21.1)** — дерево
+    `mi-stack/Industrialization-Overdrive`, ветка `port/26.1.2`, состояние **DIRTY** (коммитов
+    в ветке нет — по регламенту синка). compileJava/build PASS (0 `error:`), тесты 5/5,
+    серверный smoke PASS (Done 8.906s, saved=yes, errors=0). Адаптации под 26.1.2: NBT →
+    ValueOutput/ValueInput (raw-passthrough через `ExtraCodecs.NBT` для InertMEHatch),
+    GuiGraphics → GuiGraphicsExtractor, ClickType → ContainerInput,
+    Screen.hasShiftDown/hasControlDown → Minecraft.hasShiftDown/hasControlDown,
+    MI26 int-capacity (getTotalCapacityFor/standardSlot), ItemVariant/FluidVariant →
+    ItemResource/FluidResource, recipe-билдеры Tesseract под HolderLookup.Provider,
+    дескрипторы миксинов в JVM-формат (слэши), mixins.json 4 → 17 миксинов + IOMixinPlugin,
+    setupGuide → client-only (GuideME GuidebookLevel реализует client-only
+    BlockAndTintGetter — сервер падал), JUnit-зависимости апстрима возвращены.
+    Синк-регрессии пойманы smoke'ом: клиентский класс в общем конструкторе и 3
+    несовпадающих дескриптора миксинов (MI26 int вместо long).
+
 ## Открытые задачи (добавлено 2026-11-06)
 
 - Клиентский QA: Ae2EmiQuickFill, Industrialization Overdrive (Windows ПК / mcqa).

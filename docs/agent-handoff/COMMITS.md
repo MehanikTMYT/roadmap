@@ -63,6 +63,7 @@
 
 - forks/mi-stack/Ae2EmiQuickFill `port/26.1.2`: d9740fa (порт), 76c25c5 (QA-фиксы runs + ae2 side=CLIENT).
 - forks/mi-stack/Industrialization-Overdrive `port/26.1.2`: e66fb69, 7d84c01, f8b9e59, 4e24b14.
+  Синк апстрима +8 применён (DIRTY, новых коммитов нет — по регламенту); build + серверный smoke PASS.
 - forks/mi-stack/tesseract-neoforge `port/26.1.2-mi`: 2d0e957/b68c05c/…, d704c45 (MIT в sources).
 - forks/worktrees/create-deps-26.1.2/ponder `fleet/mc26.1/dev`: 8ec3910 (merge upstream +11), 51769c6 (catalog fix).
 - roadmap: обновлены data/mods.yaml (ae2emiquickfill→QA, industrialization-overdrive→QA, заметки
