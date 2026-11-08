@@ -810,7 +810,7 @@
   modrinth: yet-another-industrialization
   curseforge: ''
   fork: MehanikTMYT/YetAnotherIndustrialization
-  notes: '2026-10-26: OpenCode начал порт в NL forks/yai-stack/YetAnotherIndustrialization, ветка port/26.1-pl. HEAD 8d7669a: Kotlin-дерево удалено перед переносом на Java, исходный ориентир 3641da7; инфраструктура уже поднята до Java 25 / NeoForge 26.1.2.122. Java-конверсия остаётся незавершённой; готового JAR и runtime QA нет. Состояние удалённой ветки этим не подтверждается. | Уточнение 2026-10-27: фактический HEAD уже 9aaa462 (foundation/items/slot locker), а не 8d7669a. Незакоммичены клиент SlotLocker, renderer, EMI и QA. PORT_NOTES описывает 107 dedicated assertions; production entrypoints и остальные механики ещё не готовы. Эти правки сохранены.'
+  notes: '2026-10-26: OpenCode начал порт в NL forks/yai-stack/YetAnotherIndustrialization, ветка port/26.1-pl. HEAD 8d7669a: Kotlin-дерево удалено перед переносом на Java, исходный ориентир 3641da7; инфраструктура уже поднята до Java 25 / NeoForge 26.1.2.122. Java-конверсия остаётся незавершённой; готового JAR и runtime QA нет. Состояние удалённой ветки этим не подтверждается. | Уточнение 2026-10-27: фактический HEAD уже 9aaa462 (foundation/items/slot locker), а не 8d7669a. Незакоммичены клиент SlotLocker, renderer, EMI и QA. PORT_NOTES описывает 107 dedicated assertions; production entrypoints и остальные механики ещё не готовы. Эти правки сохранены. | 2026-11-07: compileJava=0, jar yet_another_industrialization-1.6.3-26.1.2.jar собран; апстрим-коммит 717964f (Update guide) ПЕРЕНЕСЁН (биом-теги gelid/scorching_liquid_air_biomes → otherworldly_cold/hot_biomes + ссылки в рецептах pressurizer, en_us.json +8 строк, 13 .md guidebook, logo.png 1725 б); политика чиста (0 jei/shedaniel, 0 *.kt). Остаток: smoke.'
   id: yet-another-industrialization
 - section: mi
   name: MI Tweaks
@@ -1131,6 +1131,7 @@
   curseforge: ''
   fork: MehanikTMYT/BlockUI
   notes: наш порт ветка work/26.1.2; sync→rebase→semantic compare→runtime
+  notes: '2026-11-07: сборка зелёная (compileJava=0) С -PopcScript=/root/home/forks/OperaPublicaCreator/gradle/mod.gradle — особенность: build.gradle применяет УДАЛЁННЫЙ opcScript по URL с GitHub, без флага падает Groovy-ошибкой (причина НЕ в версии Gradle). Апстрим ldtteam/port/26 (bc14ca5) включён. Остаток: smoke.'
   id: blockui
 - section: minecolonies
   name: Domum Ornamentum
@@ -1150,7 +1151,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/Structurize
-  notes: 'наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; 2026-10-28 NL: upstream version/1.21 досинхронизирована (6 cherry-pick: container placement 911c9dae3, PlacementHandlers 9dc3a3aad, cleanuppath 608028623, solid-substitution handle 0bc681a3d, stateless iteration 318836e30; #855 fault-tolerant BE render — уже был в порту, пропущен); build валидация — см. QA'
+  notes: 'наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; 2026-10-28 NL: upstream version/1.21 досинхронизирована (6 cherry-pick: container placement 911c9dae3, PlacementHandlers 9dc3a3aad, cleanuppath 608028623, solid-substitution handle 0bc681a3d, stateless iteration 318836e30; #855 fault-tolerant BE render — уже был в порту, пропущен); build валидация — см. QA | 2026-11-07: сборка зелёная (compileJava=0) с -PopcScript (та же особенность, что у BlockUI). Апстрим version/main (5820968b7) впереди на 105 комм., частично cherry-pick''нуто (#847/#859) — ПОЛНЫЙ REBASE отложен. Остаток: smoke/решение по REBASE.'
   id: structurize
 - section: minecolonies
   name: Multi-Piston
@@ -1325,12 +1326,12 @@
 - section: minecolonies
   name: EasyColony
   plan: OPTIONAL
-  status: PORT
+  status: QA
   source: Sxtkl123/EasyColony
   modrinth: ''
   curseforge: easycolony-addon-for-minecolonies
   fork: ''
-  notes: 'источник найден (2026-10-10): Sxtkl123/EasyColony, ветка master — только Minecraft 1.20.1 / Forge, MineColonies 1.1.936, v1.3.0, последний коммит 2025-08-08. Лицензия в репозитории GPL-3.0 (CurseForge указывал MIT — действует GPL репозитория для кода). 81 Java-файл, ~25 миксинов во внутренности MineColonies: порт 1.20.1 Forge → 26.1.2 NeoForge крупный. Функции (ИИ строителя, забор предметов, датчик горожан, буфер обмена, свиток ресурсов, камнерез) частично пересекаются с ColonyPathingEdition — перед портом сверить, что берём, чтобы миксины не конфликтовали. Держать отдельным GPL-модулем'
+  notes: 'источник найден (2026-10-10): Sxtkl123/EasyColony, ветка master — только Minecraft 1.20.1 / Forge, MineColonies 1.1.936, v1.3.0, последний коммит 2025-08-08. Лицензия в репозитории GPL-3.0 (CurseForge указывал MIT — действует GPL репозитория для кода). 81 Java-файл, ~25 миксинов во внутренности MineColonies: порт 1.20.1 Forge → 26.1.2 NeoForge крупный. Функции (ИИ строителя, забор предметов, датчик горожан, буфер обмена, свиток ресурсов, камнерез) частично пересекаются с ColonyPathingEdition — перед портом сверить, что берём, чтобы миксины не конфликтовали. Держать отдельным GPL-модулем. ПОРТ ЗАВЕРШЁН (2026-11-08): worktrees/easycolony-26.1.2 — compileJava 0 ошибок (378→0), gradle build → easycolony-1.3.0.jar, серверный smoke STARTED saved=yes errors=0 (Done 8.15s), клиентский QA под Xvfb пройден (мир загружен, ввод работает, миксины без injection-ошибок, ошибок easycolony=0). Ключевые миграции 26.x: сеть PlayMessageType/IPayloadContext, data-component CustomData/STREAM_CODEC/ValueInput-Output, RegisterEvent+setId, RegisterPayloadHandlersEvent, extractBackground/extractTooltip, отключены 2 миксина (WindowSelectRes/WindowPostBox — целей нет в апстриме), neoforge.mods.toml. Контроль EMI-only/Kotlin/cloth чист. Клиентский QA поймал и починил: @OnlyIn-warning-экран, NPE mc==null в bootstrap, register(this)→register(class).'
   id: easycolony
 - section: minecolonies
   name: Better With MineColonies
@@ -1391,6 +1392,7 @@
   curseforge: ''
   fork: MehanikTMYT/ColonyLink
   notes: upstream 1.7.0 влит (2026-10-23, стабильные UUID редиректоров, card links); EMI only; AE2 26.1.12-SNAPSHOT; в Colonial Compendium; QA сервер ✓
+  notes: '2026-11-07: neo 26.1.2.126; compileJava=0 и build -x test BUILD SUCCESSFUL (35s/41s), jar colonylink-1.7.0-26.1.2.jar; апстрим main (3abe20a/db915ae/3e96c93) полностью включён — синк полон. Политика чиста. Остаток: smoke.'
   id: colonylink
 - section: minecolonies
   name: 'MineColonies: Universal Resources'
@@ -1511,6 +1513,7 @@
   curseforge: ''
   fork: MehanikTMYT/BrandonsCore
   notes: CoFH DBaJ license
+  notes: '2026-11-07 (в работе): клон MehanikTMYT/BrandonsCore → mi-stack/BrandonsCore, ветка port/26.1.2; wrapper 8.1→9.2.1 (class-file 69 ушёл), блок neoForge (neoforge:26.1.2.126 на classpath), CCL из CodeChickenLib/build/libs, build.gradle переписан по эталону CodeChickenLib. Маппинг Forge→NeoForge: реальный масштаб 2000+ ошибок (лимит javac маскировал до 200); синтаксис восстановлен (0), BCSerializable вместо INBTSerializable, LazyOptional→Optional-стаб (14 файлов), eventbus→net.neoforged.bus.api, Identifier вместо ResourceLocation. Остаток: CCL GUI API (~60), capabilities 26.x, DataComponentType. Оценка: недели.'
   id: brandon-s-core
 - section: draconic
   name: Draconic Evolution
@@ -2802,7 +2805,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: '2026-10-27: в forks/beheading реализован Java 25 calculator/config/stacking core; 10277 математических assertions PASS. Это библиотека, не готовый NeoForge-мод. Enchantment, loot adapters, SG modules, рецепты и runtime QA остаются; аудит API продолжается. План: docs/beheading.md.'
+  notes: '2026-10-27: в forks/beheading реализован Java 25 calculator/config/stacking core; 10277 математических assertions PASS. Это библиотека, не готовый NeoForge-мод. Enchantment, loot adapters, SG modules, рецепты и runtime QA остаются; аудит API продолжается. План: docs/beheading.md. | 2026-11-07 (этап 4 в работе): ветка feature/sg-upgrade-adapter; BeheadingTrait.getTraitBonus(TraitInstance), BeheadingBalance.UPGRADE_LEVELS={10,17,22,25}, datapack-тег beheading_upgrades.json (upgrade_1..4), тесты BeheadingCalculatorTest 7/7 зелёные. Остаток этапа 4: datapack-регистрация trait через TraitsProviderBase (datagen в проекте нет) + точка врезки бонуса в SG.'
   id: beheading-system
 - section: core
   name: GeckoLib
