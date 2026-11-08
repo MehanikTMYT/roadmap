@@ -225,8 +225,8 @@ def render(mods, avail):
         rows = [m for m in mods if m["section"] == key]
         if not rows:
             continue
-        lines += ["", f"## {title}", "", f"| Мод | План | Статус | {TARGET_MC} neoforge | Upstream | Наш форк | Заметки |",
-                  "|---|---|---|---|---|---|---|"]
+        lines += ["", f"## {title}", "", f"| Мод | План | Статус | In Progress | {TARGET_MC} neoforge | Upstream | Наш форк | Заметки |",
+                  "|---|---|---|---|---|---|---|---|"]
         for m in rows:
             av = avail.get(m["id"], {})
             build = official_build(av) or ""
@@ -234,7 +234,7 @@ def render(mods, avail):
             up = link(m.get("source"))
             if gh.get("port_branches"):
                 up += " · ветки: " + ", ".join(f"`{b}`" for b in gh["port_branches"][:3])
-            lines.append("| " + " | ".join([cell(m["name"]), m["plan"], f"{STATUS_ICON.get(m['status'], '')} {m['status']}",
+            lines.append("| " + " | ".join([cell(m["name"]), m["plan"], f"{STATUS_ICON.get(m['status'], '')} {m['status']}", m.get("in_progress", ""),
                                               cell(build), cell(up), cell(link(m.get("fork"))),
                                               cell(m.get("notes")) + (f" · профиль: `{m['profile']}`" if m.get("profile") else "")]) + " |")
     return "\n".join(lines) + "\n"

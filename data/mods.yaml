@@ -2,6 +2,7 @@
   name: EMI
   plan: USE
   status: USE_OURS
+  in_progress: ready
   source: emilyploszaj/emi
   modrinth: emi
   curseforge: ''
@@ -12,6 +13,7 @@
   name: EMI Compendium
   plan: MERGE
   status: QA
+  in_progress: work
   source: наш
   modrinth: ''
   curseforge: ''
@@ -22,6 +24,7 @@
   name: Общий мод сборки (Pack Compendium)
   plan: MERGE
   status: PORT
+  in_progress: work
   source: наш
   modrinth: ''
   curseforge: ''
@@ -32,6 +35,7 @@
   name: SEMI (Seasonal EMI)
   plan: PORT
   status: QA
+  in_progress: work
   source: Pandaismyname1/SEMI
   modrinth: ''
   curseforge: semi-seasonal-emi
@@ -42,6 +46,7 @@
   name: Advanced Loot Info
   plan: PORT
   status: QA
+  in_progress: work
   source: yanny7/AdvancedLootInfo
   modrinth: advanced-loot-info
   curseforge: ''
@@ -52,6 +57,7 @@
   name: Universal Enchantment Info
   plan: PORT
   status: QA
+  in_progress: work
   source: Suel-ki/UniversalEnchantmentInfo
   modrinth: ''
   curseforge: ''
@@ -62,6 +68,7 @@
   name: Just Enough Breeding
   plan: PORT
   status: QA
+  in_progress: work
   source: Christofmeg/JustEnoughBreeding
   modrinth: ''
   curseforge: ''
@@ -72,6 +79,7 @@
   name: Smithing Template Viewer
   plan: PORT
   status: USE_READY
+  in_progress: ready
   source: Buuz135/SmithingTemplateViewer
   modrinth: smithing-template-viewer
   curseforge: ''
@@ -82,6 +90,7 @@
   name: Collapsible Groups
   plan: PORT
   status: QA
+  in_progress: work
   source: StarskyXIII/Collapsible_Groups
   modrinth: ''
   curseforge: ''
@@ -92,6 +101,7 @@
   name: Just Enough Filters
   plan: PORT
   status: USE_READY
+  in_progress: ready
   source: pSUNSET/JustEnoughFilters
   modrinth: just-enough-filters
   curseforge: ''
@@ -102,6 +112,7 @@
   name: AE2Colonies
   plan: PORT
   status: QA
+  in_progress: work
   source: GeneraBlack/AE2Colonies
   modrinth: ''
   curseforge: ''
@@ -112,6 +123,7 @@
   name: EMI Professions
   plan: PORT
   status: QA
+  in_progress: work
   source: Mrbysco/EMIProfessions
   modrinth: ''
   curseforge: ''
@@ -122,6 +134,7 @@
   name: emiffect
   plan: PORT
   status: QA
+  in_progress: work
   source: ~flamarine/emiffect (sr.ht)
   modrinth: emiffect
   curseforge: ''
@@ -132,6 +145,7 @@
   name: EMI Ores
   plan: PORT
   status: SKIP
+  in_progress: ready
   source: Abbie5/emi-ores
   modrinth: emi-ores
   curseforge: ''
@@ -142,6 +156,7 @@
   name: Ae2EmiQuickFill
   plan: PORT
   status: QA
+  in_progress: work
   source: zaixiayesheng/Ae2EmiQuickFill
   modrinth: ''
   curseforge: ''
@@ -152,6 +167,7 @@
   name: Jade
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: Snownee/Jade
   modrinth: jade
   curseforge: ''
@@ -162,6 +178,7 @@
   name: KubeJS
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: KubeJS-Mods/KubeJS
   modrinth: kubejs
   curseforge: ''
@@ -172,6 +189,7 @@
   name: Rhino
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: KubeJS-Mods/Rhino
   modrinth: rhino
   curseforge: ''
@@ -182,6 +200,7 @@
   name: Better Advanced Tooltips
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: KubeJS-Mods/BetterAdvancedTooltips
   modrinth: better-advanced-tooltips
   curseforge: ''
@@ -192,6 +211,7 @@
   name: FTB Quests
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: FTBTeam/FTB-Quests
   modrinth: ''
   curseforge: ftb-quests-forge
@@ -202,6 +222,7 @@
   name: FTB Teams
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: FTBTeam/FTB-Teams
   modrinth: ''
   curseforge: ftb-teams-forge
@@ -212,6 +233,7 @@
   name: FTB Chunks
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: FTBTeam/FTB-Chunks
   modrinth: ''
   curseforge: ftb-chunks-forge
@@ -222,6 +244,7 @@
   name: FTB Ranks
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: FTBTeam/FTB-Ranks
   modrinth: ''
   curseforge: ftb-ranks-forge
@@ -232,6 +255,7 @@
   name: FTB XMod Compat
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: FTBTeam/FTB-XMod-Compat
   modrinth: ''
   curseforge: ftb-xmod-compat
@@ -242,6 +266,7 @@
   name: FTB Library
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: FTBTeam/FTB-GUI-Library
   modrinth: ''
   curseforge: ftb-library-forge
@@ -252,6 +277,7 @@
   name: Modonomicon
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: klikli-dev/modonomicon
   modrinth: modonomicon
   curseforge: ''
@@ -262,6 +288,7 @@
   name: Storage Drawers
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: jaquadro/StorageDrawers
   modrinth: storagedrawers
   curseforge: ''
@@ -272,6 +299,7 @@
   name: Modpack RU Localization
   plan: MERGE
   status: QA
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -282,6 +310,7 @@
   name: Create
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: Creators-of-Create/Create
   modrinth: create
   curseforge: ''
@@ -293,6 +322,7 @@
   name: The Factory Must Grow (TFMG)
   plan: USE
   status: BLOCKED_DEPS
+  in_progress: ready
   source: DrMango14/Create-The_Factory_Must_Grow
   modrinth: create-tfmg
   curseforge: ''
@@ -303,6 +333,7 @@
   name: The Factory Must Work!
   plan: REF
   status: BLOCKED_DEPS
+  in_progress: ready
   source: FluffyCommando/The-Factory-Must-Work
   modrinth: ''
   curseforge: tfmw
@@ -313,6 +344,7 @@
   name: Steam 'n' Rails
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: Layers-of-Railways/Railway
   modrinth: create-steam-n-rails
   curseforge: ''
@@ -323,6 +355,7 @@
   name: Hypertubes
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: PedroRok/CreateHypertubes
   modrinth: hypertube
   curseforge: ''
@@ -333,6 +366,7 @@
   name: Create Big Cannons
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: Cannoneers-of-Create/CreateBigCannons
   modrinth: create-big-cannons
   curseforge: ''
@@ -343,6 +377,7 @@
   name: Enchantment Industry
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: DragonsPlusMinecraft/CreateEnchantmentIndustry
   modrinth: create-enchantment-industry
   curseforge: ''
@@ -353,6 +388,7 @@
   name: 'Create: Connected'
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: hlysine/create_connected
   modrinth: create-connected
   curseforge: ''
@@ -363,6 +399,7 @@
   name: Copycats+
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: copycats-plus/copycats
   modrinth: copycats
   curseforge: ''
@@ -373,6 +410,7 @@
   name: Integrated Farming
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: DragonsPlusMinecraft/CreateIntegratedFarming
   modrinth: create-integrated-farming
   curseforge: ''
@@ -383,6 +421,7 @@
   name: Factory Logistics
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: zznty/CreateFactoryLogistics
   modrinth: create_factory_logistics
   curseforge: ''
@@ -393,6 +432,7 @@
   name: Railways Navigator
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: MisterJulsen/Create-Train-Navigator
   modrinth: create-railways-navigator
   curseforge: ''
@@ -403,6 +443,7 @@
   name: Automotives
   plan: USE
   status: BLOCKED_DEPS
+  in_progress: ready
   source: ''
   modrinth: create-automotives
   curseforge: create-automotives
@@ -413,6 +454,7 @@
   name: Slice & Dice
   plan: OPTIONAL
   status: BLOCKED_DEPS
+  in_progress: ready
   source: PssbleTrngle/SliceAndDice
   modrinth: slice-and-dice
   curseforge: ''
@@ -423,6 +465,7 @@
   name: 'Create: Atomic'
   plan: OPTIONAL
   status: BLOCKED_DEPS
+  in_progress: ready
   source: mrh0/createatomic
   modrinth: createatomic
   curseforge: ''
@@ -433,6 +476,7 @@
   name: 'Create: Heat'
   plan: OPTIONAL
   status: BLOCKED_DEPS
+  in_progress: ready
   source: ffSupver/CreateHeat
   modrinth: ''
   curseforge: ''
@@ -443,6 +487,7 @@
   name: Diesel Generators
   plan: OPTIONAL
   status: BLOCKED_DEPS
+  in_progress: ready
   source: george8188625/Create-Diesel-Generators
   modrinth: create-diesel-generators
   curseforge: ''
@@ -453,6 +498,7 @@
   name: Interiors
   plan: OPTIONAL
   status: BLOCKED_DEPS
+  in_progress: ready
   source: aesefficio/CreateInteriorsMod
   modrinth: interiors
   curseforge: ''
@@ -463,6 +509,7 @@
   name: Bells & Whistles
   plan: OPTIONAL
   status: BLOCKED_DEPS
+  in_progress: ready
   source: aesefficio/BellsAndWhistlesMod
   modrinth: bellsandwhistles
   curseforge: ''
@@ -473,6 +520,7 @@
   name: Create Deco
   plan: OPTIONAL
   status: BLOCKED_DEPS
+  in_progress: ready
   source: talrey/CreateDeco
   modrinth: create-deco
   curseforge: ''
@@ -483,6 +531,7 @@
   name: Create Mob Farming
   plan: USE
   status: BLOCKED_DEPS
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: create-mob-farming
@@ -493,6 +542,7 @@
   name: Create Jetpack
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: PssbleTrngle/CreateJetpack
   modrinth: create-jetpack
   curseforge: ''
@@ -503,6 +553,7 @@
   name: 'Create: Power Loader'
   plan: MERGE
   status: BLOCKED_DEPS
+  in_progress: ready
   source: hlysine/create_power_loader
   modrinth: create-power-loader
   curseforge: ''
@@ -513,6 +564,7 @@
   name: Train Perspective
   plan: MERGE
   status: BLOCKED_DEPS
+  in_progress: ready
   source: der-fruhling/create-train-perspective
   modrinth: create-train-perspective
   curseforge: ''
@@ -523,6 +575,7 @@
   name: Trading Floor
   plan: OPTIONAL
   status: BLOCKED_DEPS
+  in_progress: ready
   source: cakeGit/Create-Trading-Floor
   modrinth: create-trading-floor
   curseforge: ''
@@ -533,6 +586,7 @@
   name: Create Crafts & Additions
   plan: REF
   status: BLOCKED_DEPS
+  in_progress: ready
   source: mrh0/createaddition
   modrinth: createaddition
   curseforge: ''
@@ -543,6 +597,7 @@
   name: 'Create: New Age'
   plan: REF
   status: BLOCKED_DEPS
+  in_progress: ready
   source: gitlab:antarcticgardens/create-new-age
   modrinth: create-new-age
   curseforge: ''
@@ -553,6 +608,7 @@
   name: 'Create: Constellation'
   plan: REF
   status: BLOCKED_DEPS
+  in_progress: ready
   source: L1kerr/create-constellation
   modrinth: create-constellation
   curseforge: create-constellation
@@ -563,6 +619,7 @@
   name: Farmer's Delight
   plan: USE
   status: REBASE
+  in_progress: work
   source: vectorwing/FarmersDelight
   modrinth: farmers-delight
   curseforge: farmers-delight
@@ -573,6 +630,7 @@
   name: Central Kitchen
   plan: MERGE
   status: BLOCKED_DEPS
+  in_progress: ready
   source: DragonsPlusMinecraft/CreateCentralKitchen
   modrinth: create-central-kitchen
   curseforge: create-central-kitchen
@@ -583,6 +641,7 @@
   name: End's Delight
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: FoggyHillside/End-s-Delight
   modrinth: ends-delight
   curseforge: ends-delight
@@ -593,6 +652,7 @@
   name: 'Farmer''s Cutting: Regions Unexplored'
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: Joshcraft2002/farmers-cutting
   modrinth: farmers-cutting-regions-unexplored
   curseforge: farmers-cutting-regions-unexplored
@@ -603,6 +663,7 @@
   name: 'Farmer''s Cutting: Oh The Biomes We''ve Gone'
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: Joshcraft2002/farmers-cutting
   modrinth: farmers-cutting-oh-the-biomes-weve-gone
   curseforge: farmers-cutting-oh-the-biomes-weve-gone
@@ -613,6 +674,7 @@
   name: 'Farmer''s Cutting: Biomes O'' Plenty'
   plan: OPTIONAL
   status: OPTIONAL
+  in_progress: ready
   source: Joshcraft2002/farmers-cutting
   modrinth: farmers-cutting-biomes-o-plenty
   curseforge: farmers-cutting-biomes-o-plenty
@@ -623,6 +685,7 @@
   name: Ars Nouveau's Flavors & Delight
   plan: MERGE
   status: WAIT
+  in_progress: ready
   source: Minecraft-LightLand/Ars-Nouveau-Flavors-Delight
   modrinth: arsdelight
   curseforge: ''
@@ -633,6 +696,7 @@
   name: Avaritia's Delight
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: Nova-Committee/Avaritia-Delight
   modrinth: avaritias-delight
   curseforge: avaritias-delight
@@ -643,6 +707,7 @@
   name: Occult Delight
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: Sebastrn/OccultDelight
   modrinth: occult-delight
   curseforge: occult-delight
@@ -653,6 +718,7 @@
   name: MekanismDelight
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: mochi-753/MekanismDelight
   modrinth: mekanismdelight
   curseforge: mekanismdelight
@@ -663,6 +729,7 @@
   name: Farmer's Delight × MineColonies Compatibility Patch
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: anclyakeks/minecolonies-farmers-delight-compat
   modrinth: ''
   curseforge: farmers-delight-minecolonies-compatibility-patch
@@ -673,6 +740,7 @@
   name: KubeJS Delight
   plan: MERGE
   status: QA
+  in_progress: work
   source: QinomeD/kubejsdelight
   modrinth: kubejs-delight
   curseforge: kubejs-delight
@@ -683,6 +751,7 @@
   name: Jade / Farmer's Delight Compatibility
   plan: MERGE
   status: BLOCKED_LICENSE
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: jade-farmers-delight-compatibility
@@ -693,6 +762,7 @@
   name: Delightful Creators
   plan: REF
   status: REF
+  in_progress: ready
   source: Flomik10002/DelightfulCreatorsForge
   modrinth: delightful-creators
   curseforge: delightful-creators-forge
@@ -703,6 +773,7 @@
   name: 'Create: Ratatouille Fried Delights'
   plan: REF
   status: BLOCKED_DEPS
+  in_progress: ready
   source: TeamStarfruit/RatatouilleFriedDelights
   modrinth: create-ratatouille-fried-delights
   curseforge: create-ratatouille-fried-delights
@@ -713,6 +784,7 @@
   name: Ocean's Delight
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: Scouter456/Oceans_Delight
   modrinth: oceans-delight
   curseforge: oceans-delight
@@ -723,6 +795,7 @@
   name: Expanded Delight
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: ianm1647/expandeddelight
   modrinth: expanded-delight
   curseforge: expanded-delight
@@ -733,6 +806,7 @@
   name: My Nether's Delight
   plan: MERGE
   status: BLOCKED_LICENSE
+  in_progress: ready
   source: SoyTutta/MyNethersDelight
   modrinth: my-nethers-delight
   curseforge: my-nethers-delight
@@ -743,6 +817,7 @@
   name: Miner's Delight
   plan: MERGE
   status: BLOCKED_LICENSE
+  in_progress: ready
   source: SammySemicolon/MinersDelight
   modrinth: miners-delight
   curseforge: ''
@@ -753,6 +828,7 @@
   name: Storage Delight / Crate Delight
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: axperty/storagedelight
   modrinth: storage-delight
   curseforge: ''
@@ -763,6 +839,7 @@
   name: Modern Industrialization
   plan: REBASE
   status: QA
+  in_progress: work
   source: AztechMC/Modern-Industrialization
   modrinth: modern-industrialization
   curseforge: ''
@@ -774,6 +851,7 @@
   name: Tesseract API
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: Swedz/tesseract-neoforge
   modrinth: tesseract-api
   curseforge: ''
@@ -784,6 +862,7 @@
   name: Extended Industrialization
   plan: PORT
   status: QA
+  in_progress: work
   source: Swedz/Extended-Industrialization
   modrinth: extended-industrialization
   curseforge: ''
@@ -794,6 +873,7 @@
   name: Industrialization Overdrive
   plan: PORT
   status: QA
+  in_progress: work
   source: Phantom-n-Co/Industrialization-Overdrive
   modrinth: industrialization-overdrive
   curseforge: ''
@@ -806,6 +886,7 @@
   name: Yet Another Industrialization
   plan: PORT
   status: PORT
+  in_progress: work
   source: Luligabi1/YetAnotherIndustrialization
   modrinth: yet-another-industrialization
   curseforge: ''
@@ -816,6 +897,7 @@
   name: MI Tweaks
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: Swedz/MI-Tweaks
   modrinth: mi-tweaks
   curseforge: ''
@@ -826,6 +908,7 @@
   name: MI Sound Addon
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: TheStaticVoid/MI-Sound-Addon
   modrinth: ''
   curseforge: ''
@@ -836,6 +919,7 @@
   name: MI Hand Crank Power
   plan: REF
   status: REF
+  in_progress: ready
   source: ''
   modrinth: mi-hand-crank-power!
   curseforge: ''
@@ -846,6 +930,7 @@
   name: Mekanism (+Generators/Tools/Additions) Version Locked
   plan: USE
   status: QA
+  in_progress: work
   source: mekanism/Mekanism
   modrinth: ''
   curseforge: mekanism-tools-version-locked
@@ -856,6 +941,7 @@
   name: Applied Mekanistics
   plan: PORT
   status: QA
+  in_progress: work
   source: AppliedEnergistics/Applied-Mekanistics
   modrinth: applied-mekanistics
   curseforge: ''
@@ -866,6 +952,7 @@
   name: Mekanism Extras
   plan: USE
   status: QA
+  in_progress: work
   source: lostmyself8/Mekanism-Extras
   modrinth: ''
   curseforge: ''
@@ -876,6 +963,7 @@
   name: Evolved Mekanism
   plan: USE
   status: PORT
+  in_progress: work
   source: git-em.iglee.fr
   modrinth: evolved-mekanism
   curseforge: ''
@@ -886,6 +974,7 @@
   name: Evolved Mekanism Extras
   plan: USE
   status: PORT
+  in_progress: work
   source: masyumero/EvolvedMekanismExtras
   modrinth: ''
   curseforge: evolved-mekanism-extras
@@ -896,6 +985,7 @@
   name: 'Mekanism: More Machine'
   plan: OPTIONAL
   status: QA
+  in_progress: work
   source: lostmyself8/Mekanism-MoreMachine
   modrinth: mekanismmoremachine
   curseforge: ''
@@ -906,6 +996,7 @@
   name: TFMG ↔ Mekanism
   plan: MERGE
   status: WAIT
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: ''
@@ -916,6 +1007,7 @@
   name: Ender IO
   plan: USE
   status: REBASE
+  in_progress: work
   source: Team-EnderIO/EnderIO
   modrinth: enderio
   curseforge: ''
@@ -926,6 +1018,7 @@
   name: Endergy
   plan: USE
   status: QA
+  in_progress: work
   source: Team-EnderIO/Endergy
   modrinth: ''
   curseforge: ''
@@ -936,6 +1029,7 @@
   name: 'Ender IO: Evolution'
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: ''
   modrinth: enderio_evolution
   curseforge: ''
@@ -946,6 +1040,7 @@
   name: Applied Energistics 2
   plan: USE
   status: USE_OURS
+  in_progress: ready
   source: AppliedEnergistics/Applied-Energistics-2
   modrinth: ae2
   curseforge: ''
@@ -956,6 +1051,7 @@
   name: Create Stock Bridge
   plan: PORT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: tom5454/Create-Stock-Bridge
   modrinth: create-stock-bridge
   curseforge: create-stock-bridge
@@ -966,6 +1062,7 @@
   name: AdvancedAE
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: pedroksl/AdvancedAE
   modrinth: advancedae
   curseforge: ''
@@ -976,6 +1073,7 @@
   name: Expanded AE (expandedae)
   plan: REBASE
   status: QA
+  in_progress: work
   source: AE2-Unofficial-Extended-Life-Modern/expandedae
   modrinth: expanded-ae
   curseforge: expanded-ae
@@ -986,6 +1084,7 @@
   name: ExtendedAE (extendedae)
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: GlodBlock/ExtendedAE
   modrinth: ''
   curseforge: ex-pattern-provider
@@ -996,6 +1095,7 @@
   name: MEGA Cells
   plan: USE
   status: QA
+  in_progress: work
   source: 62832/MEGACells
   modrinth: mega
   curseforge: ''
@@ -1006,6 +1106,7 @@
   name: AE2 Things (AE2Things-Forge)
   plan: PORT
   status: QA
+  in_progress: work
   source: Technici4n/AE2Things-Forge
   modrinth: ae2things
   curseforge: ''
@@ -1016,6 +1117,7 @@
   name: Better P2P
   plan: USE
   status: QA
+  in_progress: work
   source: LasmGratel/BetterP2P
   modrinth: betterp2p
   curseforge: ''
@@ -1026,6 +1128,7 @@
   name: Kotlin for Forge
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: thedarkcolour/KotlinForForge
   modrinth: kotlin-for-forge
   curseforge: kotlin-for-forge
@@ -1036,6 +1139,7 @@
   name: Applied Botanics
   plan: OPTIONAL
   status: WAIT
+  in_progress: ready
   source: ramidzkh/Applied-Botanics
   modrinth: applied-botanics
   curseforge: ''
@@ -1046,6 +1150,7 @@
   name: Polymorph
   plan: MERGE
   status: QA
+  in_progress: work
   source: Aminoquiz/polymorph_plus
   modrinth: polymorph
   curseforge: ''
@@ -1056,6 +1161,7 @@
   name: Construction Sticks
   plan: MERGE
   status: USE_READY
+  in_progress: ready
   source: Mrbysco/ConstructionSticks
   modrinth: construction-sticks
   curseforge: ''
@@ -1066,6 +1172,7 @@
   name: Building Gadgets 2
   plan: MERGE
   status: QA
+  in_progress: work
   source: Direwolf20-MC/BuildingGadgets2 (ветка 21.6 = 26.1.2)
   modrinth: ''
   curseforge: ''
@@ -1076,6 +1183,7 @@
   name: Applied Generators
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: sapporo1101/AppliedGenerators
   modrinth: applied-generators
   curseforge: applied-generators
@@ -1086,6 +1194,7 @@
   name: Polymorphic Energistics
   plan: MERGE
   status: QA
+  in_progress: work
   source: 62832/PolymorphicEnergistics
   modrinth: polymorphic-energistics
   curseforge: ''
@@ -1096,6 +1205,7 @@
   name: AE Compendium
   plan: MERGE
   status: QA
+  in_progress: work
   source: наш
   modrinth: ''
   curseforge: ''
@@ -1106,6 +1216,7 @@
   name: AE2WTLib (AE2 Wireless Terminals)
   plan: MERGE
   status: QA
+  in_progress: work
   source: Mari023/AE2WirelessTerminalLibrary (тег 26.1.1-beta)
   modrinth: applied-energistics-2-wireless-terminals
   curseforge: ''
@@ -1116,6 +1227,7 @@
   name: Curios API
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: TheIllusiveC4/Curios (ветка 26.1.2)
   modrinth: curios
   curseforge: curios
@@ -1126,6 +1238,7 @@
   name: BlockUI
   plan: REBASE
   status: REBASE
+  in_progress: work
   source: ldtteam/BlockUI
   modrinth: ''
   curseforge: ''
@@ -1137,6 +1250,7 @@
   name: Domum Ornamentum
   plan: REBASE
   status: QA
+  in_progress: work
   source: ldtteam/Domum-Ornamentum
   modrinth: ''
   curseforge: ''
@@ -1147,6 +1261,7 @@
   name: Structurize
   plan: REBASE
   status: REBASE
+  in_progress: work
   source: ldtteam/Structurize
   modrinth: ''
   curseforge: ''
@@ -1157,6 +1272,7 @@
   name: Multi-Piston
   plan: REBASE
   status: USE_OURS
+  in_progress: ready
   source: ldtteam/Piston-Unlimited
   modrinth: ''
   curseforge: ''
@@ -1167,6 +1283,7 @@
   name: MineColonies
   plan: REBASE
   status: QA
+  in_progress: work
   source: ldtteam/minecolonies
   modrinth: minecolonies
   curseforge: ''
@@ -1177,6 +1294,7 @@
   name: Trade Post
   plan: REBASE
   status: QA
+  in_progress: work
   source: armele/mctradepost-retro
   modrinth: ''
   curseforge: mc-trade-post
@@ -1187,6 +1305,7 @@
   name: Warehouse Workshop
   plan: REBASE
   status: QA
+  in_progress: work
   source: armele/warehouseWorkshop
   modrinth: ''
   curseforge: warehouse-workshop-a-minecolonies-add-on
@@ -1197,6 +1316,7 @@
   name: Greenhouse Gardener
   plan: REBASE
   status: QA
+  in_progress: work
   source: armele/greenhousegardener
   modrinth: ''
   curseforge: ''
@@ -1207,6 +1327,7 @@
   name: Volcanic Mason
   plan: PORT
   status: QA
+  in_progress: work
   source: ferriarnus/VolcanicMason
   modrinth: ''
   curseforge: volcanic-mason
@@ -1217,6 +1338,7 @@
   name: Pathfinding Edition
   plan: PORT
   status: QA
+  in_progress: work
   source: ARxyt/ColonyPathingEdition
   modrinth: pathfinding-edition-for-minecolonies
   curseforge: ''
@@ -1227,6 +1349,7 @@
   name: JadeColonies
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: uecasm/jadecolonies
   modrinth: ''
   curseforge: ''
@@ -1237,6 +1360,7 @@
   name: MineColonies Jade Crops
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: alexkond12/MineColonies-Jade-crops
   modrinth: minecolonies-jade-crops-addon
   curseforge: ''
@@ -1247,6 +1371,7 @@
   name: colony4cc
   plan: MERGE
   status: QA
+  in_progress: work
   source: uecasm/colony4cc
   modrinth: ''
   curseforge: ''
@@ -1257,6 +1382,7 @@
   name: MineColonies Compatibility
   plan: MERGE
   status: QA
+  in_progress: work
   source: gisellevonbingen-Minecraft/MineColonies_Compatibility
   modrinth: ''
   curseforge: ''
@@ -1267,6 +1393,7 @@
   name: MineColonies Tweaks
   plan: MERGE
   status: QA
+  in_progress: work
   source: gisellevonbingen-Minecraft/MineColonies_Tweaks
   modrinth: ''
   curseforge: minecolonies-tweaks
@@ -1277,6 +1404,7 @@
   name: MineColonies Gun Tweaks
   plan: SKIP
   status: SKIP
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: minecolonies-gun-tweaks
@@ -1287,6 +1415,7 @@
   name: Civillis
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: MaoxnZ/Civillis
   modrinth: civillis
   curseforge: ''
@@ -1297,6 +1426,7 @@
   name: War N Taxes
   plan: PORT
   status: BLOCKED_LICENSE
+  in_progress: ready
   source: mchivelli/War-N-Taxes-Mod-Minecolonies-Addon
   modrinth: minecolony-tax-addon
   curseforge: ''
@@ -1307,6 +1437,7 @@
   name: War 'n Nobility
   plan: OPTIONAL
   status: BLOCKED_LICENSE
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: war-n-nobility
@@ -1317,6 +1448,7 @@
   name: Talking Colonists
   plan: OPTIONAL
   status: OPTIONAL
+  in_progress: ready
   source: talking-colonists/talking-colonists
   modrinth: talking-colonists-(minecolonies-addon)
   curseforge: ''
@@ -1327,6 +1459,7 @@
   name: EasyColony
   plan: OPTIONAL
   status: QA
+  in_progress: work
   source: Sxtkl123/EasyColony
   modrinth: ''
   curseforge: easycolony-addon-for-minecolonies
@@ -1337,6 +1470,7 @@
   name: Better With MineColonies
   plan: MERGE
   status: QA
+  in_progress: work
   source: gitlab:kreezxil/better-with-minecolonies
   modrinth: better-with-minecolonies
   curseforge: ''
@@ -1347,6 +1481,7 @@
   name: Extra Additions Revamped
   plan: MERGE
   status: QA
+  in_progress: work
   source: ''
   modrinth: extra-additions-revamped
   curseforge: ''
@@ -1357,6 +1492,7 @@
   name: Colony Build Mode
   plan: PORT
   status: QA
+  in_progress: work
   source: ''
   modrinth: minecolonies-build-mode
   curseforge: ''
@@ -1367,6 +1503,7 @@
   name: Minecolonies Curios Compat
   plan: PORT
   status: QA
+  in_progress: work
   source: pcbzzz/colony-curios
   modrinth: colony-curios
   curseforge: ''
@@ -1377,6 +1514,7 @@
   name: Byzantine / Shogun / Nile styles
   plan: USE
   status: QA
+  in_progress: work
   source: ''
   modrinth: byzantine-styles-pack-for-minecolonies
   curseforge: byzantine-styles-pack-for-minecolonies
@@ -1387,6 +1525,7 @@
   name: ColonyLink
   plan: PORT
   status: PORT
+  in_progress: work
   source: am0rphe/ColonyLink
   modrinth: ''
   curseforge: ''
@@ -1398,6 +1537,7 @@
   name: 'MineColonies: Universal Resources'
   plan: PORT
   status: QA
+  in_progress: work
   source: AymanDev/MineColonies-Universal-Resources
   modrinth: minecolonies-universal-resources
   curseforge: ''
@@ -1408,6 +1548,7 @@
   name: Palette Swap for MineColonies
   plan: PORT
   status: QA
+  in_progress: work
   source: DarkAges773/minecolonies-tfc
   modrinth: ''
   curseforge: ''
@@ -1418,6 +1559,7 @@
   name: MineColonies × TerraFirmaCraft
   plan: SKIP
   status: SKIP
+  in_progress: ready
   source: DarkAges773/minecolonies-tfc
   modrinth: ''
   curseforge: ''
@@ -1428,6 +1570,7 @@
   name: AE2 MineColonies Colony Exporter
   plan: REF
   status: REF
+  in_progress: ready
   source: Lysdex/AE2-Minecolonies-Integrator-MC-1.21.1-v2
   modrinth: ''
   curseforge: ''
@@ -1438,6 +1581,7 @@
   name: ColonialSuite
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -1448,6 +1592,7 @@
   name: Colonial Computers
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -1458,6 +1603,7 @@
   name: Colonial Logistics
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -1468,6 +1614,7 @@
   name: Colonial Construction
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -1478,6 +1625,7 @@
   name: Colonial AI & Performance
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -1488,6 +1636,7 @@
   name: Colonial Borders
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -1498,6 +1647,7 @@
   name: CodeChickenLib
   plan: PORT
   status: QA
+  in_progress: work
   source: TheCBProject/CodeChickenLib
   modrinth: codechicken-lib
   curseforge: ''
@@ -1508,6 +1658,7 @@
   name: Brandon's Core
   plan: PORT
   status: PORT
+  in_progress: work
   source: Draconic-Inc/BrandonsCore
   modrinth: brandons-core
   curseforge: ''
@@ -1519,6 +1670,7 @@
   name: Draconic Evolution
   plan: PORT
   status: PORT
+  in_progress: work
   source: Draconic-Inc/Draconic-Evolution
   modrinth: draconic-evolution
   curseforge: ''
@@ -1529,6 +1681,7 @@
   name: Chaotic Energy Crystal
   plan: PORT
   status: PORT
+  in_progress: work
   source: lostmyself8/Chaotic-Energy-Crystal
   modrinth: chaotic-energy-crystal
   curseforge: ''
@@ -1539,6 +1692,7 @@
   name: Retro Draconic
   plan: REF
   status: REF
+  in_progress: ready
   source: Ocle42/Retro-Draconic
   modrinth: ''
   curseforge: retro-draconic
@@ -1549,6 +1703,7 @@
   name: Draconic Additions
   plan: OPTIONAL
   status: OPTIONAL
+  in_progress: ready
   source: FoxMcloud5655/Draconic-Additions
   modrinth: ''
   curseforge: draconicadditions
@@ -1559,6 +1714,7 @@
   name: Draconic Insight
   plan: REF
   status: REF
+  in_progress: ready
   source: tassis/draconic-insight
   modrinth: ''
   curseforge: draconic-insight
@@ -1569,6 +1725,7 @@
   name: Re:Avaritia
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: Nova-Committee/Re-Avaritia
   modrinth: re-avaritia
   curseforge: ''
@@ -1579,6 +1736,7 @@
   name: Extended Crafting
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: BlakeBr0/ExtendedCrafting
   modrinth: extended-crafting
   curseforge: ''
@@ -1589,6 +1747,7 @@
   name: Ultimate Avaritia Additions
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: ultimate-avaritia-additions
@@ -1599,6 +1758,7 @@
   name: Re:Avaritia IO
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: A8T1N/Re-Avaritia-IO
   modrinth: re-avaritia-io
   curseforge: ''
@@ -1609,6 +1769,7 @@
   name: Avaritia Easy
   plan: SKIP
   status: SKIP
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: ''
@@ -1619,6 +1780,7 @@
   name: Avaritia Universal
   plan: SKIP
   status: SKIP
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: ''
@@ -1629,6 +1791,7 @@
   name: TaCZ Renovated
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: q14433686-arch/TaCZ_Renovated
   modrinth: ''
   curseforge: unofficial-tacz-renovated
@@ -1639,6 +1802,7 @@
   name: TaCZ Addon
   plan: PORT
   status: PORT
+  in_progress: work
   source: Mafuyu404/TACZ-addon
   modrinth: taczaddon
   curseforge: ''
@@ -1649,6 +1813,7 @@
   name: TACZ NPCs
   plan: PORT
   status: BLOCKED_LICENSE
+  in_progress: ready
   source: Corrinedev/tacznpcs_refactor
   modrinth: tacz-npcs
   curseforge: ''
@@ -1659,6 +1824,7 @@
   name: TaCZ Raycast
   plan: REF
   status: REF
+  in_progress: ready
   source: ''
   modrinth: tacz-raycast
   curseforge: ''
@@ -1669,6 +1835,7 @@
   name: Superb Warfare
   plan: PORT
   status: WAIT
+  in_progress: ready
   source: Mercurows/SuperbWarfare
   modrinth: superb-warfare
   curseforge: ''
@@ -1679,6 +1846,7 @@
   name: Superb Extras
   plan: REF
   status: REF
+  in_progress: ready
   source: thefakedevs/superb_extras
   modrinth: superb-extras
   curseforge: ''
@@ -1689,6 +1857,7 @@
   name: Superb Warfare Block Expansion
   plan: OPTIONAL
   status: OPTIONAL
+  in_progress: ready
   source: ''
   modrinth: superb-warfare-block-expansion
   curseforge: ''
@@ -1699,6 +1868,7 @@
   name: Better Combat
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: ZsoltMolnarrr/BetterCombat
   modrinth: better-combat
   curseforge: ''
@@ -1709,6 +1879,7 @@
   name: The Hordes
   plan: USE
   status: QA
+  in_progress: work
   source: SmileycorpMC/The-Hordes
   modrinth: the-hordes
   curseforge: ''
@@ -1719,6 +1890,7 @@
   name: Not Enough Creepers
   plan: SKIP
   status: SKIP
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: not-enough-creepers-mod
@@ -1729,6 +1901,7 @@
   name: Silent Gear
   plan: USE
   status: QA
+  in_progress: work
   source: SilentChaos512/Silent-Gear (ветка 26.1.x)
   modrinth: silent-gear
   curseforge: silent-gear
@@ -1739,6 +1912,7 @@
   name: Silent Lib
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: SilentChaos512/SilentLib
   modrinth: silent-lib
   curseforge: silent-lib
@@ -1749,6 +1923,7 @@
   name: Occultism
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: klikli-dev/occultism
   modrinth: occultism
   curseforge: ''
@@ -1759,6 +1934,7 @@
   name: Theurgy
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: klikli-dev/theurgy
   modrinth: theurgy
   curseforge: ''
@@ -1769,6 +1945,7 @@
   name: Neo Vitae
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: breakinblocks/NeoVitae
   modrinth: neovitae
   curseforge: ''
@@ -1779,6 +1956,7 @@
   name: Just Another Witchery Remake
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: ''
   modrinth: just-another-witchery-remake
   curseforge: ''
@@ -1789,6 +1967,7 @@
   name: Ars Nouveau
   plan: PORT
   status: WAIT
+  in_progress: ready
   source: baileyholl/Ars-Nouveau
   modrinth: ars-nouveau
   curseforge: ''
@@ -1799,6 +1978,7 @@
   name: Ars Elemental
   plan: PORT
   status: WAIT
+  in_progress: ready
   source: Lyrellion/Ars-Elemancy
   modrinth: ars-elemancy
   curseforge: ''
@@ -1809,6 +1989,7 @@
   name: Ars Additions
   plan: PORT
   status: WAIT
+  in_progress: ready
   source: Jarva/Ars-Additions
   modrinth: ars-additions
   curseforge: ''
@@ -1819,6 +2000,7 @@
   name: Starbuncle Mania
   plan: PORT
   status: WAIT
+  in_progress: ready
   source: Alexthw46/StarbuncleMania
   modrinth: ''
   curseforge: starbunclemania
@@ -1829,6 +2011,7 @@
   name: Not Enough Glyphs
   plan: PORT
   status: WAIT
+  in_progress: ready
   source: Alexthw46/NotEnoughGlyphs
   modrinth: not-enough-glyphs
   curseforge: ''
@@ -1839,6 +2022,7 @@
   name: Ars Technica
   plan: PORT
   status: WAIT
+  in_progress: ready
   source: zeroregard/Ars-Technica
   modrinth: ''
   curseforge: ars-technica
@@ -1849,6 +2033,7 @@
   name: Botania
   plan: WAIT
   status: WAIT
+  in_progress: ready
   source: VazkiiMods/Botania
   modrinth: botania
   curseforge: ''
@@ -1859,6 +2044,7 @@
   name: Iron's Spells 'n Spellbooks
   plan: WAIT
   status: WAIT
+  in_progress: ready
   source: iron431/irons-spells-n-spellbooks
   modrinth: irons-spells-n-spellbooks
   curseforge: ''
@@ -1869,6 +2055,7 @@
   name: Regrowth
   plan: PORT
   status: QA
+  in_progress: work
   source: mactso/Regrowth
   modrinth: regrowth
   curseforge: ''
@@ -1879,6 +2066,7 @@
   name: Dynamic Trees
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: DynamicTreesTeam/DynamicTrees
   modrinth: dynamictrees
   curseforge: ''
@@ -1889,6 +2077,7 @@
   name: Oh The Trees You'll Grow
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: CorgiTaco/Oh-The-Trees-Youll-Grow
   modrinth: oh-the-trees-youll-grow
   curseforge: ''
@@ -1899,6 +2088,7 @@
   name: Regions Unexplored
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: Apollounknowndev/RegionsUnexplored
   modrinth: regions-unexplored
   curseforge: ''
@@ -1909,6 +2099,7 @@
   name: 'Regions Unexplored: Expansion'
   plan: PORT
   status: DONE
+  in_progress: ready
   source: ''
   modrinth: regions-unexplored-expansion
   curseforge: ''
@@ -1919,6 +2110,7 @@
   name: Lithostitched
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: Apollounknowndev/lithostitched
   modrinth: lithostitched
   curseforge: ''
@@ -1929,6 +2121,7 @@
   name: Oh The Biomes We've Gone
   plan: USE
   status: WAIT
+  in_progress: ready
   source: Potion-Studios/Oh-The-Biomes-Weve-Gone
   modrinth: oh-the-biomes-weve-gone
   curseforge: ''
@@ -1939,6 +2132,7 @@
   name: Biomes O' Plenty
   plan: OPTIONAL
   status: OPTIONAL
+  in_progress: ready
   source: Glitchfiend/BiomesOPlenty
   modrinth: biomes-o-plenty
   curseforge: biomes-o-plenty
@@ -1949,6 +2143,7 @@
   name: Chunky
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: pop4959/Chunky
   modrinth: chunky
   curseforge: ''
@@ -1959,6 +2154,7 @@
   name: YUNG's Better Mineshafts
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: YUNG-GANG/YUNGs-Better-Mineshafts
   modrinth: yungs-better-mineshafts
   curseforge: ''
@@ -1969,6 +2165,7 @@
   name: YUNG's Better Dungeons
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: YUNG-GANG/YUNGs-Better-Dungeons
   modrinth: yungs-better-dungeons
   curseforge: ''
@@ -1979,6 +2176,7 @@
   name: YUNG's Better Strongholds
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: YUNG-GANG/YUNGs-Better-Strongholds
   modrinth: yungs-better-strongholds
   curseforge: ''
@@ -1989,6 +2187,7 @@
   name: YUNG's Better Ocean Monuments
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: YUNG-GANG/YUNGs-Better-Ocean-Monuments
   modrinth: yungs-better-ocean-monuments
   curseforge: ''
@@ -1999,6 +2198,7 @@
   name: Dungeons and Taverns Mineshaft Overhaul
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: ''
   modrinth: dungeons-and-taverns-mineshaft-overhaul
   curseforge: ''
@@ -2009,6 +2209,7 @@
   name: Dungeons and Taverns Ocean Monument Overhaul
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: ''
   modrinth: dungeons-and-taverns-ocean-monument-overhaul
   curseforge: ''
@@ -2019,6 +2220,7 @@
   name: Dungeons and Taverns
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: ''
   modrinth: dungeons-and-taverns
   curseforge: ''
@@ -2029,6 +2231,7 @@
   name: Sparse Structures
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: MaxenceDC/sparsestructures
   modrinth: sparsestructures
   curseforge: ''
@@ -2039,6 +2242,7 @@
   name: Lootr
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: noobanidus/lootr
   modrinth: lootr
   curseforge: ''
@@ -2049,6 +2253,7 @@
   name: Better Archeology
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: ''
   modrinth: better-archeology
   curseforge: ''
@@ -2059,6 +2264,7 @@
   name: Archaeology bridge
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -2069,6 +2275,7 @@
   name: GachaAddiction
   plan: USE
   status: QA
+  in_progress: work
   source: Wang-Xiao-Jing/GachaAddiction
   modrinth: gachaaddiction
   curseforge: gachaaddiction
@@ -2079,6 +2286,7 @@
   name: Treasure Bags
   plan: PORT
   status: QA
+  in_progress: work
   source: SilentChaos512/Treasure-Bags
   modrinth: treasure-bags
   curseforge: treasure-bags
@@ -2089,6 +2297,7 @@
   name: Loot Bundles
   plan: PORT
   status: BLOCKED_LICENSE
+  in_progress: ready
   source: JDKDigital/lootbundles
   modrinth: loot-bundles
   curseforge: loot-bundles
@@ -2099,6 +2308,7 @@
   name: ColorTooltips
   plan: PORT
   status: QA
+  in_progress: work
   source: Yanbwe/ColorTooltips
   modrinth: colortooltips
   curseforge: colortooltips
@@ -2109,6 +2319,7 @@
   name: Confluence Magic Lib
   plan: USE
   status: QA
+  in_progress: work
   source: Magic-team-jvav/Confluence-Magic-Lib
   modrinth: ''
   curseforge: ''
@@ -2119,6 +2330,7 @@
   name: Clavis
   plan: USE
   status: BLOCKED_LICENSE
+  in_progress: ready
   source: Octo-Studios/clavis
   modrinth: clavis
   curseforge: clavis
@@ -2129,6 +2341,7 @@
   name: JourneyMap
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: TeamJM/journeymap
   modrinth: journeymap
   curseforge: ''
@@ -2139,6 +2352,7 @@
   name: JourneyMap Teams
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: mysticdrew/journeymap-teams
   modrinth: journeymap-teams
   curseforge: ''
@@ -2149,6 +2363,7 @@
   name: MapFrontiers
   plan: USE
   status: QA
+  in_progress: work
   source: ''
   modrinth: mapfrontiers
   curseforge: mapfrontiers
@@ -2159,6 +2374,7 @@
   name: ModUpdater
   plan: USE
   status: QA
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -2169,6 +2385,7 @@
   name: Nature's Compass
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: MattCzyr/NaturesCompass
   modrinth: natures-compass
   curseforge: ''
@@ -2179,6 +2396,7 @@
   name: Explorer's Compass
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: MattCzyr/ExplorersCompass
   modrinth: explorers-compass
   curseforge: ''
@@ -2189,6 +2407,7 @@
   name: Waystones
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: TwelveIterations/Waystones
   modrinth: waystones
   curseforge: ''
@@ -2199,6 +2418,7 @@
   name: 'CC: Tweaked'
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: cc-tweaked/CC-Tweaked
   modrinth: cc-tweaked
   curseforge: ''
@@ -2209,6 +2429,7 @@
   name: Advanced Peripherals
   plan: OPTIONAL
   status: QA
+  in_progress: work
   source: IntelligenceModding/AdvancedPeripherals
   modrinth: advancedperipherals
   curseforge: ''
@@ -2219,6 +2440,7 @@
   name: Easy Mob Spawn Control
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: ''
   modrinth: easy-mob-spawn-control
   curseforge: ''
@@ -2229,6 +2451,7 @@
   name: Simple Voice Chat
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: henkelmax/simple-voice-chat
   modrinth: simple-voice-chat
   curseforge: ''
@@ -2239,6 +2462,7 @@
   name: Flashback
   plan: OPTIONAL
   status: SKIP
+  in_progress: ready
   source: Moulberry/Flashback
   modrinth: flashback
   curseforge: ''
@@ -2249,6 +2473,7 @@
   name: Replay Mod (NeoForge-порт, вместо Flashback)
   plan: PORT
   status: QA
+  in_progress: work
   source: ReplayMod/ReplayMod
   modrinth: replaymod
   curseforge: ''
@@ -2259,6 +2484,7 @@
   name: Sinytra Connector
   plan: OPTIONAL
   status: OPTIONAL
+  in_progress: ready
   source: Sinytra/Connector
   modrinth: connector
   curseforge: sinytra-connector
@@ -2269,6 +2495,7 @@
   name: Forgified Fabric API
   plan: OPTIONAL
   status: OPTIONAL
+  in_progress: ready
   source: Sinytra/ForgifiedFabricAPI
   modrinth: forgified-fabric-api
   curseforge: forgified-fabric-api
@@ -2279,6 +2506,7 @@
   name: Connector Extras
   plan: OPTIONAL
   status: OPTIONAL
+  in_progress: ready
   source: Sinytra/ConnectorExtras
   modrinth: connector-extras
   curseforge: connector-extras
@@ -2289,6 +2517,7 @@
   name: AutoTrash Slot
   plan: USE
   status: BLOCKED_LICENSE
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: ''
@@ -2299,6 +2528,7 @@
   name: Olafs Relatively Placed Blocks (Unofficial Neoforge Port)
   plan: SKIP
   status: SKIP
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: olafs-relatively-placed-blocks-unofficial-neoforge
@@ -2309,6 +2539,7 @@
   name: spark
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: lucko/spark
   modrinth: spark
   curseforge: ''
@@ -2319,6 +2550,7 @@
   name: Lithium
   plan: USE
   status: QA
+  in_progress: work
   source: caffeinemc/lithium-fabric
   modrinth: lithium
   curseforge: ''
@@ -2329,6 +2561,7 @@
   name: Optimization Compendium
   plan: MERGE
   status: QA
+  in_progress: work
   source: own (forks/Optimization-Compendium, merge-modjars.py)
   modrinth: ''
   curseforge: ''
@@ -2339,6 +2572,7 @@
   name: Staaaaaaaaaaaack (Stxck)
   plan: MERGE
   status: QA
+  in_progress: work
   source: frank89722/Staaaaaaaaaaaack
   modrinth: staaaaaaaaaaaack
   curseforge: ''
@@ -2349,6 +2583,7 @@
   name: Optimized Block Entities (OBE)
   plan: MERGE
   status: QA
+  in_progress: work
   source: maDU59/OptimisedBlockEntities
   modrinth: obe
   curseforge: ''
@@ -2359,6 +2594,7 @@
   name: Particle Core
   plan: MERGE
   status: QA
+  in_progress: work
   source: fzzyhmstrs/pc
   modrinth: particle-core
   curseforge: ''
@@ -2369,6 +2605,7 @@
   name: Signs Faster
   plan: STANDALONE
   status: QA
+  in_progress: work
   source: ''
   modrinth: sf-plus
   curseforge: ''
@@ -2379,6 +2616,7 @@
   name: Fast Paintings
   plan: STANDALONE
   status: QA
+  in_progress: work
   source: ''
   modrinth: fast-paintings
   curseforge: ''
@@ -2389,6 +2627,7 @@
   name: Async
   plan: EXPERIMENTAL
   status: USE_READY
+  in_progress: ready
   source: AxalotLDev/Async
   modrinth: async
   curseforge: ''
@@ -2399,6 +2638,7 @@
   name: Voxy
   plan: WAIT
   status: WAIT
+  in_progress: ready
   source: MCRcortex/voxy
   modrinth: voxy
   curseforge: ''
@@ -2409,6 +2649,7 @@
   name: GGTU
   plan: WAIT
   status: WAIT
+  in_progress: ready
   source: ''
   modrinth: ggtu
   curseforge: ''
@@ -2419,6 +2660,7 @@
   name: VulkanMod
   plan: WAIT
   status: WAIT
+  in_progress: ready
   source: xCollateral/VulkanMod
   modrinth: vulkanmod
   curseforge: ''
@@ -2429,6 +2671,7 @@
   name: Mods Optimizer
   plan: SKIP
   status: SKIP
+  in_progress: ready
   source: MarkusBordihn/BOs-Mods-Optimizer
   modrinth: mods-optimizer
   curseforge: ''
@@ -2440,6 +2683,7 @@
   name: Sodium
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: CaffeineMC/sodium
   modrinth: sodium
   curseforge: ''
@@ -2451,6 +2695,7 @@
   name: FerriteCore
   plan: USE
   status: QA
+  in_progress: work
   source: malte0811/FerriteCore
   modrinth: ferrite-core
   curseforge: ''
@@ -2462,6 +2707,7 @@
   name: ModernFix
   plan: USE
   status: QA
+  in_progress: work
   source: embeddedt/ModernFix
   modrinth: modernfix
   curseforge: ''
@@ -2473,6 +2719,7 @@
   name: ImmediatelyFast
   plan: USE
   status: QA
+  in_progress: work
   source: RaphiMC/ImmediatelyFast
   modrinth: immediatelyfast
   curseforge: ''
@@ -2484,6 +2731,7 @@
   name: Entity Culling
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: tr7zw/EntityCulling
   modrinth: entityculling
   curseforge: ''
@@ -2495,6 +2743,7 @@
   name: More Culling
   plan: USE
   status: QA
+  in_progress: work
   source: fxmorin/moreculling
   modrinth: moreculling
   curseforge: ''
@@ -2506,6 +2755,7 @@
   name: I'm Fast
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: Gabriel-Hiss/Im-Fast
   modrinth: im-fast
   curseforge: ''
@@ -2516,6 +2766,7 @@
   name: Iris
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: IrisShaders/Iris
   modrinth: iris
   curseforge: ''
@@ -2526,6 +2777,7 @@
   name: Distant Horizons
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: gitlab:distant-horizons-team/distant-horizons
   modrinth: distanthorizons
   curseforge: ''
@@ -2536,6 +2788,7 @@
   name: C2ME
   plan: USE
   status: QA
+  in_progress: work
   source: RelativityMC/C2ME-fabric
   modrinth: c2me-neoforge
   curseforge: ''
@@ -2547,6 +2800,7 @@
   name: FTB Backups 3
   plan: USE
   status: QA
+  in_progress: work
   source: FTBTeam/FTB-Backups-3
   modrinth: ''
   curseforge: ''
@@ -2557,6 +2811,7 @@
   name: ServerCore
   plan: USE
   status: QA
+  in_progress: work
   source: Wesley1808/ServerCore
   modrinth: servercore
   curseforge: ''
@@ -2567,6 +2822,7 @@
   name: In Control!
   plan: PORT
   status: QA
+  in_progress: work
   source: McJtyMods/InControl
   modrinth: in-control
   curseforge: in-control
@@ -2578,6 +2834,7 @@
   name: BadOptimizations
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: ItsThosea/BadOpitmizations
   modrinth: badoptimizations
   curseforge: ''
@@ -2589,6 +2846,7 @@
   name: FastSuite
   plan: USE
   status: QA
+  in_progress: work
   source: Shadows-of-Fire/FastSuite
   modrinth: fastsuite
   curseforge: ''
@@ -2600,6 +2858,7 @@
   name: FastWorkbench
   plan: USE
   status: QA
+  in_progress: work
   source: Shadows-of-Fire/FastWorkbench
   modrinth: fastworkbench
   curseforge: ''
@@ -2611,6 +2870,7 @@
   name: FastFurnace
   plan: USE
   status: QA
+  in_progress: work
   source: Shadows-of-Fire/FastFurnace
   modrinth: fastfurnace
   curseforge: ''
@@ -2622,6 +2882,7 @@
   name: Clumps
   plan: USE
   status: QA
+  in_progress: work
   source: jaredlll08/Clumps
   modrinth: clumps
   curseforge: ''
@@ -2633,6 +2894,7 @@
   name: Alternate Current
   plan: USE
   status: QA
+  in_progress: work
   source: SpaceWalkerRS/alternate-current
   modrinth: alternate-current
   curseforge: ''
@@ -2644,6 +2906,7 @@
   name: ScalableLux
   plan: USE
   status: QA
+  in_progress: work
   source: RelativityMC/ScalableLux
   modrinth: scalablelux
   curseforge: ''
@@ -2655,6 +2918,7 @@
   name: C2ME OpenCL
   plan: OPTIONAL
   status: QA
+  in_progress: work
   source: ''
   modrinth: c2me-ocl
   curseforge: ''
@@ -2666,6 +2930,7 @@
   name: Dynamic FPS
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: juliand665/Dynamic-FPS
   modrinth: dynamic-fps
   curseforge: ''
@@ -2676,6 +2941,7 @@
   name: AI Improvements
   plan: OPTIONAL
   status: QA
+  in_progress: work
   source: BuiltBrokenModding/AI-Improvements
   modrinth: ai-improvements
   curseforge: ''
@@ -2686,6 +2952,7 @@
   name: Neruina
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: Benjamin-Norton/Neruina
   modrinth: neruina
   curseforge: ''
@@ -2697,6 +2964,7 @@
   name: Observable Remake
   plan: REF
   status: USE_READY
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: observable-remake
@@ -2707,6 +2975,7 @@
   name: Packet Fixer
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: TonimatasDEV/PacketFixer
   modrinth: packet-fixer
   curseforge: ''
@@ -2718,6 +2987,7 @@
   name: quick pack
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: DrexHD/quick-pack
   modrinth: quick-pack
   curseforge: ''
@@ -2729,6 +2999,7 @@
   name: Carbonfast
   plan: USE
   status: QA
+  in_progress: work
   source: 0x1bd/Carbon
   modrinth: carbonfast
   curseforge: ''
@@ -2740,6 +3011,7 @@
   name: Ksyxis
   plan: OPTIONAL
   status: QA
+  in_progress: work
   source: VidTu/Ksyxis
   modrinth: ksyxis
   curseforge: ''
@@ -2751,6 +3023,7 @@
   name: HyperLaunch
   plan: REF
   status: REF
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: ''
@@ -2761,6 +3034,7 @@
   name: FastCraft (1.7.10)
   plan: REF
   status: REF
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: ''
@@ -2771,6 +3045,7 @@
   name: Modpack Performance Core
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -2781,6 +3056,7 @@
   name: Modpack Performance Bootstrap
   plan: MERGE
   status: MERGE
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: ''
@@ -2791,6 +3067,7 @@
   name: Modpack Guide Integration
   plan: PORT
   status: PORT
+  in_progress: work
   source: наш
   modrinth: ''
   curseforge: ''
@@ -2801,6 +3078,7 @@
   name: Beheading — Обезглавливание
   plan: PORT
   status: PORT
+  in_progress: work
   source: наш
   modrinth: ''
   curseforge: ''
@@ -2811,6 +3089,7 @@
   name: GeckoLib
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: bernie-g/geckolib
   modrinth: geckolib
   curseforge: ''
@@ -2821,6 +3100,7 @@
   name: Athena
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: terrarium-earth/Athena
   modrinth: athena-ctm
   curseforge: ''
@@ -2831,6 +3111,7 @@
   name: Compact Industry (наш мод)
   plan: PORT
   status: PORT
+  in_progress: work
   source: наш
   modrinth: ''
   curseforge: ''
@@ -2841,6 +3122,7 @@
   name: Cobblegen Galore
   plan: REF
   status: REF
+  in_progress: ready
   source: JDKDigital/cobblegengalore
   modrinth: ''
   curseforge: cobblegen-galore
@@ -2851,6 +3133,7 @@
   name: Haven Cobble Generators
   plan: REF
   status: REF
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: haven-cobble-generators
@@ -2861,6 +3144,7 @@
   name: CobbleGen
   plan: REF
   status: REF
+  in_progress: ready
   source: null2264/CobbleGen
   modrinth: cobblegen
   curseforge: ''
@@ -2871,6 +3155,7 @@
   name: Industrial Foregoing
   plan: OPTIONAL
   status: WAIT
+  in_progress: ready
   source: InnovativeOnlineIndustries/Industrial-Foregoing
   modrinth: industrial-foregoing
   curseforge: ''
@@ -2881,6 +3166,7 @@
   name: Oritech
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: Rearth/Oritech
   modrinth: oritech
   curseforge: oritech
@@ -2891,6 +3177,7 @@
   name: Oracle Index
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: Rearth/Oracle-Index
   modrinth: oracle-index
   curseforge: ''
@@ -2901,6 +3188,7 @@
   name: KubeJS Oritech
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: AlmostReliable/kubejs-oritech
   modrinth: kjs-oritech
   curseforge: ''
@@ -2911,6 +3199,7 @@
   name: Oritech Things
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: Lumengrid/OritechThings
   modrinth: oritech-things
   curseforge: ''
@@ -2921,6 +3210,7 @@
   name: ThermaDucts
   plan: USE
   status: QA
+  in_progress: work
   source: ImEden6/ThermaDucts
   modrinth: thermaducts
   curseforge: thermaducts
@@ -2935,6 +3225,7 @@
   name: DynamiDucts
   plan: OPTIONAL
   status: WAIT
+  in_progress: ready
   source: Leclowndu93150/DynamiDucts
   modrinth: ''
   curseforge: ''
@@ -2946,6 +3237,7 @@
   name: Another Dynamics
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: unfamily/Another-Dynaimics
   modrinth: another-dynamics
   curseforge: ''
@@ -2956,6 +3248,7 @@
   name: Modern Dynamics
   plan: OPTIONAL
   status: WAIT
+  in_progress: ready
   source: Technici4n/Modern-Dynamics
   modrinth: modern-dynamics
   curseforge: ''
@@ -2966,6 +3259,7 @@
   name: Pipez
   plan: OPTIONAL
   status: OPTIONAL
+  in_progress: ready
   source: henkelmax/pipez
   modrinth: pipez
   curseforge: ''
@@ -2976,6 +3270,7 @@
   name: CoFH Core
   plan: REF
   status: REF
+  in_progress: ready
   source: CoFH/CoFHCore
   modrinth: cofh-core
   curseforge: ''
@@ -2986,6 +3281,7 @@
   name: Thermal Foundation
   plan: REF
   status: REF
+  in_progress: ready
   source: CoFH/ThermalFoundation
   modrinth: thermal-foundation
   curseforge: ''
@@ -2996,6 +3292,7 @@
   name: Thermal Expansion
   plan: REF
   status: REF
+  in_progress: ready
   source: CoFH/ThermalExpansion
   modrinth: thermal-expansion
   curseforge: ''
@@ -3006,6 +3303,7 @@
   name: Thermal Dynamics
   plan: REF
   status: REF
+  in_progress: ready
   source: CoFH/ThermalDynamics
   modrinth: thermal-dynamics
   curseforge: ''
@@ -3016,6 +3314,7 @@
   name: Thermal Cultivation
   plan: REF
   status: REF
+  in_progress: ready
   source: CoFH/ThermalCultivation
   modrinth: thermal-cultivation
   curseforge: ''
@@ -3026,6 +3325,7 @@
   name: Thermal Innovation
   plan: REF
   status: REF
+  in_progress: ready
   source: CoFH/ThermalInnovation
   modrinth: thermal-innovation
   curseforge: ''
@@ -3036,6 +3336,7 @@
   name: Thermal Locomotion
   plan: REF
   status: REF
+  in_progress: ready
   source: CoFH/ThermalLocomotion
   modrinth: thermal-locomotion
   curseforge: ''
@@ -3046,6 +3347,7 @@
   name: Thermal Integration
   plan: REF
   status: REF
+  in_progress: ready
   source: CoFH/ThermalIntegration
   modrinth: thermal-integration
   curseforge: ''
@@ -3056,6 +3358,7 @@
   name: Redstone Arsenal
   plan: REF
   status: REF
+  in_progress: ready
   source: CoFH/RedstoneArsenal
   modrinth: redstone-arsenal
   curseforge: ''
@@ -3066,6 +3369,7 @@
   name: Just Dire Things
   plan: USE
   status: USE_READY
+  in_progress: ready
   source: Direwolf20-MC/JustDireThings
   modrinth: ''
   curseforge: just-dire-things
@@ -3076,6 +3380,7 @@
   name: JDT Time Accelerators
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: Uncraftbar/jdttimeaccelerators
   modrinth: jdt-time-accelerators
   curseforge: ''
@@ -3086,6 +3391,7 @@
   name: Just Dyna Things
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: DevDyna/JustDynaThings
   modrinth: ''
   curseforge: just-dyna-things
@@ -3096,6 +3402,7 @@
   name: 'Create: Mobile Packages'
   plan: WAIT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: timplay33/Create-Mobile-Packages
   modrinth: create-mobile-packages
   curseforge: ''
@@ -3106,6 +3413,7 @@
   name: 'Create: Expanded Logistics'
   plan: WAIT
   status: BLOCKED_DEPS
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: create-expanded-logistics
@@ -3116,6 +3424,7 @@
   name: 'Create: Beyond the Belt'
   plan: OPTIONAL
   status: BLOCKED_DEPS
+  in_progress: ready
   source: ''
   modrinth: create-beyond-the-belt
   curseforge: ''
@@ -3126,6 +3435,7 @@
   name: Modular Drones
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: KesslerCascade/modular-drones
   modrinth: modular-drones
   curseforge: ''
@@ -3136,6 +3446,7 @@
   name: Applied Automata
   plan: OPTIONAL
   status: USE_READY
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: applied-automata
@@ -3146,6 +3457,7 @@
   name: 'OpenComputers: Modernized'
   plan: WAIT
   status: WAIT
+  in_progress: ready
   source: habzg/OpenComputers-Modernized
   modrinth: ''
   curseforge: ''
@@ -3156,6 +3468,7 @@
   name: AC-Drones
   plan: REF
   status: REF
+  in_progress: ready
   source: ApioCraft/ac-drones
   modrinth: ac-drones
   curseforge: ''

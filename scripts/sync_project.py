@@ -114,6 +114,7 @@ def ensure_fields(project):
     fields["Status"] = single_select("Status", STATUSES, fields.get("Status"))
     fields["Раздел"] = single_select("Раздел", [(t, "GRAY", k) for k, t in SECTIONS.items()], fields.get("Раздел"))
     fields["План"] = single_select("План", [(p, "BLUE", "") for p in PLANS], fields.get("План"))
+    fields["In Progress"] = single_select("In Progress", [("work", "YELLOW", "работа идёт"), ("ready", "GREEN", "работа завершена")], fields.get("In Progress"))
     for name in TEXT_FIELDS:
         if name not in fields:
             fields[name] = gql("mutation($p:ID!,$n:String!){ createProjectV2Field(input:{projectId:$p,dataType:TEXT,name:$n}){ projectV2Field { ... on ProjectV2Field { id name } } } }",
@@ -187,7 +188,7 @@ def main():
     project = find_or_create_project(args.owner, args.title, args.repo)
     fields = ensure_fields(project)
     have = existing_items(project, fields["ID"])
-    opt = {name: {o["name"]: o["id"] for o in fields[name]["options"]} for name in ("Status", "Раздел", "План")}
+    opt = {name: {o["name"]: o["id"] for o in fields[name]["options"]} for name in ("Status", "Раздел", "План", "In Progress")}
 
     created = updated = 0
     for m in mods:
@@ -208,6 +209,7 @@ def main():
             "Status": {"singleSelectOptionId": opt["Status"].get(m["status"])},
             "Раздел": {"singleSelectOptionId": opt["Раздел"].get(SECTIONS.get(m["section"]))},
             "План": {"singleSelectOptionId": opt["План"].get(m["plan"])},
+            "In Progress": {"singleSelectOptionId": opt["In Progress"].get(m.get("in_progress", "ready"))},
             "ID": {"text": m["id"]},
             f"Сборка {TARGET_MC}": {"text": official_build(av) or ""},
             "Upstream": {"text": m.get("source") or ""},
