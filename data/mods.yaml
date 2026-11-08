@@ -1161,7 +1161,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/Piston-Unlimited
-    notes: 'наш порт ветка port/26.1; sync→rebase→semantic compare→runtime; 2026-11-05: port/26.1 опубликован (5 коммитов: путь тега tags/block, защита содержимого block entity при перемещении, setChanged для GUI range/speed, пин NeoForge 26.1.2.122, фича moveable_entity_blocks); QA ✓ — сервер (перемещение блоков и печи, инвентарь без потерь и дублей, Range=5 двигает ровно 5 блоков), клиент Xvfb (GUI Range/Speed → Confirm → сохранение настроек после рестарта мира); pc-qa Windows GUI — NOT TESTED; JAR 4735b7dc1cd24e831342ef7b06a2d806ba7a767b74980a2a39ea3b66a9bb80ed (чистый checkout, детерминирован кроме Implementation-Timestamp); codec()==null не исправлен (вызовов в игре не найдено); отчёт .port-tools/qa-out/multipiston-qa-20261104/QA-REPORT-2026-11-05-REPRODUCIBLE.md'
+  notes: 'наш порт ветка port/26.1; sync→rebase→semantic compare→runtime; 2026-11-05: port/26.1 опубликован (5 коммитов: путь тега tags/block, защита содержимого block entity при перемещении, setChanged для GUI range/speed, пин NeoForge 26.1.2.122, фича moveable_entity_blocks); QA ✓ — сервер (перемещение блоков и печи, инвентарь без потерь и дублей, Range=5 двигает ровно 5 блоков), клиент Xvfb (GUI Range/Speed → Confirm → сохранение настроек после рестарта мира); pc-qa Windows GUI — NOT TESTED; JAR 4735b7dc1cd24e831342ef7b06a2d806ba7a767b74980a2a39ea3b66a9bb80ed (чистый checkout, детерминирован кроме Implementation-Timestamp); codec()==null не исправлен (вызовов в игре не найдено); отчёт .port-tools/qa-out/multipiston-qa-20261104/QA-REPORT-2026-11-05-REPRODUCIBLE.md'
   id: multi-piston
 - section: minecolonies
   name: MineColonies
