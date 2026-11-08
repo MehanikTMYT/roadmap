@@ -114,7 +114,7 @@ def ensure_fields(project):
     fields["Status"] = single_select("Status", STATUSES, fields.get("Status"))
     fields["Раздел"] = single_select("Раздел", [(t, "GRAY", k) for k, t in SECTIONS.items()], fields.get("Раздел"))
     fields["План"] = single_select("План", [(p, "BLUE", "") for p in PLANS], fields.get("План"))
-    fields["In Progress"] = single_select("In Progress", [("work", "YELLOW", "работа идёт"), ("ready", "GREEN", "работа завершена")], fields.get("In Progress"))
+    fields["In Progress"] = single_select("In Progress", [("work", "YELLOW", "работа идёт"), ("ready", "GREEN", "работа завершена"), ("todo", "GRAY", "не начат")], fields.get("In Progress"))
     for name in TEXT_FIELDS:
         if name not in fields:
             fields[name] = gql("mutation($p:ID!,$n:String!){ createProjectV2Field(input:{projectId:$p,dataType:TEXT,name:$n}){ projectV2Field { ... on ProjectV2Field { id name } } } }",
