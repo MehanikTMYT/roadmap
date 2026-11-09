@@ -618,13 +618,13 @@
 - section: food
   name: Farmer's Delight
   plan: USE
-  status: REBASE
-  in_progress: todo
+  status: QA
+  in_progress: work
   source: vectorwing/FarmersDelight
   modrinth: farmers-delight
   curseforge: farmers-delight
   fork: MehanikTMYT/FarmersDelight
-  notes: 'добавлен 2026-10-03. MIT; upstream ведёт ветку 26.1 (последний коммит 2026-05-03), релиза 26.1.2 нет. Совместимость с выбранными модами — только через Culinary Compendium, без россыпи мелких FD-аддонов. 2026-11-06: вышел НЕЗАВИСИМЫЙ порт jexxme/FarmersDelight-Neoforged (MIT, «not affiliated with vectorwing», ветки 26.1/26.1.2/26.2/26.3): релиз 26.1.2-1.3.4+neoforged.2 для MC 26.1.2 (FD 1.3.4, прежний modId) — это готовая база для REBASE вместо порта с нуля; БЕЗ EMI-интеграции — по политике флота добавить НАШИМ EMI-слоем по заготовкам (JEI/REI → EMI, уточнение 2026-11-08); СВЕРКА второго независимого порта: BuaichiZY/FarmersDelight_26_Neo.ver (CF farmers-delight-26-neo-ver, MIT, ветки 26.1.2/26.2/26.3) — только FD 1.3.3-fix5, релиз 26.1.2_Neo_fix5 от 2026-09-29, последний коммит 2026-10-04: устарел относительно jexxme; берём jexxme как основу, BuaichiZY — запасной источник'
+  notes: 'добавлен 2026-10-03. MIT; upstream ведёт ветку 26.1 (последний коммит 2026-05-03), релиза 26.1.2 нет. Совместимость с выбранными модами — только через Culinary Compendium, без россыпи мелких FD-аддонов. 2026-11-06: вышел НЕЗАВИСИМЫЙ порт jexxme/FarmersDelight-Neoforged (MIT, «not affiliated with vectorwing», ветки 26.1/26.1.2/26.2/26.3): релиз 26.1.2-1.3.4+neoforged.2 для MC 26.1.2 (FD 1.3.4, прежний modId) — это готовая база для REBASE вместо порта с нуля; БЕЗ EMI-интеграции — по политике флота добавить НАШИМ EMI-слоем по заготовкам (JEI/REI → EMI, уточнение 2026-11-08); СВЕРКА второго независимого порта: BuaichiZY/FarmersDelight_26_Neo.ver (CF farmers-delight-26-neo-ver, MIT, ветки 26.1.2/26.2/26.3) — только FD 1.3.3-fix5, релиз 26.1.2_Neo_fix5 от 2026-09-29, последний коммит 2026-10-04: устарел относительно jexxme; берём jexxme как основу, BuaichiZY — запасной источник | 2026-11-09: база jexxme26.1.2-1.3.4; JEI/REI/CT удалены, EMI сохранён; compile0; сервер RUNDIR=run STARTED saved=yes errors=0; клиент FATAL=0/модели0 (llvmpipe-оговорка); дерево worktrees/farmersdelight-26.1.2'
   id: farmers-delight
 - section: create
   name: Central Kitchen
@@ -800,7 +800,7 @@
   modrinth: expanded-delight
   curseforge: expanded-delight
   fork: ''
-  notes: → Culinary Compendium. MIT; утверждён 2026-10-03
+  notes: '2026-11-09: порт в работе (агент), база jexxme, ~200 ошибок API26 → доработка'
   id: expanded-delight
 - section: food
   name: My Nether's Delight
@@ -867,7 +867,7 @@
   modrinth: extended-industrialization
   curseforge: ''
   fork: MehanikTMYT/Extended-Industrialization
-  notes: '2026-11-06 (в работе): ветка port/26.1.2, коммиты b5963a4b (gradle-слой) → e4b54ba8 → 1cf72964; удалены client model-datagen (BlockModelProvider/ItemModelProvider вырезаны из NeoForge 26), массово Identifier(Yarn)→ResourceLocation, отключён отсутствующий guideme-мост Tesseract; ошибки 546 → 378 и продолжаются (BakedModel/рендер-сигнатуры 26.x). | 2026-11-06: порт 26.1.2 ЗАВЕРШЁН (codex): 744→0 error:, compileJava/build PASS, jar extended-industrialization-0.0.0-port.1+26.1.2.jar (+sources), коммит a3fbaac на port/26.1.2, PORTING.md. Удалены client model-datagen (вырезаны из NeoForge 26), Identifier→ResourceLocation, отключён guideme-мост Tesseract и JEI (EMI-only). Остаток: runtime-QA (клиент/сервер не запускались), переключение inventory-моделей наносюита/Tesla не перенесено.'
+  notes: '2026-11-06 (в работе): ветка port/26.1.2, коммиты b5963a4b (gradle-слой) → e4b54ba8 → 1cf72964; удалены client model-datagen (BlockModelProvider/ItemModelProvider вырезаны из NeoForge 26), массово Identifier(Yarn)→ResourceLocation, отключён отсутствующий guideme-мост Tesseract; ошибки 546 → 378 и продолжаются (BakedModel/рендер-сигнатуры 26.x). | 2026-11-06: порт 26.1.2 ЗАВЕРШЁН (codex): 744→0 error:, compileJava/build PASS, jar extended-industrialization-0.0.0-port.1+26.1.2.jar (+sources), коммит a3fbaac на port/26.1.2, PORTING.md. Удалены client model-datagen (вырезаны из NeoForge 26), Identifier→ResourceLocation, отключён guideme-мост Tesseract и JEI (EMI-only). Остаток: runtime-QA (клиент/сервер не запускались), переключение inventory-моделей наносюита/Tesla не перенесено. | 2026-11-09: ПРИНЯТ — сервер RUNDIR=runs/server STARTED saved=yes errors=0, клиент FATAL=0/FailedToLoadModel=0/UnknownLoader=0 (llvmpipe-оговорка); фиксы: executeEnqueuedTasks, casing-namespace26, ItemStackTemplate для лут-модификаторов'
   id: extended-industrialization
 - section: mi
   name: Industrialization Overdrive
@@ -885,13 +885,13 @@
 - section: mi
   name: Yet Another Industrialization
   plan: PORT
-  status: PORT
+  status: QA
   in_progress: work
   source: Luligabi1/YetAnotherIndustrialization
   modrinth: yet-another-industrialization
   curseforge: ''
   fork: MehanikTMYT/YetAnotherIndustrialization
-  notes: '2026-10-26: OpenCode начал порт в NL forks/yai-stack/YetAnotherIndustrialization, ветка port/26.1-pl. HEAD 8d7669a: Kotlin-дерево удалено перед переносом на Java, исходный ориентир 3641da7; инфраструктура уже поднята до Java 25 / NeoForge 26.1.2.122. Java-конверсия остаётся незавершённой; готового JAR и runtime QA нет. Состояние удалённой ветки этим не подтверждается. | Уточнение 2026-10-27: фактический HEAD уже 9aaa462 (foundation/items/slot locker), а не 8d7669a. Незакоммичены клиент SlotLocker, renderer, EMI и QA. PORT_NOTES описывает 107 dedicated assertions; production entrypoints и остальные механики ещё не готовы. Эти правки сохранены. | 2026-11-07: compileJava=0, jar yet_another_industrialization-1.6.3-26.1.2.jar собран; апстрим-коммит 717964f (Update guide) ПЕРЕНЕСЁН (биом-теги gelid/scorching_liquid_air_biomes → otherworldly_cold/hot_biomes + ссылки в рецептах pressurizer, en_us.json +8 строк, 13 .md guidebook, logo.png 1725 б); политика чиста (0 jei/shedaniel, 0 *.kt). Остаток: smoke.'
+  notes: '2026-10-26: OpenCode начал порт в NL forks/yai-stack/YetAnotherIndustrialization, ветка port/26.1-pl. HEAD 8d7669a: Kotlin-дерево удалено перед переносом на Java, исходный ориентир 3641da7; инфраструктура уже поднята до Java 25 / NeoForge 26.1.2.122. Java-конверсия остаётся незавершённой; готового JAR и runtime QA нет. Состояние удалённой ветки этим не подтверждается. | Уточнение 2026-10-27: фактический HEAD уже 9aaa462 (foundation/items/slot locker), а не 8d7669a. Незакоммичены клиент SlotLocker, renderer, EMI и QA. PORT_NOTES описывает 107 dedicated assertions; production entrypoints и остальные механики ещё не готовы. Эти правки сохранены. | 2026-11-07: compileJava=0, jar yet_another_industrialization-1.6.3-26.1.2.jar собран; апстрим-коммит 717964f (Update guide) ПЕРЕНЕСЁН (биом-теги gelid/scorching_liquid_air_biomes → otherworldly_cold/hot_biomes + ссылки в рецептах pressurizer, en_us.json +8 строк, 13 .md guidebook, logo.png 1725 б); политика чиста (0 jei/shedaniel, 0 *.kt). Остаток: smoke. | 2026-11-08: порт принят — compile0, сервер STARTED errors=0, клиент InjectionError=0 (llvmpipe-оговорка); блокер GrandPower портирован отдельно (jar в libs)'
   id: yet-another-industrialization
 - section: mi
   name: MI Tweaks
@@ -1643,6 +1643,72 @@
   fork: MehanikTMYT/ColonialSuite
   notes: 'наш: расширение территории колонии помимо ратуши и башен (межевой столб, покупка чанков, радиусы по типам зданий, research, мост FTB Chunks). См. docs/architecture.md'
   id: colonial-borders
+- section: mi
+  name: MI Structure Viewer
+  plan: PORT
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: modern-industrialization-structure-viewer
+  fork: ''
+  notes: 'Приоритет1 (⭐). 17.6k загрузок — главный QoL списка: мультиблоки MI прямо в recipe-viewer. ОРИГИНАЛ НА JEI → реализация через НАШ EMI-слой (политика EMI-only). Исходники не найдены (автор KuDikan, jar miviewer-1.1.5) → декомпилировать jar в .agent-sandbox/decompile/ как референс; проверить репо metin-aksu/miViewer. Все приоритеты ниже — после.'
+  id: mi-structure-viewer
+- section: mi
+  name: Solar Industrialization
+  plan: STANDALONE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: solar-industrialization
+  curseforge: solar-industrialization
+  fork: ''
+  notes: 'Приоритет2 (⭐). 4.7k dl, обновлён2026-09 (активен). LicenseRef-All-Rights-Reserved, исходников нет → СВОЯ ВАРИАЦИЯ по идее (солнечные генераторы/панели для MI), jar декомпилировать как референс, код не копировать.'
+  id: solar-industrialization
+- section: mi
+  name: Mekanism''s Modern Industrialization
+  plan: PORT
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: mekanisms-modern-industrialization
+  fork: ''
+  notes: 'Приоритет3 (⭐). MKMI,1.4k dl, две версии (1.20.1/1.21.1). Лицензия MIT (по mcmod.cn) → можно портировать ОРИГИНАЛ; исходники искать (автор gugugaga233, репо не найдено — уточнить). Зависимости: Mekanism ЕСТЬ (mekanism-stack) + MI. Это и есть тот самый «ref Mekanism''s MI» из запроса владельца.'
+  id: mekanism-modern-industrialization
+- section: mi
+  name: MI More Drill
+  plan: STANDALONE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: mi-more-drill
+  fork: ''
+  notes: 'Приоритет4 (⭐).2.6k dl, только CurseForge (исходников нет) → СВОЯ ВАРИАЦИЯ (новые дриллы для MI), jar декомпилировать как референс.'
+  id: mi-more-drill
+- section: mi
+  name: MI Structure Exporter
+  plan: STANDALONE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: mi-structure-exporter
+  curseforge: modernindustrialization-structure-exporter
+  fork: ''
+  notes: 'Приоритет5 (средний).5.9k dl на CF (601 на Modrinth), LicenseRef-All-Rights-Reserved → СВОЯ ВАРИАЦИЯ: экспорт структур MI в файлы (dev-тул, игровой ценности мало — низкий приоритет внутри среднего).'
+  id: mi-structure-exporter
+- section: mi
+  name: Grand Power
+  plan: PORT
+  status: QA
+  in_progress: work
+  source: technici4n/GrandPower
+  modrinth: grand-power
+  curseforge: ''
+  fork: worktrees/grandpower-26.1.2
+  notes: '2026-11-08: портирован под26.1.2 (ветка port/26.1.2, коммитов нет — dirty по правилам флота). Источник technici4n/GrandPower (Luligabi1 не существует). Сборка0 ошибок, сервер STARTED saved=yes errors=0, jar положен в yai-stack/YetAnotherIndustrialization/libs/grandpower-3.0.2-port26.1.2.jar (подключён files() в YAI). Блокировал YAI — закрыт.'
+  id: grandpower
 - section: draconic
   name: CodeChickenLib
   plan: PORT
@@ -3077,13 +3143,13 @@
 - section: combat
   name: Beheading — Обезглавливание
   plan: PORT
-  status: PORT
-  in_progress: todo
+  status: QA
+  in_progress: work
   source: наш
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: '2026-10-27: в forks/beheading реализован Java 25 calculator/config/stacking core; 10277 математических assertions PASS. Это библиотека, не готовый NeoForge-мод. Enchantment, loot adapters, SG modules, рецепты и runtime QA остаются; аудит API продолжается. План: docs/beheading.md. | 2026-11-07 (этап 4 в работе): ветка feature/sg-upgrade-adapter; BeheadingTrait.getTraitBonus(TraitInstance), BeheadingBalance.UPGRADE_LEVELS={10,17,22,25}, datapack-тег beheading_upgrades.json (upgrade_1..4), тесты BeheadingCalculatorTest 7/7 зелёные. Остаток этапа 4: datapack-регистрация trait через TraitsProviderBase (datagen в проекте нет) + точка врезки бонуса в SG.'
+  notes: '2026-10-27: в forks/beheading реализован Java 25 calculator/config/stacking core; 10277 математических assertions PASS. Это библиотека, не готовый NeoForge-мод. Enchantment, loot adapters, SG modules, рецепты и runtime QA остаются; аудит API продолжается. План: docs/beheading.md. | 2026-11-07 (этап 4 в работе): ветка feature/sg-upgrade-adapter; BeheadingTrait.getTraitBonus(TraitInstance), BeheadingBalance.UPGRADE_LEVELS={10,17,22,25}, datapack-тег beheading_upgrades.json (upgrade_1..4), тесты BeheadingCalculatorTest 7/7 зелёные. Остаток этапа 4: datapack-регистрация trait через TraitsProviderBase (datagen в проекте нет) + точка врезки бонуса в SG. | 2026-11-08: порт принят — compile0, jar, сервер STARTED errors=0, клиент InjectionError=0 (llvmpipe-оговорка)'
   id: beheading-system
 - section: core
   name: GeckoLib
