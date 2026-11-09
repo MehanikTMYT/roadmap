@@ -8,13 +8,13 @@
 |---|---|
 | ✅ DONE | 1 |
 | 🟢 USE_READY | 82 |
-| 🟢 USE_OURS | 3 |
+| 🟢 USE_OURS | 5 |
 | 🧪 QA | 89 |
 | 🔁 REBASE | 3 |
 | 🛠️ PORT | 10 |
 | 🧩 MERGE | 23 |
 | 📚 REF | 22 |
-| ⏳ WAIT | 25 |
+| ⏳ WAIT | 23 |
 | ➖ OPTIONAL | 9 |
 | ⛔ SKIP | 9 |
 | 🔒 BLOCKED_LICENSE | 9 |
@@ -178,9 +178,9 @@
 | MI Sound Addon | MERGE | 🧩 MERGE | work |  | [TheStaticVoid/MI-Sound-Addon](https://github.com/TheStaticVoid/MI-Sound-Addon) |  | источник найден: MIT, ветка 1.21 (NeoForge 1.21.1, по умолчанию), активен (2026-08). Звуки частично с Freesound под CC BY 4.0 — при переносе сохранить атрибуцию из README. → MI Compendium \| 2026-11-05: сборка и QA выполнены — jar mi_sound_addon-1.3.1-26.1.2-fleet.1.jar (DE и FI), FI: «final BUILD/SERVER/CLIENT/AUDIO verdicts, port defects, blockers and artifacts», DE: аудит лицензий OGG (акустическая происхождаемость, вердикты и кандидаты на замену). Стадия MERGE сохранена. |
 | MI Hand Crank Power | REF | 📚 REF | todo |  |  |  | ARR, без исходников — только идея |
 | MI Structure Viewer | PORT | ⏳ WAIT | todo |  |  |  | Приоритет1 (⭐). 17.6k загрузок — главный QoL списка: мультиблоки MI прямо в recipe-viewer. ОРИГИНАЛ НА JEI → реализация через НАШ EMI-слой (политика EMI-only). Исходники не найдены (автор KuDikan, jar miviewer-1.1.5) → декомпилировать jar в .agent-sandbox/decompile/ как референс; проверить репо metin-aksu/miViewer. Все приоритеты ниже — после. |
-| Solar Industrialization | STANDALONE | ⏳ WAIT | todo |  |  |  | Приоритет2 (⭐). 4.7k dl, обновлён2026-09 (активен). LicenseRef-All-Rights-Reserved, исходников нет → СВОЯ ВАРИАЦИЯ по идее (солнечные генераторы/панели для MI), jar декомпилировать как референс, код не копировать. |
+| Solar Industrialization | STANDALONE | 🟢 USE_OURS | ready |  |  |  | Приоритет2 (⭐). 4.7k dl, обновлён2026-09 (активен). LicenseRef-All-Rights-Reserved, исходников нет → СВОЯ ВАРИАЦИЯ по идее (солнечные генераторы/панели для MI), jar декомпилировать как референс, код не копировать. 2026-11-09: ПОРТ ГОТОВ — worktrees/solar-industrialization-26.1.2, compile0, серверный smoke STARTED saved=yes errors=0, клиент FATAL=0/FailedModel=0 (формат моделей26 blockstate-type). |
 | Mekanism''s Modern Industrialization | PORT | ⏳ WAIT | todo |  |  |  | Приоритет3 (⭐). MKMI,1.4k dl, две версии (1.20.1/1.21.1). Лицензия MIT (по mcmod.cn) → можно портировать ОРИГИНАЛ; исходники искать (автор gugugaga233, репо не найдено — уточнить). Зависимости: Mekanism ЕСТЬ (mekanism-stack) + MI. Это и есть тот самый «ref Mekanism's MI» из запроса владельца. |
-| MI More Drill | STANDALONE | ⏳ WAIT | todo |  |  |  | Приоритет4 (⭐).2.6k dl, только CurseForge (исходников нет) → СВОЯ ВАРИАЦИЯ (новые дриллы для MI), jar декомпилировать как референс. |
+| MI More Drill | STANDALONE | 🟢 USE_OURS | ready |  |  |  | Приоритет4 (⭐).2.6k dl, только CurseForge (исходников нет) → СВОЯ ВАРИАЦИЯ (новые дриллы для MI), jar декомпилировать как референс. 2026-11-09: ПОРТ ГОТОВ — worktrees/mi-more-drill-26.1.2, compile0, сервер saved=yes errors=0, клиент FATAL=0; дриллы LV-UV зарегистрированы, механика3x3/EU — стаб (следующая итерация). |
 | MI Structure Exporter | STANDALONE | ⏳ WAIT | todo |  |  |  | Приоритет5 (средний).5.9k dl на CF (601 на Modrinth), LicenseRef-All-Rights-Reserved → СВОЯ ВАРИАЦИЯ: экспорт структур MI в файлы (dev-тул, игровой ценности мало — низкий приоритет внутри среднего). |
 | Grand Power | PORT | 🧪 QA | work |  | [technici4n/GrandPower](https://github.com/technici4n/GrandPower) | [worktrees/grandpower-26.1.2](https://github.com/worktrees/grandpower-26.1.2) | 2026-11-08: портирован под26.1.2 (ветка port/26.1.2, коммитов нет — dirty по правилам флота). Источник technici4n/GrandPower (Luligabi1 не существует). Сборка0 ошибок, сервер STARTED saved=yes errors=0, jar положен в yai-stack/YetAnotherIndustrialization/libs/grandpower-3.0.2-port26.1.2.jar (подключён files() в YAI). Блокировал YAI — закрыт. |
 

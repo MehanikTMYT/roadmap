@@ -1657,13 +1657,13 @@
 - section: mi
   name: Solar Industrialization
   plan: STANDALONE
-  status: WAIT
-  in_progress: todo
+  status: USE_OURS
+  in_progress: ready
   source: ''
   modrinth: solar-industrialization
   curseforge: solar-industrialization
   fork: ''
-  notes: 'Приоритет2 (⭐). 4.7k dl, обновлён2026-09 (активен). LicenseRef-All-Rights-Reserved, исходников нет → СВОЯ ВАРИАЦИЯ по идее (солнечные генераторы/панели для MI), jar декомпилировать как референс, код не копировать.'
+  notes: 'Приоритет2 (⭐). 4.7k dl, обновлён2026-09 (активен). LicenseRef-All-Rights-Reserved, исходников нет → СВОЯ ВАРИАЦИЯ по идее (солнечные генераторы/панели для MI), jar декомпилировать как референс, код не копировать. 2026-11-09: ПОРТ ГОТОВ — worktrees/solar-industrialization-26.1.2, compile0, серверный smoke STARTED saved=yes errors=0, клиент FATAL=0/FailedModel=0 (формат моделей26 blockstate-type).'
   id: solar-industrialization
 - section: mi
   name: Mekanism''s Modern Industrialization
@@ -1679,13 +1679,13 @@
 - section: mi
   name: MI More Drill
   plan: STANDALONE
-  status: WAIT
-  in_progress: todo
+  status: USE_OURS
+  in_progress: ready
   source: ''
   modrinth: ''
   curseforge: mi-more-drill
   fork: ''
-  notes: 'Приоритет4 (⭐).2.6k dl, только CurseForge (исходников нет) → СВОЯ ВАРИАЦИЯ (новые дриллы для MI), jar декомпилировать как референс.'
+  notes: 'Приоритет4 (⭐).2.6k dl, только CurseForge (исходников нет) → СВОЯ ВАРИАЦИЯ (новые дриллы для MI), jar декомпилировать как референс. 2026-11-09: ПОРТ ГОТОВ — worktrees/mi-more-drill-26.1.2, compile0, сервер saved=yes errors=0, клиент FATAL=0; дриллы LV-UV зарегистрированы, механика3x3/EU — стаб (следующая итерация).'
   id: mi-more-drill
 - section: mi
   name: MI Structure Exporter
