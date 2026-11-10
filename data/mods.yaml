@@ -161,7 +161,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: 'MIT; 1.21.1. Shift-клик по рецепту EMI → в терминал AE2 | 2026-11-06: порт 26.1.2 завершён (ветка port/26.1.2: d9740fa + QA-фиксы 76c25c5; moddev 2.0.141, Gradle 9.2.1, neo 26.1.2.126, Java 25). compileJava/build PASS, jar ae2_emi_quick_fill-26.1.2-1.0.1+neoforge.26.1.2-port.1. Серверный smoke PASS (STARTED saved=yes errors=0) — прогон нашёл и починил краш: ae2 в mods.toml был side=BOTH (FML проверяет обязательные зависимости до dist-фильтра). AE2 26.1.12-SNAPSHOT вернул EMI-интеграцию (appeng.client.integrations.emi) — миксин перепоччен, байт-в-байт сверен. Остаток: клиентский QA Shift-клик в 3 терминалах AE2.'
+  notes: 'MIT; 1.21.1. Shift-клик по рецепту EMI → в терминал AE2 | 2026-11-06: порт 26.1.2 завершён (ветка port/26.1.2: d9740fa + QA-фиксы 76c25c5; moddev 2.0.141, Gradle 9.2.1, neo 26.1.2.126, Java 25). compileJava/build PASS, jar ae2_emi_quick_fill-26.1.2-1.0.1+neoforge.26.1.2-port.1. Серверный smoke PASS (STARTED saved=yes errors=0) — прогон нашёл и починил краш: ae2 в mods.toml был side=BOTH (FML проверяет обязательные зависимости до dist-фильтра). AE2 26.1.12-SNAPSHOT вернул EMI-интеграцию (appeng.client.integrations.emi) — миксин перепоччен, байт-в-байт сверен. Остаток: клиентский QA Shift-клик в 3 терминалах AE2. 2026-11-10: compile0 — mi-stack/Ae2EmiQuickFill (2 java, mixin AE2/EMI, инфраструктура проверена).'
   id: ae2emiquickfill
 - section: core
   name: Jade
@@ -1078,7 +1078,7 @@
   modrinth: expanded-ae
   curseforge: expanded-ae
   fork: MehanikTMYT/expandedae
-  notes: 'НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0. Наш порт worktrees/expandedae-26.1.2 (26.1.2-2.1.2); 2026-10-08 перенесены upstream 002/003 (mixin rework, modid advanced_ae); 001 (tape whitelist) — после компиляции | 2026-10-27: build .122 PASS. Найден и исправлен dedicated crash без полного AE2WTLib (f088488): optional item lookup и условие combine_tt. Изолированные серверы без AE2WTLib и с 26.1.1-beta: Done/exit 0. Unit tests отсутствуют; клиент, игровые upgrade/network сценарии и полный optional matrix остаются. docs/OPTIONAL_WTLIB_REGRESSION_2026-10-27.md в worktrees/expandedae-26.1.2.'
+  notes: 'НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0. Наш порт worktrees/expandedae-26.1.2 (26.1.2-2.1.2); 2026-10-08 перенесены upstream 002/003 (mixin rework, modid advanced_ae); 001 (tape whitelist) — после компиляции | 2026-10-27: build .122 PASS. Найден и исправлен dedicated crash без полного AE2WTLib (f088488): optional item lookup и условие combine_tt. Изолированные серверы без AE2WTLib и с 26.1.1-beta: Done/exit 0. Unit tests отсутствуют; клиент, игровые upgrade/network сценарии и полный optional matrix остаются. docs/OPTIONAL_WTLIB_REGRESSION_2026-10-27.md в worktrees/expandedae-26.1.2. 2026-11-10: compile0 — worktrees/expandedae-26.1.2 (после фикса обратной замены Identifier/ResourceLocation).'
   id: expandedae
 - section: ae2
   name: ExtendedAE (extendedae)
@@ -2368,7 +2368,7 @@
   modrinth: treasure-bags
   curseforge: treasure-bags
   fork: ''
-  notes: 'MIT; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/Treasure-Bags (ветка port/neoforge-26.1.2, не опубликован): компиляция, датаген, 14 типов мешков на сервере'
+  notes: 'MIT; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/Treasure-Bags (ветка port/neoforge-26.1.2, не опубликован): компиляция, датаген, 14 типов мешков на сервере 2026-11-10: compile0 — gacha-deps/Treasure-Bags: полный порт26 (инфраструктура moddev2, пакеты мигрированы, silentlib из gradle-кэша, лут-функции MapCodec-стиля, Permission-система команд); путь200→0 ошибок.'
   id: treasure-bags
 - section: world
   name: Loot Bundles
@@ -2390,7 +2390,7 @@
   modrinth: colortooltips
   curseforge: colortooltips
   fork: ''
-  notes: 'GPL-3.0; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/ColorTooltips: компиляция, JUnit ✓; отрисовка крупных предметов (PiP) требует визуальной проверки'
+  notes: 'GPL-3.0; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/ColorTooltips: компиляция, JUnit ✓; отрисовка крупных предметов (PiP) требует визуальной проверки 2026-11-10: compile0 — gacha-deps/ColorTooltips (без изменений: fleet-snapshot от11-08 уже был зелёным).'
   id: colortooltips
 - section: world
   name: Confluence Magic Lib
