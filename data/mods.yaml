@@ -1647,12 +1647,12 @@
   name: MI Structure Viewer
   plan: PORT
   status: WAIT
-  in_progress: todo
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: modern-industrialization-structure-viewer
   fork: ''
-  notes: 'Приоритет1 (⭐). 17.6k загрузок — главный QoL списка: мультиблоки MI прямо в recipe-viewer. ОРИГИНАЛ НА JEI → реализация через НАШ EMI-слой (политика EMI-only). Исходники не найдены (автор KuDikan, jar miviewer-1.1.5) → декомпилировать jar в .agent-sandbox/decompile/ как референс; проверить репо metin-aksu/miViewer. Все приоритеты ниже — после.'
+  notes: 'Приоритет1 (⭐). 17.6k загрузок — главный QoL списка: мультиблоки MI прямо в recipe-viewer. ОРИГИНАЛ НА JEI → реализация через НАШ EMI-слой (политика EMI-only). Исходники не найдены (автор KuDikan, jar miviewer-1.1.5) → декомпилировать jar в .agent-sandbox/decompile/ как референс; проверить репо metin-aksu/miViewer. Все приоритеты ниже — после. 2026-11-10: каркас EMI-плагина готов — worktrees/mi-structure-viewer-26.1.2 compile0 (рефлексия к ReiMachineRecipes.multiblockShapes, категория-заглушка); остаток — вывод форм мультиблока и UI.'
   id: mi-structure-viewer
 - section: mi
   name: Solar Industrialization
