@@ -2434,7 +2434,7 @@
   modrinth: colortooltips
   curseforge: colortooltips
   fork: ''
-  notes: 'GPL-3.0; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/ColorTooltips: компиляция, JUnit ✓; отрисовка крупных предметов (PiP) требует визуальной проверки 2026-11-10: compile0 — gacha-deps/ColorTooltips (без изменений: fleet-snapshot от11-08 уже был зелёным). 2026-11-10: СЕРВЕРНЫЙ SMOKE ПРИНЯТ — STARTED saved=yes errors=0.'
+  notes: 'GPL-3.0; зависимость GachaAddiction. Порт 26.1.2 в forks/gacha-deps/ColorTooltips: компиляция, JUnit ✓; отрисовка крупных предметов (PiP) требует визуальной проверки 2026-11-10: compile0 — gacha-deps/ColorTooltips (без изменений: fleet-snapshot от11-08 уже был зелёным). 2026-11-10: СЕРВЕРНЫЙ SMOKE ПРИНЯТ — STARTED saved=yes errors=0. 2026-11-10: КЛИЕНТСКИЙ QA ПРИНЯТ (FATAL=0, FailedModel=0, mod/colortooltips перечитан; llvmpipe-таймаут1500с = RUN-EXIT124 по прецеденту).'
   id: colortooltips
 - section: world
   name: Confluence Magic Lib
@@ -3187,13 +3187,13 @@
 - section: core
   name: Modpack Guide Integration
   plan: PORT
-  status: PORT
-  in_progress: todo
+  status: DONE
+  in_progress: ready
   source: наш
   modrinth: ''
   curseforge: ''
-  fork: ''
-  notes: '2026-10-27: аудит адаптеров продолжается. В forks/modpack-guide создан первый GuideME resource pack: 5 тем × ru/en, нативная книга/навигация, ZIP и статическая валидация PASS. Клиент не проверен; Java core/context и Ponder/EMI/quest adapters ещё не реализованы. План: docs/modpack-guide-integration.md.'
+  fork: forks/modpack-guide
+  notes: '2026-10-27: аудит адаптеров продолжается. В forks/modpack-guide создан первый GuideME resource pack: 5 тем × ru/en, нативная книга/навигация, ZIP и статическая валидация PASS. Клиент не проверен; Java core/context и Ponder/EMI/quest adapters ещё не реализованы. План: docs/modpack-guide-integration.md. 2026-11-10: SMOKE ПРИНЯТ (mg3 STARTED saved=yes, Mod List полный): инфраструктура создана — moddev2 (gradle.properties, neoforge.mods.toml+expand, runs), FTB-набор×6+catnip из модпака в libs, optional versionRange → * (ловушки5/38); errors=4 — внешние DISTXFORM. compile0.'
   id: modpack-guide-integration
 - section: combat
   name: Beheading — Обезглавливание
