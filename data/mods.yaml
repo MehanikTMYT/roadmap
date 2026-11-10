@@ -10,6 +10,50 @@
   notes: '2026-10-10: база форка EMI — SEMI (Pandaismyname1/SEMI 26.1 @ 151a6c88, MIT) + наши правки (getRecipeLookupStack для Domum, без @OnlyIn, ru_ru), forks/SEMI, артефакт 1.1.24-semi151a6c88+26.1.2; все 18 форков переключены. Визуальный QA MI в мире ✓ (8956 рецептов, плагины AE2/MI, ошибки EMI↔AE2 нет). Старый forks/EMI заморожен. наш форк work/26.1.2-native-emi, 1.1.24-4524a4bf. Политика: EMI — единственный просмотрщик рецептов (JEI/REI удалены из всех портов). TODO: убрать 2 @Environment в xplat EmiStackConvertible и выпустить новую сборку; MIT; upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream; 2026-10-09: найдено — EMI-плагин AE2 при загрузке выгружает глифы шрифта вне рендер-потока («Close the existing render pass…»), нужна правка в EMI или AE2'
   id: emi
 - section: core
+  name: Culinary Compendium
+  plan: STANDALONE
+  status: DONE
+  in_progress: ready
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: forks/culinary-compendium
+  notes: '2026-11-10: SMOKE ПРИНЯТ errors=0 (cc4): в рантайм добавлены MI (mavenLocal) + FD-jar + guideme-jar (ловушка38), рецепт glistering_berry_pie_cutting переписан под формат FD-26 (result {item,count}, tool-тег) + neoforge:conditions mod_loaded (ловушки40/41).'
+  id: culinary-compendium
+- section: core
+  name: MI Multiblock Editor
+  plan: STANDALONE
+  status: DONE
+  in_progress: ready
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: worktrees/mi-multiblock-editor-26.1.2
+  notes: '2026-11-10: compile0 (RadiationHighlightRenderer полностью портирован: AfterLevel-событие, Sheets.translucentBlockItemSheet, LightCoordsUtil, putBakedQuad+QuadInstance; xray-проекция пока деградирована) + SMOKE saved=yes (me3, errors=1 — внешний DebugScreenOverlay от рантайма MI, не крашит). mods.toml: inline // → # в TOML (ловушка39).'
+  id: mi-multiblock-editor
+- section: core
+  name: MI Item Hatch Stack Upgrade
+  plan: STANDALONE
+  status: DONE
+  in_progress: ready
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: worktrees/mi-item-hatch-stack-upgrade-26.1.2
+  notes: '2026-11-10: SMOKE ПРИНЯТ errors=0 (hs3): фиксы — MODID в @Mod = mod_id из gradle.properties (ловушка36), Item setId (ловушка27).'
+  id: mi-item-hatch-stack-upgrade
+- section: core
+  name: MI Item Fluid Combined Hatch
+  plan: STANDALONE
+  status: DONE
+  in_progress: ready
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: worktrees/mi-item-fluid-combined-hatch-26.1.2
+  notes: '2026-11-10: SMOKE ПРИНЯТ errors=0 (fh2): mixin HatchFlags/RegisterHatchesEventJS включены в компиляцию (javap-сверки целей в MI-26), MachineBakedModelMixin исключён — целевая MachineBakedModel удалена из MI-26 (ловушка37).'
+  id: mi-item-fluid-combined-hatch
+- section: core
   name: EMI Compendium
   plan: MERGE
   status: QA
@@ -891,7 +935,7 @@
   modrinth: yet-another-industrialization
   curseforge: ''
   fork: MehanikTMYT/YetAnotherIndustrialization
-  notes: '2026-10-26: OpenCode начал порт в NL forks/yai-stack/YetAnotherIndustrialization, ветка port/26.1-pl. HEAD 8d7669a: Kotlin-дерево удалено перед переносом на Java, исходный ориентир 3641da7; инфраструктура уже поднята до Java 25 / NeoForge 26.1.2.122. Java-конверсия остаётся незавершённой; готового JAR и runtime QA нет. Состояние удалённой ветки этим не подтверждается. | Уточнение 2026-10-27: фактический HEAD уже 9aaa462 (foundation/items/slot locker), а не 8d7669a. Незакоммичены клиент SlotLocker, renderer, EMI и QA. PORT_NOTES описывает 107 dedicated assertions; production entrypoints и остальные механики ещё не готовы. Эти правки сохранены. | 2026-11-07: compileJava=0, jar yet_another_industrialization-1.6.3-26.1.2.jar собран; апстрим-коммит 717964f (Update guide) ПЕРЕНЕСЁН (биом-теги gelid/scorching_liquid_air_biomes → otherworldly_cold/hot_biomes + ссылки в рецептах pressurizer, en_us.json +8 строк, 13 .md guidebook, logo.png 1725 б); политика чиста (0 jei/shedaniel, 0 *.kt). Остаток: smoke. | 2026-11-08: порт принят — compile0, сервер STARTED errors=0, клиент InjectionError=0 (llvmpipe-оговорка); блокер GrandPower портирован отдельно (jar в libs)'
+  notes: '2026-10-26: OpenCode начал порт в NL forks/yai-stack/YetAnotherIndustrialization, ветка port/26.1-pl. HEAD 8d7669a: Kotlin-дерево удалено перед переносом на Java, исходный ориентир 3641da7; инфраструктура уже поднята до Java 25 / NeoForge 26.1.2.122. Java-конверсия остаётся незавершённой; готового JAR и runtime QA нет. Состояние удалённой ветки этим не подтверждается. | Уточнение 2026-10-27: фактический HEAD уже 9aaa462 (foundation/items/slot locker), а не 8d7669a. Незакоммичены клиент SlotLocker, renderer, EMI и QA. PORT_NOTES описывает 107 dedicated assertions; production entrypoints и остальные механики ещё не готовы. Эти правки сохранены. | 2026-11-07: compileJava=0, jar yet_another_industrialization-1.6.3-26.1.2.jar собран; апстрим-коммит 717964f (Update guide) ПЕРЕНЕСЁН (биом-теги gelid/scorching_liquid_air_biomes → otherworldly_cold/hot_biomes + ссылки в рецептах pressurizer, en_us.json +8 строк, 13 .md guidebook, logo.png 1725 б); политика чиста (0 jei/shedaniel, 0 *.kt). Остаток: smoke. | 2026-11-08: порт принят — compile0, сервер STARTED errors=0, клиент InjectionError=0 (llvmpipe-оговорка); блокер GrandPower портирован отдельно (jar в libs) 2026-11-10: data-слой YAI ПОЛНОСТЬЮ сконвертирован под формат26 (698+688 файлов: item→ingredient/id, fluid→ingredient/id, crafting-объекты→строки) — smoke saved=yes; errors=25 — ВСЕ «Unknown registry key» собственных recipe-типов YAI (машины ещё не портированы: RECIPE_TYPES/RECIPE_SERIALIZERS из апстрим-Kotlin YAIMachines не перенесены). Остаток порта: машины YAI + hook-регистрация.'
   id: yet-another-industrialization
 - section: mi
   name: MI Tweaks
@@ -1652,7 +1696,7 @@
   modrinth: ''
   curseforge: modern-industrialization-structure-viewer
   fork: ''
-  notes: 'Приоритет1 (⭐). 17.6k загрузок — главный QoL списка: мультиблоки MI прямо в recipe-viewer. ОРИГИНАЛ НА JEI → реализация через НАШ EMI-слой (политика EMI-only). Исходники не найдены (автор KuDikan, jar miviewer-1.1.5) → декомпилировать jar в .agent-sandbox/decompile/ как референс; проверить репо metin-aksu/miViewer. Все приоритеты ниже — после. 2026-11-10: каркас EMI-плагина готов — worktrees/mi-structure-viewer-26.1.2 compile0 (рефлексия к ReiMachineRecipes.multiblockShapes, категория-заглушка); остаток — вывод форм мультиблока и UI.'
+  notes: 'Приоритет1 (⭐). 17.6k загрузок — главный QoL списка: мультиблоки MI прямо в recipe-viewer. ОРИГИНАЛ НА JEI → реализация через НАШ EMI-слой (политика EMI-only). Исходники не найдены (автор KuDikan, jar miviewer-1.1.5) → декомпилировать jar в .agent-sandbox/decompile/ как референс; проверить репо metin-aksu/miViewer. Все приоритеты ниже — после. 2026-11-10: каркас EMI-плагина готов — worktrees/mi-structure-viewer-26.1.2 compile0 (рефлексия к ReiMachineRecipes.multiblockShapes, категория-заглушка); остаток — вывод форм мультиблока и UI. 2026-11-10: SMOKE ПРИНЯТ errors=0 (sv3): mods.toml был пустым шаблоном (ловушка35: modId="", [[dependencies.]] → «Tables names must not be empty») — переписан в формат neoforge26 + guideme в run/mods + RUNDIR=run/server.'
   id: mi-structure-viewer
 - section: mi
   name: Solar Industrialization
@@ -1718,7 +1762,7 @@
   modrinth: grand-power
   curseforge: ''
   fork: worktrees/grandpower-26.1.2
-  notes: '2026-11-08: портирован под26.1.2 (ветка port/26.1.2, коммитов нет — dirty по правилам флота). Источник technici4n/GrandPower (Luligabi1 не существует). Сборка0 ошибок, сервер STARTED saved=yes errors=0, jar положен в yai-stack/YetAnotherIndustrialization/libs/grandpower-3.0.2-port26.1.2.jar (подключён files() в YAI). Блокировал YAI — закрыт.'
+  notes: '2026-11-08: портирован под26.1.2 (ветка port/26.1.2, коммитов нет — dirty по правилам флота). Источник technici4n/GrandPower (Luligabi1 не существует). Сборка0 ошибок, сервер STARTED saved=yes errors=0, jar положен в yai-stack/YetAnotherIndustrialization/libs/grandpower-3.0.2-port26.1.2.jar (подключён files() в YAI). Блокировал YAI — закрыт. 2026-11-10: СЕРВЕРНЫЙ SMOKE ПРИНЯТ — STARTED saved=yes errors=0 (RUNDIR=run/server, ловушка1).'
   id: grandpower
 - section: draconic
   name: CodeChickenLib
@@ -3160,7 +3204,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: '2026-10-27: в forks/beheading реализован Java 25 calculator/config/stacking core; 10277 математических assertions PASS. Это библиотека, не готовый NeoForge-мод. Enchantment, loot adapters, SG modules, рецепты и runtime QA остаются; аудит API продолжается. План: docs/beheading.md. | 2026-11-07 (этап 4 в работе): ветка feature/sg-upgrade-adapter; BeheadingTrait.getTraitBonus(TraitInstance), BeheadingBalance.UPGRADE_LEVELS={10,17,22,25}, datapack-тег beheading_upgrades.json (upgrade_1..4), тесты BeheadingCalculatorTest 7/7 зелёные. Остаток этапа 4: datapack-регистрация trait через TraitsProviderBase (datagen в проекте нет) + точка врезки бонуса в SG. | 2026-11-08: порт принят — compile0, jar, сервер STARTED errors=0, клиент InjectionError=0 (llvmpipe-оговорка)'
+  notes: '2026-10-27: в forks/beheading реализован Java 25 calculator/config/stacking core; 10277 математических assertions PASS. Это библиотека, не готовый NeoForge-мод. Enchantment, loot adapters, SG modules, рецепты и runtime QA остаются; аудит API продолжается. План: docs/beheading.md. | 2026-11-07 (этап 4 в работе): ветка feature/sg-upgrade-adapter; BeheadingTrait.getTraitBonus(TraitInstance), BeheadingBalance.UPGRADE_LEVELS={10,17,22,25}, datapack-тег beheading_upgrades.json (upgrade_1..4), тесты BeheadingCalculatorTest 7/7 зелёные. Остаток этапа 4: datapack-регистрация trait через TraitsProviderBase (datagen в проекте нет) + точка врезки бонуса в SG. | 2026-11-08: порт принят — compile0, jar, сервер STARTED errors=0, клиент InjectionError=0 (llvmpipe-оговорка) 2026-11-10: SMOKE ПРИНЯТ errors=0 (bh3): фиксы — RUNDIR=run/server; silentgear-рецепт bonsaitrees2 (ключ conditions → neoforge:conditions, ловушки40) в sg-jar (pack-libs), пересобран Silent-Gear.'
   id: beheading-system
 - section: core
   name: GeckoLib
