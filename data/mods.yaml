@@ -106,7 +106,7 @@
   modrinth: just-enough-filters
   curseforge: ''
   fork: ''
-  notes: 'MIT; ветка 26.1.2 есть. Фильтр одним кликом | 2026-11-04: официальная Modrinth 3.2.1+neoforge-26.1.2 (2026-09-20) → USE; зеркала watcher''а нет (psunset/justenoughfilters), листинга CurseForge нет.'
+  notes: 'MIT; ветка 26.1.2 есть. Фильтр одним кликом | 2026-11-04: официальная Modrinth 3.2.1+neoforge-26.1.2 (2026-09-20) → USE; зеркала watcher''а нет (psunset/justenoughfilters), листинга CurseForge нет. 2026-11-10: НАШ РЕАЛИЗОВАН — forks/emi-addons/JefEmiFilter (EMI-категория фильтров, чистая Java вместо Kotlin): compile0 + серверный smoke STARTED saved=yes errors=0 (Done 4.9s). Оригинал JEF не портируем (Kotlin-политика).'
   id: just-enough-filters
 - section: core
   name: AE2Colonies
