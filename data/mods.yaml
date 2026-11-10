@@ -51,7 +51,7 @@
   modrinth: advanced-loot-info
   curseforge: ''
   fork: forks/emi-addons/AdvancedLootInfo
-  notes: '2026-10-15: ветка 26.1.2 upstream, EMI-плагины ALI/AWI включены и перенесены на 26.1 (SEMI, blocks через BlockRenderState, mouseDragged 26.1, заголовки торговли на рендер-потоке одним пакетом). 4 мода (ACI, ALI, AWI — генерация мира, ALICompat) — jar-модули EMI Compendium. Визуальный QA ✓'
+  notes: '2026-10-15: ветка 26.1.2 upstream, EMI-плагины ALI/AWI включены и перенесены на 26.1 (SEMI, blocks через BlockRenderState, mouseDragged 26.1, заголовки торговли на рендер-потоке одним пакетом). 4 мода (ACI, ALI, AWI — генерация мира, ALICompat) — jar-модули EMI Compendium. Визуальный QA ✓ 2026-11-10: апстрим-синк ветки 26.1.2 (+137 коммитов, CLEAN 676 + NEW 106; JEI/REI-дельты пропущены по EMI-политике), compile0.'
   id: advanced-loot-info
 - section: core
   name: Universal Enchantment Info
@@ -1045,7 +1045,7 @@
   modrinth: ae2
   curseforge: ''
   fork: MehanikTMYT/Applied-Energistics-2
-  notes: 'наш fork: 2026-10-08 бэкпорт upstream ветки 26.1 (22 коммита); JEI/REI удалены, EMI-модуль восстановлен'
+  notes: 'наш fork: 2026-10-08 бэкпорт upstream ветки 26.1 (22 коммита); JEI/REI удалены, EMI-модуль восстановлен 2026-11-10: апстрим-синк ветки 26.1 (+5 коммитов: guideme 26.1.17, runtime_iris-ключ), compile0, серверный smoke STARTED saved=yes (только Jade-KNOWN).'
   id: applied-energistics-2
 - section: create
   name: Create Stock Bridge
@@ -1100,7 +1100,7 @@
   modrinth: mega
   curseforge: ''
   fork: ''
-  notes: 'upstream ветка 26.1 (dc31314) собрана на нашем AE2 26.1.11-SNAPSHOT и NeoForge 26.1.2.114 без правок кода (2026-10-09), локально forks/ae-stack/addons/MEGACells; LGPL-3.0. Осталось: игровой QA'
+  notes: 'upstream ветка 26.1 (dc31314) собрана на нашем AE2 26.1.11-SNAPSHOT и NeoForge 26.1.2.114 без правок кода (2026-10-09), локально forks/ae-stack/addons/MEGACells; LGPL-3.0. Осталось: игровой QA 2026-11-10: апстрим-синк ветки 26.1 (+12 коммитов: новые radioactive-рецепты через DummyObjects, миграция InitializeClientRegistriesEvent), compile0.'
   id: mega-cells
 - section: ae2
   name: AE2 Things (AE2Things-Forge)
@@ -2825,7 +2825,7 @@
   modrinth: moreculling
   curseforge: ''
   fork: forks/optimization/MoreCulling (fleet/26.1.2)
-  notes: '1.7.3 GPL-3.0. Fleet 1.7.3-fleet.1: Cloth Config удалён (свой читатель того же moreculling.toml, настройки — на странице Sodium). В Optimization Compendium 0.2.0; GPL → перед раздачей игрокам опубликовать исходники форка'
+  notes: '1.7.3 GPL-3.0. Fleet 1.7.3-fleet.1: Cloth Config удалён (свой читатель того же moreculling.toml, настройки — на странице Sodium). В Optimization Compendium 0.2.0; GPL → перед раздачей игрокам опубликовать исходники форка 2026-11-10: апстрим-синк ветки 26.1 (+3 коммита), версия 1.7.4-fleet.1, compile0.'
   id: more-culling
   profile: stable
 - section: tools
