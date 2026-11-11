@@ -1310,7 +1310,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/Structurize
-  notes: 'наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; 2026-10-28 NL: upstream version/1.21 досинхронизирована (6 cherry-pick: container placement 911c9dae3, PlacementHandlers 9dc3a3aad, cleanuppath 608028623, solid-substitution handle 0bc681a3d, stateless iteration 318836e30; #855 fault-tolerant BE render — уже был в порту, пропущен); build валидация — см. QA | 2026-11-07: сборка зелёная (compileJava=0) с -PopcScript (та же особенность, что у BlockUI). Апстрим version/main (5820968b7) впереди на 105 комм., частично cherry-pick''нуто (#847/#859) — ПОЛНЫЙ REBASE отложен. Остаток: smoke/решение по REBASE.'
+  notes: 'наш порт ветка version/26.1.2---port; 2026-10-08 upstream #855/#847 перенесены; 2026-10-28 NL: upstream version/1.21 досинхронизирована (6 cherry-pick: container placement 911c9dae3, PlacementHandlers 9dc3a3aad, cleanuppath 608028623, solid-substitution handle 0bc681a3d, stateless iteration 318836e30; #855 fault-tolerant BE render — уже был в порту, пропущен); build валидация — см. QA | 2026-11-07: сборка зелёная (compileJava=0) с -PopcScript (та же особенность, что у BlockUI). Апстрим version/main (5820968b7) впереди на 105 комм., частично cherry-pick''нуто (#847/#859) — ПОЛНЫЙ REBASE отложен. Остаток: smoke/решение по REBASE. 2026-11-11: cherry-pick из upstream применён и верифицирован: #863 (валидация сообщений/безопасность путей) + #862 (NPE gravity-guard); compile0 + server smoke ×2 (Structurize+BlockUI+Domum, затем +MineColonies — весь стек). Highlightmanager #825 отложен (отдельный раунд).'
   id: structurize
 - section: minecolonies
   name: Multi-Piston
@@ -1575,7 +1575,7 @@
   curseforge: ''
   fork: MehanikTMYT/ColonyLink
   notes: upstream 1.7.0 влит (2026-10-23, стабильные UUID редиректоров, card links); EMI only; AE2 26.1.12-SNAPSHOT; в Colonial Compendium; QA сервер ✓
-  notes: '2026-11-07: neo 26.1.2.126; compileJava=0 и build -x test BUILD SUCCESSFUL (35s/41s), jar colonylink-1.7.0-26.1.2.jar; апстрим main (3abe20a/db915ae/3e96c93) полностью включён — синк полон. Политика чиста. Остаток: smoke.'
+  notes: '2026-11-07: neo 26.1.2.126; compileJava=0 и build -x test BUILD SUCCESSFUL (35s/41s), jar colonylink-1.7.0-26.1.2.jar; апстрим main (3abe20a/db915ae/3e96c93) полностью включён — синк полон. Политика чиста. Остаток: smoke. 2026-11-11: СЕРВЕРНЫЙ SMOKE ПРИНЯТ — STARTED saved=yes errors=0 (RUNDIR=run/server), Mod List: ColonyLink+MineColonies+AE2+Structurize+Domum. Остаток T5: функциональные тесты колонии/клиент (по чек-листу заказчика).'
   id: colonylink
 - section: minecolonies
   name: 'MineColonies: Universal Resources'
