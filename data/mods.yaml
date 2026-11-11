@@ -337,8 +337,19 @@
   modrinth: storagedrawers
   curseforge: ''
   fork: ''
-  notes: ''
+  notes: ' 2026-11-11 ПОРТ НЕ НУЖЕН: официальный бинарь под MC26.1 — StorageDrawers-neoforge-26.1.0.2.jar (взят из Regrowth/work/compat-libs, скопирован в _modpacks/26.1.2/). Для сборки: взять готовым (USE_READY). Fluid-gen-upgrade в SD НЕТ — генерация воды/лавы в Functional Storage (см. его заметку).'
   id: storage-drawers
+- section: storage
+  name: Functional Storage
+  plan: USE
+  status: USE_READY
+  in_progress: ready
+  source: Buuz135/FunctionalStorage
+  modrinth: functional-storage
+  curseforge: ''
+  fork: ''
+  notes: '2026-11-11: ПОРТ НЕ НУЖЕН — официальный релиз для 26.1.2 (functionalstorage-26.1.2-1.6.4.jar скачан с Modrinth → _modpacks/26.1.2/). Исследование механики генерации воды/лавы (для баланса сборки): апгрейды water_generator_upgrade (+obsidian), классы item/component/GenerateFluidBehavior (record c FluidStackTemplate: Generates %s mb of %s; work(Level,BlockPos,ControllableDrawerTile,ItemStack,int) + Capabilities.Fluid.BLOCK UP) и GenerateItemBehavior; в curios/issue#490 — config amount/frequency генерации.'
+  id: functional-storage
 - section: core
   name: Modpack RU Localization
   plan: MERGE
@@ -1013,7 +1024,7 @@
   curseforge: ''
   fork: ''
   notes: брать в сборку (решение 2026-10-09). MIT, последняя версия 1.21.1; исходники на self-hosted git-em.iglee.fr (не GitHub — политику по ИИ проверить вручную перед портом)
-  notes: '2026-11-11 ЭТАП0 ЗАКРЫТ: upstream git-em.iglee.fr → редирект github.com/iglee42/EvolvedMekanism, целевая ветка 1.21.1 (HEAD 849940e); LICENSE = MIT (© 2025 iglee42 & WoXayZ, подтверждено raw/LICENSE + Modrinth project_license) — порт/модификация/распространение разрешены; CONTRIBUTING/README/правил про ИИ в репо НЕТ → запретов на AI-работу нет; локальных форков-дублей порта нет (только evidence-исследования в MekanismDelight и зеркало extras); Modrinth mod/evolved-mekanism. Дальше: инвентаризация исходников → gradle-инфраструктура → порт.'
+  notes: '2026-11-11 ЭТАП0 ЗАКРЫТ: upstream git-em.iglee.fr → редирект github.com/iglee42/EvolvedMekanism, целевая ветка 1.21.1 (HEAD 849940e); LICENSE = MIT (© 2025 iglee42 & WoXayZ, подтверждено raw/LICENSE + Modrinth project_license) — порт/модификация/распространение разрешены; CONTRIBUTING/README/правил про ИИ в репо НЕТ → запретов на AI-работу нет; локальных форков-дублей порта нет (только evidence-исследования в MekanismDelight и зеркало extras); Modrinth mod/evolved-mekanism. Дальше: инвентаризация исходников → gradle-инфраструктура → порт. 2026-11-11 БАЗА ГОТОВА (worktrees/evolved-mekanism-26.1.2): gradle9.4+moddev2.0.143, mc26.1.2/neo26.1.2.126/Java25, наш Mekanism 26.1.2-10.8.0.homebaked (mavenLocal), EMI cdf2a46f (mavenLocal, runtimeOnly), JEI-интеграция УДАЛЕНА (EMI-only, пакет recipeviewers/jei удалён), IgleeLib=1.21.1-2.0.0 (последний релиз, для26.1.2 ещё нет). Резолв ПРОХОДИТ; первый compile —200 API-ошибок (Mekanism 10.7→10.8: MekanismRecipeSerializer-generic, EMInputRecipeCache/ThreeInputCachedRecipe + MC26: ResourceLocation→Identifier) → следующий этап: API-слой (агент/codex).'
 
   id: evolved-mekanism
 - section: mekanism
@@ -1026,6 +1037,8 @@
   curseforge: evolved-mekanism-extras
   fork: ''
   notes: брать в сборку (решение 2026-10-09). Источник masyumero/EvolvedMekanismExtras, ветка neoforge1.21.1 (последняя — NeoForge 1.21.1, v1.2.2, modid emextras); лицензия MIT заявлена в метаданных мода (mod_license), отдельного LICENSE-файла в репозитории нет. CurseForge разрешает раздачу; ИИ-запретов нет. Порт на 26.1.2 после Evolved Mekanism (зависимость)
+  notes: '2026-11-11 БАЗА: клон worktrees/evolved-mekanism-extras-26.1.2 (ветка neoforge1.21.1, HEAD e503583 «Run runData», версия по зеркалу1.5.1). Следующий шаг: gradle-инфраструктура26 по образцу evolved-mekanism-26.1.2 (тот же шаблон). MIT/аудит — в предыдущей заметке.'
+
   id: evolved-mekanism-extras
 - section: mekanism
   name: 'Mekanism: More Machine'
@@ -2096,6 +2109,8 @@
   curseforge: ''
   fork: ''
   notes: PORT/WATCH
+  notes: '2026-11-11 БАЗА-ИССЛЕДОВАНИЕ: scaffold port-scaffolds/ars-nouveau (status=SCAFFOLD_ONLY, ported_files=0, обновлён04.09): готовы PORT_PLAN/PORT_STATUS/LICENSE_AUDIT/API_GAP/DEPENDENCIES/SOURCE_PROVENANCE/port.json. Зеркало watcher: ars-nouveau (ветки вкл.1.21.x). «Ваза с бесконечной водой» в зеркалах НЕ найдена (ни в ars-nouveau, ни в ars-additions/ars-elemental) — уточнить источник у владельца. Порт — большой (не лёгкий): начинать по scaffold-плану.'
+
   id: ars-nouveau
 - section: magic
   name: Ars Elemental
