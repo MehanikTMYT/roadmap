@@ -22,21 +22,21 @@
 
 ## ⚠ Расхождения плана и фактов
 
-- **FTB Quests** (USE_READY): ещё не проверялось — запустить refresh
-- **FTB Teams** (USE_READY): ещё не проверялось — запустить refresh
-- **FTB Chunks** (USE_READY): ещё не проверялось — запустить refresh
-- **FTB Ranks** (USE_READY): ещё не проверялось — запустить refresh
-- **FTB XMod Compat** (USE_READY): ещё не проверялось — запустить refresh
-- **FTB Library** (USE_READY): ещё не проверялось — запустить refresh
+- **FTB Quests** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
+- **FTB Teams** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
+- **FTB Chunks** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
+- **FTB Ranks** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
+- **FTB XMod Compat** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
+- **FTB Library** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
 - **Ender IO** (REBASE): вышла сборка neoforge 26.1.2 (modrinth: v9.0.6-alpha) — возможно, хватит USE
-- **ExtendedAE (extendedae)** (USE_READY): ещё не проверялось — запустить refresh
-- **Ultimate Avaritia Additions** (USE_READY): ещё не проверялось — запустить refresh
-- **TaCZ Renovated** (USE_READY): ещё не проверялось — запустить refresh
+- **ExtendedAE (extendedae)** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
+- **Ultimate Avaritia Additions** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
+- **TaCZ Renovated** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
 - **Dynamic FPS** (USE_READY): upstream архивирован
-- **Observable Remake** (USE_READY): ещё не проверялось — запустить refresh
-- **Just Dire Things** (USE_READY): ещё не проверялось — запустить refresh
-- **Just Dyna Things** (USE_READY): ещё не проверялось — запустить refresh
-- **Applied Automata** (USE_READY): ещё не проверялось — запустить refresh
+- **Observable Remake** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
+- **Just Dire Things** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
+- **Just Dyna Things** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
+- **Applied Automata** (USE_READY): проверка CurseForge недоступна (Forbidden) — сборку проверить вручную
 
 ## 1. Базовое ядро
 

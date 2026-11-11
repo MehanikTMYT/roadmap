@@ -215,7 +215,10 @@
   }
  },
  "applied-automata": {
-  "checked": "2026-11-11"
+  "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=applied-automata: HTTP Error 403: Forbidden"
+  }
  },
  "applied-botanics": {
   "checked": "2026-11-11",
@@ -1880,6 +1883,9 @@
  },
  "extendedae": {
   "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/892005: HTTP Error 403: Forbidden"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.1.2-neoforge",
@@ -2130,6 +2136,9 @@
  },
  "ftb-chunks": {
   "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/314906: HTTP Error 403: Forbidden"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2142,6 +2151,9 @@
  },
  "ftb-library": {
   "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/404465: HTTP Error 403: Forbidden"
+  },
   "github": {
    "archived": false,
    "default_branch": "dev",
@@ -2155,6 +2167,9 @@
  },
  "ftb-quests": {
   "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/289412: HTTP Error 403: Forbidden"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2165,6 +2180,9 @@
  },
  "ftb-ranks": {
   "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/314905: HTTP Error 403: Forbidden"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2177,6 +2195,9 @@
  },
  "ftb-teams": {
   "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/404468: HTTP Error 403: Forbidden"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2189,6 +2210,9 @@
  },
  "ftb-xmod-compat": {
   "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/889915: HTTP Error 403: Forbidden"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2601,6 +2625,9 @@
  },
  "just-dire-things": {
   "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/1002348: HTTP Error 403: Forbidden"
+  },
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2611,6 +2638,9 @@
  },
  "just-dyna-things": {
   "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/1189855: HTTP Error 403: Forbidden"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -3444,7 +3474,10 @@
   }
  },
  "observable-remake": {
-  "checked": "2026-11-11"
+  "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/1639360: HTTP Error 403: Forbidden"
+  }
  },
  "occult-delight": {
   "checked": "2026-11-11",
@@ -4359,6 +4392,9 @@
  },
  "tacz-renovated": {
   "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=unofficial-tacz-renovated: HTTP Error 403: Forbidden"
+  },
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -4664,7 +4700,10 @@
   }
  },
  "ultimate-avaritia-additions": {
-  "checked": "2026-11-11"
+  "checked": "2026-11-11",
+  "curseforge": {
+   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=ultimate-avaritia-additions: HTTP Error 403: Forbidden"
+  }
  },
  "universal-enchantment-info": {
   "checked": "2026-11-11",
