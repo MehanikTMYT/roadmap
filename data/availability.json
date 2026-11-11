@@ -1,6 +1,6 @@
 {
  "ac-drones": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -15,10 +15,7 @@
   }
  },
  "advanced-loot-info": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "repository not found"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -37,13 +34,13 @@
   }
  },
  "advanced-peripherals": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "dev/1.21.1",
    "license": "Apache-2.0",
    "port_branches": [],
-   "pushed": "2026-11-01"
+   "pushed": "2026-11-11"
   },
   "modrinth": {
    "date": null,
@@ -52,7 +49,7 @@
   }
  },
  "advancedae": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -74,13 +71,17 @@
   }
  },
  "ae-compendium": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/AE-Compendium (forks/AE-Compendium): URL can't contain control characters. '/repos/MehanikTMYT/AE-Compendium (forks/AE-Compendium)' (found at least ' ')"
+   "archived": false,
+   "default_branch": "main",
+   "license": null,
+   "port_branches": [],
+   "pushed": "2026-11-08"
   }
  },
  "ae2-minecolonies-colony-exporter": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -97,7 +98,7 @@
   }
  },
  "ae2-things": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -112,9 +113,15 @@
   }
  },
  "ae2colonies": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
-   "error": "repository not found"
+   "archived": false,
+   "default_branch": "port/26.1.2",
+   "license": "MIT",
+   "port_branches": [
+    "port/26.1.2"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
    "archived": false,
@@ -125,7 +132,7 @@
   }
  },
  "ae2emiquickfill": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -135,12 +142,15 @@
   }
  },
  "ae2wtlib": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "repository not found"
-  },
+  "checked": "2026-11-11",
   "github": {
-   "error": "https://api.github.com/repos/Mari023/AE2WirelessTerminalLibrary (тег 26.1.1-beta): URL can't contain control characters. '/repos/Mari023/AE2WirelessTerminalLibrary (тег 26.1.1-beta)' (found at least '"
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-10-23"
   },
   "modrinth": {
    "date": "2026-10-12",
@@ -149,7 +159,7 @@
   }
  },
  "ai-improvements": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.18",
@@ -167,7 +177,7 @@
   }
  },
  "alternate-current": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -188,7 +198,7 @@
   }
  },
  "another-dynamics": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -205,13 +215,10 @@
   }
  },
  "applied-automata": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=applied-automata: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "applied-botanics": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "dev/1.20.1",
@@ -226,7 +233,7 @@
   }
  },
  "applied-energistics-2": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -250,10 +257,7 @@
   }
  },
  "applied-generators": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1320369: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -268,7 +272,7 @@
   }
  },
  "applied-mekanistics": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "dev/1.21.1",
@@ -292,10 +296,10 @@
   }
  },
  "archaeology-bridge": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "ars-additions": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.0",
@@ -310,7 +314,7 @@
   }
  },
  "ars-elemental": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -325,7 +329,7 @@
   }
  },
  "ars-nouveau": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -340,7 +344,7 @@
   }
  },
  "ars-nouveau-s-flavors-delight": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -355,10 +359,7 @@
   }
  },
  "ars-technica": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1096161: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.X",
@@ -368,7 +369,7 @@
   }
  },
  "async": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "multiloader-26.3",
@@ -392,7 +393,7 @@
   }
  },
  "athena": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.x",
@@ -411,10 +412,7 @@
   }
  },
  "automotives": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=create-automotives: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -422,16 +420,13 @@
   }
  },
  "autotrash-slot": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "avaritia-easy": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "avaritia-s-delight": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=avaritias-delight: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -446,10 +441,10 @@
   }
  },
  "avaritia-universal": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "badoptimizations": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -462,7 +457,7 @@
     "src/26.2",
     "src/26.3"
    ],
-   "pushed": "2026-11-09"
+   "pushed": "2026-11-11"
   },
   "modrinth": {
    "date": "2026-03-29",
@@ -471,10 +466,10 @@
   }
  },
  "beheading-system": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "bells-whistles": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.1-forge",
@@ -489,7 +484,7 @@
   }
  },
  "better-advanced-tooltips": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "error": "repository not found"
   },
@@ -500,7 +495,7 @@
   }
  },
  "better-archaeology": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2026-10-08",
    "latest": "26.1.x-1.3.9",
@@ -508,7 +503,7 @@
   }
  },
  "better-combat": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.2",
@@ -527,7 +522,7 @@
   }
  },
  "better-p2p": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21",
@@ -549,7 +544,7 @@
   }
  },
  "better-with-minecolonies": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -557,10 +552,7 @@
   }
  },
  "biomes-o-plenty": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/220318: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -581,7 +573,7 @@
   }
  },
  "blockui": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "version/main",
@@ -605,7 +597,7 @@
   }
  },
  "botania": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -620,7 +612,7 @@
   }
  },
  "brandon-s-core": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "master",
@@ -644,19 +636,17 @@
   }
  },
  "building-gadgets-2": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "repository not found"
-  },
+  "checked": "2026-11-11",
   "github": {
-   "error": "https://api.github.com/repos/Direwolf20-MC/BuildingGadgets2 (ветка 21.6 = 26.1.2): URL can't contain control characters. '/repos/Direwolf20-MC/BuildingGadgets2 (ветка 21.6 = 26.1.2)' (found at least '"
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-10-29"
   }
  },
  "byzantine-shogun-nile-styles": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=byzantine-styles-pack-for-minecolonies: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -664,7 +654,7 @@
   }
  },
  "c2me": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "dev/26.3.0",
@@ -679,7 +669,7 @@
     "dev/26.4.0",
     "feat/restore-natives-accel-26.3-0"
    ],
-   "pushed": "2026-11-08"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
    "date": "2026-11-08",
@@ -688,7 +678,7 @@
   }
  },
  "c2me-opencl": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2026-11-08",
    "latest": "0.4.0-alpha.0.102+26.1.2",
@@ -696,7 +686,7 @@
   }
  },
  "carbonfast": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "0.1.0-26.1.2",
@@ -713,7 +703,7 @@
   }
  },
  "cc-tweaked": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "mc-1.20.x",
@@ -723,7 +713,7 @@
     "mc-26.2",
     "mc-26.3"
    ],
-   "pushed": "2026-11-07"
+   "pushed": "2026-11-11"
   },
   "modrinth": {
    "date": "2026-06-15",
@@ -732,10 +722,7 @@
   }
  },
  "central-kitchen": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/820977: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21.1/6.0.0-dev",
@@ -757,7 +744,7 @@
   }
  },
  "chaotic-energy-crystal": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "master",
@@ -781,7 +768,7 @@
   }
  },
  "chunky": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -796,7 +783,7 @@
   }
  },
  "civillis": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -814,10 +801,7 @@
   }
  },
  "clavis": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1296431: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -832,7 +816,7 @@
   }
  },
  "clumps": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -853,7 +837,7 @@
   }
  },
  "cobblegen": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "root",
@@ -871,10 +855,7 @@
   }
  },
  "cobblegen-galore": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1108467: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -886,7 +867,7 @@
   }
  },
  "codechickenlib": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "master",
@@ -910,13 +891,13 @@
   }
  },
  "cofh-core": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
    "license": null,
    "port_branches": [],
-   "pushed": "2026-11-06"
+   "pushed": "2026-11-11"
   },
   "modrinth": {
    "date": null,
@@ -924,8 +905,11 @@
    "neoforge": false
   }
  },
+ "cognition-xp-obelisk": {
+  "checked": "2026-11-11"
+ },
  "collapsible-groups": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -937,7 +921,7 @@
   }
  },
  "colonial-ai-performance": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -947,7 +931,7 @@
   }
  },
  "colonial-borders": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -957,7 +941,7 @@
   }
  },
  "colonial-computers": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -967,7 +951,7 @@
   }
  },
  "colonial-construction": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -977,7 +961,7 @@
   }
  },
  "colonial-logistics": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -987,7 +971,7 @@
   }
  },
  "colonialsuite": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -997,7 +981,7 @@
   }
  },
  "colony-build-mode": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -1005,7 +989,7 @@
   }
  },
  "colony4cc": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "trunk",
@@ -1024,7 +1008,7 @@
   }
  },
  "colonylink": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -1039,14 +1023,11 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "port_branches": [],
-   "pushed": "2026-10-19"
+   "pushed": "2026-11-09"
   }
  },
  "colortooltips": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=colortooltips: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.1-forge",
@@ -1061,10 +1042,10 @@
   }
  },
  "compact-industry": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "confluence-magic-lib": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "neoforge/1.21.1",
@@ -1072,14 +1053,11 @@
    "port_branches": [
     "neoforge/26.1.2"
    ],
-   "pushed": "2026-11-08"
+   "pushed": "2026-11-10"
   }
  },
  "connector-extras": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/913445: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.2.x",
@@ -1097,7 +1075,7 @@
   }
  },
  "construction-sticks": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -1126,7 +1104,7 @@
   }
  },
  "copycats": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "multiloader",
@@ -1140,10 +1118,19 @@
    "neoforge": false
   }
  },
+ "craftoria-research": {
+  "checked": "2026-11-11"
+ },
  "create": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
-   "error": "repository not found"
+   "archived": false,
+   "default_branch": "cloud/create-26.1.2-prep",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "cloud/create-26.1.2-prep"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
    "archived": false,
@@ -1159,7 +1146,7 @@
   }
  },
  "create-atomic": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "neoforge-1.21.1",
@@ -1174,7 +1161,7 @@
   }
  },
  "create-beyond-the-belt": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -1182,7 +1169,7 @@
   }
  },
  "create-big-cannons": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "create-v6-1.21.1",
@@ -1204,7 +1191,7 @@
   }
  },
  "create-connected": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -1226,10 +1213,7 @@
   }
  },
  "create-constellation": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=create-constellation: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1244,7 +1228,7 @@
   }
  },
  "create-crafts-additions": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1259,7 +1243,7 @@
   }
  },
  "create-deco": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21-neo",
@@ -1274,13 +1258,10 @@
   }
  },
  "create-expanded-logistics": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=create-expanded-logistics: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "create-heat": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -1290,7 +1271,7 @@
   }
  },
  "create-jetpack": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main/neoforge/1.21.x",
@@ -1305,13 +1286,10 @@
   }
  },
  "create-mob-farming": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=create-mob-farming: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "create-mobile-packages": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "mc1.21.1/main",
@@ -1326,7 +1304,7 @@
   }
  },
  "create-new-age": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -1334,7 +1312,7 @@
   }
  },
  "create-power-loader": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1349,10 +1327,7 @@
   }
  },
  "create-ratatouille-fried-delights": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=create-ratatouille-fried-delights: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1367,10 +1342,7 @@
   }
  },
  "create-stock-bridge": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1256341: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -1391,13 +1363,21 @@
    "neoforge": false
   }
  },
+ "culinary-compendium": {
+  "checked": "2026-11-11"
+ },
  "curios": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/309927: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
-   "error": "https://api.github.com/repos/TheIllusiveC4/Curios (ветка 26.1.2): URL can't contain control characters. '/repos/TheIllusiveC4/Curios (ветка 26.1.2)' (found at least ' ')"
+   "archived": false,
+   "default_branch": "26.x",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "26.x",
+    "26.1.2",
+    "26.2"
+   ],
+   "pushed": "2026-11-09"
   },
   "modrinth": {
    "date": "2026-07-19",
@@ -1406,10 +1386,7 @@
   }
  },
  "delightful-creators": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=delightful-creators-forge: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1424,7 +1401,7 @@
   }
  },
  "diesel-generators": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1439,7 +1416,7 @@
   }
  },
  "distant-horizons": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2026-09-29",
    "latest": "3.3.3-26.1.2",
@@ -1447,7 +1424,7 @@
   }
  },
  "domum-ornamentum": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "version/latest",
@@ -1469,10 +1446,7 @@
   }
  },
  "draconic-additions": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/314515: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -1482,7 +1456,7 @@
   }
  },
  "draconic-evolution": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21",
@@ -1504,10 +1478,7 @@
   }
  },
  "draconic-insight": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=draconic-insight: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1517,7 +1488,7 @@
   }
  },
  "dungeons-and-taverns": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2026-03-26",
    "latest": "5.2.0+mod",
@@ -1525,7 +1496,7 @@
   }
  },
  "dungeons-and-taverns-mineshaft-overhaul": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2026-03-25",
    "latest": "1+mod",
@@ -1533,7 +1504,7 @@
   }
  },
  "dungeons-and-taverns-ocean-monument-overhaul": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2025-12-11",
    "latest": "v2.2+mod",
@@ -1541,7 +1512,7 @@
   }
  },
  "dynamic-fps": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": true,
    "default_branch": "main",
@@ -1559,7 +1530,7 @@
   }
  },
  "dynamic-trees": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "release/1.21.1",
@@ -1577,7 +1548,7 @@
   }
  },
  "dynamiducts": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -1587,18 +1558,15 @@
   }
  },
  "easy-mob-spawn-control": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
-   "date": "2026-11-09",
-   "latest": "1.7.0",
+   "date": "2026-11-11",
+   "latest": "1.7.1",
    "neoforge": true
   }
  },
  "easycolony": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=easycolony-addon-for-minecolonies: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -1608,7 +1576,7 @@
   }
  },
  "emi": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21",
@@ -1634,13 +1602,29 @@
   }
  },
  "emi-compendium": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/EMI-Compendium (forks/EMI-Compendium): URL can't contain control characters. '/repos/MehanikTMYT/EMI-Compendium (forks/EMI-Compendium)' (found at least ' ')"
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-11-08"
   }
  },
+ "emi-create-schematics": {
+  "checked": "2026-11-11"
+ },
+ "emi-enchanting": {
+  "checked": "2026-11-11"
+ },
+ "emi-extra-integrations": {
+  "checked": "2026-11-11"
+ },
+ "emi-loot": {
+  "checked": "2026-11-11"
+ },
  "emi-ores": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -1655,7 +1639,7 @@
   }
  },
  "emi-professions": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1664,10 +1648,13 @@
    "pushed": "2025-11-30"
   }
  },
+ "emi-qol-tweaks": {
+  "checked": "2026-11-11"
+ },
  "emiffect": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
-   "error": "https://api.github.com/repos/~flamarine/emiffect (sr.ht): URL can't contain control characters. '/repos/~flamarine/emiffect (sr.ht)' (found at least ' ')"
+   "error": "repository not found"
   },
   "modrinth": {
    "date": null,
@@ -1676,7 +1663,7 @@
   }
  },
  "enchantment-industry": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21.1/6.0.0-dev",
@@ -1698,10 +1685,7 @@
   }
  },
  "end-s-delight": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/662675: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1716,7 +1700,7 @@
   }
  },
  "ender-io": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1739,7 +1723,7 @@
   }
  },
  "ender-io-evolution": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2026-11-09",
    "latest": "4.0.6-NeoForge-26.1.2",
@@ -1764,13 +1748,13 @@
   }
  },
  "entity-culling": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
    "license": "NOASSERTION",
    "port_branches": [],
-   "pushed": "2026-11-08"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
    "date": "2026-10-08",
@@ -1779,7 +1763,7 @@
   }
  },
  "evolved-mekanism": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -1787,10 +1771,7 @@
   }
  },
  "evolved-mekanism-extras": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1268159: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "forge1.20.1",
@@ -1800,10 +1781,7 @@
   }
  },
  "expanded-delight": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/620770: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21-neo",
@@ -1818,10 +1796,7 @@
   }
  },
  "expandedae": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1213351: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "forge/1.20.1",
@@ -1845,7 +1820,7 @@
   }
  },
  "explorer-s-compass": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1863,7 +1838,7 @@
   }
  },
  "extended-crafting": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -1880,7 +1855,7 @@
   }
  },
  "extended-industrialization": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1904,10 +1879,7 @@
   }
  },
  "extendedae": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/892005: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2-neoforge",
@@ -1917,11 +1889,11 @@
     "analyser/26.1-neoforge",
     "appflux/26.1.2-neoforge"
    ],
-   "pushed": "2026-11-06"
+   "pushed": "2026-11-10"
   }
  },
  "extra-additions-revamped": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -1929,7 +1901,7 @@
   }
  },
  "factory-logistics": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21",
@@ -1951,10 +1923,7 @@
   }
  },
  "farmer-s-cutting-biomes-o-plenty": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=farmers-cutting-biomes-o-plenty: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1969,10 +1938,7 @@
   }
  },
  "farmer-s-cutting-oh-the-biomes-we-ve-gone": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=farmers-cutting-oh-the-biomes-weve-gone: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -1987,10 +1953,7 @@
   }
  },
  "farmer-s-cutting-regions-unexplored": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=farmers-cutting-regions-unexplored: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2005,10 +1968,7 @@
   }
  },
  "farmer-s-delight-minecolonies-compatibility-patch": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=farmers-delight-minecolonies-compatibility-patch: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2018,10 +1978,7 @@
   }
  },
  "farmers-delight": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/398521: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21",
@@ -2047,7 +2004,7 @@
   }
  },
  "fast-paintings": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2026-08-30",
    "latest": "26.1.2-1.4.0",
@@ -2055,10 +2012,10 @@
   }
  },
  "fastcraft-1-7-10": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "fastfurnace": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -2075,7 +2032,7 @@
   }
  },
  "fastsuite": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -2092,7 +2049,7 @@
   }
  },
  "fastworkbench": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -2109,7 +2066,7 @@
   }
  },
  "ferritecore": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -2126,7 +2083,7 @@
   }
  },
  "flashback": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -2144,10 +2101,7 @@
   }
  },
  "forgified-fabric-api": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/889079: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -2165,7 +2119,7 @@
   }
  },
  "ftb-backups-3": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2175,10 +2129,7 @@
   }
  },
  "ftb-chunks": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/314906: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2186,14 +2137,11 @@
    "port_branches": [
     "feature/26.1"
    ],
-   "pushed": "2026-11-03"
+   "pushed": "2026-11-11"
   }
  },
  "ftb-library": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/404465: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "dev",
@@ -2202,27 +2150,21 @@
     "feature/26.2",
     "feature/26.3"
    ],
-   "pushed": "2026-11-06"
+   "pushed": "2026-11-09"
   }
  },
  "ftb-quests": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/289412: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
    "license": null,
    "port_branches": [],
-   "pushed": "2026-11-06"
+   "pushed": "2026-11-09"
   }
  },
  "ftb-ranks": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/314905: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2234,10 +2176,7 @@
   }
  },
  "ftb-teams": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/404468: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2249,10 +2188,7 @@
   }
  },
  "ftb-xmod-compat": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/889915: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2261,11 +2197,25 @@
    "pushed": "2026-11-05"
   }
  },
- "gachaaddiction": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=gachaaddiction: HTTP Error 403: Forbidden"
+ "functional-storage": {
+  "checked": "2026-11-11",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "MIT",
+   "port_branches": [
+    "26.1.2"
+   ],
+   "pushed": "2026-10-21"
   },
+  "modrinth": {
+   "date": "2026-10-14",
+   "latest": "26.1-1.6.4",
+   "neoforge": true
+  }
+ },
+ "gachaaddiction": {
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -2289,7 +2239,7 @@
   }
  },
  "geckolib": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2307,7 +2257,7 @@
   }
  },
  "ggtu": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -2315,10 +2265,7 @@
   }
  },
  "grandpower": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "repository not found"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2331,7 +2278,7 @@
   }
  },
  "greenhouse-gardener": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2349,16 +2296,16 @@
   }
  },
  "haven-cobble-generators": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=haven-cobble-generators: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
+ },
+ "hostile-neural-networks": {
+  "checked": "2026-11-11"
  },
  "hyperlaunch": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "hypertubes": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "ver/1.21.1",
@@ -2380,7 +2327,7 @@
   }
  },
  "i-m-fast": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -2403,7 +2350,7 @@
   }
  },
  "immediatelyfast": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -2422,13 +2369,7 @@
   }
  },
  "in-control": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/257356: HTTP Error 403: Forbidden"
-  },
-  "fork": {
-   "error": "repository not found"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.16",
@@ -2446,7 +2387,7 @@
   }
  },
  "industrial-foregoing": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -2461,7 +2402,7 @@
   }
  },
  "industrialization-overdrive": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "master",
@@ -2476,7 +2417,7 @@
    "default_branch": "master",
    "license": "MIT",
    "port_branches": [],
-   "pushed": "2026-11-06"
+   "pushed": "2026-11-09"
   },
   "modrinth": {
    "date": null,
@@ -2485,7 +2426,7 @@
   }
  },
  "integrated-farming": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21.1/6.0.0-dev",
@@ -2507,7 +2448,7 @@
   }
  },
  "interiors": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "multiversion",
@@ -2522,7 +2463,7 @@
   }
  },
  "iris": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -2542,13 +2483,13 @@
   }
  },
  "iron-s-spells-n-spellbooks": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21",
    "license": "NOASSERTION",
    "port_branches": [],
-   "pushed": "2026-11-07"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
    "date": null,
@@ -2557,7 +2498,7 @@
   }
  },
  "jade": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.3-fabric",
@@ -2578,13 +2519,10 @@
   }
  },
  "jade-farmer-s-delight-compatibility": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=jade-farmers-delight-compatibility: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "jadecolonies": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "master",
@@ -2603,7 +2541,7 @@
   }
  },
  "jdt-time-accelerators": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -2620,7 +2558,7 @@
   }
  },
  "journeymap": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -2635,7 +2573,7 @@
   }
  },
  "journeymap-teams": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -2654,7 +2592,7 @@
   }
  },
  "just-another-witchery-remake": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2026-11-09",
    "latest": "0.5.39",
@@ -2662,10 +2600,7 @@
   }
  },
  "just-dire-things": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1002348: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2675,10 +2610,7 @@
   }
  },
  "just-dyna-things": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1189855: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -2690,10 +2622,7 @@
   }
  },
  "just-enough-breeding": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "repository not found"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -2707,7 +2636,7 @@
   }
  },
  "just-enough-filters": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.2",
@@ -2725,7 +2654,7 @@
   }
  },
  "kjs-oritech": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -2742,10 +2671,7 @@
   }
  },
  "kotlin-for-forge": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/351264: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "6.x",
@@ -2760,13 +2686,13 @@
   }
  },
  "ksyxis": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
    "license": "MIT",
    "port_branches": [],
-   "pushed": "2026-11-08"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
    "date": "2026-10-08",
@@ -2775,7 +2701,7 @@
   }
  },
  "kubejs": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "2601",
@@ -2789,13 +2715,29 @@
    "neoforge": true
   }
  },
+ "kubejs-additions": {
+  "checked": "2026-11-11",
+  "github": {
+   "archived": false,
+   "default_branch": "1.20.1",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-06-21"
+  }
+ },
+ "kubejs-compendium": {
+  "checked": "2026-11-11"
+ },
  "kubejs-delight": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=kubejs-delight: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "fork": {
-   "error": "repository not found"
+   "archived": false,
+   "default_branch": "port/26.1.2",
+   "license": "NOASSERTION",
+   "port_branches": [
+    "port/26.1.2"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
    "archived": false,
@@ -2810,8 +2752,18 @@
    "neoforge": false
   }
  },
+ "kubejs-mekanism": {
+  "checked": "2026-11-11",
+  "github": {
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2025-11-12"
+  }
+ },
  "lithium": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "develop",
@@ -2829,7 +2781,7 @@
   }
  },
  "lithostitched": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "cloche",
@@ -2848,10 +2800,7 @@
   }
  },
  "loot-bundles": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=loot-bundles: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "dev-1.21.0",
@@ -2865,8 +2814,25 @@
    "neoforge": false
   }
  },
+ "lootjs": {
+  "checked": "2026-11-11",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "26.1"
+   ],
+   "pushed": "2026-08-03"
+  },
+  "modrinth": {
+   "date": "2026-08-03",
+   "latest": "26.1.2-4.0.0+neoforge",
+   "neoforge": true
+  }
+ },
  "lootr": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "mdg-1.21.1",
@@ -2886,10 +2852,7 @@
   }
  },
  "mapfrontiers": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=mapfrontiers: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2026-09-24",
    "latest": "26.1.2-3.0.0-beta.13-neoforge",
@@ -2897,7 +2860,7 @@
   }
  },
  "mega-cells": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -2913,8 +2876,11 @@
    "neoforge": false
   }
  },
+ "mekajade-upgrades": {
+  "checked": "2026-11-11"
+ },
  "mekanism-extras": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -2924,10 +2890,7 @@
   }
  },
  "mekanism-generators-tools-additions-version-locked": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=mekanism-tools-version-locked: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -2937,17 +2900,14 @@
     "26.2",
     "26.3"
    ],
-   "pushed": "2026-11-09"
+   "pushed": "2026-11-10"
   }
  },
  "mekanism-modern-industrialization": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=mekanisms-modern-industrialization: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "mekanism-more-machine": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -2964,11 +2924,11 @@
    "neoforge": false
   }
  },
+ "mekanism-ponders": {
+  "checked": "2026-11-11"
+ },
  "mekanismdelight": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=mekanismdelight: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -2982,22 +2942,31 @@
    "neoforge": false
   }
  },
+ "mi-energy-tiers": {
+  "checked": "2026-11-11"
+ },
  "mi-hand-crank-power": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
    "neoforge": false
   }
  },
+ "mi-item-fluid-combined-hatch": {
+  "checked": "2026-11-11"
+ },
+ "mi-item-hatch-stack-upgrade": {
+  "checked": "2026-11-11"
+ },
  "mi-more-drill": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=mi-more-drill: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
+ },
+ "mi-multiblock-editor": {
+  "checked": "2026-11-11"
  },
  "mi-sound-addon": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -3007,10 +2976,7 @@
   }
  },
  "mi-structure-exporter": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=modernindustrialization-structure-exporter: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -3018,13 +2984,10 @@
   }
  },
  "mi-structure-viewer": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=modern-industrialization-structure-viewer: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "mi-tweaks": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -3039,7 +3002,7 @@
   }
  },
  "minecolonies": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "version/main",
@@ -3054,7 +3017,7 @@
    "default_branch": "version/main",
    "license": "GPL-3.0",
    "port_branches": [],
-   "pushed": "2026-11-08"
+   "pushed": "2026-11-11"
   },
   "modrinth": {
    "date": null,
@@ -3063,7 +3026,7 @@
   }
  },
  "minecolonies-compatibility": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.19.2",
@@ -3082,7 +3045,7 @@
   }
  },
  "minecolonies-curios-compat": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3097,13 +3060,10 @@
   }
  },
  "minecolonies-gun-tweaks": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=minecolonies-gun-tweaks: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "minecolonies-jade-crops": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -3125,7 +3085,7 @@
   }
  },
  "minecolonies-terrafirmacraft": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -3144,13 +3104,7 @@
   }
  },
  "minecolonies-tweaks": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=minecolonies-tweaks: HTTP Error 403: Forbidden"
-  },
-  "fork": {
-   "error": "repository not found"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.19.2",
@@ -3160,7 +3114,7 @@
   }
  },
  "minecolonies-universal-resources": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "master",
@@ -3184,7 +3138,7 @@
   }
  },
  "miner-s-delight": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3199,7 +3153,7 @@
   }
  },
  "modern-dynamics": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -3216,7 +3170,7 @@
   }
  },
  "modern-industrialization": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21.x",
@@ -3234,7 +3188,7 @@
    "port_branches": [
     "port/26.1"
    ],
-   "pushed": "2026-11-02"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
    "date": null,
@@ -3243,7 +3197,7 @@
   }
  },
  "modernfix": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20",
@@ -3251,7 +3205,7 @@
    "port_branches": [
     "26.1"
    ],
-   "pushed": "2026-11-06"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
    "date": "2026-11-06",
@@ -3260,7 +3214,7 @@
   }
  },
  "modonomicon": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "version/26.1.2",
@@ -3281,19 +3235,19 @@
   }
  },
  "modpack-guide-integration": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "modpack-performance-bootstrap": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "modpack-performance-core": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "modpack-ru-localization": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "mods-optimizer": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.18.2",
@@ -3312,7 +3266,7 @@
   }
  },
  "modular-drones": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3330,13 +3284,10 @@
   }
  },
  "modupdater": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "more-culling": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "https://api.github.com/repos/forks/optimization/MoreCulling (fleet/26.1.2): URL can't contain control characters. '/repos/forks/optimization/MoreCulling (fleet/26.1.2)' (found at least ' ')"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -3353,8 +3304,26 @@
    "neoforge": true
   }
  },
+ "morejs": {
+  "checked": "2026-11-11",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2025-10-13"
+  },
+  "modrinth": {
+   "date": null,
+   "latest": null,
+   "neoforge": false
+  }
+ },
+ "multi-builder-tool": {
+  "checked": "2026-11-11"
+ },
  "multi-piston": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "version/main",
@@ -3373,10 +3342,7 @@
   }
  },
  "my-nether-s-delight": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1003673: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -3391,7 +3357,7 @@
   }
  },
  "nature-s-compass": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3409,7 +3375,7 @@
   }
  },
  "neo-vitae": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -3417,16 +3383,16 @@
    "port_branches": [
     "26.1.2"
    ],
-   "pushed": "2026-11-08"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
-   "date": "2026-11-07",
-   "latest": "26.1.2-1.1.52",
+   "date": "2026-11-10",
+   "latest": "26.1.2-1.1.53",
    "neoforge": true
   }
  },
  "neruina": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "stonecutter",
@@ -3441,13 +3407,10 @@
   }
  },
  "not-enough-creepers": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=not-enough-creepers-mod: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "not-enough-glyphs": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -3462,7 +3425,7 @@
   }
  },
  "obe": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3472,7 +3435,7 @@
     "26.2",
     "neoforge-26.1.2"
    ],
-   "pushed": "2026-11-05"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
    "date": "2026-10-28",
@@ -3481,16 +3444,10 @@
   }
  },
  "observable-remake": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1639360: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "occult-delight": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=occult-delight: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -3505,7 +3462,7 @@
   }
  },
  "occultism": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "version/26.1.2",
@@ -3517,19 +3474,16 @@
     "version/26.2",
     "version/26.3"
    ],
-   "pushed": "2026-11-05"
+   "pushed": "2026-11-11"
   },
   "modrinth": {
-   "date": "2026-11-04",
-   "latest": "26.1.2-neoforge-1.262.0",
+   "date": "2026-11-11",
+   "latest": "26.1.2-neoforge-1.263.0",
    "neoforge": true
   }
  },
  "ocean-s-delight": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/841262: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -3544,7 +3498,7 @@
   }
  },
  "oh-the-biomes-we-ve-gone": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -3562,7 +3516,7 @@
   }
  },
  "oh-the-trees-you-ll-grow": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -3582,13 +3536,10 @@
   }
  },
  "olaf-s-relatively-placed-blocks": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=olafs-relatively-placed-blocks-unofficial-neoforge: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "opencomputers-modernized": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3598,16 +3549,10 @@
   }
  },
  "optimization-compendium": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "repository not found"
-  },
-  "github": {
-   "error": "https://api.github.com/repos/own (forks/Optimization-Compendium, merge-modjars.py): URL can't contain control characters. '/repos/own (forks/Optimization-Compendium, merge-modjars.py)' (found at least"
-  }
+  "checked": "2026-11-11"
  },
  "oracle-index": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -3624,27 +3569,25 @@
   }
  },
  "oritech": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/1030830: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
    "license": "CC0-1.0",
    "port_branches": [
-    "26.1"
+    "26.1",
+    "l10n_26.12"
    ],
-   "pushed": "2026-11-08"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
-   "date": "2026-10-18",
-   "latest": "2.0.0-exp12",
+   "date": "2026-11-10",
+   "latest": "2.0.0-exp13",
    "neoforge": true
   }
  },
  "oritech-things": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3661,10 +3604,10 @@
   }
  },
  "pack-compendium": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "packet-fixer": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -3681,7 +3624,7 @@
   }
  },
  "palette-swap-for-minecolonies": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -3700,10 +3643,7 @@
   }
  },
  "particle-core": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "https://api.github.com/repos/forks/optimization/ParticleCore (fleet/26.1-java): URL can't contain control characters. '/repos/forks/optimization/ParticleCore (fleet/26.1-java)' (found at least ' ')"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -3722,7 +3662,7 @@
   }
  },
  "pathfinding-edition": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -3746,7 +3686,7 @@
   }
  },
  "pipez": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -3764,10 +3704,7 @@
   }
  },
  "polymorph": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "repository not found"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -3777,7 +3714,7 @@
     "26.2",
     "26.3"
    ],
-   "pushed": "2026-10-18"
+   "pushed": "2026-11-09"
   },
   "modrinth": {
    "date": null,
@@ -3786,7 +3723,7 @@
   }
  },
  "polymorphic-energistics": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "master",
@@ -3808,7 +3745,7 @@
   }
  },
  "quick-pack": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3825,7 +3762,7 @@
   }
  },
  "railways-navigator": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "mc/1.20.1-C6-DL3",
@@ -3847,7 +3784,7 @@
   }
  },
  "re-avaritia": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "forge/1.20.1",
@@ -3856,7 +3793,7 @@
     "neo/26.1.2",
     "neo/26.3"
    ],
-   "pushed": "2026-11-02"
+   "pushed": "2026-11-11"
   },
   "modrinth": {
    "date": "2026-09-08",
@@ -3865,7 +3802,7 @@
   }
  },
  "re-avaritia-io": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -3880,7 +3817,7 @@
   }
  },
  "redstone-arsenal": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -3895,7 +3832,7 @@
   }
  },
  "regions-unexplored": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "21.1",
@@ -3923,7 +3860,7 @@
   }
  },
  "regions-unexplored-expansion": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -3931,7 +3868,7 @@
   }
  },
  "regrowth": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -3955,10 +3892,7 @@
   }
  },
  "replay-module": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "repository not found"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "stable",
@@ -3973,10 +3907,7 @@
   }
  },
  "retro-draconic": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=retro-draconic: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -3986,7 +3917,7 @@
   }
  },
  "rhino": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -4001,7 +3932,7 @@
   }
  },
  "scalablelux": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "ver/26.2.0",
@@ -4025,10 +3956,7 @@
   }
  },
  "semi": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=semi-seasonal-emi: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -4042,7 +3970,7 @@
   }
  },
  "servercore": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -4061,7 +3989,7 @@
   }
  },
  "signs-faster": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": "2026-07-29",
    "latest": "1.0.3",
@@ -4069,15 +3997,15 @@
   }
  },
  "silent-gear": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/297039: HTTP Error 403: Forbidden"
-  },
-  "fork": {
-   "error": "https://api.github.com/repos/forks/silent-stack/Silent-Gear (fleet/26.1.x): URL can't contain control characters. '/repos/forks/silent-stack/Silent-Gear (fleet/26.1.x)' (found at least ' ')"
-  },
+  "checked": "2026-11-11",
   "github": {
-   "error": "https://api.github.com/repos/SilentChaos512/Silent-Gear (ветка 26.1.x): URL can't contain control characters. '/repos/SilentChaos512/Silent-Gear (ветка 26.1.x)' (found at least ' ')"
+   "archived": false,
+   "default_branch": "master",
+   "license": "MIT",
+   "port_branches": [
+    "26.1.x"
+   ],
+   "pushed": "2026-10-18"
   },
   "modrinth": {
    "date": "2026-08-26",
@@ -4086,10 +4014,7 @@
   }
  },
  "silent-lib": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/242998: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -4106,8 +4031,11 @@
    "neoforge": true
   }
  },
+ "simple-backups": {
+  "checked": "2026-11-11"
+ },
  "simple-voice-chat": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -4122,7 +4050,7 @@
     "26.3",
     "26.4"
    ],
-   "pushed": "2026-11-09"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
    "date": "2026-10-28",
@@ -4131,10 +4059,7 @@
   }
  },
  "sinytra-connector": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/890127: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.2.x",
@@ -4152,7 +4077,7 @@
   }
  },
  "slice-dice": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main/neoforge/1.21.x",
@@ -4167,7 +4092,7 @@
   }
  },
  "smithing-template-viewer": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -4184,7 +4109,7 @@
   }
  },
  "sodium": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "dev",
@@ -4202,10 +4127,7 @@
   }
  },
  "solar-industrialization": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=solar-industrialization: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -4213,13 +4135,13 @@
   }
  },
  "spark": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
    "license": "GPL-3.0",
    "port_branches": [],
-   "pushed": "2026-11-01"
+   "pushed": "2026-11-09"
   },
   "modrinth": {
    "date": "2026-09-19",
@@ -4228,7 +4150,7 @@
   }
  },
  "sparse-structures": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1",
@@ -4247,10 +4169,7 @@
   }
  },
  "staaaaaaaaaaaack": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "https://api.github.com/repos/forks/Staaaaaaaaaaaack (port/26.1.2, Codex) + worktrees/stxck-integration: URL can't contain control characters. '/repos/forks/Staaaaaaaaaaaack (port/26.1.2, Codex) + work"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -4265,10 +4184,7 @@
   }
  },
  "starbuncle-mania": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=starbunclemania: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -4278,7 +4194,7 @@
   }
  },
  "steam-n-rails": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.20/dev",
@@ -4300,7 +4216,7 @@
   }
  },
  "storage-delight-crate-delight": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.11-neoforge",
@@ -4321,7 +4237,7 @@
   }
  },
  "storage-drawers": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21",
@@ -4340,7 +4256,7 @@
   }
  },
  "structurize": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "version/main",
@@ -4355,11 +4271,11 @@
    "default_branch": "version/main",
    "license": "GPL-3.0",
    "port_branches": [],
-   "pushed": "2026-11-08"
+   "pushed": "2026-11-11"
   }
  },
  "superb-extras": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -4374,13 +4290,13 @@
   }
  },
  "superb-warfare": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "superbwarfare",
    "license": "LGPL-3.0",
    "port_branches": [],
-   "pushed": "2026-11-08"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
    "date": null,
@@ -4389,7 +4305,7 @@
   }
  },
  "superb-warfare-block-expansion": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -4397,7 +4313,7 @@
   }
  },
  "tacz-addon": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -4419,7 +4335,7 @@
   }
  },
  "tacz-npcs": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "master",
@@ -4434,7 +4350,7 @@
   }
  },
  "tacz-raycast": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "modrinth": {
    "date": null,
    "latest": null,
@@ -4442,10 +4358,7 @@
   }
  },
  "tacz-renovated": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=unofficial-tacz-renovated: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -4459,7 +4372,7 @@
   }
  },
  "talking-colonists": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -4474,7 +4387,7 @@
   }
  },
  "tesseract-api": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -4482,7 +4395,7 @@
    "port_branches": [
     "26.1.2"
    ],
-   "pushed": "2026-11-02"
+   "pushed": "2026-11-11"
   },
   "modrinth": {
    "date": "2026-10-23",
@@ -4491,10 +4404,10 @@
   }
  },
  "tfmg-mekanism": {
-  "checked": "2026-11-09"
+  "checked": "2026-11-11"
  },
  "the-factory-must-grow-tfmg": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -4516,10 +4429,7 @@
   }
  },
  "the-factory-must-work": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=tfmw: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "main",
@@ -4529,7 +4439,7 @@
   }
  },
  "the-hordes": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20",
@@ -4544,10 +4454,7 @@
   }
  },
  "thermaducts": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=thermaducts: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -4564,7 +4471,7 @@
   }
  },
  "thermal-cultivation": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -4579,7 +4486,7 @@
   }
  },
  "thermal-dynamics": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -4594,7 +4501,7 @@
   }
  },
  "thermal-expansion": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -4609,7 +4516,7 @@
   }
  },
  "thermal-foundation": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -4624,7 +4531,7 @@
   }
  },
  "thermal-innovation": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -4639,7 +4546,7 @@
   }
  },
  "thermal-integration": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -4654,7 +4561,7 @@
   }
  },
  "thermal-locomotion": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -4669,7 +4576,7 @@
   }
  },
  "theurgy": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "version/26.1.2",
@@ -4681,19 +4588,16 @@
     "version/26.2",
     "version/26.3"
    ],
-   "pushed": "2026-10-30"
+   "pushed": "2026-11-09"
   },
   "modrinth": {
-   "date": "2026-10-29",
-   "latest": "26.1.2-neoforge-1.116.1",
+   "date": "2026-11-09",
+   "latest": "26.1.2-neoforge-1.117.0",
    "neoforge": true
   }
  },
  "trade-post": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=mc-trade-post: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -4708,11 +4612,11 @@
    "default_branch": "main",
    "license": "GPL-3.0",
    "port_branches": [],
-   "pushed": "2026-11-05"
+   "pushed": "2026-11-09"
   }
  },
  "trading-floor": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -4727,7 +4631,7 @@
   }
  },
  "train-perspective": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "neo/v1.21.1",
@@ -4741,11 +4645,11 @@
    "neoforge": false
   }
  },
+ "transfer-labels": {
+  "checked": "2026-11-11"
+ },
  "treasure-bags": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/318299: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.x",
@@ -4760,16 +4664,10 @@
   }
  },
  "ultimate-avaritia-additions": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=ultimate-avaritia-additions: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "universal-enchantment-info": {
-  "checked": "2026-11-09",
-  "fork": {
-   "error": "repository not found"
-  },
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -4783,10 +4681,7 @@
   }
  },
  "volcanic-mason": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=volcanic-mason: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -4805,7 +4700,7 @@
   }
  },
  "voxy": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "dev",
@@ -4820,7 +4715,7 @@
   }
  },
  "vulkanmod": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "dev",
@@ -4835,13 +4730,10 @@
   }
  },
  "war-n-nobility": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=war-n-nobility: HTTP Error 403: Forbidden"
-  }
+  "checked": "2026-11-11"
  },
  "war-n-taxes": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.20.1",
@@ -4856,10 +4748,7 @@
   }
  },
  "warehouse-workshop": {
-  "checked": "2026-11-09",
-  "curseforge": {
-   "error": "https://api.curseforge.com/v1/mods/search?gameId=432&classId=6&slug=warehouse-workshop-a-minecolonies-add-on: HTTP Error 403: Forbidden"
-  },
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -4876,7 +4765,7 @@
   }
  },
  "waystones": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.3",
@@ -4886,7 +4775,7 @@
     "26.2",
     "26.3"
    ],
-   "pushed": "2026-11-02"
+   "pushed": "2026-11-10"
   },
   "modrinth": {
    "date": "2026-11-02",
@@ -4895,7 +4784,7 @@
   }
  },
  "yet-another-industrialization": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "fork": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -4919,7 +4808,7 @@
   }
  },
  "yung-s-better-dungeons": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -4936,7 +4825,7 @@
   }
  },
  "yung-s-better-mineshafts": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -4953,7 +4842,7 @@
   }
  },
  "yung-s-better-ocean-monuments": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",
@@ -4970,7 +4859,7 @@
   }
  },
  "yung-s-better-strongholds": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "26.1.2",

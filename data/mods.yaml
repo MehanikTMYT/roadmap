@@ -161,6 +161,7 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/AE2Colonies
+  fork_private: true
   notes: 'порт 26.1.2 (2026-10-23, MehanikTMYT/AE2Colonies port/26.1.2, MIT): транзакционный item capability, ValueIO, EMI-free; mixin-check 10/10 против MineColonies 26.1.2 и CPE; входит в Colonial Compendium; QA сервер ✓ (блоки, сохранение)'
   id: ae2colonies
 - section: core
@@ -800,6 +801,7 @@
   modrinth: kubejs-delight
   curseforge: kubejs-delight
   fork: MehanikTMYT/KubeJSDelight
+  fork_private: true
   notes: 'LGPL-3.0. Порт 26.1.2 (2026-10-24, port/26.1.2): KubeJS 8 + FD 1.3.3-fix7; QA сервер ✓ (нож/пирог/feast из скриптов, рецепты cutting/cooking). Пока отдельный jar (жёстко требует KubeJS); в Food Compendium по решению владельца'
   id: kubejs-delight
 - section: food
@@ -3638,13 +3640,13 @@
 - section: core
   name: MoreJS
   plan: PORT
-  status: PORT
+  status: QA
   in_progress: work
   source: AlmostReliable/morejs
   modrinth: morejs
   curseforge: ''
   fork: kubejs-addons/MoreJS
-  notes: 'LGPL-3.0. Аддон KubeJS: виллеры/торговля, структуры, зелья (98 java, 34 миксина, almostgradle-стек). 2026-11-11: тяжёлая задача выдана агенту (de) — порт 1.21.1→26.1.2, эталон инфраструктуры — собранный LootJS-ref того же автора; compile-верификация после отчёта. Деревья есть и на nl'
+  notes: 'LGPL-3.0. Аддон KubeJS: виллеры/торговля, структуры, зелья (98 java, 34 миксина, almostgradle-стек). 2026-11-11: тяжёлая задача выдана агенту (de) — порт 1.21.1→26.1.2, эталон инфраструктуры — собранный LootJS-ref того же автора; compile-верификация после отчёта. Деревья есть и на nl | 2026-11-11: ПОРТ ЗАВЕРШЁН (агент, de) — compileJava 0 error + build ✓ (jar morejs-neoforge-26.1.2-0.16.0.jar): торговля перестроена под реестр VillagerTrades/TradeSet (собственные TradeOfferListing/VanillaTradeListing), 13 миксинов (было 28) — 12 удалённых целей вычищено с // STUB(port-26.1.2), переадресация tryLoad/lambda$clickMenuButton$0/extractRenderState; AT-вализация пройдена. Остаток: smoke + client QA (миксины не прогонялись), события торговли проверить на сервере'
   id: morejs
 - section: core
   name: KubeJS Additions

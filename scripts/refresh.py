@@ -126,9 +126,18 @@ def curseforge(slug, key):
 PORT_BRANCH = re.compile(r"(^|[^0-9.])26(\.|$|[^0-9])")
 
 
+LOCAL_ROOTS = {"forks", "worktrees", "kubejs-addons", "colonial-addons", "mi-stack",
+               "ae-stack", "upstream-refs", "compendium-donors", "yai-stack", "food-addons"}
+
+
 def github(repo, token):
     if not repo or ":" in repo or "/" not in repo:
         return None
+    # fork-поле часто содержит локальный путь или "Owner/Repo (путь)" — чиним до запроса
+    repo = repo.split("(")[0].strip()
+    segs = repo.split("/")
+    if len(segs) != 2 or segs[0] in LOCAL_ROOTS:
+        return None  # локальное дерево, а не GitHub-репозиторий
     h = {"Accept": "application/vnd.github+json"}
     if token:
         h["Authorization"] = f"Bearer {token}"
@@ -177,7 +186,13 @@ def alerts(entry, av):
     if build and entry["status"] in ("PORT", "REBASE", "WAIT"):
         out.append(f"вышла сборка neoforge {TARGET_MC} ({build}) — возможно, хватит USE")
     if not build and entry["status"] == "USE_READY":
-        out.append(f"сборка neoforge {TARGET_MC} не найдена — проверить")
+        cf_err = (av.get("curseforge") or {}).get("error")
+        if cf_err and not entry.get("modrinth"):
+            out.append(f"проверка CurseForge недоступна ({cf_err.split(':')[-1].strip()[:40]}) — сборку проверить вручную")
+        elif not av.get("modrinth") and not av.get("curseforge"):
+            out.append("ещё не проверялось — запустить refresh")
+        else:
+            out.append(f"сборка neoforge {TARGET_MC} не найдена — проверить")
     gh = av.get("github") or {}
     if gh.get("port_branches") and entry["status"] == "PORT":
         out.append("в upstream появились ветки 26.x: " + ", ".join(gh["port_branches"][:3]) + " — PORT→REBASE?")
