@@ -3624,7 +3624,7 @@
   modrinth: ''
   curseforge: '418651'
   fork: kubejs-addons/KubeJSMekanism
-  notes: 'MIT. Аддон KubeJS: chemical-рецепты и билдеры Mekanism (10 java). 2026-11-11: ПОРТ 26.1.2 ЗАВЕРШЁН агентом (de) — gradle moddev2.0.143/wrapper9.4.0, kubejs 26.1.2-8.0.7, mekanism 26.1.2-10.8.0.homebaked (mavenLocal); KubeJS8: RecipeComponentType.key + registry.unit; Mekanism10.8: typeHolder/amount/Chemical.CODEC/Identifier; compileJava 0 error + build ✓ (jar kubejs-mekanism-neoforge-2101.1.7-26.1.2-local.*.jar). Остаток: smoke + client QA. Деревья есть и на nl'
+  notes: 'MIT. Аддон KubeJS: chemical-рецепты и билдеры Mekanism (10 java). 2026-11-11: ПОРТ 26.1.2 ЗАВЕРШЁН агентом (de) — gradle moddev2.0.143/wrapper9.4.0, kubejs 26.1.2-8.0.7, mekanism 26.1.2-10.8.0.homebaked (mavenLocal); KubeJS8: RecipeComponentType.key + registry.unit; Mekanism10.8: typeHolder/amount/Chemical.CODEC/Identifier; compileJava 0 error + build ✓ (jar kubejs-mekanism-neoforge-2101.1.7-26.1.2-local.*.jar). Остаток: smoke + client QA. Деревья есть и на nl | 2026-11-11: SMOKE ПРИНЯТ (kjm-nl4, nl: STARTED saved=yes, kubejs_mekanism+mekanism в Mod List, FATAL=0). Ловушки по пути: jitpack-репо для транзита kubejs (animated-gif-lib — Could not find any matches); range зависимости mekanism — по ВНУТРЕННЕЙ версии jar (maven-координата 26.1.2-10.8.0.homebaked ≠ version в mods.toml mekanism = 10.8.0 → Missing or unsupported mandatory dependencies); gameDirectory = runs/server (ловушка RUNDIR: не run). Остаток-внешнее: 13 ERROR — recipe-схемы Mekanism (mekanism:kubejs/recipe_schema/*) не парсятся KubeJS8 (flat_sized_fluid_ingredient — формат-несовместимость homebaked × KubeJS8, upstream), +1 внешний DistCleaner. Клиентский QA — остаток.'
   id: kubejs-mekanism
 - section: core
   name: LootJS
@@ -3635,7 +3635,7 @@
   modrinth: lootjs
   curseforge: '570630'
   fork: kubejs-addons/LootJS-ref
-  notes: 'LGPL-3.0. Аддон KubeJS для лут-таблиц. Ветка fleet/26.1 уже на 26.1.2 (kubejsVersion=26.1.2-8.0.4). 2026-11-11: СБОРКА ✓ на de без правок — lootjs-neoforge-26.1.2-4.0.0.jar (gradle9.5-all, moddev2.0.138). Остаток: smoke + client QA. Деревья есть и на nl'
+  notes: 'LGPL-3.0. Аддон KubeJS для лут-таблиц. Ветка fleet/26.1 уже на 26.1.2 (kubejsVersion=26.1.2-8.0.4). 2026-11-11: СБОРКА ✓ на de без правок — lootjs-neoforge-26.1.2-4.0.0.jar (gradle9.5-all, moddev2.0.138). Остаток: smoke + client QA. Деревья есть и на nl | 2026-11-11: SMOKE ПРИНЯТ (lootjs-de2: STARTED saved=yes errors=1 — только внешний DistCleaner). Ловушка RUNDIR: almostgradle даёт gameDirectory run/server (не run — как moddev2). Клиентский QA и testMod-ран — остаток.'
   id: lootjs
 - section: core
   name: MoreJS
@@ -3646,7 +3646,7 @@
   modrinth: morejs
   curseforge: ''
   fork: kubejs-addons/MoreJS
-  notes: 'LGPL-3.0. Аддон KubeJS: виллеры/торговля, структуры, зелья (98 java, 34 миксина, almostgradle-стек). 2026-11-11: тяжёлая задача выдана агенту (de) — порт 1.21.1→26.1.2, эталон инфраструктуры — собранный LootJS-ref того же автора; compile-верификация после отчёта. Деревья есть и на nl | 2026-11-11: ПОРТ ЗАВЕРШЁН (агент, de) — compileJava 0 error + build ✓ (jar morejs-neoforge-26.1.2-0.16.0.jar): торговля перестроена под реестр VillagerTrades/TradeSet (собственные TradeOfferListing/VanillaTradeListing), 13 миксинов (было 28) — 12 удалённых целей вычищено с // STUB(port-26.1.2), переадресация tryLoad/lambda$clickMenuButton$0/extractRenderState; AT-вализация пройдена. Остаток: smoke + client QA (миксины не прогонялись), события торговли проверить на сервере'
+  notes: 'LGPL-3.0. Аддон KubeJS: виллеры/торговля, структуры, зелья (98 java, 34 миксина, almostgradle-стек). 2026-11-11: тяжёлая задача выдана агенту (de) — порт 1.21.1→26.1.2, эталон инфраструктуры — собранный LootJS-ref того же автора; compile-верификация после отчёта. Деревья есть и на nl | 2026-11-11: ПОРТ ЗАВЕРШЁН (агент, de) — compileJava 0 error + build ✓ (jar morejs-neoforge-26.1.2-0.16.0.jar): торговля перестроена под реестр VillagerTrades/TradeSet (собственные TradeOfferListing/VanillaTradeListing), 13 миксинов (было 28) — 12 удалённых целей вычищено с // STUB(port-26.1.2), переадресация tryLoad/lambda$clickMenuButton$0/extractRenderState; AT-вализация пройдена. Остаток: smoke + client QA (миксины не прогонялись), события торговли проверить на сервере | 2026-11-11: SMOKE ПРИНЯТ (morejs-de2: STARTED saved=yes errors=1 — внешний DistCleaner), 13 миксинов прошли на сервере. Ловушки: almostgradle gameDirectory = run/server; параллельный запуск двух smoke при неверном RUNDIR (нет server.properties) → оба берут дефолтный порт 25565 → Address already in use — правильный RUNDIR чинит и порт. Клиентский QA — остаток.'
   id: morejs
 - section: core
   name: KubeJS Additions
@@ -3668,7 +3668,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: '2026-11-11 (задача владельца): jarjar-мод по образцу EMI Compendium — склейка KubeJS-аддонов в ОДИН jar через jarModules/zipTree (KubeJSMekanism jar ✓, LootJS jar ✓, MoreJS в порте, KubeJSAdditions — лицензия). ВТОРАЯ часть — отдельная standalone-папка скриптов пака: kubejs/{startup,server,client}_scripts в формате оригинального KubeJS (по образцу Craftoria overrides/kubejs — источник: _modpacks/craftoria/FULL_USEFUL_LIST_2026-11-11.md, секция 3). Модуль — в jar, скрипты — файлами в паке'
+  notes: '2026-11-11 (задача владельца): jarjar-мод по образцу EMI Compendium — склейка KubeJS-аддонов в ОДИН jar через jarModules/zipTree (KubeJSMekanism jar ✓, LootJS jar ✓, MoreJS в порте, KubeJSAdditions — лицензия). ВТОРАЯ часть — отдельная standalone-папка скриптов пака: kubejs/{startup,server,client}_scripts в формате оригинального KubeJS (по образцу Craftoria overrides/kubejs — источник: _modpacks/craftoria/FULL_USEFUL_LIST_2026-11-11.md, секция 3). Модуль — в jar, скрипты — файлами в паке | 2026-11-11: раздельные smoke АДДОНОВ ПРИНЯТЫ — KubeJSMekanism (kjm-nl4), LootJS (lootjs-de2), MoreJS (morejs-de2): все STARTED saved=yes; готовы к jarjar-склейке (ждёт codex — лимит).'
   id: kubejs-compendium
 - section: core
   name: GuideME
