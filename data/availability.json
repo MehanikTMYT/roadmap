@@ -1747,7 +1747,7 @@
   }
  },
  "endergy": {
-  "checked": "2026-11-09",
+  "checked": "2026-11-11",
   "github": {
    "archived": false,
    "default_branch": "1.21.1",
@@ -1756,6 +1756,11 @@
     "26.1"
    ],
    "pushed": "2026-05-09"
+  },
+  "modrinth": {
+   "date": "2026-04-30",
+   "latest": "v9.0.1-alpha",
+   "neoforge": true
   }
  },
  "entity-culling": {
@@ -2333,6 +2338,14 @@
    "license": "NOASSERTION",
    "port_branches": [],
    "pushed": "2026-10-29"
+  }
+ },
+ "guideme": {
+  "checked": "2026-11-11",
+  "modrinth": {
+   "date": "2026-10-29",
+   "latest": "26.1.17-beta",
+   "neoforge": true
   }
  },
  "haven-cobble-generators": {

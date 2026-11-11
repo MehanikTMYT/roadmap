@@ -128,7 +128,7 @@
   modrinth: smithing-template-viewer
   curseforge: ''
   fork: ''
-  notes: 'MIT по mods.toml (файла LICENSE нет); ветка 26.1.2 есть | 2026-11-04: официальная сборка Modrinth 26.1.2-1.1.0 (2026-07-10) → USE, свой порт не нужен; наш форк compendium-donors/SmithingTemplateViewer (ветка 26.1.2) оставлен под EMI-модуль.'
+  notes: 'MIT по mods.toml (файла LICENSE нет); ветка 26.1.2 есть | 2026-11-04: официальная сборка Modrinth 26.1.2-1.1.0 (2026-07-10) → USE, свой порт не нужен; наш форк compendium-donors/SmithingTemplateViewer (ветка 26.1.2) оставлен под EMI-модуль | 2026-11-11: EMI-плагин включён в доноре (exclude снят, compileOnly emi-neoforge cdf2a46f:api, опц. emi в mods.toml, javap API сверён) — compile НЕ проверен.'
   id: smithing-template-viewer
 - section: core
   name: Collapsible Groups
@@ -227,7 +227,7 @@
   modrinth: kubejs
   curseforge: ''
   fork: ''
-  notes: '26.1.2-8.0.7 (maven.latvian.dev). Требует Rhino и фактически Better Advanced Tooltips (без него KubeJS падает при регистрации вкладки, хотя в mods.toml он optional). Наши интеграции: MI compat/kubejs восстановлен на KubeJS 8 (2026-10-24, QA скриптов на сервере ✓); правило — все KubeJS-интеграции портировать, не глушить'
+  notes: '26.1.2-8.0.7 (maven.latvian.dev). Требует Rhino и фактически Better Advanced Tooltips (без него KubeJS падает при регистрации вкладки, хотя в mods.toml он optional). Наши интеграции: MI compat/kubejs восстановлен на KubeJS 8 (2026-10-24, QA скриптов на сервере ✓); правило — все KubeJS-интеграции портировать, не глушить | 2026-11-11: вышла 8.0.8 (ветка 2601; у нас 8.0.7); аддоны: KubeJSMekanism порт compile0+build ✓, LootJS сборка ✓, MoreJS в порте — см. kubejs-compendium.'
   id: kubejs
 - section: core
   name: Rhino
@@ -855,7 +855,7 @@
   modrinth: expanded-delight
   curseforge: expanded-delight
   fork: ''
-  notes: '2026-11-09: порт в работе (агент), база jexxme, ~200 ошибок API26 → доработка'
+  notes: '2026-11-09: порт в работе (агент), база jexxme, ~200 ошибок API26 → доработка | 2026-11-11: compile0 (110→0); mods.toml перенесён в src/main/templates + добавлен neo_version_range (expand-ловушка5); kubejs/rhino → compileOnly (KubeJS 2101.7.2 несовместим с 26.1.2: ClickEventMixin FATAL); smoke ed3 FAIL — appleskin mc1.21-3.0.5 (NoSuchFieldError FMLEnvironment.dist) → фикс версии в очереди'
   id: expanded-delight
 - section: food
   name: My Nether's Delight
@@ -1023,8 +1023,7 @@
   modrinth: evolved-mekanism
   curseforge: ''
   fork: ''
-  notes: брать в сборку (решение 2026-10-09). MIT, последняя версия 1.21.1; исходники на self-hosted git-em.iglee.fr (не GitHub — политику по ИИ проверить вручную перед портом)
-  notes: '2026-11-11 ЭТАП0 ЗАКРЫТ: upstream git-em.iglee.fr → редирект github.com/iglee42/EvolvedMekanism, целевая ветка 1.21.1 (HEAD 849940e); LICENSE = MIT (© 2025 iglee42 & WoXayZ, подтверждено raw/LICENSE + Modrinth project_license) — порт/модификация/распространение разрешены; CONTRIBUTING/README/правил про ИИ в репо НЕТ → запретов на AI-работу нет; локальных форков-дублей порта нет (только evidence-исследования в MekanismDelight и зеркало extras); Modrinth mod/evolved-mekanism. Дальше: инвентаризация исходников → gradle-инфраструктура → порт. 2026-11-11 БАЗА ГОТОВА (worktrees/evolved-mekanism-26.1.2): gradle9.4+moddev2.0.143, mc26.1.2/neo26.1.2.126/Java25, наш Mekanism 26.1.2-10.8.0.homebaked (mavenLocal), EMI cdf2a46f (mavenLocal, runtimeOnly), JEI-интеграция УДАЛЕНА (EMI-only, пакет recipeviewers/jei удалён), IgleeLib=1.21.1-2.0.0 (последний релиз, для26.1.2 ещё нет). Резолв ПРОХОДИТ; первый compile —200 API-ошибок (Mekanism 10.7→10.8: MekanismRecipeSerializer-generic, EMInputRecipeCache/ThreeInputCachedRecipe + MC26: ResourceLocation→Identifier) → следующий этап: API-слой (агент/codex).'
+  notes: 'брать в сборку (решение 2026-10-09). MIT, последняя версия 1.21.1; исходники на self-hosted git-em.iglee.fr (не GitHub — политику по ИИ проверить вручную перед портом) | 2026-11-11 ЭТАП0 ЗАКРЫТ: upstream git-em.iglee.fr → редирект github.com/iglee42/EvolvedMekanism, целевая ветка 1.21.1 (HEAD 849940e); LICENSE = MIT (© 2025 iglee42 & WoXayZ, подтверждено raw/LICENSE + Modrinth project_license) — порт/модификация/распространение разрешены; CONTRIBUTING/README/правил про ИИ в репо НЕТ → запретов на AI-работу нет; локальных форков-дублей порта нет (только evidence-исследования в MekanismDelight и зеркало extras); Modrinth mod/evolved-mekanism. Дальше: инвентаризация исходников → gradle-инфраструктура → порт. 2026-11-11 БАЗА ГОТОВА (worktrees/evolved-mekanism-26.1.2): gradle9.4+moddev2.0.143, mc26.1.2/neo26.1.2.126/Java25, наш Mekanism 26.1.2-10.8.0.homebaked (mavenLocal), EMI cdf2a46f (mavenLocal, runtimeOnly), JEI-интеграция УДАЛЕНА (EMI-only, пакет recipeviewers/jei удалён), IgleeLib=1.21.1-2.0.0 (последний релиз, для26.1.2 ещё нет). Резолв ПРОХОДИТ; первый compile —200 API-ошибок (Mekanism 10.7→10.8: MekanismRecipeSerializer-generic, EMInputRecipeCache/ThreeInputCachedRecipe + MC26: ResourceLocation→Identifier) → следующий этап: API-слой (агент/codex). | 2026-11-11: API-слой применён (codestral, 2 захода: дженерики кэшей, ArmorMaterials, Identifier); compile-верификация после захода2 НЕ сделана — в очереди координатору.'
 
   id: evolved-mekanism
 - section: mekanism
@@ -1076,13 +1075,13 @@
 - section: enderio
   name: Endergy
   plan: USE
-  status: QA
-  in_progress: todo
+  status: USE_READY
+  in_progress: ready
   source: Team-EnderIO/Endergy
-  modrinth: ''
+  modrinth: enderio-endergy
   curseforge: ''
   fork: ''
-  notes: upstream ветка 26.1; проверить релиз
+  notes: 'upstream ветка 26.1 | 2026-11-11: официальный бинарь enderio_endergy-9.0.1-alpha.jar (Modrinth, alpha) скачан в _modpacks/26.1.2/ и проверен (modId enderio_endergy, required EnderIO) → USE_READY; alpha — возможны баги контента'
   id: endergy
 - section: enderio
   name: 'Ender IO: Evolution'
@@ -1711,7 +1710,7 @@
   modrinth: ''
   curseforge: modern-industrialization-structure-viewer
   fork: ''
-  notes: 'Приоритет1 (⭐). 17.6k загрузок — главный QoL списка: мультиблоки MI прямо в recipe-viewer. ОРИГИНАЛ НА JEI → реализация через НАШ EMI-слой (политика EMI-only). Исходники не найдены (автор KuDikan, jar miviewer-1.1.5) → декомпилировать jar в .agent-sandbox/decompile/ как референс; проверить репо metin-aksu/miViewer. Все приоритеты ниже — после. 2026-11-10: каркас EMI-плагина готов — worktrees/mi-structure-viewer-26.1.2 compile0 (рефлексия к ReiMachineRecipes.multiblockShapes, категория-заглушка); остаток — вывод форм мультиблока и UI. 2026-11-10: SMOKE ПРИНЯТ errors=0 (sv3): mods.toml был пустым шаблоном (ловушка35: modId="", [[dependencies.]] → «Tables names must not be empty») — переписан в формат neoforge26 + guideme в run/mods + RUNDIR=run/server.'
+  notes: 'Приоритет1 (⭐). 17.6k загрузок — главный QoL списка: мультиблоки MI прямо в recipe-viewer. ОРИГИНАЛ НА JEI → реализация через НАШ EMI-слой (политика EMI-only). Исходники не найдены (автор KuDikan, jar miviewer-1.1.5) → декомпилировать jar в .agent-sandbox/decompile/ как референс; проверить репо metin-aksu/miViewer. Все приоритеты ниже — после. 2026-11-10: каркас EMI-плагина готов — worktrees/mi-structure-viewer-26.1.2 compile0 (рефлексия к ReiMachineRecipes.multiblockShapes, категория-заглушка); остаток — вывод форм мультиблока и UI. 2026-11-10: SMOKE ПРИНЯТ errors=0 (sv3): mods.toml был пустым шаблоном (ловушка35: modId="", [[dependencies.]] → «Tables names must not be empty») — переписан в формат neoforge26 + guideme в run/mods + RUNDIR=run/server. | 2026-11-11: этап2 — агент gptoss отчитался ЛОЖНО (правок нет; 3-й случай — gptoss для SV больше не использовать); разведка координатором: источник структур ReiMachineRecipes.multiblockShapes (javap: public static List<MultiblockShape>; record MultiblockShape(Identifier, ShapeTemplate, String); заполняется machines/init/MultiblockMachines через registerMultiblockShape) — правка MIStructureAdapter в работе'
   id: mi-structure-viewer
 - section: mi
   name: Solar Industrialization
@@ -3613,3 +3612,213 @@
   fork: ''
   notes: '2026-10-29: LGPL-2.1+ (qrmcat/ApioCraft): программируемые Lua-дроны поверх CC:Tweaked (полёт, Claw, инвентарь). Fabric 1.20.1/1.21; NeoForge/26.x нет. Автор прямо предупреждает: не готов для публичных серверов, права проверяются частично. Только донор идей для нашей роботики на CC:T'
   id: ac-drones
+
+- section: core
+  name: KubeJS Mekanism
+  plan: PORT
+  status: QA
+  in_progress: work
+  source: kube-mods/KubeJS-Mekanism
+  modrinth: ''
+  curseforge: '418651'
+  fork: kubejs-addons/KubeJSMekanism
+  notes: 'MIT. Аддон KubeJS: chemical-рецепты и билдеры Mekanism (10 java). 2026-11-11: ПОРТ 26.1.2 ЗАВЕРШЁН агентом (de) — gradle moddev2.0.143/wrapper9.4.0, kubejs 26.1.2-8.0.7, mekanism 26.1.2-10.8.0.homebaked (mavenLocal); KubeJS8: RecipeComponentType.key + registry.unit; Mekanism10.8: typeHolder/amount/Chemical.CODEC/Identifier; compileJava 0 error + build ✓ (jar kubejs-mekanism-neoforge-2101.1.7-26.1.2-local.*.jar). Остаток: smoke + client QA. Деревья есть и на nl'
+  id: kubejs-mekanism
+- section: core
+  name: LootJS
+  plan: PORT
+  status: QA
+  in_progress: work
+  source: AlmostReliable/lootjs
+  modrinth: lootjs
+  curseforge: '570630'
+  fork: kubejs-addons/LootJS-ref
+  notes: 'LGPL-3.0. Аддон KubeJS для лут-таблиц. Ветка fleet/26.1 уже на 26.1.2 (kubejsVersion=26.1.2-8.0.4). 2026-11-11: СБОРКА ✓ на de без правок — lootjs-neoforge-26.1.2-4.0.0.jar (gradle9.5-all, moddev2.0.138). Остаток: smoke + client QA. Деревья есть и на nl'
+  id: lootjs
+- section: core
+  name: MoreJS
+  plan: PORT
+  status: PORT
+  in_progress: work
+  source: AlmostReliable/morejs
+  modrinth: morejs
+  curseforge: ''
+  fork: kubejs-addons/MoreJS
+  notes: 'LGPL-3.0. Аддон KubeJS: виллеры/торговля, структуры, зелья (98 java, 34 миксина, almostgradle-стек). 2026-11-11: тяжёлая задача выдана агенту (de) — порт 1.21.1→26.1.2, эталон инфраструктуры — собранный LootJS-ref того же автора; compile-верификация после отчёта. Деревья есть и на nl'
+  id: morejs
+- section: core
+  name: KubeJS Additions
+  plan: PORT
+  status: BLOCKED_LICENSE
+  in_progress: todo
+  source: Hunter19823/kubejsadditions
+  modrinth: ''
+  curseforge: '594387'
+  fork: kubejs-addons/KubeJSAdditions
+  notes: 'Аддон KubeJS (37 java, mc1.21.1). ЛИЦЕНЗИЯ: All Rights Reserved (LICENSE + gradle.properties modLicense) → распространение без разрешения автора запрещено (политика BLOCKED-LIC, как War N Taxes). Форк MehanikTMYT/KubeJSAdditions существует (ветка fleet/1.21.1) — правки для себя допустимы, в пак только после разрешения автора'
+  id: kubejs-additions
+- section: core
+  name: KubeJS Compendium
+  plan: MERGE
+  status: PORT
+  in_progress: work
+  source: наш
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: '2026-11-11 (задача владельца): jarjar-мод по образцу EMI Compendium — склейка KubeJS-аддонов в ОДИН jar через jarModules/zipTree (KubeJSMekanism jar ✓, LootJS jar ✓, MoreJS в порте, KubeJSAdditions — лицензия). ВТОРАЯ часть — отдельная standalone-папка скриптов пака: kubejs/{startup,server,client}_scripts в формате оригинального KubeJS (по образцу Craftoria overrides/kubejs — источник: _modpacks/craftoria/FULL_USEFUL_LIST_2026-11-11.md, секция 3). Модуль — в jar, скрипты — файлами в паке'
+  id: kubejs-compendium
+- section: core
+  name: GuideME
+  plan: USE
+  status: USE_READY
+  in_progress: ready
+  source: ''
+  modrinth: guideme
+  curseforge: '1173950'
+  fork: ''
+  notes: 'Гайдбук markdown + live 3D. Уже в стеке как библиотека: MI требует guideme [26.1.10-alpha,) (ловушка38, jar в gradle-кэше) → 26.1.x-сборка ЕСТЬ. Кандидат Craftoria (CF 1173950, все версии): гайды модов лежат в overrides/kubejs/assets/<mod>/guides (903 .md в 1.27+), свой гайд пака — assets/craftoria/guides. Источник: _modpacks/craftoria/FULL_USEFUL_LIST_2026-11-11.md'
+  id: guideme
+- section: core
+  name: EMI Loot
+  plan: MERGE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '681783'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): EMI-плагин лут-таблиц, CF 681783, fileID в Craftoria [—/6155842/7265577/7417271/7417271] (с 1.27). По политике — модуль EMI Compendium, не отдельный jar. Остаток: проверить наличие NF 26.1.2'
+  id: emi-loot
+- section: core
+  name: EMI Enchanting
+  plan: MERGE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '936713'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): EMI-плагин зачарований, CF 936713, fileID [—/5733125/5733125/5733125/5733125]. Модуль EMI Compendium (не путать с Universal Enchantment Info — уже в компендиуме). Остаток: проверить NF 26.1.2'
+  id: emi-enchanting
+- section: core
+  name: EMI Extra Integrations
+  plan: MERGE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '739970'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): EMI Extra Integrations, CF 739970, fileID [—/—/6939681/6939681/6939681]. Модуль EMI Compendium. Остаток: проверить NF 26.1.2'
+  id: emi-extra-integrations
+- section: create
+  name: 'EMI: Create Schematics'
+  plan: MERGE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '940673'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): EMI-плагин схем Create, CF 940673, fileID только 1.37.0 (7563724). Зависит от Create (наш порт в QA). Модуль EMI Compendium. Остаток: проверить NF 26.1.2'
+  id: emi-create-schematics
+- section: core
+  name: EMI QoL Tweaks
+  plan: PORT
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '1623482'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): EMI x FTB Quests — share в чат, favorites, fix memory. CF 1623482, fileID только 1.37.0 (8617689). Остаток: проверить NF 26.1.2'
+  id: emi-qol-tweaks
+- section: tools
+  name: Multi Builder Tool
+  plan: USE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '827020'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): сборка мультиблоков в 1 клик. CF 827020, fileID только 1.37.0 (8797925). Остаток: проверить NF 26.1.2'
+  id: multi-builder-tool
+- section: tools
+  name: Transfer Labels
+  plan: USE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '1184406'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): метки для items/fluids между блоками. CF 1184406, fileID [—/—/7057233/7057233/8571215] (с 1.27). Остаток: проверить NF 26.1.2'
+  id: transfer-labels
+- section: mekanism
+  name: 'Mekanism: Ponders'
+  plan: USE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '1448575'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): обучающие Ponder-сцены Mekanism. CF 1448575, fileID только 1.37.0 (8007326). Остаток: проверить NF 26.1.2'
+  id: mekanism-ponders
+- section: mekanism
+  name: MekaJadeUpgrades
+  plan: USE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '1400118'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): Jade-тултипы апгрейдов Mekanism. CF 1400118, fileID [—/—/7588752/7588752] (с 1.31). Остаток: проверить NF 26.1.2'
+  id: mekajade-upgrades
+- section: world
+  name: Hostile Neural Networks
+  plan: USE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '552574'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): генерация ресурсов — модели мобов → дроп. CF 552574, fileID все версии [5691329/6078022/6751495/6751495/8525006]. В Craftoria есть KubeJS-скрипт HostileNeuralNetworks/DataModels.js. Остаток: проверить NF 26.1.2'
+  id: hostile-neural-networks
+- section: tools
+  name: Simple Backups
+  plan: USE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '583228'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): плановые бэкапы. CF 583228, fileID только 1.37.0 (7965880). ВНИМАНИЕ: дубль ftb-backups-3 (уже в roadmap) — выбрать одно. Остаток: проверить NF 26.1.2'
+  id: simple-backups
+- section: tools
+  name: Cognition / XP Obelisk
+  plan: USE
+  status: WAIT
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: '579484'
+  fork: ''
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): обработка опыта. CF 579484, fileID только 1.37.0 (8406272). Остаток: проверить NF 26.1.2'
+  id: cognition-xp-obelisk
+- section: core
+  name: Craftoria research (полезное)
+  plan: REF
+  status: REF
+  in_progress: todo
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: '2026-11-11: полный разбор полезного из Craftoria 1.0→1.37 — _modpacks/craftoria/FULL_USEFUL_LIST_2026-11-11.md (+ REPORT_2026-11-11.md, DIFF_1.0.0-1.37.0.md, KUBEJS_REPORT_2026-11-11.md, kubejs_1.37.0/ — 130 .js). «Брать» внесено отдельными записями: emi-loot, emi-enchanting, emi-extra-integrations, emi-create-schematics, emi-qol-tweaks, guideme, multi-builder-tool, transfer-labels, mekanism-ponders, mekajade-upgrades, hostile-neural-networks, simple-backups, cognition-xp-obelisk. «Под вопросом» (в файле): Tank/Bank Storage, Replication + Applied Replicatics, Modern/Mekanistic Routers, Functional Storage + More FS, Sophisticated Storage/Backpacks, Compact Machines, Flux Networks, Integrated Dynamics, Super Factory Manager, Modular Routers/Pipez/LaserIO, Industrial Foregoing, Actually Additions, PneumaticCraft, XyCraft, Tempad, Entangled, Just Dire Things, Applied Flux, EnderDrives, ExtendedAE-Plus/Applied Pneumatics, Data Anchor/Logistics Network/Vanilla Backport/Biolith/Enhanced Celestials 2, Malum/Ars Zero, Construction Sticks/Building Gadgets. «Риск-легаси»: Ranged Pumps, Extra Sponges, MFFS, RFTools×3+McJtyLib, Embeddium, Integrated Crafting, TrashSlot, Dungeon Crawl, Kotlin-серии Let''s Do (Vinery/Beachparty/HerbalBrews/Farm & Charm/Brewery). Секция 3 — KubeJS-скрипты пака (источник для kubejs-compendium/скриптов), секция 4 — GuideME-гайды, секция 2 — вода/лава/бесконечные источники'
+  id: craftoria-research
