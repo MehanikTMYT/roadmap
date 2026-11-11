@@ -246,11 +246,11 @@
   plan: USE
   status: USE_READY
   in_progress: ready
-  source: KubeJS-Mods/BetterAdvancedTooltips
+  source: latvian-dev/better-advanced-tooltips
   modrinth: better-advanced-tooltips
   curseforge: ''
   fork: ''
-  notes: 'нужен KubeJS 8 (TextIcons → BATIcons). Для 26.1.2 брать 2601.1.0-build.11: 2601.1.1-build.12+ требует NeoForge 26.3'
+  notes: 'нужен KubeJS 8 (TextIcons → BATIcons): без него падает ДАЖЕ НА СЕРВЕРЕ (NoClassDefFoundError BATIcons при RegisterEvent kubejs — qa-ed-nl2), хотя в mods.toml kubejs он optional и side CLIENT. Для 26.1.2 брать 2601.1.0-build.11: build.12+/2603 требует NeoForge [26.3,) (в самих исходниках bat неофордж-зависимость [21.5.75,)). 2026-11-11: исходники найдены — latvian-dev/better-advanced-tooltips, ветка 2601 (neoforge_version=26.1.2.116, коммит 575e017 "Updated to 26.1.2", пуш 2026-10-12 = build.11); сборка из исходников проверена (moddev 2.0.140, Gradle 9.2, Java 25) ✓; локальная копия .agent-sandbox/bat-src; закреплён в expanded-delight через runtimeOnly build.11 (ловушка: резолв диапазона [2601.1.0-build.9,) сам поднимает build.13). Прежний source KubeJS-Mods/BetterAdvancedTooltips — 404, исправлен'
   id: better-advanced-tooltips
 - section: core
   name: FTB Quests

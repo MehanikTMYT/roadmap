@@ -489,7 +489,7 @@
  "better-advanced-tooltips": {
   "checked": "2026-11-11",
   "github": {
-   "error": "repository not found"
+   "error": "https://api.github.com/repos/latvian-dev/better-advanced-tooltips: HTTP Error 403: rate limit exceeded"
   },
   "modrinth": {
    "date": "2026-10-12",
