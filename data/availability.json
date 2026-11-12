@@ -1605,7 +1605,7 @@
   }
  },
  "emi-compendium": {
-  "checked": "2026-11-11",
+  "checked": "2026-11-12",
   "fork": {
    "archived": false,
    "default_branch": "main",
@@ -4125,7 +4125,7 @@
   }
  },
  "smithing-template-viewer": {
-  "checked": "2026-11-11",
+  "checked": "2026-11-12",
   "github": {
    "archived": false,
    "default_branch": "master",

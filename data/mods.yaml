@@ -56,13 +56,13 @@
 - section: core
   name: EMI Compendium
   plan: MERGE
-  status: QA
-  in_progress: work
+  status: DONE
+  in_progress: ready
   source: наш
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/EMI-Compendium (forks/EMI-Compendium)
-  notes: 'наш EMI-аддон-справочник, модули вместо россыпи мелких EMI-аддонов. Есть: маяки/проводник, профессии жителей (идея и алгоритм EMI Professions, MIT) — compile ✓. Дальше по SCOPE: разведение (JustEnoughBreeding, MIT), чары (UniversalEnchantmentInfo, MIT), шаблоны кузнеца (SmithingTemplateViewer — JEI-only, переписать), эффекты (emiffect, MIT). AdvancedLootInfo — отдельным модом (крупный, свой upstream с 26.1.2) | 2026-10-27: перенесён отсутствовавший на NL коммит FI e1fcc2b (NL 4627b1f), версия 0.2.0. Clean build и JAR-аудиты PASS; SHA256 361c07cedf2174edc93ae256699dca0a2a11fccc8e3f400870ffe10f373c9e3e совпадает с FI. Повторный isolated packaged server на NL: Done, exit 0. Клиентский QA не выполнен. Отчёт: /root/home/agent-work/ports-audit-20261027/AUDIT.md.'
+  notes: 'наш EMI-аддон-справочник, модули вместо россыпи мелких EMI-аддонов. Есть: маяки/проводник, профессии жителей (идея и алгоритм EMI Professions, MIT) — compile ✓. Дальше по SCOPE: разведение (JustEnoughBreeding, MIT), чары (UniversalEnchantmentInfo, MIT), шаблоны кузнеца (SmithingTemplateViewer — JEI-only, переписать), эффекты (emiffect, MIT). AdvancedLootInfo — отдельным модом (крупный, свой upstream с 26.1.2) | 2026-10-27: перенесён отсутствовавший на NL коммит FI e1fcc2b (NL 4627b1f), версия 0.2.0. Clean build и JAR-аудиты PASS; SHA256 361c07cedf2174edc93ae256699dca0a2a11fccc8e3f400870ffe10f373c9e3e совпадает с FI. Повторный isolated packaged server на NL: Done, exit 0. Клиентский QA не выполнен. Отчёт: /root/home/agent-work/ports-audit-20261027/AUDIT.md. | 2026-11-12: 0.2.1 — нативный EMI-модуль Smithing Template Viewer (18 рецептов, предпросмотр брони с рабочими селекторами, без JEI/REI, MIT Buuz135; guard от дубля по STV_EMI_PLUGIN.class в jar установленного STV); донор compendium-donors/SmithingTemplateViewer собран с EMI-плагином (21 ошибка API 26.1.2 исправлена). Clean build + audit-jar + audit-release PASS, SHA256 4511b26e6e723785584642e8c908de1c1247abf7debe9562eea393939d8f24c4. Серверный smoke packaged: STARTED saved=yes errors=1 (известный ALI/farlanders). Клиентский QA (packaged jar в run/mods, свой Xvfb): все 5 групп — smithing-предпросмотр+селекторы, профессии, JEB 6 категорий, UEI Enchantment Info, Status Effects (24 стр.); избранное и //reload переживают перезагрузку; сосуществование с официальным STV 1.1.0 — ровно одна категория Smithing Trim Viewer; AE2 26.1.12-SNAPSHOT + guideme 26.1.14-beta + SEMI — FATAL=0, InjectionError=0. Отчёт: EMI-Compendium/QA_REPORT.md.'
   id: emi-compendium
 - section: core
   name: Общий мод сборки (Pack Compendium)
@@ -128,7 +128,7 @@
   modrinth: smithing-template-viewer
   curseforge: ''
   fork: ''
-  notes: 'MIT по mods.toml (файла LICENSE нет); ветка 26.1.2 есть | 2026-11-04: официальная сборка Modrinth 26.1.2-1.1.0 (2026-07-10) → USE, свой порт не нужен; наш форк compendium-donors/SmithingTemplateViewer (ветка 26.1.2) оставлен под EMI-модуль | 2026-11-11: EMI-плагин включён в доноре (exclude снят, compileOnly emi-neoforge cdf2a46f:api, опц. emi в mods.toml, javap API сверён) — compile НЕ проверен.'
+  notes: 'MIT по mods.toml (файла LICENSE нет); ветка 26.1.2 есть | 2026-11-04: официальная сборка Modrinth 26.1.2-1.1.0 (2026-07-10) → USE, свой порт не нужен; наш форк compendium-donors/SmithingTemplateViewer (ветка 26.1.2) оставлен под EMI-модуль | 2026-11-11: EMI-плагин включён в доноре (exclude снят, compileOnly emi-neoforge cdf2a46f:api, опц. emi в mods.toml, javap API сверён) — compile НЕ проверен. | 2026-11-12: EMI-плагин донора собран (исправлены 21 ошибка API 26.1.2/EMI 1.1.24: Identifier, RecipeMap.byType, GuiGraphicsExtractor, renderEntityInInventoryFollowsAngle и др.), донор собран в jar. EMI-модуль перенесён в EMI Compendium 0.2.1 нативно (без второго modId): при наличии в собранном STV класса …/emi/STVEmiPlugin.class наш модуль уступает. Официальный релиз 26.1.2-1.1.0 (JEI-only) проверен рядом в клиенте — дублей категорий нет, наш модуль остаётся активным.'
   id: smithing-template-viewer
 - section: core
   name: Collapsible Groups
