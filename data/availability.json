@@ -80,6 +80,24 @@
    "pushed": "2026-11-08"
   }
  },
+ "ae2-crystal-science": {
+  "checked": "2026-11-12",
+  "github": {
+   "archived": false,
+   "default_branch": "1.21.1",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "26.1",
+    "gh/workflow-sync-26.1"
+   ],
+   "pushed": "2026-11-10"
+  },
+  "modrinth": {
+   "date": "2026-05-23",
+   "latest": "26.1.2-1.1.12",
+   "neoforge": true
+  }
+ },
  "ae2-minecolonies-colony-exporter": {
   "checked": "2026-11-11",
   "fork": {
@@ -139,6 +157,16 @@
    "license": "MIT",
    "port_branches": [],
    "pushed": "2026-09-26"
+  }
+ },
+ "ae2stuff": {
+  "checked": "2026-11-12",
+  "github": {
+   "archived": false,
+   "default_branch": "mc1.12",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2025-07-01"
   }
  },
  "ae2wtlib": {

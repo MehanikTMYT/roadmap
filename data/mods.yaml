@@ -902,7 +902,7 @@
   curseforge: ''
   fork: MehanikTMYT/Modern-Industrialization
   notes: 'rebase на upstream port/26.1 сделан; 2026-10-08 бэкпорт 1.21.x (SizedIngredient, multiblock-достижения, boiler config) — compile ✓; EMI only; дальше TODO 26.1 заглушки и серверный QA; FTB Quests multiblock task запаркован; решение 2026-10-09: MI временно отвечает за нефтехимию сборки (вместо TFMG до его официальной 26.1.2); 2026-10-09: закрыты функциональные TODO 26.1 — capability машин/люков/бака (трубы снова видят машины), топливо предметов (котлы/генераторы/паровой бур), выпадение бочек/баков с содержимым, жидкостные capability дизельных инструментов/джетпака; сервер Done на NeoForge 26.1.2.114. AE2-совместимость включена (dev-runtime с нашим AE2, 99 рецептов, тег P2P), сервер MI+AE2 Done. Броня на игроке, бочка-предмет, pick-block труб, остаток топлива бура, тег ремонта — исправлены; клиент MI+AE2 под Xvfb без ошибок ресурсов. подсказки Jade (полосы прогресса) восстановлены. визуальный QA под Xvfb (снимки): баки, бочки (подписи восстановлены), броня, машины ✓. подсветка мультиблоков,
-    сетка ключа и Jade подтверждены снимками. EU топлива, обводка трубы — восстановлены; зона бура строится (диагностика), жидкость большого бака на снимке не видна — проверить в игре. Осталось 21 TODO (gametests, косметика)'
+    сетка ключа и Jade подтверждены снимками. EU топлива, обводка трубы — восстановлены; зона бура строится (диагностика), жидкость большого бака на снимке не видна — проверить в игре. Осталось 21 TODO (gametests, косметика) | 2026-11-12: фикс автовыдачи книги — spawnWithGuideBook/respawnWithGuideBook default false (флот) + проверка наличия книги в инвентаре перед выдачей (баг: выдавалась даже при уже имеющейся и после смерти, дубликаты). Пересобран + publishToMavenLocal (MI_VERSION=fleet01; кэш gradle по координате сброшен), pack smoke errors=0; клиент: после смерти книга НЕ выдаётся (скриншот QA).'
   id: modern-industrialization
 - section: mi
   name: Tesseract API
@@ -1173,6 +1173,28 @@
   fork: ''
   notes: 'порт на 26.1.2 (2026-10-10) от upstream Technici4n/AE2Things-Forge master (1.21.1, MIT): MDG 2.0.141, наш AE2; SavedDataType, ItemTintSource ae2things:disk_state вместо цветов предмета, модели ячеек регистрируются на клиенте, AEKey через CODEC, миксин на ContainerInput, датаген рецептов на Runner. build + runData ✓; локально forks/ae-stack/addons/AE2Things. Осталось: игровой QA'
   id: ae2-things
+- section: ae2
+  name: AE2 Crystal Science
+  plan: USE
+  status: USE_READY
+  in_progress: ready
+  source: ExtremelyFrozen/AE2-Crystal-Science
+  modrinth: ae2-crystal-science
+  curseforge: ae2-crystal-science
+  fork: ''
+  notes: '2026-11-12: официальная сборка под 26.1.2 (ae2cs-26.1.2-neoforge-1.1.12, Modrinth/CurseForge; код LGPL-3.0-or-later, ассеты CC BY-NC-SA, метка Modrinth ARR — для локального пака допустимо). Взята USE (порт не нужен): pack-libs/ae2cs + копия в libs харнесса. Pack smoke: STARTED saved=yes errors=0 в стеке AE2 26.1.12-SNAPSHOT + EMI + GuideME + MI + FD + Modpack Guide + Jade; клиент грузится без FATAL (5654 рецепта, рост/машины и своя Crystal Growth Chamber AECS — официальный билд, отдельно не гонялись). Внутри пака есть своя Crystal Growth Chamber AECS (54 слота, Speed Cards, Growth Accelerators) — дополнена нашим ae2stuff-портом (см. запись ae2stuff).'
+  id: ae2-crystal-science
+- section: ae2
+  name: AE2 Stuff (наш порт, upstream только 1.12.2)
+  plan: PORT
+  status: QA
+  in_progress: work
+  source: AE2-UEL/ae2stuff
+  modrinth: ''
+  curseforge: ''
+  fork: ae-stack/addons/AE2Stuff-26.1.2
+  notes: '2026-11-12: переписывание под 26.1.2 (оригинал bdew MIT, все варианты Unofficial/Rescaled — только 1.12.2). Объём (согласован): Crystal Growth Chamber — 27 слотов, AE-питание (паттерн AENetworkedPoweredBlockEntity + IGridTickable как Charger), до 3 карт скорости (роль speed-фактора как в оригинале), синтез флюикса 1+1+1 -> 2 (заряженный цертус + нейзер-кварц + редстоун), data-driven рост семян assets/ae2stuff/growth.json (по умолчанию 12 пар AECS seed -> purified crystal, 600 тиков; без жёсткой зависимости от AECS — только registry-id). Advanced Inscriber НЕ переносился: ванныльный инскрибер AE2 26.1.2 уже имеет вход на 64 стака, карты скорости, Name Press, автоэкспорт (дубликат не нужен). Фиксы по пути: expand mods.toml (ловушка5), registerBlock/createItems setId (27), каталог items/ (31), текстуры textures/block singular (1.13+), ингредиенты-строки (29), createBlocks/createItems вместо generic DeferredRegister. QA: compile0 + build, server smoke errors=0 (ae2stuff6), pack smoke errors=0, клиент: GUI Crystal Growth Chamber открылся (style assets/ae2/screens валиден: слоты 27+апгрейды+инвентарь), блок ставится, текстуры корректны после фикса, семена загружены в машину (tooltip AECS). git: ae-stack/addons/AE2Stuff-26.1.2. Остаток: игровой рост под энергией + Jade-тултип + EMI-рецепт камеры.'
+  id: ae2stuff
 - section: ae2
   name: Better P2P
   plan: USE
