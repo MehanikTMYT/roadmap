@@ -338,7 +338,7 @@
   modrinth: storagedrawers
   curseforge: ''
   fork: ''
-  notes: ' 2026-11-11 ПОРТ НЕ НУЖЕН: официальный бинарь под MC26.1 — StorageDrawers-neoforge-26.1.0.2.jar (взят из Regrowth/work/compat-libs, скопирован в _modpacks/26.1.2/). Для сборки: взять готовым (USE_READY). Fluid-gen-upgrade в SD НЕТ — генерация воды/лавы в Functional Storage (см. его заметку).'
+  notes: ' 2026-11-11 ПОРТ НЕ НУЖЕН: официальный бинарь под MC26.1 — StorageDrawers-neoforge-26.1.0.2.jar (взят из work/Regrowth/compat-libs, скопирован в _modpacks/26.1.2/). Для сборки: взять готовым (USE_READY). Fluid-gen-upgrade в SD НЕТ — генерация воды/лавы в Functional Storage (см. его заметку).'
   id: storage-drawers
 - section: storage
   name: Functional Storage
