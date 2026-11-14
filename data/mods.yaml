@@ -1538,7 +1538,7 @@
   modrinth: talking-colonists-(minecolonies-addon)
   curseforge: ''
   fork: ''
-  notes: experimental | 2026-11-14 diag: конфликт с CPE-Overwrite реален, но TC в поставке нет; при будущем порте обязателен mixin priority=1100 (upstream 4192c82).
+  notes: 'experimental | 2026-11-14 diag: конфликт с CPE-Overwrite реален, но TC в поставке нет; при будущем порте обязателен mixin priority=1100 (upstream 4192c82).'
 
   id: talking-colonists
 - section: minecolonies
