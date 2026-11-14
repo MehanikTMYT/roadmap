@@ -1129,7 +1129,8 @@
   modrinth: advancedae
   curseforge: ''
   fork: MehanikTMYT/AdvancedAE
-  notes: ''
+  notes: ' | 2026-11-14 SYNC PR349 (коммит 4cc7263 push port/26.1.2): capacity upgrade больше не теряет patterns (part serialize+updatePatterns), обычный upgrade без второго addToWorld; +upstream-рецепт wt_upgrade_quantum_crafter_terminal. Gametest ALL-PASS, smoke saved=yes. Follow-up: spotlessJsonCheck падает на ru_ru.json даже на чистом HEAD (владельцу), 26.3-рендерер не переносился.'
+
   id: advancedae
 - section: ae2
   name: Expanded AE (expandedae)
