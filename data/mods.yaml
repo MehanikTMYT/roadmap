@@ -1370,7 +1370,8 @@
   modrinth: minecolonies
   curseforge: ''
   fork: MehanikTMYT/minecolonies
-  notes: 'наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream. 2026-10-28 NL: upstream version/1.21 досинхронизирована выборочно (10 cherry-pick: infinite-loop, hotfix 11834, slabs, RECIPE_MODE nullness, eat task, Desert Oasis bps, Caledonia, Moobien, visitors lang, rack persist, bury spam); arrow-crash пропущен — наш фикс полный; build валидация после пикапов — отдельным коммитом (см. QA).'
+  notes: 'наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream. 2026-10-28 NL: upstream version/1.21 досинхронизирована выборочно (10 cherry-pick: infinite-loop, hotfix 11834, slabs, RECIPE_MODE nullness, eat task, Desert Oasis bps, Caledonia, Moobien, visitors lang, rack persist, bury spam); arrow-crash пропущен — наш фикс полный; build валидация после пикапов — отдельным коммитом (см. QA). | 2026-11-14 аудит: Packet range d66bdaae уже в дереве (snapshot), дельта=0; унаследованный дефект getMaxRange()=5 не читается (parity с апстримом) — СВОЁ улучшение только после геймплей-теста. TC priority=1100 — требование к будущему порту talking-colonists.'
+
   id: minecolonies
 - section: minecolonies
   name: Trade Post
