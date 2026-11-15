@@ -262,6 +262,7 @@
   curseforge: ftb-quests-forge
   fork: ''
   notes: ' 2026-11-10: сборка 26.1.2 скачана с CurseForge (file 9456215) → /root/home/forks/_modpacks/26.1.2/ftb-quests-forge.jar (через headless-chromium на nl).'
+
   id: ftb-quests
 - section: core
   name: FTB Teams
@@ -273,6 +274,7 @@
   curseforge: ftb-teams-forge
   fork: ''
   notes: ' 2026-11-10: сборка 26.1.2 скачана с CurseForge (file 9405340) → /root/home/forks/_modpacks/26.1.2/ftb-teams-forge.jar (через headless-chromium на nl).'
+
   id: ftb-teams
 - section: core
   name: FTB Chunks
@@ -284,6 +286,7 @@
   curseforge: ftb-chunks-forge
   fork: ''
   notes: 'только чанки/команды: интеграция карты FTB Chunks удалена из Create (карта — только JourneyMap) 2026-11-10: сборка 26.1.2 скачана с CurseForge (file 9374016) → /root/home/forks/_modpacks/26.1.2/ftb-chunks-forge.jar (через headless-chromium на nl).'
+
   id: ftb-chunks
 - section: core
   name: FTB Ranks
@@ -295,6 +298,7 @@
   curseforge: ftb-ranks-forge
   fork: ''
   notes: ' 2026-11-10: сборка 26.1.2 скачана с CurseForge (file 8878546) → /root/home/forks/_modpacks/26.1.2/ftb-ranks-forge.jar (через headless-chromium на nl).'
+
   id: ftb-ranks
 - section: core
   name: FTB XMod Compat
@@ -306,6 +310,7 @@
   curseforge: ftb-xmod-compat
   fork: ''
   notes: ' 2026-11-10: сборка 26.1.2 скачана с CurseForge (file 9456174) → /root/home/forks/_modpacks/26.1.2/ftb-xmod-compat-forge.jar (через headless-chromium на nl).'
+
   id: ftb-xmod-compat
 - section: core
   name: FTB Library
@@ -317,6 +322,7 @@
   curseforge: ftb-library-forge
   fork: ''
   notes: ' 2026-11-10: сборка 26.1.2 скачана с CurseForge (file 9456005) → /root/home/forks/_modpacks/26.1.2/ftb-library-forge.jar (через headless-chromium на nl).'
+
   id: ftb-library
 - section: core
   name: Modonomicon
