@@ -577,10 +577,25 @@
  "blockui": {
   "checked": "2026-11-15",
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/BlockUI: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "version/main",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26",
+    "version/26",
+    "work/26.1.2"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
-   "error": "https://api.github.com/repos/ldtteam/BlockUI: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "version/main",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26",
+    "version/26"
+   ],
+   "pushed": "2026-10-11"
   }
  },
  "botania": {
@@ -731,10 +746,20 @@
  "chaotic-energy-crystal": {
   "checked": "2026-11-15",
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/Chaotic-Energy-Crystal: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "master",
+   "license": "MIT",
+   "port_branches": [
+    "port/26.1.2"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
-   "error": "https://api.github.com/repos/lostmyself8/Chaotic-Energy-Crystal: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "master",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-08-14"
   },
   "modrinth": {
    "date": null,
@@ -1394,10 +1419,23 @@
  "domum-ornamentum": {
   "checked": "2026-11-15",
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/Domum-Ornamentum: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "version/latest",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26.1",
+    "work/26.1.2-native-emi-plugin"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
-   "error": "https://api.github.com/repos/ldtteam/Domum-Ornamentum: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "version/latest",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26.1"
+   ],
+   "pushed": "2026-11-01"
   }
  },
  "draconic-additions": {
@@ -1415,10 +1453,18 @@
  "draconic-evolution": {
   "checked": "2026-11-15",
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/Draconic-Evolution: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-04-09"
   },
   "github": {
-   "error": "https://api.github.com/repos/Draconic-Inc/Draconic-Evolution: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "1.21",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-04-09"
   },
   "modrinth": {
    "date": null,
@@ -2575,10 +2621,20 @@
  "jadecolonies": {
   "checked": "2026-11-15",
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/jadecolonies: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "master",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26.1.2"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
-   "error": "https://api.github.com/repos/uecasm/jadecolonies: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "master",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2024-09-14"
   }
  },
  "jdt-time-accelerators": {
@@ -3130,10 +3186,18 @@
  "minecolonies-jade-crops": {
   "checked": "2026-11-15",
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/MineColonies-Jade-crops: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "main",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-11-08"
   },
   "github": {
-   "error": "https://api.github.com/repos/alexkond12/MineColonies-Jade-crops: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "NeoForge-1.21.1",
+   "license": "MIT",
+   "port_branches": [],
+   "pushed": "2026-10-31"
   },
   "modrinth": {
    "date": null,
@@ -3713,10 +3777,20 @@
  "pathfinding-edition": {
   "checked": "2026-11-15",
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/ColonyPathingEdition: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "1.20.1",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26.1.2"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
-   "error": "https://api.github.com/repos/ARxyt/ColonyPathingEdition: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "1.20.1",
+   "license": "GPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-11-08"
   },
   "modrinth": {
    "date": null,
@@ -3856,10 +3930,24 @@
  "regions-unexplored": {
   "checked": "2026-11-15",
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/RegionsUnexplored: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "21.1",
+   "license": "MIT",
+   "port_branches": [
+    "26.1-indev",
+    "port/26.1.2",
+    "work/26.1.2-neoforge-only"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
-   "error": "https://api.github.com/repos/Apollounknowndev/RegionsUnexplored: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "21.1",
+   "license": "MIT",
+   "port_branches": [
+    "26.1-indev"
+   ],
+   "pushed": "2026-10-22"
   },
   "modrinth": {
    "date": "2026-10-19",
@@ -4599,7 +4687,13 @@
    "url": "https://www.curseforge.com/minecraft/mc-mods/mc-trade-post"
   },
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/mctradepost-retro: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "main",
+   "license": "GPL-3.0",
+   "port_branches": [
+    "port/26.1.2"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
    "archived": false,
@@ -4694,10 +4788,20 @@
    "url": "https://www.curseforge.com/minecraft/mc-mods/volcanic-mason"
   },
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/VolcanicMason: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "main",
+   "license": "LGPL-3.0",
+   "port_branches": [
+    "port/26.1.2"
+   ],
+   "pushed": "2026-11-08"
   },
   "github": {
-   "error": "https://api.github.com/repos/ferriarnus/VolcanicMason: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "main",
+   "license": "LGPL-3.0",
+   "port_branches": [],
+   "pushed": "2026-09-27"
   }
  },
  "voxy": {
@@ -4763,10 +4867,18 @@
    "url": "https://www.curseforge.com/minecraft/mc-mods/warehouse-workshop-a-minecolonies-add-on"
   },
   "fork": {
-   "error": "https://api.github.com/repos/MehanikTMYT/warehouseWorkshop: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-11-08"
   },
   "github": {
-   "error": "https://api.github.com/repos/armele/warehouseWorkshop: HTTP Error 403: rate limit exceeded"
+   "archived": false,
+   "default_branch": "main",
+   "license": "NOASSERTION",
+   "port_branches": [],
+   "pushed": "2026-09-09"
   }
  },
  "waystones": {
