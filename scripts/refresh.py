@@ -214,7 +214,11 @@ def alerts(entry, av):
         out.append("upstream архивирован")
     # private forks are invisible to the Actions token, so a 404 there means nothing
     if (av.get("fork") or {}).get("error") and entry.get("fork") and not entry.get("fork_private"):
-        out.append("наш форк не найден на GitHub")
+        error = str(av["fork"]["error"])
+        if "404" in error or error == "repository not found":
+            out.append("наш форк не найден на GitHub")
+        else:
+            out.append("проверка нашего форка недоступна — существование не установлено")
     return out
 
 

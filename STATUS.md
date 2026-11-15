@@ -22,13 +22,12 @@
 
 ## ⚠ Расхождения плана и фактов
 
-- **The Factory Must Grow (TFMG)** (BLOCKED_DEPS): наш форк не найден на GitHub
-- **Steam 'n' Rails** (BLOCKED_DEPS): наш форк не найден на GitHub
-- **Hypertubes** (BLOCKED_DEPS): наш форк не найден на GitHub
-- **Create Big Cannons** (BLOCKED_DEPS): наш форк не найден на GitHub
+- **The Factory Must Grow (TFMG)** (BLOCKED_DEPS): проверка нашего форка недоступна — существование не установлено
+- **Steam 'n' Rails** (BLOCKED_DEPS): проверка нашего форка недоступна — существование не установлено
+- **Hypertubes** (BLOCKED_DEPS): проверка нашего форка недоступна — существование не установлено
+- **Create Big Cannons** (BLOCKED_DEPS): проверка нашего форка недоступна — существование не установлено
 - **Ender IO** (REBASE): вышла сборка neoforge 26.1.2 (modrinth: v9.0.7-alpha) — возможно, хватит USE
-- **Create Stock Bridge** (BLOCKED_DEPS): наш форк не найден на GitHub
-- **AdvancedAE** (USE_READY): наш форк не найден на GitHub
+- **Create Stock Bridge** (BLOCKED_DEPS): проверка нашего форка недоступна — существование не установлено
 - **Modern Dynamics** (WAIT): вышла сборка neoforge 26.1.2 (modrinth: 26.1.2.1) — возможно, хватит USE
 
 ## 1. Базовое ядро
