@@ -1326,6 +1326,18 @@
   fork: ''
   notes: запрошено владельцем 2026-10-10. LGPL-3.0-or-later; официальный релиз 15.0.0+26.1.2 (maven.theillusivec4.top) — берём как есть, файл в forks/pack-libs. Используется Building Gadgets 2 (опционально) и др.; кандидат в общий мод сборки jar-модулем
   id: curios
+- section: tech
+  name: Steam Bridge
+  plan: PORT
+  status: PORT
+  in_progress: work
+  source: Ragalikx/steam-bridge-mc
+  modrinth: steam-bridge
+  curseforge: ''
+  fork: MehanikTMYT/steam-bridge-mc
+  notes: '2026-11-15 (владелец: steam relay/steam bridge) сетевой прокси через Steam P2P/SDR — игра без port forwarding/публичного IP. MIT, апстрим до 1.19.2. РЕТАРГЕТ ГОТОВ: коммит c8e64df push port/26.1.2 (MC 26.1.2.126/Java25, compile0, no-Steam smoke errors=0 FATAL=0). Default-off SECURITY GUARD (SECURITY-GUARD.md): без enabled=true нет Steam init/native/auth-изменений. НЕ проверено: клиент с включённым Steam. ВОПРОС ВЛАДЕЛЬЦУ: лицензирование Valve natives (MIT не покрывает Valve DLL/SO).'
+  id: steam-bridge
+
 - section: minecolonies
   name: BlockUI
   plan: REBASE
