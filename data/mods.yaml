@@ -3433,13 +3433,14 @@
 - section: thermal
   name: Modern Dynamics
   plan: OPTIONAL
-  status: WAIT
-  in_progress: todo
+  status: USE_OURS
+  in_progress: ready
   source: Technici4n/Modern-Dynamics
   modrinth: modern-dynamics
   curseforge: ''
   fork: ''
-  notes: '2026-10-29: LGPL-3.0 код + CC BY-NC-SA 4.0 (модифицированные текстуры Thermal Dynamics 1.12). Item/fluid pipes с attachments (extractor/attractor/filter/inhibitor), Machine Extender, кабели MI при наличии MI. Стабильно только 1.21.1 (0.9.6, 2025-07-19); на 26.1 — alpha под 26.1-snapshot, сборки 26.1.2 нет → WAIT. Альтернативный транспорт; с ThermaDucts/EnderIO conduits не смешивать'
+  notes: '2026-10-29: LGPL-3.0 код + CC BY-NC-SA 4.0 (модифицированные текстуры Thermal Dynamics 1.12). Item/fluid pipes с attachments (extractor/attractor/filter/inhibitor), Machine Extender, кабели MI при наличии MI. Стабильно только 1.21.1 (0.9.6, 2025-07-19); на 26.1 — alpha под 26.1-snapshot, сборки 26.1.2 нет → WAIT. Альтернативный транспорт; с ThermaDucts/EnderIO conduits не смешивать | 2026-11-15 РЕШЕНО (владелец): используем НАШ fleet-jar 26.1.2.1-fleet.1 (коммиты 0835abc+702c9c0 push port/26.1.2) — функциональная парность с официальным 26.1.2.1 (0 отличий классов вне JEI/test), JEI удалён по политике, production-smoke и регрессии зелёные. Официальный jar — эталон для сверок.'
+
   id: modern-dynamics
 - section: thermal
   name: Pipez
