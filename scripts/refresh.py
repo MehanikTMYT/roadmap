@@ -24,6 +24,20 @@ import urllib.request
 
 import yaml
 
+class UniqueKeyLoader(yaml.SafeLoader):
+    """Reject duplicate keys rather than silently losing roadmap facts."""
+
+    def construct_mapping(self, node, deep=False):
+        seen = set()
+        for key_node, _ in node.value:
+            key = self.construct_object(key_node, deep=deep)
+            if key in seen:
+                raise yaml.constructor.ConstructorError(
+                    "while reading roadmap", node.start_mark,
+                    f"duplicate key: {key}", key_node.start_mark)
+            seen.add(key)
+        return super().construct_mapping(node, deep=deep)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARGET_MC = os.environ.get("TARGET_MC", "26.1.2")
 UA = "MehanikTMYT-roadmap-refresh (+https://github.com/MehanikTMYT/roadmap)"
@@ -261,7 +275,7 @@ def main():
     ap.add_argument("--offline", action="store_true", help="only re-render STATUS.md")
     args = ap.parse_args()
 
-    mods = yaml.safe_load(open(os.path.join(ROOT, "data", "mods.yaml")))
+    mods = yaml.load(open(os.path.join(ROOT, "data", "mods.yaml")), Loader=UniqueKeyLoader)
     ids = [m["id"] for m in mods]
     dupes = {i for i in ids if ids.count(i) > 1}
     if dupes:
