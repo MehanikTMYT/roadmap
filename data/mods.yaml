@@ -1147,7 +1147,8 @@
   modrinth: expanded-ae
   curseforge: expanded-ae
   fork: MehanikTMYT/expandedae
-  notes: 'НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0. Наш порт worktrees/expandedae-26.1.2 (26.1.2-2.1.2); 2026-10-08 перенесены upstream 002/003 (mixin rework, modid advanced_ae); 001 (tape whitelist) — после компиляции | 2026-10-27: build .122 PASS. Найден и исправлен dedicated crash без полного AE2WTLib (f088488): optional item lookup и условие combine_tt. Изолированные серверы без AE2WTLib и с 26.1.1-beta: Done/exit 0. Unit tests отсутствуют; клиент, игровые upgrade/network сценарии и полный optional matrix остаются. docs/OPTIONAL_WTLIB_REGRESSION_2026-10-27.md в worktrees/expandedae-26.1.2. 2026-11-10: compile0 — worktrees/expandedae-26.1.2 (после фикса обратной замены Identifier/ResourceLocation). 2026-11-10: smoke STARTED saved=yes (errors=4 — data-рецепты AdvancedAE: WTDefinition quantum_crafter, доделать data-слой).'
+  notes: 'НЕ путать с ExtendedAE. modId expandedae, LGPL-3.0. Наш порт worktrees/expandedae-26.1.2 (26.1.2-2.1.2); 2026-10-08 перенесены upstream 002/003 (mixin rework, modid advanced_ae); 001 (tape whitelist) — после компиляции | 2026-10-27: build .122 PASS. Найден и исправлен dedicated crash без полного AE2WTLib (f088488): optional item lookup и условие combine_tt. Изолированные серверы без AE2WTLib и с 26.1.1-beta: Done/exit 0. Unit tests отсутствуют; клиент, игровые upgrade/network сценарии и полный optional matrix остаются. docs/OPTIONAL_WTLIB_REGRESSION_2026-10-27.md в worktrees/expandedae-26.1.2. 2026-11-10: compile0 — worktrees/expandedae-26.1.2 (после фикса обратной замены Identifier/ResourceLocation). 2026-11-10: smoke STARTED saved=yes (errors=4 — data-рецепты AdvancedAE: WTDefinition quantum_crafter, доделать data-слой). | 2026-11-15 QA-финал: 4 исходные data-ошибки не воспроизводятся как дефекты expandedae; конфигурации сервер PASS (включая полный стек+SEMI, save/reload), клиентский полный стек FAIL = ВНЕШНИЙ конфликт с ExtendedAE (дубль Small Entro Bud — в пачке должен быть только ОДИН из lineage-модов). AdvancedAE 4cc7263 валидирован: capacity 9->36 с сохранением pattern, wt_upgrade_quantum_crafter_terminal ровно 1 раз, ME-storage 64. Непроверено: автокрафт/GUI-transfer/wireless/Compendium-клиент. Отчёты: worktrees/expandedae-26.1.2/.port-tools/qa-out/expandedae-qa-2026-11-14/.'
+
   id: expandedae
 - section: ae2
   name: ExtendedAE (extendedae)
@@ -1335,7 +1336,8 @@
   curseforge: ''
   fork: MehanikTMYT/BlockUI
   notes: наш порт ветка work/26.1.2; sync→rebase→semantic compare→runtime
-  notes: '2026-11-07: сборка зелёная (compileJava=0) С -PopcScript=/root/home/forks/OperaPublicaCreator/gradle/mod.gradle — особенность: build.gradle применяет УДАЛЁННЫЙ opcScript по URL с GitHub, без флага падает Groovy-ошибкой (причина НЕ в версии Gradle). Апстрим ldtteam/port/26 (bc14ca5) включён. Остаток: smoke.'
+  notes: '2026-11-07: сборка зелёная (compileJava=0) С -PopcScript=/root/home/forks/OperaPublicaCreator/gradle/mod.gradle — особенность: build.gradle применяет УДАЛЁННЫЙ opcScript по URL с GitHub, без флага падает Groovy-ошибкой (причина НЕ в версии Gradle). Апстрим ldtteam/port/26 (bc14ca5) включён. Остаток: smoke. | 2026-11-15 QA-fix (коммит a3999dc push port/26.1.2): deps-ranges TOML + opcScript; compile/build/publish 0 (blockui 0.0.1-26.1.2 в mavenLocal), 22 теста, smoke errors=0. Клиентский визуал tint/models ещё не гонялся.'
+
   id: blockui
 - section: minecolonies
   name: Domum Ornamentum
@@ -1346,7 +1348,8 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/Domum-Ornamentum
-  notes: '2026-10-09: переведён на upstream-ветку ldtteam port/26.1 (71d91c6: их новый рендер/датаген) — 3-way merge, конфликты в пользу upstream; сохранены наш EMI-плагин, ru_ru, 2 исправления. Сборка на MC 26.1.2 / NeoForge 26.1.2.114, опубликованный Tableau 0.0.107 (+явные аргументы датагена). compile, datagen (идентичен upstream), junit, publishToMavenLocal ✓. Осталось: рендер блоков и резчик в клиенте. Подробно: forks/Domum-Ornamentum/PORT-FORK-NOTES.md'
+  notes: '2026-10-09: переведён на upstream-ветку ldtteam port/26.1 (71d91c6: их новый рендер/датаген) — 3-way merge, конфликты в пользу upstream; сохранены наш EMI-плагин, ru_ru, 2 исправления. Сборка на MC 26.1.2 / NeoForge 26.1.2.114, опубликованный Tableau 0.0.107 (+явные аргументы датагена). compile, datagen (идентичен upstream), junit, publishToMavenLocal ✓. Осталось: рендер блоков и резчик в клиенте. Подробно: forks/Domum-Ornamentum/PORT-FORK-NOTES.md | 2026-11-15 port-trait fix (коммит 164850c push port/26.1.2): stale API/дубли/steep-блоки; compile/build/publish 0 (1.0.0-local в mavenLocal), 19 тестов, smoke errors=0. Клиентский визуал pending.'
+
   id: domum-ornamentum
 - section: minecolonies
   name: Structurize
