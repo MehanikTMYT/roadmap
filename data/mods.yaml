@@ -1852,16 +1852,6 @@
 
   id: brandon-s-core
 - section: draconic
-  name: Draconic Evolution
-  plan: PORT
-  status: PORT
-  in_progress: todo
-  source: Draconic-Inc/Draconic-Evolution
-  modrinth: draconic-evolution
-  curseforge: ''
-  fork: MehanikTMYT/Draconic-Evolution
-  notes: CoFH DBaJ; MobGrinder fixes; expert rebalance
-- section: draconic
   name: EnderStorage
   plan: PORT
   status: QA
@@ -1873,6 +1863,16 @@
   notes: '2026-11-15 ПОРТ ЯДРА (решение владельца: Ender-цепочка включается с ребалансом как DE): дерево ender-stack/EnderStorage, коммит 7425e30 push port/26.1.2. 316->0 compile, jar 2.13.0+26.1.2-port.1 (78 классов), MIT. Реальные адаптации 26: setId, BE ctor, IMenuTypeExtension, RecipeSerializer record + NormalCraftingRecipe delegation, ValueInput/Output, transfer ResourceHandler + транзакционный TankFluidHandler (SnapshotJournal), клиент extract/submit + SpecialModelRenderer + RangeSelectItemModelProperty, RenderTypes.endPortal (CCL shader пакет удалён в 26). НЕ сделано: runtime smoke/QA, item-model JSON pouch игровой проверки, интеграция в DE (EnderCollection).'
   id: ender-storage
 
+- section: draconic
+  name: Draconic Evolution
+  plan: PORT
+  status: PORT
+  in_progress: todo
+  source: Draconic-Inc/Draconic-Evolution
+  modrinth: draconic-evolution
+  curseforge: ''
+  fork: MehanikTMYT/Draconic-Evolution
+  notes: CoFH DBaJ; MobGrinder fixes; expert rebalance
   id: draconic-evolution
 - section: draconic
   name: Chaotic Energy Crystal
