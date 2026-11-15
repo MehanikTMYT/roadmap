@@ -1335,7 +1335,8 @@
   modrinth: steam-bridge
   curseforge: ''
   fork: MehanikTMYT/steam-bridge-mc
-  notes: '2026-11-15 (владелец: steam relay/steam bridge) сетевой прокси через Steam P2P/SDR — игра без port forwarding/публичного IP. MIT, апстрим до 1.19.2. РЕТАРГЕТ ГОТОВ: коммит c8e64df push port/26.1.2 (MC 26.1.2.126/Java25, compile0, no-Steam smoke errors=0 FATAL=0). Default-off SECURITY GUARD (SECURITY-GUARD.md): без enabled=true нет Steam init/native/auth-изменений. НЕ проверено: клиент с включённым Steam. ВОПРОС ВЛАДЕЛЬЦУ: лицензирование Valve natives (MIT не покрывает Valve DLL/SO).'
+  notes: '2026-11-15 (владелец: steam relay/steam bridge) сетевой прокси через Steam P2P/SDR — игра без port forwarding/публичного IP. MIT, апстрим до 1.19.2. РЕТАРГЕТ ГОТОВ: коммит c8e64df push port/26.1.2 (MC 26.1.2.126/Java25, compile0, no-Steam smoke errors=0 FATAL=0). Default-off SECURITY GUARD (SECURITY-GUARD.md): без enabled=true нет Steam init/native/auth-изменений. НЕ проверено: клиент с включённым Steam. ВОПРОС ВЛАДЕЛЬЦУ: лицензирование Valve natives (MIT не покрывает Valve DLL/SO). | 2026-11-15 NATIVES РЕШЕНЫ (коммит 5c39727 push port/26.1.2): user-supplied Steamworks SDK через Java25 FFM (sdkPath в конфиге, SHA256-лог, без Valve-бинарников в jar и без downloader); guard default-off; compile0 + no-Steam smoke errors=0. Остатки: реальный SDK-runtime, Windows, Steam-online — на стендах нет Steam.'
+
   id: steam-bridge
 
 - section: minecolonies
