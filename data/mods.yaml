@@ -3839,14 +3839,14 @@
   id: mekanism-ponders
 - section: mekanism
   name: MekaJadeUpgrades
-  plan: USE
-  status: WAIT
-  in_progress: todo
+  plan: PORT
+  status: PORT
+  in_progress: work
   source: ''
   modrinth: ''
   curseforge: '1400118'
-  fork: ''
-  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): Jade-тултипы апгрейдов Mekanism. CF 1400118, fileID [—/—/7588752/7588752] (с 1.31). Остаток: проверить NF 26.1.2'
+  fork: MehanikTMYT/MekaJadeUpgrades
+  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): Jade-тултипы апгрейдов Mekanism. CF 1400118, fileID [—/—/7588752/7588752] (с 1.31). Остаток: проверить NF 26.1.2 | 2026-11-16: ПОРТ ГОТОВ (NL, df8f9f2): compileJava 0/BUILD SUCCESSFUL, jar собран, форк запушен; runtime-QA тултипов НЕ проводился; интеграции mekanism_extras/empowered удалены (нет портов 26)'
   id: mekajade-upgrades
 - section: world
   name: Hostile Neural Networks

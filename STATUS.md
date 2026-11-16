@@ -11,10 +11,10 @@
 | 🟢 USE_OURS | 9 |
 | 🧪 QA | 89 |
 | 🔁 REBASE | 3 |
-| 🛠️ PORT | 8 |
+| 🛠️ PORT | 9 |
 | 🧩 MERGE | 24 |
 | 📚 REF | 23 |
-| ⏳ WAIT | 34 |
+| ⏳ WAIT | 33 |
 | ➖ OPTIONAL | 9 |
 | ⛔ SKIP | 9 |
 | 🔒 BLOCKED_LICENSE | 10 |
@@ -221,7 +221,7 @@
 | Mekanism: More Machine | OPTIONAL | 🧪 QA | work |  | [lostmyself8/Mekanism-MoreMachine](https://github.com/lostmyself8/Mekanism-MoreMachine) · ветки: `26.1`, `26.2` |  | upstream ветка 26.1 \| 2026-10-27: NL rebase/26.1-nl, 48e51b90; build и server/restart/persistence PASS по QA_REPORT_more-machine.md. Клиентский/полный функциональный QA остаются; EMI-интеграция исключена из сборки, требует доработки. \| 2026-11-14 ФИКС (коммит469c586c запушен в форк, ветка rebase/26.1-nl): server smoke extras упирался в64 битых рецепта — в jar mekmm MoreMachineEnumUtils.EM_TIERS инициализировался ПУСТЫМ массивом (при порте закомментировали E-Mek-тиры из-за порядка инициализации) -> фабрики overclocked/quantum/dense/multiversal не регистрировались. Фикс: ленивое заполнение [OVERCLOCKED..CREATIVE] из fr.iglee42.evolvedmekanism.tiers.EMFactoryTier в MoreMachineUtils.getFactoryTier() с защитой null (null -> базовые тiers, повтор в следующем вызове) + compileOnly на jar E-Mek; статический пустой массив удалён, jar пересобран (SHA256 совпадает с dep-libs extras). Итог extras-smoke3: errors=0. |
 | TFMG ↔ Mekanism | MERGE | ⏳ WAIT | todo |  |  |  | → Create Compendium; зависит от кода TFMG, на который распространяется запрет ИИ (см. TFMG) — интеграцию писать только вручную человеком или по публичному API без использования кода TFMG агентами; решение 2026-10-09: после официального TFMG 26.1.2 |
 | Mekanism: Ponders | USE | ⏳ WAIT | todo |  |  |  | Кандидат Craftoria 2026-11-11 (см. craftoria-research): обучающие Ponder-сцены Mekanism. CF 1448575, fileID только 1.37.0 (8007326). Остаток: проверить NF 26.1.2 |
-| MekaJadeUpgrades | USE | ⏳ WAIT | todo |  |  |  | Кандидат Craftoria 2026-11-11 (см. craftoria-research): Jade-тултипы апгрейдов Mekanism. CF 1400118, fileID [—/—/7588752/7588752] (с 1.31). Остаток: проверить NF 26.1.2 |
+| MekaJadeUpgrades | PORT | 🛠️ PORT | work |  |  | [MehanikTMYT/MekaJadeUpgrades](https://github.com/MehanikTMYT/MekaJadeUpgrades) | Кандидат Craftoria 2026-11-11 (см. craftoria-research): Jade-тултипы апгрейдов Mekanism. CF 1400118, fileID [—/—/7588752/7588752] (с 1.31). Остаток: проверить NF 26.1.2 \| 2026-11-16: ПОРТ ГОТОВ (NL, df8f9f2): compileJava 0/BUILD SUCCESSFUL, jar собран, форк запушен; runtime-QA тултипов НЕ проводился; интеграции mekanism_extras/empowered удалены (нет портов 26) |
 
 ## 6. Ender IO
 
