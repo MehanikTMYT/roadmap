@@ -73,7 +73,8 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: 'цель владельца (2026-10-10) — меньше файлов: когда все Compendium (AE, EMI, MI, Create, Culinary, Colonial…) будут готовы, сложить их в один jar. Все Compendium строятся одинаково (список модулей + один neoforge.mods.toml), поэтому объединение — склейка списков модулей и блоков [[mods]]'
+  notes: 'цель владельца (2026-10-10) — меньше файлов: когда все Compendium (AE, EMI, MI, Create, Culinary, Colonial…) будут готовы, сложить их в один jar. Все Compendium строятся одинаково (список модулей + один neoforge.mods.toml), поэтому объединение — склейка списков модулей и блоков [[mods]] | 2026-11-16: НАЧАТ НЕ БЫЛ (владелец) — статусы QA/work были ложными; ни дерева ни своего GitHub нет.'
+
   id: pack-compendium
 - section: core
   name: SEMI (Seasonal EMI)
@@ -360,13 +361,14 @@
 - section: core
   name: Modpack RU Localization
   plan: MERGE
-  status: QA
+  status: MERGE
   in_progress: todo
   source: ''
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: 'наш: этап 1 выполнен 2026-10-03 — все наши форки ~100% ru_ru (docs/localization.md, scripts/lang_*.py). Этап 2: ресурспак «Modpack RU» для чужих модов; этап 3: квесты FTB/KubeJS/книги'
+  notes: 'наш: этап 1 выполнен 2026-10-03 — все наши форки ~100% ru_ru (docs/localization.md, scripts/lang_*.py). Этап 2: ресурспак «Modpack RU» для чужих модов; этап 3: квесты FTB/KubeJS/книги | 2026-11-16: НАЧАТ НЕ БЫЛ (владелец) — статусы QA/work были ложными; ни дерева ни своего GitHub нет.'
+
   id: modpack-ru-localization
 - section: create
   name: Create
@@ -2006,7 +2008,8 @@
   modrinth: taczaddon
   curseforge: ''
   fork: MehanikTMYT/TACZ-addon
-  notes: ''
+  notes: ' | 2026-11-16: НАЧАТ НЕ БЫЛ (владелец) — статусы QA/work были ложными; ни дерева ни своего GitHub нет.'
+
   id: tacz-addon
 - section: combat
   name: TACZ NPCs
@@ -2782,13 +2785,14 @@
 - section: tools
   name: Optimized Block Entities (OBE)
   plan: MERGE
-  status: QA
-  in_progress: work
+  status: MERGE
+  in_progress: todo
   source: maDU59/OptimisedBlockEntities
   modrinth: obe
   curseforge: ''
   fork: ''
-  notes: 1.1.52 NeoForge, LGPL-3.0+. В Optimization Compendium 0.2.0 (кандидат); модуль табличек — выбрать один кэш текста по клиентскому тесту
+  notes: '1.1.52 NeoForge, LGPL-3.0+. В Optimization Compendium 0.2.0 (кандидат); модуль табличек — выбрать один кэш текста по клиентскому тесту | 2026-11-16: НАЧАТ НЕ БЫЛ (владелец) — статусы QA/work были ложными; ни дерева ни своего GitHub нет.'
+
   id: obe
 - section: tools
   name: Particle Core
