@@ -207,7 +207,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: 'MIT; 1.21.1. Shift-клик по рецепту EMI → в терминал AE2 | 2026-11-06: порт 26.1.2 завершён (ветка port/26.1.2: d9740fa + QA-фиксы 76c25c5; moddev 2.0.141, Gradle 9.2.1, neo 26.1.2.126, Java 25). compileJava/build PASS, jar ae2_emi_quick_fill-26.1.2-1.0.1+neoforge.26.1.2-port.1. Серверный smoke PASS (STARTED saved=yes errors=0) — прогон нашёл и починил краш: ae2 в mods.toml был side=BOTH (FML проверяет обязательные зависимости до dist-фильтра). AE2 26.1.12-SNAPSHOT вернул EMI-интеграцию (appeng.client.integrations.emi) — миксин перепоччен, байт-в-байт сверен. Остаток: клиентский QA Shift-клик в 3 терминалах AE2. 2026-11-10: compile0 — mi-stack/Ae2EmiQuickFill (2 java, mixin AE2/EMI, инфраструктура проверена).'
+  notes: 'MIT; 1.21.1. Shift-клик по рецепту EMI → в терминал AE2 | 2026-11-06: порт 26.1.2 завершён (ветка port/26.1.2: d9740fa + QA-фиксы 76c25c5; moddev 2.0.141, Gradle 9.2.1, neo 26.1.2.126, Java 25). compileJava/build PASS, jar ae2_emi_quick_fill-26.1.2-1.0.1+neoforge.26.1.2-port.1. Серверный smoke PASS (STARTED saved=yes errors=0) — прогон нашёл и починил краш: ae2 в mods.toml был side=BOTH (FML проверяет обязательные зависимости до dist-фильтра). AE2 26.1.12-SNAPSHOT вернул EMI-интеграцию (appeng.client.integrations.emi) — миксин перепоччен, байт-в-байт сверен. Остаток: клиентский QA Shift-клик в 3 терминалах AE2. 2026-11-10: compile0 — mi-stack/Ae2EmiQuickFill (2 java, mixin AE2/EMI, инфраструктура проверена). | 2026-11-18: Windows P0 AE2-QUICKFILL-001: аддон отключён, обычный Crafting Terminal работает. В AE2 обнаружена индексация PlacementInfo.EMPTY_SLOT (-1) без проверки. Игрового подтверждения фикса нет.'
   id: ae2emiquickfill
 - section: core
   name: Jade
@@ -1029,13 +1029,13 @@
 - section: mekanism
   name: Evolved Mekanism
   plan: USE
-  status: DONE
-  in_progress: ready
+  status: QA
+  in_progress: work
   source: git-em.iglee.fr
   modrinth: evolved-mekanism
   curseforge: ''
   fork: ''
-  notes: 'брать в сборку (решение 2026-10-09). MIT, последняя версия 1.21.1; исходники на self-hosted git-em.iglee.fr (не GitHub — политику по ИИ проверить вручную перед портом) | 2026-11-11 ЭТАП0 ЗАКРЫТ: upstream git-em.iglee.fr → редирект github.com/iglee42/EvolvedMekanism, целевая ветка 1.21.1 (HEAD 849940e); LICENSE = MIT (© 2025 iglee42 & WoXayZ, подтверждено raw/LICENSE + Modrinth project_license) — порт/модификация/распространение разрешены; CONTRIBUTING/README/правил про ИИ в репо НЕТ → запретов на AI-работу нет; локальных форков-дублей порта нет (только evidence-исследования в MekanismDelight и зеркало extras); Modrinth mod/evolved-mekanism. Дальше: инвентаризация исходников → gradle-инфраструктура → порт. 2026-11-11 БАЗА ГОТОВА (worktrees/evolved-mekanism-26.1.2): gradle9.4+moddev2.0.143, mc26.1.2/neo26.1.2.126/Java25, наш Mekanism 26.1.2-10.8.0.homebaked (mavenLocal), EMI cdf2a46f (mavenLocal, runtimeOnly), JEI-интеграция УДАЛЕНА (EMI-only, пакет recipeviewers/jei удалён), IgleeLib=1.21.1-2.0.0 (последний релиз, для26.1.2 ещё нет). Резолв ПРОХОДИТ; первый compile —200 API-ошибок (Mekanism 10.7→10.8: MekanismRecipeSerializer-generic, EMInputRecipeCache/ThreeInputCachedRecipe + MC26: ResourceLocation→Identifier) → следующий этап: API-слой (агент/codex). | 2026-11-11: API-слой применён (codestral, 2 захода: дженерики кэшей, ArmorMaterials, Identifier); compile-верификация после захода2 НЕ сделана — в очереди координатору. | 2026-11-12 ПОРТ 26.1.2 ЗАВЕРШЁН: compile0 (clean compileJava = 0) + первый серверный smoke STARTED saved=yes errors=0 (RUNDIR=server-run). Путь: codex (97→92 правок:48 файлов API-миграций) + координатор-раунды (tier-миксины @Invoker-дескрипторы61-63, curios-packet @Redirect, UpgradeMixin buildMap→UPGRADE_MAP_CODEC, SolarGenerator checkCanSeeSun-redirect, setId блоков27, tint alpha, output→ItemStackTemplate29а, data-рецепты26: строки-ингредиенты+split smelting+mod_loaded aether/undergarden, рантайм очищен от igleelib/enderio/ctm1.21.1, mixins.json-сироты37). Деградации TODO: броня emtools не регистрируется (ArmorMaterial-record, рецепты брони удалены), curios-элитра отключена, EMI/item-render частично стаблены. Коммит e13fb4b6 (локальный; upstream iglee42 не трогаем). Клиентский QA не делался.'
+  notes: 'брать в сборку (решение 2026-10-09). MIT, последняя версия 1.21.1; исходники на self-hosted git-em.iglee.fr (не GitHub — политику по ИИ проверить вручную перед портом) | 2026-11-11 ЭТАП0 ЗАКРЫТ: upstream git-em.iglee.fr → редирект github.com/iglee42/EvolvedMekanism, целевая ветка 1.21.1 (HEAD 849940e); LICENSE = MIT (© 2025 iglee42 & WoXayZ, подтверждено raw/LICENSE + Modrinth project_license) — порт/модификация/распространение разрешены; CONTRIBUTING/README/правил про ИИ в репо НЕТ → запретов на AI-работу нет; локальных форков-дублей порта нет (только evidence-исследования в MekanismDelight и зеркало extras); Modrinth mod/evolved-mekanism. Дальше: инвентаризация исходников → gradle-инфраструктура → порт. 2026-11-11 БАЗА ГОТОВА (worktrees/evolved-mekanism-26.1.2): gradle9.4+moddev2.0.143, mc26.1.2/neo26.1.2.126/Java25, наш Mekanism 26.1.2-10.8.0.homebaked (mavenLocal), EMI cdf2a46f (mavenLocal, runtimeOnly), JEI-интеграция УДАЛЕНА (EMI-only, пакет recipeviewers/jei удалён), IgleeLib=1.21.1-2.0.0 (последний релиз, для26.1.2 ещё нет). Резолв ПРОХОДИТ; первый compile —200 API-ошибок (Mekanism 10.7→10.8: MekanismRecipeSerializer-generic, EMInputRecipeCache/ThreeInputCachedRecipe + MC26: ResourceLocation→Identifier) → следующий этап: API-слой (агент/codex). | 2026-11-11: API-слой применён (codestral, 2 захода: дженерики кэшей, ArmorMaterials, Identifier); compile-верификация после захода2 НЕ сделана — в очереди координатору. | 2026-11-12 ПОРТ 26.1.2 ЗАВЕРШЁН: compile0 (clean compileJava = 0) + первый серверный smoke STARTED saved=yes errors=0 (RUNDIR=server-run). Путь: codex (97→92 правок:48 файлов API-миграций) + координатор-раунды (tier-миксины @Invoker-дескрипторы61-63, curios-packet @Redirect, UpgradeMixin buildMap→UPGRADE_MAP_CODEC, SolarGenerator checkCanSeeSun-redirect, setId блоков27, tint alpha, output→ItemStackTemplate29а, data-рецепты26: строки-ингредиенты+split smelting+mod_loaded aether/undergarden, рантайм очищен от igleelib/enderio/ctm1.21.1, mixins.json-сироты37). Деградации TODO: броня emtools не регистрируется (ArmorMaterial-record, рецепты брони удалены), curios-элитра отключена, EMI/item-render частично стаблены. Коммит e13fb4b6 (локальный; upstream iglee42 не трогаем). Клиентский QA не делался. | 2026-11-18: QA_BLOCKED (EVO-001): Windows A/B fix3 — массовые сбои моделей и tooltip, исчезают при отключении. Серверная сборка не заменяет клиентский QA; не возвращать в профиль до fix4 и повторной проверки.'
 
   id: evolved-mekanism
 - section: mekanism
@@ -1756,13 +1756,13 @@
 - section: mi
   name: MI Structure Viewer
   plan: PORT
-  status: WAIT
+  status: QA
   in_progress: work
   source: ''
   modrinth: ''
   curseforge: modern-industrialization-structure-viewer
-  fork: ''
-  notes: 'Приоритет1 (⭐). 17.6k загрузок — главный QoL списка: мультиблоки MI прямо в recipe-viewer. ОРИГИНАЛ НА JEI → реализация через НАШ EMI-слой (политика EMI-only). Исходники не найдены (автор KuDikan, jar miviewer-1.1.5) → декомпилировать jar в .agent-sandbox/decompile/ как референс; проверить репо metin-aksu/miViewer. Все приоритеты ниже — после. 2026-11-10: каркас EMI-плагина готов — worktrees/mi-structure-viewer-26.1.2 compile0 (рефлексия к ReiMachineRecipes.multiblockShapes, категория-заглушка); остаток — вывод форм мультиблока и UI. 2026-11-10: SMOKE ПРИНЯТ errors=0 (sv3): mods.toml был пустым шаблоном (ловушка35: modId="", [[dependencies.]] → «Tables names must not be empty») — переписан в формат neoforge26 + guideme в run/mods + RUNDIR=run/server. | 2026-11-11: этап2 — агент gptoss отчитался ЛОЖНО (правок нет; 3-й случай — gptoss для SV больше не использовать); разведка координатором: источник структур ReiMachineRecipes.multiblockShapes (javap: public static List<MultiblockShape>; record MultiblockShape(Identifier, ShapeTemplate, String); заполняется machines/init/MultiblockMachines через registerMultiblockShape) — правка MIStructureAdapter в работе | 2026-11-16 ЭТАП2 СДАН (коммит a409631, запушен в отдельный репо MehаnikTMYT/mi-structure-viewer-26.1.2:port/26.1.2 — проект STANDALONE (собственный build.gradle/mod_id), интеграция в корень MI невозможна: координатор откатил наложение и опубликовал отдельно). Реализация: прямой доступ к MI ReiMachineRecipes.multiblockShapes (без рефлексии, без исходников KuDikan/JEI), EMI-категория с послойным просмотром (←/→, подсветка люков, кол-чи блоков), карточка формы (габариты/casing/вариант), en+ru, /reload-safe индекс, build OK jar1.0.0-fleet.1 (NL, java25, MDG2). ИЗВЕСТНО: в коммите НЕТ gradle/wrapper (собирался системным gradle); геймплей-QA/3D не гонялись (в отчёте честно).'
+  fork: MehanikTMYT/mi-structure-viewer-26.1.2
+  notes: 'Приоритет1 (⭐). 17.6k загрузок — главный QoL списка: мультиблоки MI прямо в recipe-viewer. ОРИГИНАЛ НА JEI → реализация через НАШ EMI-слой (политика EMI-only). Исходники не найдены (автор KuDikan, jar miviewer-1.1.5) → декомпилировать jar в .agent-sandbox/decompile/ как референс; проверить репо metin-aksu/miViewer. Все приоритеты ниже — после. 2026-11-10: каркас EMI-плагина готов — worktrees/mi-structure-viewer-26.1.2 compile0 (рефлексия к ReiMachineRecipes.multiblockShapes, категория-заглушка); остаток — вывод форм мультиблока и UI. 2026-11-10: SMOKE ПРИНЯТ errors=0 (sv3): mods.toml был пустым шаблоном (ловушка35: modId="", [[dependencies.]] → «Tables names must not be empty») — переписан в формат neoforge26 + guideme в run/mods + RUNDIR=run/server. | 2026-11-11: этап2 — агент gptoss отчитался ЛОЖНО (правок нет; 3-й случай — gptoss для SV больше не использовать); разведка координатором: источник структур ReiMachineRecipes.multiblockShapes (javap: public static List<MultiblockShape>; record MultiblockShape(Identifier, ShapeTemplate, String); заполняется machines/init/MultiblockMachines через registerMultiblockShape) — правка MIStructureAdapter в работе | 2026-11-16 ЭТАП2 СДАН (коммит a409631, запушен в отдельный репо MehаnikTMYT/mi-structure-viewer-26.1.2:port/26.1.2 — проект STANDALONE (собственный build.gradle/mod_id), интеграция в корень MI невозможна: координатор откатил наложение и опубликовал отдельно). Реализация: прямой доступ к MI ReiMachineRecipes.multiblockShapes (без рефлексии, без исходников KuDikan/JEI), EMI-категория с послойным просмотром (←/→, подсветка люков, кол-чи блоков), карточка формы (габариты/casing/вариант), en+ru, /reload-safe индекс, build OK jar1.0.0-fleet.1 (NL, java25, MDG2). ИЗВЕСТНО: в коммите НЕТ gradle/wrapper (собирался системным gradle); геймплей-QA/3D не гонялись (в отчёте честно). | 2026-11-18: DE: 66a7864 в локальной qa/structure-viewer-ids-20261118; fleet.2 собран, testRecipePaths PASS (исправлен # в ID EMI). Пуш и игровой QA не подтверждены.'
 
   id: mi-structure-viewer
 - section: mi
@@ -1871,12 +1871,12 @@
   name: Draconic Evolution
   plan: PORT
   status: PORT
-  in_progress: todo
+  in_progress: work
   source: Draconic-Inc/Draconic-Evolution
   modrinth: draconic-evolution
   curseforge: ''
   fork: MehanikTMYT/Draconic-Evolution
-  notes: CoFH DBaJ; MobGrinder fixes; expert rebalance
+  notes: 'CoFH DBaJ; MobGrinder fixes; expert rebalance | 2026-11-18: Порт в работе на DE; подтверждённая база 31723cf9, продолжение делегировано agg-orflint в изолированном дереве. Готового порта пока не заявляем.'
   id: draconic-evolution
 - section: draconic
   name: Chaotic Energy Crystal
@@ -2263,7 +2263,7 @@
   modrinth: regrowth
   curseforge: ''
   fork: MehanikTMYT/Regrowth
-  notes: порт 26.1.2 (forks/Regrowth, docs/PORT-REPORT-RU.md); build ✓ 2026-10-15 (neo26.1.2_regrowth_CC-25.34.8+26.1.2.jar); адаптер пилы Create ждёт Create 26.1
+  notes: 'порт 26.1.2 (forks/Regrowth, docs/PORT-REPORT-RU.md); build ✓ 2026-10-15 (neo26.1.2_regrowth_CC-25.34.8+26.1.2.jar); адаптер пилы Create ждёт Create 26.1 | 2026-11-18: На NL подтверждён acceptance-summary: JUnit 21/21, GameTest 2/2 core и 2/2 compat, client exit 0; runtime-final SHA-256 f4d0d6fea33317beda606ebaaaa16360d064793078646b6911b8e50d0d096b08. Повторный базовый smoke не нужен без регрессии.'
   id: regrowth
 - section: world
   name: Dynamic Trees
@@ -2571,7 +2571,7 @@
   modrinth: mapfrontiers
   curseforge: mapfrontiers
   fork: ''
-  notes: аддон JourneyMap (границы/фронтиры); политика «карта — только JourneyMap» его сохраняет. Проверить сборку 26.1.2 (refresh)
+  notes: 'аддон JourneyMap (границы/фронтиры); политика «карта — только JourneyMap» его сохраняет. Проверить сборку 26.1.2 (refresh) | 2026-11-18: Официальный NeoForge 26.1.2: MapFrontiers 3.0.0-beta.13 (Modrinth q9OhRv9s), указанная зависимость JourneyMap 6.0.9 (QWLViCS8); порт не нужен. QA пары в отдельном профиле впереди, 6.0.10 не проверен.'
   id: mapfrontiers
 - section: tools
   name: ModUpdater
@@ -2758,18 +2758,18 @@
   modrinth: lithium
   curseforge: ''
   fork: ''
-  notes: '0.24.7 NeoForge (LGPL-3.0). Mixin-аудит vs Compendium/ServerCore/ModernFix/Stxck (2026-10-16): @Redirect getEntityCollisions совместим с @WrapOperation Stxck (байткод проверен), FerriteCore и Lithium оба @Overwrite PalettedContainer.acquire/release — сервер стартует, QA мира впереди. Входит в Optimization Compendium 0.2.0 (кандидат); набор Stxck 9/9 PASS с Lithium'
+  notes: '0.24.7 NeoForge (LGPL-3.0). Mixin-аудит vs Compendium/ServerCore/ModernFix/Stxck (2026-10-16): @Redirect getEntityCollisions совместим с @WrapOperation Stxck (байткод проверен), FerriteCore и Lithium оба @Overwrite PalettedContainer.acquire/release — сервер стартует, QA мира впереди. Входит в Optimization Compendium 0.2.0 (кандидат); набор Stxck 9/9 PASS с Lithium | 2026-11-18: Официальный NeoForge JAR 0.24.7+mc26.1.2 на DE, SHA-256 814b1afb97522066b83d82d76ea8150e3de03a7e346593d3e4380368972f4337; новый порт не нужен.'
   id: lithium
 - section: tools
   name: Optimization Compendium
   plan: MERGE
   status: QA
-  in_progress: todo
+  in_progress: work
   source: own (forks/Optimization-Compendium, merge-modjars.py)
   modrinth: ''
   curseforge: ''
   fork: forks/Optimization-Compendium
-  notes: 0.1.0 = 9 модов (FastSuite/Workbench/Furnace-fleet, Placebo, Clumps, Alternate Current, ServerCore, FerriteCore, ModernFix); 0.1.1 = +Stxck; 0.2.0 (кандидат) = 0.1.0 + Lithium + ImmediatelyFast + OBE + More Culling(fleet) + Particle Core(fleet). Детерминированная сборка build.sh, SHA256SUMS; отчёты AUDIT-2.1.md, STXCK-INTEGRATION.md
+  notes: '0.1.0 = 9 модов (FastSuite/Workbench/Furnace-fleet, Placebo, Clumps, Alternate Current, ServerCore, FerriteCore, ModernFix); 0.1.1 = +Stxck; 0.2.0 (кандидат) = 0.1.0 + Lithium + ImmediatelyFast + OBE + More Culling(fleet) + Particle Core(fleet). Детерминированная сборка build.sh, SHA256SUMS; отчёты AUDIT-2.1.md, STXCK-INTEGRATION.md | 2026-11-18: DE 1dfc8a5, 0.2.1 с OBE 1.2.6 и исправленным ParticleCore (9de0ca3); SHA256SUMS 7/7, dedicated save/reload и Xvfb smoke по QA_REPORT.md. Windows GPU-тест не проводился.'
   id: optimization-compendium
 - section: tools
   name: Staaaaaaaaaaaack (Stxck)
@@ -3009,7 +3009,7 @@
   modrinth: ''
   curseforge: ''
   fork: ''
-  notes: проверить сборку 26.1.2
+  notes: 'проверить сборку 26.1.2 | 2026-11-18: Подтверждён тег upstream v26.1.2.3. Готовый NeoForge JAR и SHA-256 не подтверждены; приёмка backup/restore отложена до получения артефакта. Тестировать только на отдельном мире.'
   id: ftb-backups-3
 - section: tools
   name: ServerCore
