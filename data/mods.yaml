@@ -792,13 +792,13 @@
 - section: food
   name: Farmer's Delight × MineColonies Compatibility Patch
   plan: MERGE
-  status: MERGE
-  in_progress: todo
+  status: QA
+  in_progress: work
   source: anclyakeks/minecolonies-farmers-delight-compat
   modrinth: ''
   curseforge: farmers-delight-minecolonies-compatibility-patch
   fork: ''
-  notes: '→ Culinary Compendium. GPL-3.0: прямой перенос кода сделает весь Compendium GPL — брать идеи/данные или переписать'
+  notes: 'GPL-3.0 → самостоятельный модуль colonial-addons/minecolonies-farmers-delight-compat (mcfd_compat 1.0.0-26.1.2), НЕ в Culinary Compendium. Порт + серверный QA ✓ 2026-11-18: 89 crafterrecipes, 12 миксинов, гаметесты → само-аудит (ServerStartedEvent + /mcfd_audit), start/reload/reopen PASS. Осталось in-game: живой ресторан/курьер, клиентские GUI'
   id: farmer-s-delight-minecolonies-compatibility-patch
 - section: food
   name: KubeJS Delight

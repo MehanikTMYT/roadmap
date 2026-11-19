@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-11-18. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-11-19. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -9,10 +9,10 @@
 | ✅ DONE | 9 |
 | 🟢 USE_READY | 86 |
 | 🟢 USE_OURS | 9 |
-| 🧪 QA | 91 |
+| 🧪 QA | 92 |
 | 🔁 REBASE | 3 |
 | 🛠️ PORT | 9 |
-| 🧩 MERGE | 24 |
+| 🧩 MERGE | 23 |
 | 📚 REF | 23 |
 | ⏳ WAIT | 32 |
 | ➖ OPTIONAL | 9 |
@@ -129,7 +129,7 @@
 | Avaritia's Delight | MERGE | 🧩 MERGE | todo |  | [Nova-Committee/Avaritia-Delight](https://github.com/Nova-Committee/Avaritia-Delight) |  | → Culinary Compendium. Активный upstream Nova-Committee/Avaritia-Delight (старый AvaritiaDelight архивирован): 1.21.1 NeoForge 1.6.3 (2026-05-23), ветка только master. Лицензия: mod_license=MIT в gradle.properties, файла LICENSE нет. Учесть Avaritia rebalance |
 | Occult Delight | MERGE | 🧩 MERGE | todo |  | [Sebastrn/OccultDelight](https://github.com/Sebastrn/OccultDelight) |  | → Culinary Compendium. MIT; последняя 1.21.1 |
 | MekanismDelight | MERGE | 🧩 MERGE | work |  | [mochi-753/MekanismDelight](https://github.com/mochi-753/MekanismDelight) |  | → Culinary Compendium. MIT; только 1.20.1 Forge — переписать, а не портировать |
-| Farmer's Delight × MineColonies Compatibility Patch | MERGE | 🧩 MERGE | todo |  | [anclyakeks/minecolonies-farmers-delight-compat](https://github.com/anclyakeks/minecolonies-farmers-delight-compat) |  | → Culinary Compendium. GPL-3.0: прямой перенос кода сделает весь Compendium GPL — брать идеи/данные или переписать |
+| Farmer's Delight × MineColonies Compatibility Patch | MERGE | 🧪 QA | work |  | [anclyakeks/minecolonies-farmers-delight-compat](https://github.com/anclyakeks/minecolonies-farmers-delight-compat) |  | GPL-3.0 → самостоятельный модуль colonial-addons/minecolonies-farmers-delight-compat (mcfd_compat 1.0.0-26.1.2), НЕ в Culinary Compendium. Порт + серверный QA ✓ 2026-11-18: 89 crafterrecipes, 12 миксинов, гаметесты → само-аудит (ServerStartedEvent + /mcfd_audit), start/reload/reopen PASS. Осталось in-game: живой ресторан/курьер, клиентские GUI |
 | KubeJS Delight | MERGE | 🧪 QA | work |  | [QinomeD/kubejsdelight](https://github.com/QinomeD/kubejsdelight) | [MehanikTMYT/KubeJSDelight](https://github.com/MehanikTMYT/KubeJSDelight) | LGPL-3.0. Порт 26.1.2 (2026-10-24, port/26.1.2): KubeJS 8 + FD 1.3.3-fix7; QA сервер ✓ (нож/пирог/feast из скриптов, рецепты cutting/cooking). Пока отдельный jar (жёстко требует KubeJS); в Food Compendium по решению владельца |
 | Jade / Farmer's Delight Compatibility | MERGE | 🔒 BLOCKED_LICENSE | todo |  |  |  | лицензия All Rights Reserved, исходников нет — код и ассеты брать нельзя. → Culinary Compendium: свои Jade-провайдеры для Farmer's Delight, написанные с нуля без использования оригинала |
 | Delightful Creators | REF | 📚 REF | todo |  | [Flomik10002/DelightfulCreatorsForge](https://github.com/Flomik10002/DelightfulCreatorsForge) |  | Create + FD — пересекается с Central Kitchen; лицензия не указана → только идеи |
