@@ -3815,14 +3815,14 @@
   id: multi-builder-tool
 - section: tools
   name: Transfer Labels
-  plan: USE
+  plan: REF
   status: WAIT
   in_progress: todo
   source: ''
   modrinth: ''
   curseforge: '1184406'
   fork: ''
-  notes: 'Кандидат Craftoria 2026-11-11 (см. craftoria-research): метки для items/fluids между блоками. CF 1184406, fileID [—/—/7057233/7057233/8571215] (с 1.27). Остаток: проверить NF 26.1.2'
+  notes: 'Референс Craftoria: метки для предметов и жидкостей между блоками. Не включать в профиль: возможности пересекаются с Mekanism. Совместимость с NeoForge 26.1.2 не подтверждена.'
   id: transfer-labels
 - section: mekanism
   name: 'Mekanism: Ponders'

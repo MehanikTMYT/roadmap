@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-11-22. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-11-25. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
@@ -446,7 +446,7 @@
 | Observable Remake | REF | 🟢 USE_READY | ready | curseforge: Observable-Remake-V1.0.3-NeoForge-26.1.2.74.jar |  |  | Dev/stress-server profiler для entities/block entities/chunks; дополняет spark. Только CurseForge |
 | Packet Fixer | USE | 🟢 USE_READY | ready | modrinth: 3.3.4 | [TonimatasDEV/PacketFixer](https://github.com/TonimatasDEV/PacketFixer) · ветки: `dev/26.1` |  | Стабильность для больших NBT/packet/payload/timeouts · профиль: `stable` |
 | Multi Builder Tool | USE | ⏳ WAIT | todo |  |  |  | Кандидат Craftoria 2026-11-11 (см. craftoria-research): сборка мультиблоков в 1 клик. CF 827020, fileID только 1.37.0 (8797925). Остаток: проверить NF 26.1.2 |
-| Transfer Labels | USE | ⏳ WAIT | todo |  |  |  | Кандидат Craftoria 2026-11-11 (см. craftoria-research): метки для items/fluids между блоками. CF 1184406, fileID [—/—/7057233/7057233/8571215] (с 1.27). Остаток: проверить NF 26.1.2 |
+| Transfer Labels | REF | ⏳ WAIT | todo |  |  |  | Референс Craftoria: метки для предметов и жидкостей между блоками. Не включать в профиль: возможности пересекаются с Mekanism. Совместимость с NeoForge 26.1.2 не подтверждена. |
 | Simple Backups | USE | ⏳ WAIT | todo |  |  |  | Кандидат Craftoria 2026-11-11 (см. craftoria-research): плановые бэкапы. CF 583228, fileID только 1.37.0 (7965880). ВНИМАНИЕ: дубль ftb-backups-3 (уже в roadmap) — выбрать одно. Остаток: проверить NF 26.1.2 |
 | Cognition / XP Obelisk | USE | ⏳ WAIT | todo |  |  |  | Кандидат Craftoria 2026-11-11 (см. craftoria-research): обработка опыта. CF 579484, fileID только 1.37.0 (8406272). Остаток: проверить NF 26.1.2 |
 
