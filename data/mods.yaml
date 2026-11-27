@@ -1121,7 +1121,7 @@
   modrinth: ae2
   curseforge: ''
   fork: MehanikTMYT/Applied-Energistics-2
-  notes: 'наш fork: 2026-10-08 бэкпорт upstream ветки 26.1 (22 коммита); JEI/REI удалены, EMI-модуль восстановлен 2026-11-10: апстрим-синк ветки 26.1 (+5 коммитов: guideme 26.1.17, runtime_iris-ключ), compile0, серверный smoke STARTED saved=yes (только Jade-KNOWN).'
+  notes: 'наш fork: upstream 26.1, JEI/REI удалены, EMI восстановлен. 2026-11-27: изолированный live-Curios кандидат ed1ed821e (alpha.39); JUnit 998, один штатно пропущен; GameTests 109/109 и 110/110 с Curios; packaged dedicated без Curios PASS. Смешанный сетевой формат локатора не поддержан, клиентский QA ожидается.'
   id: applied-energistics-2
 - section: create
   name: Create Stock Bridge
@@ -1321,7 +1321,7 @@
   modrinth: applied-energistics-2-wireless-terminals
   curseforge: ''
   fork: forks/ae-stack/addons/AE2WTLib
-  notes: 'запрошено владельцем 2026-10-10. MIT; официальный релиз 26.1.1-beta под 26.1.2 (main уже 26.3). Наши правки: NeoForge .114, наш AE2 26.1.11-SNAPSHOT, EMI = SEMI, JEI-плагин убран (в нашем AE2 нет JEI). Версия 26.1.1-beta.fleet, в ~/.m2. В AE Compendium jar-модулем (API вложен jarJar); Polymorphic Energistics снова учитывает беспроводной терминал крафта | 2026-11-14 SYNC 26.1 (коммит 3783e344 push port/26.1.2): markForSave registry context #396 + quantum center null-guard #393; GameTest: зачарованный терминал переживает save/reopen (старый путь терял до air), smoke errors=0. Follow-up: live-repro 393, MagnetHost 3x createWithoutContext, клиентский QA.'
+  notes: 'MIT; официальный 26.1.1-beta для MC 26.1.2. Fleet: EMI/SEMI, встроенный API, 3783e344 — markForSave и quantum center null-guard. 2026-11-27: отдельный a1345ee2 восстанавливает поиск Curios (#383); сборка с изолированным AE2 alpha.39 и packaged dedicated без Curios PASS. Функциональные проверки WTLib и клиентский QA ожидаются.'
   id: ae2wtlib
 - section: ae2
   name: Curios API
@@ -1871,13 +1871,13 @@
 - section: draconic
   name: Draconic Evolution
   plan: PORT
-  status: PORT
+  status: QA
   in_progress: work
   source: Draconic-Inc/Draconic-Evolution
   modrinth: draconic-evolution
   curseforge: ''
   fork: MehanikTMYT/Draconic-Evolution
-  notes: 'CoFH DBaJ; MobGrinder fixes; expert rebalance | 2026-11-18: Порт в работе на DE; подтверждённая база 31723cf9, продолжение делегировано agg-orflint в изолированном дереве. Готового порта пока не заявляем. | 2026-11-22: stage11 ЗАВЕРШЁН (de) — compileJava 0 (clean, с -Xmaxerrs; ловушки 68/69), 430→0 через ротацию агентов+личный контроль; серверный smoke ПРИНЯТ errors=0 saved=yes (qa-de-stage11c, мод в Mod List). Клиент/сервер-разделение: DEClientHooks+DEParticlesClient, dist-guard''ы; рецепты переведены в формат26 (строки/#тег, 137 шт), FusionRecipe → ItemStackTemplate (ловушка 9); 14 рецептов с neoforge:components/draconicevolution:stack ослаблены до plain-item (нужен кастомный ingredient 26 — TODO). TODO: datagen-билдеры под новый формат; OverlayRenderHandler projection-матрица (заглушка, gluProject может быть неточен); клиентский QA не проводился. Коммиты 31723cf9..5c47017b (port/1.21 локально, не запушено).'
+  notes: 'CoFH DBaJ; MobGrinder fixes; expert rebalance. Stage 11: compile и dedicated smoke. 2026-11-27: Stage 12 5d0b0e6d принят — точные component predicates восстановлены; JUnit, 12/12 в RecipeManager, dev и packaged dedicated, reload/save/restart PASS. Зависимости, Chaotic Energy Crystal и клиентский QA остаются открыты.'
   id: draconic-evolution
 - section: draconic
   name: Chaotic Energy Crystal
@@ -2440,6 +2440,15 @@
   fork: ''
   notes: ''
   id: sparse-structures
+- {section: world, id: earth-platform, name: Earth Platform, plan: REF, status: REF, in_progress: todo, source: pirut/earth-platform, notes: 'Только референс; без кубического хранения и внешних данных.'}
+- {section: world, id: realearth, name: RealEarth, plan: REF, status: REF, in_progress: todo, source: itssimple/realearth, notes: 'Только референс; без спутниковых данных и зависимости от генератора Earth.'}
+- {section: world, id: structurify, name: Structurify, plan: REF, status: REF, in_progress: todo, source: Faboslav/structurify, notes: 'Референс для управления структурами.'}
+- {section: world, id: no-structure-overlap, name: No Structure Overlap, plan: REF, status: REF, in_progress: todo, source: GaraKrrall/No-Structure-Overlap, notes: 'Референс для защиты от пересечений.'}
+- {section: world, id: structure-spread-tweaks, name: Structure Spread Tweaks, plan: REF, status: REF, in_progress: todo, source: YouSeeKennyMC/structure-spread-tweaks, notes: 'Референс для распределения структур.'}
+- {section: world, id: biolith, name: Biolith, plan: REF, status: REF, in_progress: todo, source: TerraformersMC/Biolith, notes: 'Референс для распределения биомов.'}
+- {section: world, id: biomesquisher, name: Biome Squisher, plan: REF, status: REF, in_progress: todo, source: lukebemishprojects/BiomeSquisher, notes: 'Референс для климатических параметров биомов.'}
+- {section: world, id: biome-replacer, name: Biome Replacer, plan: REF, status: REF, in_progress: todo, source: WerDei/Biome-Replacer, notes: 'Референс для замены биомов по конфигурации.'}
+- {section: world, id: terrablender, name: TerraBlender, plan: REF, status: REF, in_progress: todo, source: Glitchfiend/TerraBlender, notes: 'Референс для совместимости распределения биомов.'}
 - section: world
   name: Lootr
   plan: USE
