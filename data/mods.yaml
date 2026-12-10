@@ -17,8 +17,8 @@
   source: ''
   modrinth: ''
   curseforge: ''
-  fork: forks/culinary-compendium
-  notes: '2026-11-10: SMOKE ПРИНЯТ errors=0 (cc4): в рантайм добавлены MI (mavenLocal) + FD-jar + guideme-jar (ловушка38), рецепт glistering_berry_pie_cutting переписан под формат FD-26 (result {item,count}, tool-тег) + neoforge:conditions mod_loaded (ловушки40/41).'
+  fork: MehanikTMYT/Culinary-Compendium
+  notes: '2026-11-10: базовый smoke принят (cc4). 2026-12-10: локальный DE main d323773 (ahead 4, не опубликован): MI food automation 1c16c5e и cutting RU d323773; дальнейшие интеграции Ocean’s Delight e327856 и MekanismDelight 937ed4c находятся в отдельных ветках, не в main. Отчёт OD указывает 29 неразрешённых ссылок в существующих MI assembler-рецептах и неопределённость лицензии OD; исправление и права распространения требуют проверки. Базовый DONE не означает приёмку этих новых интеграций.'
   id: culinary-compendium
 - section: core
   name: MI Multiblock Editor
@@ -709,13 +709,13 @@
 - section: food
   name: 'Farmer''s Cutting: Regions Unexplored'
   plan: MERGE
-  status: MERGE
-  in_progress: todo
+  status: QA
+  in_progress: work
   source: Joshcraft2002/farmers-cutting
   modrinth: farmers-cutting-regions-unexplored
   curseforge: farmers-cutting-regions-unexplored
   fork: ''
-  notes: → Culinary Compendium (рецепты разделочной доски для дерева RU — данные, не код). MIT; последняя 1.21.1
+  notes: '→ Culinary Compendium. 2026-12-10: локальный main d323773 содержит интеграцию и QA_REPORT.md; коммит ещё не опубликован. Дополнительная приёмка и публикация остаются открытыми.'
   id: farmer-s-cutting-regions-unexplored
 - section: food
   name: 'Farmer''s Cutting: Oh The Biomes We''ve Gone'
@@ -848,7 +848,7 @@
   modrinth: oceans-delight
   curseforge: oceans-delight
   fork: ''
-  notes: → Culinary Compendium. MIT; утверждён 2026-10-03
+  notes: '→ Culinary Compendium. Ветка feature/oceansdelight-merge e327856 на DE, не в main. QA_REPORT.md: сборка и smoke заявлены; 29 существующих MI assembler-ссылок не разрешаются. Противоречие лицензии: roadmap ранее указывал MIT, аудит 2026-11-05 — REQUIRES_PERMISSION; распространение до выяснения прав не считать разрешённым.'
   id: ocean-s-delight
 - section: food
   name: Expanded Delight
@@ -1643,7 +1643,7 @@
   curseforge: ''
   fork: MehanikTMYT/ColonyLink
   notes: '"upstream 1.7.0 влит (2026-10-23, стабильные UUID редиректоров, card links); EMI only; AE2 26.1.12-SNAPSHOT; в Colonial Compendium; QA сервер ✓ | 2026-11-07: neo 26.1.2.126; compileJava=0 и build -x test BUILD SUCCESSFUL (35s/41s), jar colonylink-1.7.0-26.1.2.jar; апстрим main (3abe20a/db915ae/3e96c93) полностью включён — синк полон. Политика чиста. Остаток: smoke. 2026-11-11: СЕРВЕРНЫЙ SMOKE ПРИНЯТ — STARTED saved=yes errors=0 (RUNDIR=run/server), Mod List: ColonyLink+MineColonies+AE2+Structurize+Domum. Остаток T5: функциональные тесты колонии/клиент (по чек-листу заказчика). | 2026-11-14 SYNC cabacac8: security/remainders/multiplier перенесены (коммит 4d89699 push port/26.1.2), gametest 2/2, smoke errors=0, клиентский QA :97 зелёный (GUI/wand/EMI). Follow-up: батч-двойной учёт резервов (pre-existing), полный WarehousePriority сценарий в живой колонии, EMI synthetic-рецепт warning. YAI: 3-й QA-прогон подтвердил variants-фикс (все счётчики 0), коммит c789533 push." | 2026-11-15
-    RESERVE FIX (коммит 07bbb58 push port/26.1.2): double-count в computeStandardWarehouseEntry исправлен (снимок/немедленное резервирование/атомарный откат), stock5 кейс возвращён, регрессии 0/0/1/2 + conservation зелёные. Дефект затрагивал только прогноз скана, не реальный крафт.'
+    RESERVE FIX (коммит 07bbb58 push port/26.1.2): double-count в computeStandardWarehouseEntry исправлен (снимок/немедленное резервирование/атомарный откат), stock5 кейс возвращён, регрессии 0/0/1/2 + conservation зелёные. Дефект затрагивал только прогноз скана, не реальный крафт. | 2026-12-10: отдельный worktree worktrees/colonylink-180-20261126 чистый, HEAD 6910f29 (1.8.0); основная ветка port/26.1.2 остаётся на 07bbb58. Сессия синка прервалась, актуальные результаты сборки и приёмки 1.8.0 не подтверждены. Wave 4.2 относится к отдельному AEMCBridge, не является QA ColonyLink.'
   id: colonylink
 - section: minecolonies
   name: 'MineColonies: Universal Resources'
