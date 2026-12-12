@@ -1,6 +1,6 @@
 # Статус сборки Minecraft 26.1.2
 
-Сгенерировано `scripts/refresh.py` — 2026-12-12. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
+Сгенерировано `scripts/refresh.py` — 2026-12-13. Не редактировать вручную: план живёт в `data/mods.yaml`, факты — в `data/availability.json`.
 
 ## Сводка
 
