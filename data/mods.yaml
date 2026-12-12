@@ -1646,6 +1646,21 @@
     RESERVE FIX (коммит 07bbb58 push port/26.1.2): double-count в computeStandardWarehouseEntry исправлен (снимок/немедленное резервирование/атомарный откат), stock5 кейс возвращён, регрессии 0/0/1/2 + conservation зелёные. Дефект затрагивал только прогноз скана, не реальный крафт. | 2026-12-10: отдельный worktree worktrees/colonylink-180-20261126 чистый, HEAD 6910f29 (1.8.0); основная ветка port/26.1.2 остаётся на 07bbb58. Сессия синка прервалась, актуальные результаты сборки и приёмки 1.8.0 не подтверждены. Wave 4.2 относится к отдельному AEMCBridge, не является QA ColonyLink.'
   id: colonylink
 - section: minecolonies
+  name: AEMCBridge
+  plan: QA
+  status: QA
+  in_progress: work
+  source: ''
+  modrinth: ''
+  curseforge: ''
+  fork: ''
+  notes: >-
+    2026-12-12, Wave 4.2 (NeoForge .126): ограниченный PASS — после SIGKILL продолжилась та же сохранённая
+    задача AE2 (ACTIVE), 2 бревна → 8 досок → 1 сундук. При отмене с held=14 оператор забрал 14/14;
+    автовозврат в ME — 0. RC-3 открыт: без пополнения построено 45/90, в ME осталось 19.
+    [Подробности QA](https://github.com/MehanikTMYT/roadmap/blob/main/docs/wave42-and-culinary-2026-12-10.md#aemcbridge--rc-3).
+  id: aemcbridge
+- section: minecolonies
   name: 'MineColonies: Universal Resources'
   plan: PORT
   status: QA
