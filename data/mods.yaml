@@ -69,7 +69,8 @@
     build/test/audit-jar/audit-release — PASS. Integration PASS: 10 item IDs подтверждены в локальном DE Stage 12, DE optional, карточки с контентом,
     синтетические recipe IDs уникальны, модули 0.2.1 сохранены, Fusion не тронута, JEI/JEMI нет. Smoke×2 (.126, порт 33052): с DE и без DE — Done, save, exit 0;
     единственный ERROR = pre-existing ALICompat/Farlanders loot JSON warning (подтверждён в принятой 0.2.1, QA_REPORT.md:119) — НЕ дефект DI.
-    Отображение карточек EMI сознательно не проверялось — по MANUAL_QA_CHECKLIST.md после разрешения владельца. Ветка Dot нетронута; merge/push не выполнялись.  id: emi-compendium
+    Отображение карточек EMI сознательно не проверялось — по MANUAL_QA_CHECKLIST.md после разрешения владельца. Ветка Dot нетронута; merge/push не выполнялись.'
+  id: emi-compendium
 - section: core
   name: Общий мод сборки (Pack Compendium)
   plan: MERGE
