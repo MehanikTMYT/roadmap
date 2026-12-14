@@ -1684,13 +1684,15 @@
   source: ''
   modrinth: ''
   curseforge: ''
-  fork: ''
+  fork: MehanikTMYT/aemcbridge-26.1.2
   notes: >-
     2026-12-14, Wave 4.2 (.126, кандидат 9a8a0ba1… — автовозврат + карусель discovery): автовозврат,
     оба краш-окна, голодание закрыты; held>0 у реального work order закрыт как структурная
     недостижимость (алиас подавляет подачу, без алиаса ведро принимается целиком — обе ветви измерены).
     RC-3: QA. Открыты: сохранённый DELIVERY_IN_FLIGHT (рваный сейв, unit), автокрафт при справедливом доступе.
-    [Подробности QA](https://github.com/MehanikTMYT/roadmap/blob/main/docs/wave42-and-culinary-2026-12-10.md#aemcbridge--rc-3).
+    [Подробности QA](https://github.com/MehanikTMYT/roadmap/blob/main/docs/wave42-and-culinary-2026-12-10.md#aemcbridge--rc-3) |
+    2026-12-14 ИТОГ: продуктовый дифф (карусель discovery + машина возврата, 292/292 тестов) закоммичен 1006a63 и запушен
+    в новый приватный репозиторий MehanikTMYT/aemcbridge-26.1.2:main (поле fork заполнен). RC-3 остаётся QA до решения о приёмке.'
   id: aemcbridge
 - section: minecolonies
   name: 'MineColonies: Universal Resources'
