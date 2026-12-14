@@ -1119,7 +1119,8 @@
     Остаток: фактический перенос химикатов между машинами в runtime, запуск datagen. |
     2026-12-14 (продолжение, codex): ПЕРЕНОС ХИМИКАТОВ ИЗМЕРЕН (eio-chem-flow-20261214, PASS attempt1): два basic_chemical_tank (ёмкость 64000),
     три хим-кондуита, 8000 водорода полностью перенесены A→B за тики 45–95, 100 тиков стабильности, баланс 8000, holdings в кондуитах 0, strays 0,
-    чистый save/stop exit 0. Остаток по модулю: только запуск datagen (код готов).'  id: ender-io
+    чистый save/stop exit 0. Остаток по модулю: только запуск datagen (код готов).'
+  id: ender-io
 - section: enderio
   name: Endergy
   plan: USE
