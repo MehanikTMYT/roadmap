@@ -1099,7 +1099,10 @@
     восстановлены; compile 0 ошибок (базовая и восстановленная), джар enderio-9.0.6.19-port-26.1.2+dfef8d72b6 (SHA 760046f7…) содержит 6 классов хим-модуля.
     Runtime smoke с Mekanism 10.8.0 + AE2: mekanism:basic_chemical_tank размещён, все три хим-кондуита в живом реестре, enderio:basic_chemical_filter в реестре предметов,
     enderio:me / enderio:dense_me подтверждены выгрузкой и чтением стеков; Done 3.695s, 0 ERROR/FATAL, чистый save/stop exit 0 (первый smoke не засчитан — пустой flat-пресет).
-    Остаток: dev GameTests 114/9 хим, фактический перенос химикатов, клиент, запуск datagen.'
+    Остаток: фактический перенос химикатов, клиент, запуск datagen. |
+    2026-12-14 (продолжение, opus): dev GameTests на b289fcd55 — 59/59 общих зелёные (сервер 60/60 с ванильным always_pass; −55 от ноябрьских 114,
+    поимённый список не восстановлен); хим-сьюта в дереве НЕТ — исходники 9 тестов при EMI-адаптации не переносились; ведётся поиск исторических
+    источников (NL qa-artifacts/enderio-chemical-20261208, деревья DE EnderIO-26.1.2-dev/EnderIO-9.0.7/upstream-refs/enderio) и перенос с адаптацией.'
   id: ender-io
 - section: enderio
   name: Endergy
