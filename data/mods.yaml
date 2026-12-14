@@ -1092,7 +1092,14 @@
     2026-12-14 повторный изолированный smoke официального 9.0.7-alpha на .126/Java25 (opus/qcode-claude, eio-official-smoke-20261214):
     Done 3.642s, Mod List enderio+endercore+conduits, 0 ERROR/FATAL, чистые save/stop exit 0, SHA 8fdf5fa27ea709845a337965cfb3cd0a0bb7c8d19976ea514c5a3dee06a3a477.
     Boot-уровень USE подтверждён повторно, НО план не меняется: в официальном джаре 46 JEI-классов (EMI-only политика, review 11-15) и нет AE2-кондуитов
-    (наш dfef8d7 их добавляет). Клиентское сравнение с официальным и хим-кондуиты остаются открытыми.'
+    (наш dfef8d7 их добавляет). Клиентское сравнение с официальным и хим-кондуиты остаются открытыми. |
+    2026-12-14 ХИМ-КОНДУИТЫ ВОССТАНОВЛЕНЫ (opus/qcode-claude, eio-chem-conduits-20261214; локальный коммит b289fcd55 на dfef8d72b, ПУШ НЕ ВЫПОЛНЕН):
+    Mekanism-зависимость включена против нашего 10.8.0 homebaked; capabilities переведены на ResourceHandler<ChemicalResource>, предметный доступ через
+    ItemAccess только непустого стека, вложенная транзакция + ResourceHandlerUtil.move вместо IChemicalHandler/Action; регистрация/фильтр/клиент/условные рецепты
+    восстановлены; compile 0 ошибок (базовая и восстановленная), джар enderio-9.0.6.19-port-26.1.2+dfef8d72b6 (SHA 760046f7…) содержит 6 классов хим-модуля.
+    Runtime smoke с Mekanism 10.8.0 + AE2: mekanism:basic_chemical_tank размещён, все три хим-кондуита в живом реестре, enderio:basic_chemical_filter в реестре предметов,
+    enderio:me / enderio:dense_me подтверждены выгрузкой и чтением стеков; Done 3.695s, 0 ERROR/FATAL, чистый save/stop exit 0 (первый smoke не засчитан — пустой flat-пресет).
+    Остаток: dev GameTests 114/9 хим, фактический перенос химикатов, клиент, запуск datagen.'
   id: ender-io
 - section: enderio
   name: Endergy
