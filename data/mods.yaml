@@ -1436,7 +1436,10 @@
   modrinth: minecolonies
   curseforge: ''
   fork: MehanikTMYT/minecolonies
-  notes: 'наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream. 2026-10-28 NL: upstream version/1.21 досинхронизирована выборочно (10 cherry-pick: infinite-loop, hotfix 11834, slabs, RECIPE_MODE nullness, eat task, Desert Oasis bps, Caledonia, Moobien, visitors lang, rack persist, bury spam); arrow-crash пропущен — наш фикс полный; build валидация после пикапов — отдельным коммитом (см. QA). | 2026-11-14 аудит: Packet range d66bdaae уже в дереве (snapshot), дельта=0; унаследованный дефект getMaxRange()=5 не читается (parity с апстримом) — СВОЁ улучшение только после геймплей-теста. TC priority=1100 — требование к будущему порту talking-colonists.'
+  notes: 'наш порт port/26.1; 2026-10-08 бэкпорт version/1.21 (Cavalry 4of4, кладбище, таверна, JourneyMap overlay, request/fulfill) — jar ✓; EMI-интеграция переписана (JEI удалён); дальше серверный/клиентский QA; GPL-3.0; ИИ допускается лишь как помощник автора-человека, upstream запрещает/ограничивает ИИ-код в PR (CONTRIBUTING) — наши ИИ-правки не отправлять в upstream. 2026-10-28 NL: upstream version/1.21 досинхронизирована выборочно (10 cherry-pick: infinite-loop, hotfix 11834, slabs, RECIPE_MODE nullness, eat task, Desert Oasis bps, Caledonia, Moobien, visitors lang, rack persist, bury spam); arrow-crash пропущен — наш фикс полный; build валидация после пикапов — отдельным коммитом (см. QA). | 2026-11-14 аудит: Packet range d66bdaae уже в дереве (snapshot), дельта=0; унаследованный дефект getMaxRange()=5 не читается (parity с апстримом) — СВОЁ улучшение только после геймплей-теста. TC priority=1100 — требование к будущему порту talking-colonists. |
+    2026-12-15 Dot M2 (feature/dot-emi-tool-tooltip-api 0b0d2d2, QA codex): публичный tool-tooltip API — сборка/чек зелёные,
+    API-контракт PASS (EquipmentTypeEntry ID, замена поставщика, изоляция исключений, нет EMI в API), матрица C/D/F PASS (MC M2 здоров,
+    coexistence с Colony Workshop + AEMCBridge ✓), 114/114 регресс; QA-ветка qa/dot-tool-tooltip-api 99ac56af локально. Tweaks-интеграция ждёт фикса её baseline-mixin.'
   id: minecolonies
 - section: minecolonies
   name: Trade Post
@@ -1551,7 +1554,11 @@
   modrinth: ''
   curseforge: minecolonies-tweaks
   fork: forks/colonial-addons/MineColonies_Tweaks
-  notes: 'GPL-3.0, отдельный мод. Порт 26.1.2 (2026-10-16, ветка port/26.1.2 от upstream 1.21.1 22dab47): компиляция ✓, mixin-check ✓ (72 миксина), dedicated server ✓. JEI-миксин ToolRecipeCategory отключён (src/disabled) — перенести на EMI; клиентский QA впереди'
+  notes: 'GPL-3.0, отдельный мод. Порт 26.1.2 (2026-10-16, ветка port/26.1.2 от upstream 1.21.1 22dab47): компиляция ✓, mixin-check ✓ (72 миксина), dedicated server ✓. JEI-миксин ToolRecipeCategory отключён (src/disabled) — перенести на EMI; клиентский QA впереди |
+    2026-12-15 Dot M2 (native-emi-tooltips-v2 0180ded, QA codex) — НЕ ПРИНЯТО: baseline FATAL
+    BuildingDyerCraftingModuleMixin (targets getFirstRecipe, отсутствует в MC 1.1.1397 и в MC M2) СОХРАНЁН —
+    матрица A/B/E FAIL по FATAL, C/D PASS (MC M2 сам здоров), API-контракт PASS, 114/114 JUnit, продуктовый Java Dot без правок,
+    QA-ветка qa/dot-native-emi-tooltips-v2 aa18e6ab локально. Требуется фикс baseline-mixin до повторной приёмки; клиент MANUAL_PENDING.'
   id: minecolonies-tweaks
 - section: minecolonies
   name: MineColonies Gun Tweaks
