@@ -1116,8 +1116,10 @@
     basic_chemical_tank, basic_chemical_filter allow/deny, тикер, отсоединение IO, EnderChemicalFilter); runGameTestServer: 10/10 хим (+vanilla 11/11),
     регресс корневого 59/59 (+vanilla 60/60) за 5.265s; продуктовый код не менялся. ЗАПУШЕНО: b289fcd55..3c7cf28ff → port/26.1.2.
     Ограничения: disconnect проверяет отключение IO (не разрушение кабеля); отдельного ender-filter предмета нет — проверен существующий EnderChemicalFilter.
-    Остаток: фактический перенос химикатов между машинами в runtime, запуск datagen.'
-  id: ender-io
+    Остаток: фактический перенос химикатов между машинами в runtime, запуск datagen. |
+    2026-12-14 (продолжение, codex): ПЕРЕНОС ХИМИКАТОВ ИЗМЕРЕН (eio-chem-flow-20261214, PASS attempt1): два basic_chemical_tank (ёмкость 64000),
+    три хим-кондуита, 8000 водорода полностью перенесены A→B за тики 45–95, 100 тиков стабильности, баланс 8000, holdings в кондуитах 0, strays 0,
+    чистый save/stop exit 0. Остаток по модулю: только запуск datagen (код готов).'  id: ender-io
 - section: enderio
   name: Endergy
   plan: USE
