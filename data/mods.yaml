@@ -1107,7 +1107,11 @@
     2026-12-14 (продолжение, glm53): исторические исходники 9-10 тестов НЕ найдены ни в одном дереве (DE EnderIO-26.1.2-dev/EnderIO-9.0.7/upstream-refs, NL-артефакты — только имена из логов 2026-12-08, в списке 10);
     каркас ChemicalConduitTests.java написан С НУЛЯ (по структуре FluidConduitTests + ResourceHandler-адаптация), закоммичен локально на b289fcd55; КОМПИЛЯЦИЯ заблокирована —
     подмодулю enderio-modded-conduits нужна проводка gametest sourceSet через mod-common-conventions (как в корневом enderio). Остаток: gradle-проводка, наполнение
-    Mekanism-танка через ResourceHandler, прогон 10 тестов.'
+    Mekanism-танка через ResourceHandler, прогон 10 тестов. |
+    2026-12-14 (продолжение, координатор): ПРОВОДКА ГОТОВА — addModdingDependenciesTo(gametest) уже был, чинены дубли/аксессоры конфигураций, хелперы
+    ConduitGameTestHelper/EnderGameTestHelper скопированы в подмодуль (package modded_conduits.gametests), создан gametest mods.toml (enderio_modded_conduits_tests);
+    compileGametestJava 0 ошибок, runGameTestServer зелёный: 1/1 каркасный тест (регистрация, шаблон-билдер, размещение хим-кондуита) прошёл за 788мс.
+    Исторический список имён не восстановлен (артефакт на NL/DE не найден) — оставшиеся 9 тестов спроектировать по механике Converter/Config. Локальный коммит, без пуша.'
   id: ender-io
 - section: enderio
   name: Endergy
