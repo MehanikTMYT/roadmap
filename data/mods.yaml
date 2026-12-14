@@ -1103,7 +1103,11 @@
     2026-12-14 (продолжение, opus): dev GameTests на b289fcd55 — 59/59 общих зелёные (сервер 60/60 с ванильным always_pass; −55 от ноябрьских 114,
     поимённый список не восстановлен); хим-сьюта в дереве НЕТ — исходники 9 тестов при EMI-адаптации не переносились; ведётся поиск исторических
     источников (NL qa-artifacts/enderio-chemical-20261208, деревья DE EnderIO-26.1.2-dev/EnderIO-9.0.7/upstream-refs/enderio) и перенос с адаптацией. |
-    2026-12-14 (продолжение, codex): клиентское сравнение ЗАКРЫТО — оба клиента (официальный 9.0.7-alpha и наш b289fcd55) вошли в мир, пауза подтверждена логами; ошибки идентичны: 2 model errors (io_overlay, conduit_item — upstream-наследие) + 2 прочих ERROR, полные блоки со stacktrace совпали, 0 FATAL; исторические «4 ошибки» = две одинаковые в двух старых прогонах; дефектов флота не выявлено (verdict: equivalent within tested client-log scope; eio-client-compare-20261214).'
+    2026-12-14 (продолжение, codex): клиентское сравнение ЗАКРЫТО — оба клиента (официальный 9.0.7-alpha и наш b289fcd55) вошли в мир, пауза подтверждена логами; ошибки идентичны: 2 model errors (io_overlay, conduit_item — upstream-наследие) + 2 прочих ERROR, полные блоки со stacktrace совпали, 0 FATAL; исторические «4 ошибки» = две одинаковые в двух старых прогонах; дефектов флота не выявлено (verdict: equivalent within tested client-log scope; eio-client-compare-20261214). |
+    2026-12-14 (продолжение, glm53): исторические исходники 9-10 тестов НЕ найдены ни в одном дереве (DE EnderIO-26.1.2-dev/EnderIO-9.0.7/upstream-refs, NL-артефакты — только имена из логов 2026-12-08, в списке 10);
+    каркас ChemicalConduitTests.java написан С НУЛЯ (по структуре FluidConduitTests + ResourceHandler-адаптация), закоммичен локально на b289fcd55; КОМПИЛЯЦИЯ заблокирована —
+    подмодулю enderio-modded-conduits нужна проводка gametest sourceSet через mod-common-conventions (как в корневом enderio). Остаток: gradle-проводка, наполнение
+    Mekanism-танка через ResourceHandler, прогон 10 тестов.'
   id: ender-io
 - section: enderio
   name: Endergy
