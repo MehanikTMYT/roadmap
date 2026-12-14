@@ -1502,7 +1502,12 @@
   modrinth: ''
   curseforge: ''
   fork: MehanikTMYT/jadecolonies
-  notes: → Colonial Integrations
+  notes: 'Merge QA Dot (2026-12-15, codex): ветка feature/dot-jade-crops-merge dcb0fea — 20/20 автономных тестов, локализация 13 языков,
+    MIT notice + 13 языков в JAR, clean build Java25/.126/Jade26.1.12 ✓ (внешний init с локальными джарами; изолированная сборка без него — 56 ошибок
+    из-за hardcoded MC-пути, задокументировано), два runtime-сервера (с MineColonies+Jade и только Domum) — Done/save/stop/exit 0, 0 необъяснимых ошибок;
+    провайдер покрывает все 15 зарегистрированных культур; конфликт с оригинальным mcjadecrops — STATIC (джар несовместим с 26.1.2); тесты подключены к check.
+    Dot скомпилировался без продуктовых правок. QA-ветка qa/dot-jade-crops-merge 9d8b9bf5 локально, без пуша. Остаток (без PASS): клиентские иконки/тултипы,
+    совместная клиентская регистрация с оригиналом.'
   id: jadecolonies
 - section: minecolonies
   name: MineColonies Jade Crops
