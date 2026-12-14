@@ -1111,7 +1111,12 @@
     2026-12-14 (продолжение, координатор): ПРОВОДКА ГОТОВА — addModdingDependenciesTo(gametest) уже был, чинены дубли/аксессоры конфигураций, хелперы
     ConduitGameTestHelper/EnderGameTestHelper скопированы в подмодуль (package modded_conduits.gametests), создан gametest mods.toml (enderio_modded_conduits_tests);
     compileGametestJava 0 ошибок, runGameTestServer зелёный: 1/1 каркасный тест (регистрация, шаблон-билдер, размещение хим-кондуита) прошёл за 788мс.
-    Исторический список имён не восстановлен (артефакт на NL/DE не найден) — оставшиеся 9 тестов спроектировать по механике Converter/Config. Локальный коммит, без пуша.'
+    Исторический список имён не восстановлен (артефакт на NL/DE не найден) — оставшиеся 9 тестов спроектировать по механике Converter/Config. Локальный коммит, без пуша. |
+    2026-12-14 (продолжение, codex): ХИМ-СЬЮТ ДОПИСАН И ЗЕЛЁНЫЙ — 10 @GameTest (каркас + 9 новых: вставка в bundle, извлечение/закачка через
+    basic_chemical_tank, basic_chemical_filter allow/deny, тикер, отсоединение IO, EnderChemicalFilter); runGameTestServer: 10/10 хим (+vanilla 11/11),
+    регресс корневого 59/59 (+vanilla 60/60) за 5.265s; продуктовый код не менялся. ЗАПУШЕНО: b289fcd55..3c7cf28ff → port/26.1.2.
+    Ограничения: disconnect проверяет отключение IO (не разрушение кабеля); отдельного ender-filter предмета нет — проверен существующий EnderChemicalFilter.
+    Остаток: фактический перенос химикатов между машинами в runtime, запуск datagen.'
   id: ender-io
 - section: enderio
   name: Endergy
