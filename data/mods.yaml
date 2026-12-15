@@ -1125,7 +1125,12 @@
     Остаток: фактический перенос химикатов между машинами в runtime, запуск datagen. |
     2026-12-14 (продолжение, codex): ПЕРЕНОС ХИМИКАТОВ ИЗМЕРЕН (eio-chem-flow-20261214, PASS attempt1): два basic_chemical_tank (ёмкость 64000),
     три хим-кондуита, 8000 водорода полностью перенесены A→B за тики 45–95, 100 тиков стабильности, баланс 8000, holdings в кондуитах 0, strays 0,
-    чистый save/stop exit 0. Остаток по модулю: только запуск datagen (код готов).'
+    чистый save/stop exit 0. Остаток по модулю: только запуск datagen (код готов). |
+    2026-12-15 Soul Fix QA (codex, eio-soulfix-qa-20261215; base b5cbe0671 + soul-строки Dot e4198616 → 14f2a351, JAR d4529e5f…):
+    preservation 7/7 ✓, clean build + 162 unit ✓, 12/12 автономных проверок Dot ✓, S42_CHEMFLOW_ORACLE ✓ (8000 A→B, strays 0), Endergy smoke ✓, restart 6 soul-BE ✓.
+    ОБЩИЙ ВЕРДИКТ FAIL: реальный дефект — устаревший soul-кэш (Farming Station/Solar Panel/Soul Engine): при исчезновении soul-mapping тик-логика
+    сохраняет прежний soulData; 6 новых GameTests: 3 lifecycle PASS, 3 cache FAIL. Дельта Dot — только 3 строки; фикс tick-кэша не входил в кандидат.
+    Остаток: datagen + фикс soul-кэша (Dot).'
   id: ender-io
 - section: enderio
   name: Endergy
