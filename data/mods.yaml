@@ -1130,7 +1130,15 @@
     preservation 7/7 ✓, clean build + 162 unit ✓, 12/12 автономных проверок Dot ✓, S42_CHEMFLOW_ORACLE ✓ (8000 A→B, strays 0), Endergy smoke ✓, restart 6 soul-BE ✓.
     ОБЩИЙ ВЕРДИКТ FAIL: реальный дефект — устаревший soul-кэш (Farming Station/Solar Panel/Soul Engine): при исчезновении soul-mapping тик-логика
     сохраняет прежний soulData; 6 новых GameTests: 3 lifecycle PASS, 3 cache FAIL. Дельта Dot — только 3 строки; фикс tick-кэша не входил в кандидат.
-    Остаток: datagen + фикс soul-кэша (Dot).'
+    Остаток: datagen + фикс soul-кэша (Dot). |
+    2026-12-15 Soul Cache V2 ReQA (codex, eio-soulfix-qa-20261215/evidence/v2; Dot 88a6e565, QA c14f41d8,
+    JAR 7a3ca2e8…): ПРИНЯТ — прежние 3 cache FAIL → 3 PASS, матрица 13 сценариев × 3 машины 39/39 (реальный /reload,
+    восстановление без rebind, двойной reload до тика, chunk reload, save/restart, reload без игроков),
+    preservation 7/7, 36/36 автономных Dot, unit 162/162, GameTests 59+9=68 модовых + 11 хим + vanilla,
+    S42 8000 H₂ A→B strays 0, Endergy smoke/datagen/RecipeManager/jarJar/ресурсы PASS.
+    Java Dot без продуктовых правок (исправлен только split-package в тестовом Java).
+    Отдельно воспроизведён baseline-дефект Engine (NOT_SOULBOUND при активной генерации) — задокументирован, не исправлялся.
+    Остаток: datagen; baseline Engine NOT_SOULBOUND — отдельная задача с воспроизводящим тестом.'
   id: ender-io
 - section: enderio
   name: Endergy
