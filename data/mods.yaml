@@ -1138,7 +1138,12 @@
     S42 8000 H₂ A→B strays 0, Endergy smoke/datagen/RecipeManager/jarJar/ресурсы PASS.
     Java Dot без продуктовых правок (исправлен только split-package в тестовом Java).
     Отдельно воспроизведён baseline-дефект Engine (NOT_SOULBOUND при активной генерации) — задокументирован, не исправлялся.
-    Остаток: datagen; baseline Engine NOT_SOULBOUND — отдельная задача с воспроизводящим тестом.'
+    Остаток: datagen; baseline Engine NOT_SOULBOUND — отдельная задача с воспроизводящим тестом. |
+    2026-12-15 NOT_SOULBOUND RECOVERY PASS (codex, qa/soul-engine-state-recovery 2922608b от c14f41d8, локально):
+    причина — инвертированное условие entityType() != null (одна строка → == null); баланс/формулы/топливо не менялись;
+    состояния Engine 8/8, новые Engine GameTests 3/3, регрессия 39/39 runtime + 36/36 Dot + 162/162 unit,
+    core 71+vanilla, хим 10+vanilla, S42/restart/Endergy/jarJar/модели PASS, datagen 3303 JSON дельта 0/0/0.
+    JAR 90d646b5…; negative control с пустой душой корректен. Остаток: datagen; пуш QA-веток — по разрешению.'
   id: ender-io
 - section: enderio
   name: Endergy
